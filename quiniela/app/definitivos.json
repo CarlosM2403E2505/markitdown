@@ -52,7 +52,7 @@
    "mesa": "25 · 27 · 48",
    "signos_boleto": "X2",
    "sencillas": "2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 X X X X X X",
-   "resultado": null
+   "resultado": "2"
   },
   {
    "jornada": 25,
@@ -70,7 +70,7 @@
    "mesa": "87 · 8 · 5",
    "signos_boleto": "1",
    "sencillas": "1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
-   "resultado": null
+   "resultado": "2"
   },
   {
    "jornada": 25,
@@ -196,7 +196,7 @@
    "mesa": "43 · 29 · 28",
    "signos_boleto": "1X2",
    "sencillas": "1 1 X 1 1 2 1 1 1 1 1 1 1 X 1 1 1 2 X X X X X X",
-   "resultado": null
+   "resultado": "1"
   },
   {
    "jornada": 25,

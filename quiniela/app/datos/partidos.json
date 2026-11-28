@@ -1764,8 +1764,8 @@
    "m1": 0.146,
    "mx": 0.1997,
    "m2": 0.6543,
-   "resultado": null,
-   "acierto_boleto": null
+   "resultado": "2",
+   "acierto_boleto": true
   },
   {
    "jornada": 25,
@@ -1783,8 +1783,8 @@
    "m1": 0.8427,
    "mx": 0.0944,
    "m2": 0.0629,
-   "resultado": null,
-   "acierto_boleto": null
+   "resultado": "2",
+   "acierto_boleto": false
   },
   {
    "jornada": 25,
@@ -1916,8 +1916,8 @@
    "m1": 0.5142,
    "mx": 0.2767,
    "m2": 0.2091,
-   "resultado": null,
-   "acierto_boleto": null
+   "resultado": "1",
+   "acierto_boleto": true
   },
   {
    "jornada": 25,
