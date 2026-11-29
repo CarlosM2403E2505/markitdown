@@ -35,7 +35,14 @@ def filas_jornada(d):
     real = d.get("jugado_real")
     # Carlos 23/11: columnas de mayor a menor acierto esperado por la mesa (lo jugado de verdad conserva su orden).
     _p = {p["n"]: p["p"] for p in d["partidos"]}
-    cols.sort(key=lambda c: -sum(sum(v for x, v in zip("1X2", _p[n]) if x in c[n - 1]) for n in range(1, 15)))
+    _ac = lambda c: -sum(sum(v for x, v in zip("1X2", _p[n]) if x in c[n - 1]) for n in range(1, 15))
+    # Igual que pronosticos_definitivos.py (29/11, la app no coincidía con el artefacto): si boleto_mesa
+    # trae 'boletos', se respeta ese reparto y solo se ordena por acierto dentro de cada boleto de 8.
+    _bl = d.get("boleto_mesa", {}).get("boletos")
+    if _bl and sorted(sum(_bl, [])) == sorted(cols):
+        cols = [c for b in _bl for c in sorted(b, key=_ac)]
+    else:
+        cols.sort(key=_ac)
     etiquetas = [f"C{i + 1}" for i in range(len(cols))]
     titulo_s = None
     if real:
