@@ -86,7 +86,13 @@ python3 herramientas/app_datos.py && python3 herramientas/exportar.py
 - **Encargos para Claude in Chrome (Carlos, 22/11/2026):** todo encargo nuevo (`encargo-*.md`) se añade también al artefacto «Encargos» (https://claude.ai/artifact/D5YMdo176NdDKM9Cz8y2MZ, fuente `/mnt/project-files/encargos/encargos.html`), agrupado por jornada, con botón de copiar y cuándo usarlo; el de la jornada vigente arriba y los pasados plegados como archivados. Republicar la misma ruta para mantener el enlace.
 - **Selecciones:** antes de cada jornada se añaden a `datos/selecciones/results.csv` los partidos que falten. La copia de raw.githubusercontent.com puede ir por detrás.
 
-## 5. Estado: **J25 (28-30/11/2026) · QUINIELA DEFINITIVA publicada (28/11 11:45): 24 sencillas en 3 boletos de 8, Pleno 1-0** · definitivo 11:45 · cierre sábado 28/11 13:00 (particulares)
+## 5. Estado: **J26 (1-3/12/2026) · PROVISIONAL publicado (dom 29/11 20:15)** · definitivo mar 1/12 17:45
+- 12 de Copa del Rey (2.ª eliminatoria; la Quiniela cuenta los 90') + Real Sociedad–Real Madrid; Pleno Barcelona–Atlético (mié 2/12 21:30). Lista quinielafutbol.info y loteriascamar (B), horarios rfef.es (A).
+- `modelo/j26_run.py`: Liga y Copa con datos → modelo; 8 modestos sin datos → base Copa (7/17/76 vs Primera, 17/23/60 vs Segunda); Cartagena, Mirandés y Zaragoza (1.ª RFEF) con datos de Segunda antiguos (confianza baja). Cuotas OddsPortal 29/11 en 11 de 15 (`cuotas_oddsportal_2911.json`, R5b); faltan Majadahonda–Mallorca, Sestao–Villarreal, Paso–Sevilla, Amorebieta–Osasuna.
+- Boleto: 24 sencillas optimizadas, 18 €, 3 boletos de 8 en serpentina; Pleno M-1 (15,3 %). P(≥13) 4,4 %. Seguro de favoritos no aplica (2 favoritos en 55-75 %).
+- Pendiente: bet365 y % LAE (Chrome, no conectado el 29/11), cuotas de los 4 que faltan, resultados J25 del domingo/lunes, convocatorias de Copa (rotaciones de los de Primera).
+
+## 5a. Estado anterior: **J25 (28-30/11/2026) · QUINIELA DEFINITIVA publicada (28/11 11:45): 24 sencillas en 3 boletos de 8, Pleno 1-0** · definitivo 11:45 · cierre sábado 28/11 13:00 (particulares)
 - **Decisiones de Carlos (27/11):** (1) J25 con los **18 € de siempre**; no se aplica la propuesta de jugar menos en las jornadas difíciles. (2) **Pleno = el marcador más probable de la mesa**, también en los empates: se mantiene la regla 12 y el público no desempata.
 - Lista confirmada (quiniela15 y eduardolosilla, 26/11): 8 Primera + 6 Segunda, Pleno Espanyol–Getafe (lun 21:00). Horarios laliga.com. Bote 1,1 M€. Definitivo: sáb 11:45.
 - Modelo `modelo/j25_run.py` (patrón J23; bajas en `jornadas/j25/bajas_2611.json`, solo A/B) → `j25.json`; cuotas OddsPortal 26/11 (`cuotas_oddsportal_2611.json`) en `mercado` (R5b). Ojo: correr j25_run.py conserva `mercado` y `publico` de los 14, pero hay que volver a poner el del Pleno y correr `reglas_mesa.py --guardar` (borra boleto_mesa).
