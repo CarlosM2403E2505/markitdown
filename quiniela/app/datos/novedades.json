@@ -591,6 +591,14 @@
    "origen": "Hilo encargo J25",
    "aporte": "Quiniela definitiva J25: 24 sencillas optimizadas en 3 boletos de 8 (18 €), Pleno 1-0. Sin cambios desde el provisional de las 10:15.",
    "cambia": "No"
+  },
+  {
+   "id": "j25-autopsia-3011",
+   "fecha": "2026-11-30 11:50",
+   "jornada": 25,
+   "origen": "Hilo autopsia J25",
+   "aporte": "Resultados de los 14 (Pleno pendiente): mejor columna 10 de 14 (C1 y C3). Rojos: Betis–Rayo 2 y Madrid–Alavés 2 (0/24, varianza y expulsión), Real Sociedad–Sevilla 2 (error de la mesa, 63 % frente a 45 % de las casas), Mallorca–Castellón X. Simulado con las casas, 10 es la mediana para 18 €. Nueva regla R9: la mesa no se separa más de 8 puntos de las casas en partidos de España (16 casos J23-J25, Brier casas 0,49 frente a 0,56).",
+   "cambia": "No"
   }
  ]
 }
