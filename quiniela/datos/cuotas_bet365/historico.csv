@@ -210,48 +210,48 @@ jornada,n,partido,mercado,seleccion,cuota,p_implicita,momento,leido,fuente,dudos
 24,15,Atlético – Viking,Resultado y goles 2.5,"2 y más de 2,5",23.0,,lunes,2026-11-23 13:29 (Claude in Chrome de Carlos),bwin.es,False,,
 24,15,Atlético – Viking,Resultado y goles 2.5,"X y menos de 2,5",11.5,,lunes,2026-11-23 13:29 (Claude in Chrome de Carlos),bwin.es,False,,
 24,15,Atlético – Viking,Resultado y goles 2.5,"X y más de 2,5",21.0,,lunes,2026-11-23 13:29 (Claude in Chrome de Carlos),bwin.es,False,,
-25,1,Betis – Rayo,1X2,1,1.6,0.5932,definitiva,2026-11-28 09:57 (hora de España),bet365.es (Claude in Chrome de Carlos),False,,
-25,1,Betis – Rayo,1X2,2,5.25,0.1808,definitiva,2026-11-28 09:57 (hora de España),bet365.es (Claude in Chrome de Carlos),False,,
-25,1,Betis – Rayo,1X2,X,4.2,0.226,definitiva,2026-11-28 09:57 (hora de España),bet365.es (Claude in Chrome de Carlos),False,,
-25,2,Málaga – Athletic,1X2,1,4.75,0.1989,definitiva,2026-11-28 09:57 (hora de España),bet365.es (Claude in Chrome de Carlos),False,,
-25,2,Málaga – Athletic,1X2,2,1.72,0.5492,definitiva,2026-11-28 09:57 (hora de España),bet365.es (Claude in Chrome de Carlos),False,,
-25,2,Málaga – Athletic,1X2,X,3.75,0.2519,definitiva,2026-11-28 09:57 (hora de España),bet365.es (Claude in Chrome de Carlos),False,,
-25,3,Elche – Atlético,1X2,1,6.5,0.146,definitiva,2026-11-28 09:57 (hora de España),bet365.es (Claude in Chrome de Carlos),False,,
-25,3,Elche – Atlético,1X2,2,1.45,0.6543,definitiva,2026-11-28 09:57 (hora de España),bet365.es (Claude in Chrome de Carlos),False,,
-25,3,Elche – Atlético,1X2,X,4.75,0.1997,definitiva,2026-11-28 09:57 (hora de España),bet365.es (Claude in Chrome de Carlos),False,,
-25,4,Real Madrid – Alavés,1X2,1,1.12,0.8427,definitiva,2026-11-28 09:57 (hora de España),bet365.es (Claude in Chrome de Carlos),False,,
-25,4,Real Madrid – Alavés,1X2,2,15.0,0.0629,definitiva,2026-11-28 09:57 (hora de España),bet365.es (Claude in Chrome de Carlos),False,,
-25,4,Real Madrid – Alavés,1X2,X,10.0,0.0944,definitiva,2026-11-28 09:57 (hora de España),bet365.es (Claude in Chrome de Carlos),False,,
-25,5,Valencia – Osasuna,1X2,1,2.15,0.4407,definitiva,2026-11-28 09:57 (hora de España),bet365.es (Claude in Chrome de Carlos),False,,
-25,5,Valencia – Osasuna,1X2,2,3.6,0.2632,definitiva,2026-11-28 09:57 (hora de España),bet365.es (Claude in Chrome de Carlos),False,,
-25,5,Valencia – Osasuna,1X2,X,3.2,0.2961,definitiva,2026-11-28 09:57 (hora de España),bet365.es (Claude in Chrome de Carlos),False,,
-25,6,Deportivo – Barcelona,1X2,1,11.0,0.086,definitiva,2026-11-28 09:57 (hora de España),bet365.es (Claude in Chrome de Carlos),False,,
-25,6,Deportivo – Barcelona,1X2,2,1.2,0.788,definitiva,2026-11-28 09:57 (hora de España),bet365.es (Claude in Chrome de Carlos),False,,
-25,6,Deportivo – Barcelona,1X2,X,7.5,0.1261,definitiva,2026-11-28 09:57 (hora de España),bet365.es (Claude in Chrome de Carlos),False,,
-25,7,Celta – Villarreal,1X2,1,2.8,0.3397,definitiva,2026-11-28 09:57 (hora de España),bet365.es (Claude in Chrome de Carlos),False,,
-25,7,Celta – Villarreal,1X2,2,2.5,0.3805,definitiva,2026-11-28 09:57 (hora de España),bet365.es (Claude in Chrome de Carlos),False,,
-25,7,Celta – Villarreal,1X2,X,3.4,0.2798,definitiva,2026-11-28 09:57 (hora de España),bet365.es (Claude in Chrome de Carlos),False,,
-25,8,Real Sociedad – Sevilla,1X2,1,2.1,0.4485,definitiva,2026-11-28 09:57 (hora de España),bet365.es (Claude in Chrome de Carlos),False,,
-25,8,Real Sociedad – Sevilla,1X2,2,3.25,0.2898,definitiva,2026-11-28 09:57 (hora de España),bet365.es (Claude in Chrome de Carlos),False,,
-25,8,Real Sociedad – Sevilla,1X2,X,3.6,0.2616,definitiva,2026-11-28 09:57 (hora de España),bet365.es (Claude in Chrome de Carlos),False,,
-25,9,Las Palmas – Andorra,1X2,1,2.1,0.4432,definitiva,2026-11-28 09:57 (hora de España),bet365.es (Claude in Chrome de Carlos),False,,
-25,9,Las Palmas – Andorra,1X2,2,3.2,0.2909,definitiva,2026-11-28 09:57 (hora de España),bet365.es (Claude in Chrome de Carlos),False,,
-25,9,Las Palmas – Andorra,1X2,X,3.5,0.2659,definitiva,2026-11-28 09:57 (hora de España),bet365.es (Claude in Chrome de Carlos),False,,
-25,10,Albacete – Tenerife,1X2,1,2.05,0.4545,definitiva,2026-11-28 09:57 (hora de España),bet365.es (Claude in Chrome de Carlos),False,,
-25,10,Albacete – Tenerife,1X2,2,3.6,0.2588,definitiva,2026-11-28 09:57 (hora de España),bet365.es (Claude in Chrome de Carlos),False,,
-25,10,Albacete – Tenerife,1X2,X,3.25,0.2867,definitiva,2026-11-28 09:57 (hora de España),bet365.es (Claude in Chrome de Carlos),False,,
-25,11,Eibar – Burgos,1X2,1,1.83,0.5142,definitiva,2026-11-28 09:57 (hora de España),bet365.es (Claude in Chrome de Carlos),False,,
-25,11,Eibar – Burgos,1X2,2,4.5,0.2091,definitiva,2026-11-28 09:57 (hora de España),bet365.es (Claude in Chrome de Carlos),False,,
-25,11,Eibar – Burgos,1X2,X,3.4,0.2767,definitiva,2026-11-28 09:57 (hora de España),bet365.es (Claude in Chrome de Carlos),False,,
-25,12,Granada – Ceuta,1X2,1,1.57,0.5994,definitiva,2026-11-28 09:57 (hora de España),bet365.es (Claude in Chrome de Carlos),False,,
-25,12,Granada – Ceuta,1X2,2,5.5,0.1711,definitiva,2026-11-28 09:57 (hora de España),bet365.es (Claude in Chrome de Carlos),False,,
-25,12,Granada – Ceuta,1X2,X,4.1,0.2295,definitiva,2026-11-28 09:57 (hora de España),bet365.es (Claude in Chrome de Carlos),False,,
-25,13,Mallorca – Castellón,1X2,1,2.35,0.4007,definitiva,2026-11-28 09:57 (hora de España),bet365.es (Claude in Chrome de Carlos),False,,
-25,13,Mallorca – Castellón,1X2,2,3.0,0.3139,definitiva,2026-11-28 09:57 (hora de España),bet365.es (Claude in Chrome de Carlos),False,,
-25,13,Mallorca – Castellón,1X2,X,3.3,0.2854,definitiva,2026-11-28 09:57 (hora de España),bet365.es (Claude in Chrome de Carlos),False,,
-25,14,Almería – Sporting,1X2,1,1.66,0.5653,definitiva,2026-11-28 09:57 (hora de España),bet365.es (Claude in Chrome de Carlos),False,,
-25,14,Almería – Sporting,1X2,2,5.0,0.1877,definitiva,2026-11-28 09:57 (hora de España),bet365.es (Claude in Chrome de Carlos),False,,
-25,14,Almería – Sporting,1X2,X,3.8,0.247,definitiva,2026-11-28 09:57 (hora de España),bet365.es (Claude in Chrome de Carlos),False,,
+25,1,Betis – Rayo,1X2,1,1.6,0.5932,definitiva,2026-11-28 09:57 (hora de España),bet365.es (Claude in Chrome de Carlos),False,0-1,False
+25,1,Betis – Rayo,1X2,2,5.25,0.1808,definitiva,2026-11-28 09:57 (hora de España),bet365.es (Claude in Chrome de Carlos),False,0-1,True
+25,1,Betis – Rayo,1X2,X,4.2,0.226,definitiva,2026-11-28 09:57 (hora de España),bet365.es (Claude in Chrome de Carlos),False,0-1,False
+25,2,Málaga – Athletic,1X2,1,4.75,0.1989,definitiva,2026-11-28 09:57 (hora de España),bet365.es (Claude in Chrome de Carlos),False,3-4,False
+25,2,Málaga – Athletic,1X2,2,1.72,0.5492,definitiva,2026-11-28 09:57 (hora de España),bet365.es (Claude in Chrome de Carlos),False,3-4,True
+25,2,Málaga – Athletic,1X2,X,3.75,0.2519,definitiva,2026-11-28 09:57 (hora de España),bet365.es (Claude in Chrome de Carlos),False,3-4,False
+25,3,Elche – Atlético,1X2,1,6.5,0.146,definitiva,2026-11-28 09:57 (hora de España),bet365.es (Claude in Chrome de Carlos),False,2-3,False
+25,3,Elche – Atlético,1X2,2,1.45,0.6543,definitiva,2026-11-28 09:57 (hora de España),bet365.es (Claude in Chrome de Carlos),False,2-3,True
+25,3,Elche – Atlético,1X2,X,4.75,0.1997,definitiva,2026-11-28 09:57 (hora de España),bet365.es (Claude in Chrome de Carlos),False,2-3,False
+25,4,Real Madrid – Alavés,1X2,1,1.12,0.8427,definitiva,2026-11-28 09:57 (hora de España),bet365.es (Claude in Chrome de Carlos),False,1-2,False
+25,4,Real Madrid – Alavés,1X2,2,15.0,0.0629,definitiva,2026-11-28 09:57 (hora de España),bet365.es (Claude in Chrome de Carlos),False,1-2,True
+25,4,Real Madrid – Alavés,1X2,X,10.0,0.0944,definitiva,2026-11-28 09:57 (hora de España),bet365.es (Claude in Chrome de Carlos),False,1-2,False
+25,5,Valencia – Osasuna,1X2,1,2.15,0.4407,definitiva,2026-11-28 09:57 (hora de España),bet365.es (Claude in Chrome de Carlos),False,1-1,False
+25,5,Valencia – Osasuna,1X2,2,3.6,0.2632,definitiva,2026-11-28 09:57 (hora de España),bet365.es (Claude in Chrome de Carlos),False,1-1,False
+25,5,Valencia – Osasuna,1X2,X,3.2,0.2961,definitiva,2026-11-28 09:57 (hora de España),bet365.es (Claude in Chrome de Carlos),False,1-1,True
+25,6,Deportivo – Barcelona,1X2,1,11.0,0.086,definitiva,2026-11-28 09:57 (hora de España),bet365.es (Claude in Chrome de Carlos),False,1-5,False
+25,6,Deportivo – Barcelona,1X2,2,1.2,0.788,definitiva,2026-11-28 09:57 (hora de España),bet365.es (Claude in Chrome de Carlos),False,1-5,True
+25,6,Deportivo – Barcelona,1X2,X,7.5,0.1261,definitiva,2026-11-28 09:57 (hora de España),bet365.es (Claude in Chrome de Carlos),False,1-5,False
+25,7,Celta – Villarreal,1X2,1,2.8,0.3397,definitiva,2026-11-28 09:57 (hora de España),bet365.es (Claude in Chrome de Carlos),False,1-2,False
+25,7,Celta – Villarreal,1X2,2,2.5,0.3805,definitiva,2026-11-28 09:57 (hora de España),bet365.es (Claude in Chrome de Carlos),False,1-2,True
+25,7,Celta – Villarreal,1X2,X,3.4,0.2798,definitiva,2026-11-28 09:57 (hora de España),bet365.es (Claude in Chrome de Carlos),False,1-2,False
+25,8,Real Sociedad – Sevilla,1X2,1,2.1,0.4485,definitiva,2026-11-28 09:57 (hora de España),bet365.es (Claude in Chrome de Carlos),False,2-4,False
+25,8,Real Sociedad – Sevilla,1X2,2,3.25,0.2898,definitiva,2026-11-28 09:57 (hora de España),bet365.es (Claude in Chrome de Carlos),False,2-4,True
+25,8,Real Sociedad – Sevilla,1X2,X,3.6,0.2616,definitiva,2026-11-28 09:57 (hora de España),bet365.es (Claude in Chrome de Carlos),False,2-4,False
+25,9,Las Palmas – Andorra,1X2,1,2.1,0.4432,definitiva,2026-11-28 09:57 (hora de España),bet365.es (Claude in Chrome de Carlos),False,4-1,True
+25,9,Las Palmas – Andorra,1X2,2,3.2,0.2909,definitiva,2026-11-28 09:57 (hora de España),bet365.es (Claude in Chrome de Carlos),False,4-1,False
+25,9,Las Palmas – Andorra,1X2,X,3.5,0.2659,definitiva,2026-11-28 09:57 (hora de España),bet365.es (Claude in Chrome de Carlos),False,4-1,False
+25,10,Albacete – Tenerife,1X2,1,2.05,0.4545,definitiva,2026-11-28 09:57 (hora de España),bet365.es (Claude in Chrome de Carlos),False,4-0,True
+25,10,Albacete – Tenerife,1X2,2,3.6,0.2588,definitiva,2026-11-28 09:57 (hora de España),bet365.es (Claude in Chrome de Carlos),False,4-0,False
+25,10,Albacete – Tenerife,1X2,X,3.25,0.2867,definitiva,2026-11-28 09:57 (hora de España),bet365.es (Claude in Chrome de Carlos),False,4-0,False
+25,11,Eibar – Burgos,1X2,1,1.83,0.5142,definitiva,2026-11-28 09:57 (hora de España),bet365.es (Claude in Chrome de Carlos),False,3-0,True
+25,11,Eibar – Burgos,1X2,2,4.5,0.2091,definitiva,2026-11-28 09:57 (hora de España),bet365.es (Claude in Chrome de Carlos),False,3-0,False
+25,11,Eibar – Burgos,1X2,X,3.4,0.2767,definitiva,2026-11-28 09:57 (hora de España),bet365.es (Claude in Chrome de Carlos),False,3-0,False
+25,12,Granada – Ceuta,1X2,1,1.57,0.5994,definitiva,2026-11-28 09:57 (hora de España),bet365.es (Claude in Chrome de Carlos),False,3-1,True
+25,12,Granada – Ceuta,1X2,2,5.5,0.1711,definitiva,2026-11-28 09:57 (hora de España),bet365.es (Claude in Chrome de Carlos),False,3-1,False
+25,12,Granada – Ceuta,1X2,X,4.1,0.2295,definitiva,2026-11-28 09:57 (hora de España),bet365.es (Claude in Chrome de Carlos),False,3-1,False
+25,13,Mallorca – Castellón,1X2,1,2.35,0.4007,definitiva,2026-11-28 09:57 (hora de España),bet365.es (Claude in Chrome de Carlos),False,0-0,False
+25,13,Mallorca – Castellón,1X2,2,3.0,0.3139,definitiva,2026-11-28 09:57 (hora de España),bet365.es (Claude in Chrome de Carlos),False,0-0,False
+25,13,Mallorca – Castellón,1X2,X,3.3,0.2854,definitiva,2026-11-28 09:57 (hora de España),bet365.es (Claude in Chrome de Carlos),False,0-0,True
+25,14,Almería – Sporting,1X2,1,1.66,0.5653,definitiva,2026-11-28 09:57 (hora de España),bet365.es (Claude in Chrome de Carlos),False,1-0,True
+25,14,Almería – Sporting,1X2,2,5.0,0.1877,definitiva,2026-11-28 09:57 (hora de España),bet365.es (Claude in Chrome de Carlos),False,1-0,False
+25,14,Almería – Sporting,1X2,X,3.8,0.247,definitiva,2026-11-28 09:57 (hora de España),bet365.es (Claude in Chrome de Carlos),False,1-0,False
 25,15,Espanyol – Getafe,1X2,1,2.0,0.4727,definitiva,2026-11-28 09:57 (hora de España),bet365.es (Claude in Chrome de Carlos),False,,
 25,15,Espanyol – Getafe,1X2,2,4.0,0.2364,definitiva,2026-11-28 09:57 (hora de España),bet365.es (Claude in Chrome de Carlos),False,,
 25,15,Espanyol – Getafe,1X2,X,3.25,0.2909,definitiva,2026-11-28 09:57 (hora de España),bet365.es (Claude in Chrome de Carlos),False,,

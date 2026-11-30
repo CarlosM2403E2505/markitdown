@@ -15,7 +15,7 @@
    "casas": "59 · 23 · 18",
    "mesa": "62 · 22 · 17",
    "signos_boleto": "1X",
-   "sencillas": "1 1 1 1 1 1 1 1 1 X 1 1 1 1 1 1 1 1 1 1 1 1 X X",
+   "sencillas": "1 1 1 1 1 1 1 X 1 1 1 1 1 1 1 X 1 1 1 X 1 1 1 1",
    "resultado": "2"
   },
   {
@@ -33,7 +33,7 @@
    "casas": "20 · 25 · 55",
    "mesa": "28 · 27 · 45",
    "signos_boleto": "1X2",
-   "sencillas": "2 2 1 2 2 2 2 2 2 2 2 2 2 X 2 X 2 X 1 X X X X 1",
+   "sencillas": "2 2 2 2 2 X X 1 2 2 1 2 2 X 1 X 2 2 2 2 X 2 X X",
    "resultado": "2"
   },
   {
@@ -51,7 +51,7 @@
    "casas": "15 · 20 · 65",
    "mesa": "25 · 27 · 48",
    "signos_boleto": "X2",
-   "sencillas": "2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 X X X X X X",
+   "sencillas": "2 2 2 2 2 2 X X 2 2 2 2 2 2 X X 2 2 2 2 2 2 X X",
    "resultado": "2"
   },
   {
@@ -87,8 +87,8 @@
    "casas": "44 · 30 · 26",
    "mesa": "47 · 30 · 24",
    "signos_boleto": "1X2",
-   "sencillas": "X 1 1 X 1 1 1 1 X 1 2 1 1 1 1 1 1 1 X 2 2 X X 2",
-   "resultado": null
+   "sencillas": "X 1 2 1 1 1 2 2 X 1 1 1 1 1 X X 1 1 X 1 1 1 2 X",
+   "resultado": "X"
   },
   {
    "jornada": 25,
@@ -106,7 +106,7 @@
    "mesa": "8 · 10 · 82",
    "signos_boleto": "2",
    "sencillas": "2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2",
-   "resultado": null
+   "resultado": "2"
   },
   {
    "jornada": 25,
@@ -123,8 +123,8 @@
    "casas": "34 · 28 · 38",
    "mesa": "44 · 24 · 32",
    "signos_boleto": "1X2",
-   "sencillas": "1 1 1 2 2 X 2 1 1 2 2 2 1 2 1 2 2 2 2 2 2 2 1 1",
-   "resultado": null
+   "sencillas": "2 X 2 2 1 2 2 1 1 1 1 1 1 2 2 1 2 2 1 2 2 2 2 2",
+   "resultado": "2"
   },
   {
    "jornada": 25,
@@ -141,8 +141,8 @@
    "casas": "45 · 26 · 29",
    "mesa": "63 · 19 · 18",
    "signos_boleto": "1X2",
-   "sencillas": "1 1 1 1 1 1 1 1 1 1 1 1 X 1 2 X 2 1 X X 2 X X X",
-   "resultado": null
+   "sencillas": "1 1 1 1 2 1 2 X 1 1 1 1 X X X X 1 1 1 1 1 2 X X",
+   "resultado": "2"
   },
   {
    "jornada": 25,
@@ -159,7 +159,7 @@
    "casas": "44 · 27 · 29",
    "mesa": "49 · 24 · 27",
    "signos_boleto": "1X2",
-   "sencillas": "1 1 1 1 1 1 X 1 1 1 1 X 1 1 X 1 1 X 2 2 X 2 X X",
+   "sencillas": "1 1 1 X X X X X 1 1 1 1 1 1 2 X 1 X 1 1 1 1 2 2",
    "resultado": "1"
   },
   {
@@ -177,7 +177,7 @@
    "casas": "45 · 29 · 26",
    "mesa": "44 · 26 · 29",
    "signos_boleto": "1X2",
-   "sencillas": "1 1 1 1 X 1 1 2 1 1 1 1 1 1 1 1 X 2 X 2 X X X X",
+   "sencillas": "1 1 1 1 1 2 X X 1 1 1 2 1 1 X X X 1 1 1 1 X 2 X",
    "resultado": "1"
   },
   {
@@ -195,7 +195,7 @@
    "casas": "51 · 28 · 21",
    "mesa": "43 · 29 · 28",
    "signos_boleto": "1X2",
-   "sencillas": "1 1 X 1 1 2 1 1 1 1 1 1 1 X 1 1 1 2 X X X X X X",
+   "sencillas": "1 2 1 1 1 2 X X 1 1 X 1 1 1 X X 1 1 1 1 X 1 X X",
    "resultado": "1"
   },
   {
@@ -213,8 +213,8 @@
    "casas": "60 · 23 · 17",
    "mesa": "62 · 21 · 18",
    "signos_boleto": "1X",
-   "sencillas": "1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 X X X",
-   "resultado": null
+   "sencillas": "1 1 1 1 1 1 1 X 1 1 1 1 1 1 1 X 1 1 1 1 1 1 1 X",
+   "resultado": "1"
   },
   {
    "jornada": 25,
@@ -231,8 +231,8 @@
    "casas": "40 · 29 · 31",
    "mesa": "50 · 25 · 25",
    "signos_boleto": "1X2",
-   "sencillas": "1 X 1 1 1 1 1 X 1 1 X 2 2 X 1 1 1 1 2 X 2 1 1 2",
-   "resultado": null
+   "sencillas": "1 1 X 2 1 1 2 2 1 X 1 X 2 1 2 1 1 1 1 1 X 1 X 1",
+   "resultado": "X"
   },
   {
    "jornada": 25,
@@ -249,8 +249,8 @@
    "casas": "57 · 25 · 19",
    "mesa": "56 · 21 · 23",
    "signos_boleto": "1X2",
-   "sencillas": "1 1 1 1 1 1 1 1 X 1 1 1 1 1 1 1 1 1 1 1 1 1 2 X",
-   "resultado": null
+   "sencillas": "1 1 1 1 1 1 1 X 1 1 1 1 1 1 1 2 1 1 X 1 1 1 1 1",
+   "resultado": "1"
   },
   {
    "jornada": 25,
@@ -285,7 +285,7 @@
    "casas": "",
    "mesa": "media 46,7 · mejor 51,9",
    "signos_boleto": "",
-   "sencillas": "52 51 51 51 51 51 51 50 50 50 49 49 48 48 48 48 48 47 40 40 40 39 35 33",
+   "sencillas": "51 51 49 49 48 47 40 33 52 51 51 50 48 48 40 35 51 51 50 50 48 48 40 39",
    "resultado": null
   },
   {

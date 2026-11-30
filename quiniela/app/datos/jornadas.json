@@ -190,7 +190,7 @@
    "jornada": 25,
    "fechas": "28-30/11/2026",
    "tipo": "Liga (8 Primera + 6 Segunda); Pleno Espanyol–Getafe",
-   "estado": "QUINIELA DEFINITIVA (sáb 28/11 11:45): 24 sencillas optimizadas en 3 boletos de 8, 18 €, Pleno 1-0",
+   "estado": "Cerrada",
    "boleto": "24 sencillas optimizadas",
    "coste": 18.0,
    "p14": 0.001028,
@@ -202,7 +202,7 @@
    "sueltas_p_todas": 0.6019,
    "pleno_jugado": "1-0",
    "pleno_resultado": null,
-   "log_loss_modelo": null,
+   "log_loss_modelo": 1.0995,
    "log_loss_mercado": null,
    "log_loss_publico": null,
    "premio": null

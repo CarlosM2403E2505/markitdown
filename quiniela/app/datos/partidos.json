@@ -1802,8 +1802,8 @@
    "m1": 0.4407,
    "mx": 0.2961,
    "m2": 0.2632,
-   "resultado": null,
-   "acierto_boleto": null
+   "resultado": "X",
+   "acierto_boleto": true
   },
   {
    "jornada": 25,
@@ -1821,8 +1821,8 @@
    "m1": 0.086,
    "mx": 0.1261,
    "m2": 0.788,
-   "resultado": null,
-   "acierto_boleto": null
+   "resultado": "2",
+   "acierto_boleto": true
   },
   {
    "jornada": 25,
@@ -1840,8 +1840,8 @@
    "m1": 0.3397,
    "mx": 0.2798,
    "m2": 0.3805,
-   "resultado": null,
-   "acierto_boleto": null
+   "resultado": "2",
+   "acierto_boleto": true
   },
   {
    "jornada": 25,
@@ -1859,8 +1859,8 @@
    "m1": 0.4485,
    "mx": 0.2616,
    "m2": 0.2898,
-   "resultado": null,
-   "acierto_boleto": null
+   "resultado": "2",
+   "acierto_boleto": true
   },
   {
    "jornada": 25,
@@ -1935,8 +1935,8 @@
    "m1": 0.5994,
    "mx": 0.2295,
    "m2": 0.1711,
-   "resultado": null,
-   "acierto_boleto": null
+   "resultado": "1",
+   "acierto_boleto": true
   },
   {
    "jornada": 25,
@@ -1954,8 +1954,8 @@
    "m1": 0.4007,
    "mx": 0.2854,
    "m2": 0.3139,
-   "resultado": null,
-   "acierto_boleto": null
+   "resultado": "X",
+   "acierto_boleto": true
   },
   {
    "jornada": 25,
@@ -1973,8 +1973,8 @@
    "m1": 0.5653,
    "mx": 0.247,
    "m2": 0.1877,
-   "resultado": null,
-   "acierto_boleto": null
+   "resultado": "1",
+   "acierto_boleto": true
   },
   {
    "jornada": 25,

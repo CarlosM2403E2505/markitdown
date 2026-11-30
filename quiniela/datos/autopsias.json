@@ -131,6 +131,66 @@
    "clasificacion": "varianza",
    "etiqueta": "varianza",
    "fuente": "Flashscore"
+  },
+  {
+   "jornada": 25,
+   "n": 1,
+   "partido": "Betis – Rayo",
+   "real": "2",
+   "marcador": "0-1",
+   "p_mesa": 0.166,
+   "p_casas": 0.181,
+   "columnas": "0/24",
+   "xg": null,
+   "clasificacion": "varianza",
+   "etiqueta": "varianza",
+   "fuente": "Crónicas Rayo Vallecano (web oficial), Infobae/EP 28/11",
+   "detalle": "Betis sin gol ante un Rayo replegado; gol de De Frutos. Casas daban el 2 al 18 %; ninguna sencilla lo llevaba."
+  },
+  {
+   "jornada": 25,
+   "n": 4,
+   "partido": "Real Madrid – Alavés",
+   "real": "2",
+   "marcador": "1-2",
+   "p_mesa": 0.052,
+   "p_casas": 0.063,
+   "columnas": "0/24",
+   "xg": null,
+   "clasificacion": "varianza",
+   "etiqueta": "expulsion",
+   "fuente": "ESPN Deportes «Claves de la derrota» 28/11; crónica realmadrid.com",
+   "detalle": "Expulsión de Bellingham (doble amarilla por simular, el VAR rectificó el penalti) y errores defensivos; el Alavés ganó 1-2. 2 al 6 % en las casas."
+  },
+  {
+   "jornada": 25,
+   "n": 8,
+   "partido": "Real Sociedad – Sevilla",
+   "real": "2",
+   "marcador": "2-4",
+   "p_mesa": 0.179,
+   "p_casas": 0.29,
+   "columnas": "3/24",
+   "xg": null,
+   "clasificacion": "error_mesa",
+   "etiqueta": "dato_entrada",
+   "fuente": "AS, Diario de Sevilla 29/11",
+   "detalle": "La mesa daba Real Sociedad 63 % frente al 45 % de las casas (18 puntos de más); el boleto usó las casas (R5b) y aun así solo 3/24 llevaban el 2."
+  },
+  {
+   "jornada": 25,
+   "n": 13,
+   "partido": "Mallorca – Castellón",
+   "real": "X",
+   "marcador": "0-0",
+   "p_mesa": 0.246,
+   "p_casas": 0.285,
+   "columnas": "5/24",
+   "xg": null,
+   "clasificacion": "varianza",
+   "etiqueta": "varianza",
+   "fuente": "Resultado AS/Flashscore 29/11",
+   "detalle": "0-0. Casas 40/29/31; X en 5/24. La mesa daba Mallorca 50 % (10 puntos sobre las casas)."
   }
  ]
 }
