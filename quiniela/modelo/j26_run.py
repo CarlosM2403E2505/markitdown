@@ -20,7 +20,7 @@ EURO_F = 1.12
 DRAW = {"es.1": 1.08, "es.2": 1.00}
 BASE = {"Primera": [0.07, 0.17, 0.76], "Segunda": [0.17, 0.23, 0.60]}  # 7/17/77 normalizado a 1
 HORA = {1: "mié 2/12 19:00", 2: "mar 1/12 20:00", 3: "mar 1/12 21:00", 4: "mar 1/12 21:00", 5: "mar 1/12 21:00",
-        6: "mié 2/12 20:00", 7: "mié 2/12 20:00", 8: "mié 2/12 21:00", 9: "mié 2/12 21:00", 10: "jue 3/12 18:00",
+        6: "mié 2/12 20:00", 7: "mié 2/12 20:00", 8: "mié 2/12 21:00", 9: "mié 2/12 21:00", 10: "jue 3/12 19:00",
         11: "jue 3/12 21:00", 12: "jue 3/12 21:00", 13: "jue 3/12 21:00", 14: "jue 3/12 21:00", 15: "mié 2/12 21:30"}
 # (n, etiqueta, local, visitante, liga de parámetros, competición) ; local None = modesto sin datos -> base
 FIX = [(1, "Real Sociedad – Real Madrid", "real sociedad", "real madrid", "es.1", "Primera"),
@@ -39,6 +39,10 @@ FIX = [(1, "Real Sociedad – Real Madrid", "real sociedad", "real madrid", "es.
        (14, "Jaén – Valencia", None, "Primera", None, "Copa")]
 PLENO = (15, "Barcelona – Atlético", "barcelona", "atletico", "es.1", "Primera")
 CONF_BAJA = {3, 6, 12}
+# Copa 2.ª eliminatoria, equipo de Primera visitando a un modesto (Wikipedia 2024-25 y 2025-26, 28 partidos a 90'):
+# gana 14 (50 %), X 10 (36 %), pierde 4 (14 %); 2024-25: 7/6/2 · 2025-26: 7/4/2. Casas dan ~70 %.
+COPA2_HIST = [0.143, 0.357, 0.500]; COPA2_PRIMERA = {4, 5, 9, 10, 11, 13, 14}
+COPA2_ON = os.environ.get("COPA2", "1") == "1"   # COPA2=0 → sin la excepción (R5b/R9 puros)
 AJ = {}
 fb = os.path.join(Q, "jornadas", "j26", "bajas.json")
 if os.path.exists(fb):
@@ -51,6 +55,9 @@ NOM = {"Betis": "betis", "Rayo": "rayo vallecano", "Málaga": "malaga", "Athleti
        "Barcelona": "barcelona", "Celta": "celta", "Villarreal": "villarreal", "Real Sociedad": "real sociedad", "Sevilla": "sevilla",
        "Las Palmas": "las palmas", "Andorra": "andorra", "Albacete": "albacete", "Tenerife": "tenerife", "Eibar": "eibar", "Burgos": "burgos",
        "Granada": "granada", "Ceuta": "ad ceuta", "Mallorca": "mallorca", "Castellón": "castellon", "Almería": "almeria", "Sporting": "sporting gijon"}
+MARC25 = {5: "1-1", 6: "1-5", 7: "1-2", 8: "2-4", 12: "3-1", 13: "0-0", 14: "1-0"}  # domingo 29/11 (quiniela15, A/B)
+for x in j25["partidos"]:
+    if not x.get("marcador") and x["n"] in MARC25: x["marcador"] = MARC25[x["n"]]
 n_extra = 0
 for x in j25["partidos"]:
     if x.get("marcador"):
@@ -106,6 +113,14 @@ OUTF = os.path.join(Q, "jornadas", "j26", "j26.json")
 prev = json.load(open(OUTF, encoding="utf-8")) if os.path.exists(OUTF) else {}
 pv = {x["n"]: x for x in prev.get("partidos", [])}
 cu = json.load(open(os.path.join(Q, "jornadas", "j26", "cuotas_oddsportal_2911.json"), encoding="utf-8"))
+CH = json.load(open(os.path.join(Q, "jornadas", "j26", "chrome_3011_1252.json"), encoding="utf-8"))
+def r9(p, m, tope=0.08):
+    """R9 (30/11): la P publicada por la mesa no se separa más de 8 puntos de las casas en ningún signo."""
+    q = list(p)
+    for _ in range(50):
+        q = [min(max(v, c - tope), c + tope) for v, c in zip(q, m)]; z = sum(q); q = [v / z for v in q]
+        if all(abs(v - c) <= tope + 1e-6 for v, c in zip(q, m)): break
+    return [round(v, 4) for v in q]
 def sin_margen(c): q = [1 / v for v in c]; z = sum(q); return [round(v / z, 4) for v in q]
 rows = []
 for fx in FIX:
@@ -113,10 +128,20 @@ for fx in FIX:
     o = pv.get(r["n"], {})
     for k in ("datos", "publico", "mercado_bet365", "resultado", "marcador"):
         if k in o: r[k] = o[k]
-    if o.get("mercado") and "bet365" in o.get("mercado_fuente", ""):
-        r["mercado"], r["mercado_fuente"] = o["mercado"], o["mercado_fuente"]
-    elif str(r["n"]) in cu["cuotas"]:
-        r["mercado"], r["mercado_fuente"] = sin_margen(cu["cuotas"][str(r["n"])]), "OddsPortal 29/11 ~20:05 (sin margen)"
+    k = str(r["n"])
+    if k in cu["cuotas"]: r["mercado_oddsportal"] = sin_margen(cu["cuotas"][k])
+    if k in CH["bet365"]:
+        r["mercado"], r["mercado_fuente"] = sin_margen(CH["bet365"][k]), "bet365 lun 30/11 12:52 (Chrome, sin margen)"
+    elif "mercado_oddsportal" in r:
+        r["mercado"], r["mercado_fuente"] = r["mercado_oddsportal"], "OddsPortal 29/11 ~20:05 (sin margen)"
+    if k in CH["publico_lae"]: r["publico"] = CH["publico_lae"][k]
+    if COPA2_ON and r["n"] in COPA2_PRIMERA and r.get("mercado"):
+        r["p_boleto"] = [round((a + b) / 2, 4) for a, b in zip(r["mercado"], COPA2_HIST)]
+        r["r9_excepcion"] = "Copa 2.ª eliminatoria: 50 % casas + 50 % histórico (28 partidos)"
+        r["p"] = r["p_boleto"]; r["notas"].append("Copa 2.ª ronda: mitad casas, mitad histórico")
+    if r.get("mercado") and not r.get("r9_excepcion"):
+        r["p_modelo"] = r["p"]; r["p"] = r9(r["p"], r["mercado"])
+        if max(abs(a - b) for a, b in zip(r["p"], r["p_modelo"])) > 0.005: r["notas"].append("R9: mesa ajustada a ±8 de las casas")
     rows.append(r)
     m = r.get("mercado")
     print(f"{r['n']:2d} {r['partido']:30s} mesa {100*r['p'][0]:4.1f}/{100*r['p'][1]:4.1f}/{100*r['p'][2]:4.1f}"
@@ -126,8 +151,11 @@ l2 = lambda v: "M" if v == 3 else str(v)
 pleno = {"n": 15, "partido": PLENO[1], "competicion": "Primera", "hora": HORA[15], "p": pr["p"], "lambda_local": round(lam, 3),
          "lambda_visitante": round(mu, 3), "factor_x": 1.08, "mezcla": 0.2, "bajas": pr["bajas"], "notas": pr["notas"],
          "cats": {f"{l2(x)}-{l2(y)}": round(v, 4) for (x, y), v in cats.items()}, "mk": pr["mk"],
-         "mercado": sin_margen(cu["cuotas"]["15"]), "mercado_fuente": "OddsPortal 29/11 ~20:05 (sin margen)"}
-for k in ("datos", "mercado_pleno", "mercado_pleno_fuente", "publico_goles", "marcador", "resultado"):
+         "mercado": sin_margen(CH["bet365"]["15"]), "mercado_fuente": "bet365 lun 30/11 12:52 (Chrome, sin margen)",
+         "mercado_oddsportal": sin_margen(cu["cuotas"]["15"]), "publico_goles": dict(CH["publico_goles_pleno"], fuente="quiniela15 LAE 30/11 12:50")}
+pleno["p_modelo"] = pleno["p"]; pleno["p"] = r9(pleno["p"], pleno["mercado"])
+pleno["mercado_pleno"], pleno["mercado_pleno_fuente"] = 0.182, "bet365 marcador correcto 30/11 12:52 (M-1, sin margen)"
+for k in ("datos", "marcador", "resultado"):
     if k in prev.get("pleno", {}): pleno[k] = prev["pleno"][k]
 top = sorted(pleno["cats"].items(), key=lambda kv: -kv[1]); pleno["marcador_mesa"] = top[0][0]
 print(f"15 Pleno {PLENO[1]:22s} mesa {100*pr['p'][0]:4.1f}/{100*pr['p'][1]:4.1f}/{100*pr['p'][2]:4.1f}  xG {lam:.2f}-{mu:.2f} {' '.join(pr['notas'])}")
@@ -144,8 +172,8 @@ for p_, par, ap in sorted(su, reverse=True):
 probs = [r["p"] for r in rows]
 out = {k: v for k, v in prev.items() if k in ("pendientes", "jugado_real")}
 out.update({"jornada": 26, "fechas": "1-3/12/2026", "tipo": "Copa del Rey 2.ª eliminatoria (12, resultado a 90') + LaLiga (2); Pleno Barcelona–Atlético",
-            "cierre": "martes 1/12 (por confirmar en el boleto oficial)", "primer_partido": "mar 1/12 20:00",
-            "definitivo": "mar 1/12 17:45", "bote": None, "estado": "Provisional (domingo 29/11)", "presupuesto": 18,
+            "cierre": "martes 1/12 20:00 (quiniela15)", "primer_partido": "mar 1/12 20:00",
+            "definitivo": "mar 1/12 17:45", "bote": None, "estado": "Provisional 2 (lunes 30/11, bet365 + LAE + R9)", "presupuesto": 18,
             "lista": "quinielafutbol.info 29/11 (B) y loteriascamar.es (B); horarios Copa rfef.es (A)",
             "datos_modelo": {"fichero": f"euro_j24.json + {n_extra} resultados de la J25 (j25.json)",
                              "huecos": "J25 del domingo/lunes; 8 equipos modestos sin datos (base medida); 1.ª RFEF con datos de Segunda antiguos"},

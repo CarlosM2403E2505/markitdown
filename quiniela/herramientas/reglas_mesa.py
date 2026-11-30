@@ -229,6 +229,8 @@ def probabilidades(partidos, casas=True):
     """R5b: la P de las casas (sin margen) si el partido la trae; si no, la de la mesa."""
     out = []
     for x in partidos:
+        if x.get("p_boleto"):  # excepción medida y aprobada para ese partido (p. ej. Copa 2.ª eliminatoria, J26)
+            out.append(x["p_boleto"]); continue
         m = x.get("mercado") if casas else None
         out.append([v / sum(m) for v in m] if m and len(m) == 3 else x["p"])
     return out

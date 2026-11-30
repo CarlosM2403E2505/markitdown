@@ -2,15 +2,15 @@
  "jornada": 26,
  "fechas": "1-3/12/2026",
  "tipo": "Copa del Rey 2.ª eliminatoria (12, resultado a 90') + LaLiga (2); Pleno Barcelona–Atlético",
- "cierre": "martes 1/12 (por confirmar en el boleto oficial)",
+ "cierre": "martes 1/12 20:00 (quiniela15)",
  "primer_partido": "mar 1/12 20:00",
  "definitivo": "mar 1/12 17:45",
  "bote": null,
- "estado": "Provisional (domingo 29/11)",
+ "estado": "Provisional 2 (lunes 30/11, bet365 + LAE + R9)",
  "presupuesto": 18,
  "lista": "quinielafutbol.info 29/11 (B) y loteriascamar.es (B); horarios Copa rfef.es (A)",
  "datos_modelo": {
-  "fichero": "euro_j24.json + 7 resultados de la J25 (j25.json)",
+  "fichero": "euro_j24.json + 14 resultados de la J25 (j25.json)",
   "huecos": "J25 del domingo/lunes; 8 equipos modestos sin datos (base medida); 1.ª RFEF con datos de Segunda antiguos"
  },
  "partidos": [
@@ -20,34 +20,51 @@
    "competicion": "Primera",
    "hora": "mié 2/12 19:00",
    "p": [
-    0.2482,
-    0.2444,
-    0.5074
+    0.2178,
+    0.2175,
+    0.5647
    ],
    "xg": [
-    1.454,
-    2.037
+    1.455,
+    2.089
    ],
    "ajuste": [
     1.0,
     1.0
    ],
    "bajas": "",
-   "notas": [],
+   "notas": [
+    "R9: mesa ajustada a ±8 de las casas"
+   ],
    "forma_favorito": 12,
    "mk": {
-    "Mas 2.5": 0.6735,
-    "Ambos marcan": 0.6697,
-    "Menos 3.5": 0.539,
-    "Local marca": 0.7679,
-    "Visit marca": 0.8694
+    "Mas 2.5": 0.6832,
+    "Ambos marcan": 0.6749,
+    "Menos 3.5": 0.5277,
+    "Local marca": 0.7683,
+    "Visit marca": 0.8759
    },
-   "mercado": [
+   "publico": [
+    24,
+    19,
+    57
+   ],
+   "mercado_oddsportal": [
     0.1495,
     0.1851,
     0.6655
    ],
-   "mercado_fuente": "OddsPortal 29/11 ~20:05 (sin margen)"
+   "mercado": [
+    0.1735,
+    0.1818,
+    0.6447
+   ],
+   "mercado_fuente": "bet365 lun 30/11 12:52 (Chrome, sin margen)",
+   "p_modelo": [
+    0.2405,
+    0.2402,
+    0.5194
+   ]
   },
   {
    "n": 2,
@@ -55,34 +72,51 @@
    "competicion": "Copa",
    "hora": "mar 1/12 20:00",
    "p": [
-    0.3777,
-    0.2512,
-    0.3711
+    0.3875,
+    0.2581,
+    0.3544
    ],
    "xg": [
-    1.388,
-    1.374
+    1.387,
+    1.376
    ],
    "ajuste": [
     1.0,
     1.0
    ],
    "bajas": "",
-   "notas": [],
+   "notas": [
+    "R9: mesa ajustada a ±8 de las casas"
+   ],
    "forma_favorito": 12,
    "mk": {
-    "Mas 2.5": 0.5214,
-    "Ambos marcan": 0.5605,
-    "Menos 3.5": 0.7004,
-    "Local marca": 0.7503,
-    "Visit marca": 0.7469
+    "Mas 2.5": 0.5215,
+    "Ambos marcan": 0.5606,
+    "Menos 3.5": 0.7003,
+    "Local marca": 0.7501,
+    "Visit marca": 0.7473
    },
-   "mercado": [
+   "publico": [
+    38,
+    26,
+    36
+   ],
+   "mercado_oddsportal": [
     0.3999,
     0.2788,
     0.3213
    ],
-   "mercado_fuente": "OddsPortal 29/11 ~20:05 (sin margen)"
+   "mercado": [
+    0.434,
+    0.2916,
+    0.2744
+   ],
+   "mercado_fuente": "bet365 lun 30/11 12:52 (Chrome, sin margen)",
+   "p_modelo": [
+    0.3771,
+    0.2512,
+    0.3717
+   ]
   },
   {
    "n": 3,
@@ -90,13 +124,13 @@
    "competicion": "Copa",
    "hora": "mar 1/12 21:00",
    "p": [
-    0.1683,
-    0.2089,
-    0.6229
+    0.2293,
+    0.2433,
+    0.5274
    ],
    "xg": [
-    0.934,
-    1.943
+    0.931,
+    1.949
    ],
    "ajuste": [
     1.0,
@@ -104,22 +138,38 @@
    ],
    "bajas": "",
    "notas": [
-    "local en 1.ª RFEF: datos de Segunda antiguos, confianza baja"
+    "local en 1.ª RFEF: datos de Segunda antiguos, confianza baja",
+    "R9: mesa ajustada a ±8 de las casas"
    ],
    "forma_favorito": 4,
    "mk": {
-    "Mas 2.5": 0.5488,
-    "Ambos marcan": 0.5201,
-    "Menos 3.5": 0.6747,
-    "Local marca": 0.6071,
-    "Visit marca": 0.8568
+    "Mas 2.5": 0.5494,
+    "Ambos marcan": 0.5195,
+    "Menos 3.5": 0.6741,
+    "Local marca": 0.6058,
+    "Visit marca": 0.8576
    },
-   "mercado": [
+   "publico": [
+    25,
+    19,
+    56
+   ],
+   "mercado_oddsportal": [
     0.2763,
     0.2539,
     0.4698
    ],
-   "mercado_fuente": "OddsPortal 29/11 ~20:05 (sin margen)"
+   "mercado": [
+    0.2763,
+    0.2763,
+    0.4474
+   ],
+   "mercado_fuente": "bet365 lun 30/11 12:52 (Chrome, sin margen)",
+   "p_modelo": [
+    0.1669,
+    0.2082,
+    0.6249
+   ]
   },
   {
    "n": 4,
@@ -127,9 +177,9 @@
    "competicion": "Copa",
    "hora": "mar 1/12 21:00",
    "p": [
-    0.07,
-    0.17,
-    0.76
+    0.134,
+    0.2637,
+    0.6023
    ],
    "fuente_p": "base Copa (modesto vs Primera)",
    "ajuste": [
@@ -138,16 +188,33 @@
    ],
    "bajas": "",
    "notas": [
-    "modesto sin datos: base medida"
+    "modesto sin datos: base medida",
+    "Copa 2.ª ronda: mitad casas, mitad histórico"
    ],
    "forma_favorito": 8,
    "mk": {},
-   "mercado": [
+   "publico": [
+    19,
+    13,
+    68
+   ],
+   "mercado_oddsportal": [
     0.1269,
     0.1731,
     0.7
    ],
-   "mercado_fuente": "OddsPortal 29/11 ~20:05 (sin margen)"
+   "mercado": [
+    0.125,
+    0.1704,
+    0.7046
+   ],
+   "mercado_fuente": "bet365 lun 30/11 12:52 (Chrome, sin margen)",
+   "p_boleto": [
+    0.134,
+    0.2637,
+    0.6023
+   ],
+   "r9_excepcion": "Copa 2.ª eliminatoria: 50 % casas + 50 % histórico (28 partidos)"
   },
   {
    "n": 5,
@@ -155,9 +222,9 @@
    "competicion": "Copa",
    "hora": "mar 1/12 21:00",
    "p": [
-    0.07,
-    0.17,
-    0.76
+    0.1142,
+    0.2828,
+    0.603
    ],
    "fuente_p": "base Copa (modesto vs Primera)",
    "ajuste": [
@@ -166,16 +233,33 @@
    ],
    "bajas": "",
    "notas": [
-    "modesto sin datos: base medida"
+    "modesto sin datos: base medida",
+    "Copa 2.ª ronda: mitad casas, mitad histórico"
    ],
    "forma_favorito": 10,
    "mk": {},
-   "mercado": [
+   "publico": [
+    19,
+    17,
+    64
+   ],
+   "mercado_oddsportal": [
     0.1079,
     0.1619,
     0.7302
    ],
-   "mercado_fuente": "OddsPortal 29/11 ~20:05 (sin margen)"
+   "mercado": [
+    0.0854,
+    0.2087,
+    0.706
+   ],
+   "mercado_fuente": "bet365 lun 30/11 12:52 (Chrome, sin margen)",
+   "p_boleto": [
+    0.1142,
+    0.2828,
+    0.603
+   ],
+   "r9_excepcion": "Copa 2.ª eliminatoria: 50 % casas + 50 % histórico (28 partidos)"
   },
   {
    "n": 6,
@@ -183,13 +267,13 @@
    "competicion": "Copa",
    "hora": "mié 2/12 20:00",
    "p": [
-    0.4388,
-    0.2612,
-    0.3
+    0.4364,
+    0.2619,
+    0.3017
    ],
    "xg": [
-    1.409,
-    1.129
+    1.407,
+    1.131
    ],
    "ajuste": [
     1.0,
@@ -201,18 +285,33 @@
    ],
    "forma_favorito": null,
    "mk": {
-    "Mas 2.5": 0.4659,
-    "Ambos marcan": 0.5113,
-    "Menos 3.5": 0.7494,
-    "Local marca": 0.7555,
-    "Visit marca": 0.6768
+    "Mas 2.5": 0.4661,
+    "Ambos marcan": 0.5116,
+    "Menos 3.5": 0.7493,
+    "Local marca": 0.7552,
+    "Visit marca": 0.6774
    },
-   "mercado": [
+   "publico": [
+    33,
+    26,
+    41
+   ],
+   "mercado_oddsportal": [
     0.2992,
     0.3039,
     0.3969
    ],
-   "mercado_fuente": "OddsPortal 29/11 ~20:05 (sin margen)"
+   "mercado": [
+    0.3564,
+    0.2873,
+    0.3564
+   ],
+   "mercado_fuente": "bet365 lun 30/11 12:52 (Chrome, sin margen)",
+   "p_modelo": [
+    0.4381,
+    0.2612,
+    0.3008
+   ]
   },
   {
    "n": 7,
@@ -220,12 +319,12 @@
    "competicion": "Copa",
    "hora": "mié 2/12 20:00",
    "p": [
-    0.5406,
-    0.2149,
-    0.2445
+    0.5378,
+    0.2159,
+    0.2463
    ],
    "xg": [
-    1.945,
+    1.932,
     1.273
    ],
    "ajuste": [
@@ -236,18 +335,33 @@
    "notas": [],
    "forma_favorito": 11,
    "mk": {
-    "Mas 2.5": 0.6238,
-    "Ambos marcan": 0.6171,
-    "Menos 3.5": 0.5985,
-    "Local marca": 0.857,
-    "Visit marca": 0.7201
+    "Mas 2.5": 0.6211,
+    "Ambos marcan": 0.6156,
+    "Menos 3.5": 0.6015,
+    "Local marca": 0.8551,
+    "Visit marca": 0.7199
    },
-   "mercado": [
+   "publico": [
+    53,
+    23,
+    24
+   ],
+   "mercado_oddsportal": [
     0.4509,
     0.2706,
     0.2785
    ],
-   "mercado_fuente": "OddsPortal 29/11 ~20:05 (sin margen)"
+   "mercado": [
+    0.4814,
+    0.2682,
+    0.2503
+   ],
+   "mercado_fuente": "bet365 lun 30/11 12:52 (Chrome, sin margen)",
+   "p_modelo": [
+    0.5378,
+    0.2159,
+    0.2463
+   ]
   },
   {
    "n": 8,
@@ -255,9 +369,9 @@
    "competicion": "Copa",
    "hora": "mié 2/12 21:00",
    "p": [
-    0.17,
-    0.23,
-    0.6
+    0.1462,
+    0.1979,
+    0.6559
    ],
    "fuente_p": "base Copa (modesto vs Segunda)",
    "ajuste": [
@@ -266,10 +380,27 @@
    ],
    "bajas": "",
    "notas": [
-    "modesto sin datos: base medida"
+    "modesto sin datos: base medida",
+    "R9: mesa ajustada a ±8 de las casas"
    ],
-   "forma_favorito": 9,
-   "mk": {}
+   "forma_favorito": 7,
+   "mk": {},
+   "publico": [
+    23,
+    17,
+    60
+   ],
+   "mercado": [
+    0.0968,
+    0.1673,
+    0.7359
+   ],
+   "mercado_fuente": "bet365 lun 30/11 12:52 (Chrome, sin margen)",
+   "p_modelo": [
+    0.17,
+    0.23,
+    0.6
+   ]
   },
   {
    "n": 9,
@@ -277,9 +408,9 @@
    "competicion": "Copa",
    "hora": "mié 2/12 21:00",
    "p": [
-    0.07,
-    0.17,
-    0.76
+    0.1291,
+    0.2522,
+    0.6186
    ],
    "fuente_p": "base Copa (modesto vs Primera)",
    "ajuste": [
@@ -288,20 +419,38 @@
    ],
    "bajas": "",
    "notas": [
-    "modesto sin datos: base medida"
+    "modesto sin datos: base medida",
+    "Copa 2.ª ronda: mitad casas, mitad histórico"
    ],
-   "forma_favorito": 7,
-   "mk": {}
+   "forma_favorito": 9,
+   "mk": {},
+   "publico": [
+    19,
+    15,
+    66
+   ],
+   "mercado": [
+    0.1152,
+    0.1475,
+    0.7373
+   ],
+   "mercado_fuente": "bet365 lun 30/11 12:52 (Chrome, sin margen)",
+   "p_boleto": [
+    0.1291,
+    0.2522,
+    0.6186
+   ],
+   "r9_excepcion": "Copa 2.ª eliminatoria: 50 % casas + 50 % histórico (28 partidos)"
   },
   {
    "n": 10,
    "partido": "Atlético Paso – Sevilla",
    "competicion": "Copa",
-   "hora": "jue 3/12 18:00",
+   "hora": "jue 3/12 19:00",
    "p": [
-    0.07,
-    0.17,
-    0.76
+    0.1286,
+    0.2616,
+    0.6098
    ],
    "fuente_p": "base Copa (modesto vs Primera)",
    "ajuste": [
@@ -310,10 +459,28 @@
    ],
    "bajas": "",
    "notas": [
-    "modesto sin datos: base medida"
+    "modesto sin datos: base medida",
+    "Copa 2.ª ronda: mitad casas, mitad histórico"
    ],
-   "forma_favorito": 5,
-   "mk": {}
+   "forma_favorito": 7,
+   "mk": {},
+   "publico": [
+    19,
+    14,
+    67
+   ],
+   "mercado": [
+    0.1142,
+    0.1662,
+    0.7196
+   ],
+   "mercado_fuente": "bet365 lun 30/11 12:52 (Chrome, sin margen)",
+   "p_boleto": [
+    0.1286,
+    0.2616,
+    0.6098
+   ],
+   "r9_excepcion": "Copa 2.ª eliminatoria: 50 % casas + 50 % histórico (28 partidos)"
   },
   {
    "n": 11,
@@ -321,9 +488,9 @@
    "competicion": "Copa",
    "hora": "jue 3/12 21:00",
    "p": [
-    0.07,
-    0.17,
-    0.76
+    0.1506,
+    0.2835,
+    0.5658
    ],
    "fuente_p": "base Copa (modesto vs Primera)",
    "ajuste": [
@@ -332,10 +499,28 @@
    ],
    "bajas": "",
    "notas": [
-    "modesto sin datos: base medida"
+    "modesto sin datos: base medida",
+    "Copa 2.ª ronda: mitad casas, mitad histórico"
    ],
-   "forma_favorito": 7,
-   "mk": {}
+   "forma_favorito": 5,
+   "mk": {},
+   "publico": [
+    20,
+    18,
+    62
+   ],
+   "mercado": [
+    0.1582,
+    0.2101,
+    0.6317
+   ],
+   "mercado_fuente": "bet365 lun 30/11 12:52 (Chrome, sin margen)",
+   "p_boleto": [
+    0.1506,
+    0.2835,
+    0.5658
+   ],
+   "r9_excepcion": "Copa 2.ª eliminatoria: 50 % casas + 50 % histórico (28 partidos)"
   },
   {
    "n": 12,
@@ -344,12 +529,12 @@
    "hora": "jue 3/12 21:00",
    "p": [
     0.3165,
-    0.2891,
-    0.3943
+    0.289,
+    0.3945
    ],
    "xg": [
     1.021,
-    1.168
+    1.169
    ],
    "ajuste": [
     1.0,
@@ -361,18 +546,33 @@
    ],
    "forma_favorito": 7,
    "mk": {
-    "Mas 2.5": 0.3742,
-    "Ambos marcan": 0.4407,
-    "Menos 3.5": 0.8216,
-    "Local marca": 0.6397,
-    "Visit marca": 0.6889
+    "Mas 2.5": 0.3746,
+    "Ambos marcan": 0.441,
+    "Menos 3.5": 0.8213,
+    "Local marca": 0.6399,
+    "Visit marca": 0.6892
    },
-   "mercado": [
+   "publico": [
+    41,
+    26,
+    33
+   ],
+   "mercado_oddsportal": [
     0.3284,
     0.286,
     0.3855
    ],
-   "mercado_fuente": "OddsPortal 29/11 ~20:05 (sin margen)"
+   "mercado": [
+    0.3755,
+    0.2907,
+    0.3338
+   ],
+   "mercado_fuente": "bet365 lun 30/11 12:52 (Chrome, sin margen)",
+   "p_modelo": [
+    0.3165,
+    0.289,
+    0.3945
+   ]
   },
   {
    "n": 13,
@@ -380,9 +580,9 @@
    "competicion": "Copa",
    "hora": "jue 3/12 21:00",
    "p": [
-    0.07,
-    0.17,
-    0.76
+    0.1922,
+    0.3025,
+    0.5052
    ],
    "fuente_p": "base Copa (modesto vs Primera)",
    "ajuste": [
@@ -391,16 +591,33 @@
    ],
    "bajas": "",
    "notas": [
-    "modesto sin datos: base medida"
+    "modesto sin datos: base medida",
+    "Copa 2.ª ronda: mitad casas, mitad histórico"
    ],
    "forma_favorito": 1,
    "mk": {},
-   "mercado": [
+   "publico": [
+    22,
+    18,
+    60
+   ],
+   "mercado_oddsportal": [
     0.1762,
     0.2203,
     0.6035
    ],
-   "mercado_fuente": "OddsPortal 29/11 ~20:05 (sin margen)"
+   "mercado": [
+    0.2414,
+    0.2481,
+    0.5104
+   ],
+   "mercado_fuente": "bet365 lun 30/11 12:52 (Chrome, sin margen)",
+   "p_boleto": [
+    0.1922,
+    0.3025,
+    0.5052
+   ],
+   "r9_excepcion": "Copa 2.ª eliminatoria: 50 % casas + 50 % histórico (28 partidos)"
   },
   {
    "n": 14,
@@ -408,9 +625,9 @@
    "competicion": "Copa",
    "hora": "jue 3/12 21:00",
    "p": [
-    0.07,
-    0.17,
-    0.76
+    0.1567,
+    0.2849,
+    0.5584
    ],
    "fuente_p": "base Copa (modesto vs Primera)",
    "ajuste": [
@@ -419,16 +636,33 @@
    ],
    "bajas": "",
    "notas": [
-    "modesto sin datos: base medida"
+    "modesto sin datos: base medida",
+    "Copa 2.ª ronda: mitad casas, mitad histórico"
    ],
    "forma_favorito": 7,
    "mk": {},
-   "mercado": [
+   "publico": [
+    23,
+    15,
+    62
+   ],
+   "mercado_oddsportal": [
     0.1404,
     0.2106,
     0.649
    ],
-   "mercado_fuente": "OddsPortal 29/11 ~20:05 (sin margen)"
+   "mercado": [
+    0.1703,
+    0.2129,
+    0.6167
+   ],
+   "mercado_fuente": "bet365 lun 30/11 12:52 (Chrome, sin margen)",
+   "p_boleto": [
+    0.1567,
+    0.2849,
+    0.5584
+   ],
+   "r9_excepcion": "Copa 2.ª eliminatoria: 50 % casas + 50 % histórico (28 partidos)"
   }
  ],
  "pleno": {
@@ -437,69 +671,96 @@
   "competicion": "Primera",
   "hora": "mié 2/12 21:30",
   "p": [
-   0.7149,
-   0.1339,
-   0.1512
+   0.7194,
+   0.1322,
+   0.1484
   ],
-  "lambda_local": 2.683,
-  "lambda_visitante": 1.338,
+  "lambda_local": 2.706,
+  "lambda_visitante": 1.337,
   "factor_x": 1.08,
   "mezcla": 0.2,
   "bajas": "",
   "notas": [],
   "cats": {
-   "0-0": 0.0292,
-   "0-1": 0.0344,
-   "0-2": 0.0228,
-   "0-M": 0.0167,
-   "1-0": 0.0575,
-   "1-1": 0.0774,
-   "1-2": 0.0482,
-   "1-M": 0.0304,
-   "2-0": 0.0648,
-   "2-1": 0.0854,
-   "2-2": 0.0599,
-   "2-M": 0.0352,
-   "M-0": 0.1183,
-   "M-1": 0.1528,
-   "M-2": 0.1011,
-   "M-M": 0.0661
+   "0-0": 0.0289,
+   "0-1": 0.034,
+   "0-2": 0.0224,
+   "0-M": 0.0165,
+   "1-0": 0.057,
+   "1-1": 0.0766,
+   "1-2": 0.0476,
+   "1-M": 0.03,
+   "2-0": 0.0645,
+   "2-1": 0.085,
+   "2-2": 0.0596,
+   "2-M": 0.035,
+   "M-0": 0.1196,
+   "M-1": 0.1545,
+   "M-2": 0.1021,
+   "M-M": 0.0667
   },
   "mk": {
-   "Mas 2.5": 0.7615,
-   "Ambos marcan": 0.6898,
-   "Menos 3.5": 0.4303,
-   "Local marca": 0.9311,
-   "Visit marca": 0.7396
+   "Mas 2.5": 0.7648,
+   "Ambos marcan": 0.6908,
+   "Menos 3.5": 0.4259,
+   "Local marca": 0.9327,
+   "Visit marca": 0.7393
   },
   "mercado": [
+   0.6803,
+   0.1732,
+   0.1465
+  ],
+  "mercado_fuente": "bet365 lun 30/11 12:52 (Chrome, sin margen)",
+  "mercado_oddsportal": [
    0.6829,
    0.1689,
    0.1481
   ],
-  "mercado_fuente": "OddsPortal 29/11 ~20:05 (sin margen)",
+  "publico_goles": {
+   "local": {
+    "0": 6,
+    "1": 23,
+    "2": 34,
+    "M": null
+   },
+   "visit": {
+    "0": 18,
+    "1": 45,
+    "2": 28,
+    "M": 9
+   },
+   "fuente": "quiniela15 LAE 30/11 12:50"
+  },
+  "p_modelo": [
+   0.7193,
+   0.1322,
+   0.1484
+  ],
+  "mercado_pleno": 0.182,
+  "mercado_pleno_fuente": "bet365 marcador correcto 30/11 12:52 (M-1, sin margen)",
   "marcador_mesa": "M-1"
  },
  "sueltas": [
   {
    "partido": "Barcelona – Atlético",
    "apuesta": "Marca el Barcelona",
-   "p": 0.931
+   "p": 0.933
   },
   {
    "partido": "Real Sociedad – Real Madrid",
    "apuesta": "Marca el Real Madrid",
-   "p": 0.869
-  },
-  {
-   "partido": "Almería – Granada",
-   "apuesta": "Marca el Almería",
-   "p": 0.857
+   "p": 0.876
   },
   {
    "partido": "Cartagena – Elche",
    "apuesta": "Marca el Elche",
-   "p": 0.857
+   "p": 0.858
+  },
+  {
+   "partido": "Almería – Granada",
+   "apuesta": "Marca el Almería",
+   "p": 0.855
   },
   {
    "partido": "Mirandés – Leganés",
@@ -508,75 +769,95 @@
   }
  ],
  "empates": {
-  "x_esperadas": 2.89,
-  "p_ninguna_x": 0.0386
+  "x_esperadas": 3.61,
+  "p_ninguna_x": 0.0151
  },
  "boleto_mesa": {
   "reglas": "herramientas/reglas_mesa.py (R1-R7, 22/11/2026; R5b casas 24/11)",
-  "probabilidad": "casas en 10 partidos, mesa en el resto",
-  "formato": "24 sencillas optimizadas",
+  "probabilidad": "casas en 14 partidos, mesa en el resto",
+  "formato": "Reducida 1 (4 triples) + 15 sencillas optimizadas",
   "apuestas": 24,
   "coste": 18.0,
   "columnas": [
+   "21122112222122",
+   "21X22X12222X22",
    "21222212222222",
+   "2X122X12222222",
+   "2XX22212222122",
+   "2X222112222X22",
+   "22122212222X22",
+   "22X22112222222",
+   "22222X12222122",
    "21222212222122",
-   "21222112222222",
-   "2X122212222222",
-   "22222XX2222122",
-   "21222X12222222",
-   "21X22122222X22",
-   "22222112222222",
-   "2222222X222222",
-   "21222212222X22",
-   "2X2222X2222222",
-   "21122X12222122",
-   "21X222X2222122",
-   "22222112222X22",
-   "21X22X22222X22",
-   "22222212222122",
-   "2X222212222122",
-   "22122212222222",
-   "X2222212222212",
-   "X11222122221X2",
-   "112222222222X2",
-   "111222X22221XX",
-   "X21221XX2221XX",
-   "X2122X2X2222X1"
+   "2122221222212X",
+   "212221X2222222",
+   "21222XX2222122",
+   "212221122222X2",
+   "212X2X12222222",
+   "22222X12222XX2",
+   "212222X222X1X2",
+   "211222122221X2",
+   "212222222222X2",
+   "21X2221222X2X2",
+   "2122211222XX12",
+   "1222X112XXX1X2",
+   "X21XX2X2XXX2XX",
+   "XX1XX2X2XXX21X"
   ],
   "pleno": "M-1",
-  "p14": 0.004306,
-  "p13": 0.0437,
-  "p12": 0.1737,
+  "p14": 0.001162,
+  "p13": 0.0155,
+  "p12": 0.0858,
   "comparativa": [
    {
     "formato": "Directa 3 dobles + 1 triple · 24 ap.",
     "apuestas": 24,
     "coste": 18.0,
-    "p14": 0.006191,
-    "p13": 0.04575,
-    "p12": 0.16185,
-    "p10": 0.60425,
+    "p14": 0.001869,
+    "p13": 0.0175,
+    "p12": 0.076,
+    "p10": 0.413,
     "cumple_R3": false,
     "incumple": [
      [
       1,
       1.0,
-      0.75
+      0.9
      ],
      [
-      3,
-      1.0,
-      0.6
-     ],
-     [
-      8,
+      4,
       1.0,
       0.9
      ],
      [
-      13,
+      5,
+      1.0,
+      0.9
+     ],
+     [
+      7,
       1.0,
       0.75
+     ],
+     [
+      9,
+      1.0,
+      0.9
+     ],
+     [
+      10,
+      1.0,
+      0.9
+     ],
+     [
+      11,
+      1.0,
+      0.75
+     ],
+     [
+      13,
+      1.0,
+      0.6
      ],
      [
       14,
@@ -589,31 +870,51 @@
     "formato": "Directa 4 dobles · 16 ap.",
     "apuestas": 16,
     "coste": 12.0,
-    "p14": 0.004339,
-    "p13": 0.0338,
-    "p12": 0.12815,
-    "p10": 0.5321,
+    "p14": 0.001326,
+    "p13": 0.01275,
+    "p12": 0.05865,
+    "p10": 0.35175,
     "cumple_R3": false,
     "incumple": [
      [
       1,
       1.0,
-      0.75
+      0.9
      ],
      [
-      3,
-      1.0,
-      0.6
-     ],
-     [
-      8,
+      4,
       1.0,
       0.9
      ],
      [
-      13,
+      5,
+      1.0,
+      0.9
+     ],
+     [
+      7,
       1.0,
       0.75
+     ],
+     [
+      9,
+      1.0,
+      0.9
+     ],
+     [
+      10,
+      1.0,
+      0.9
+     ],
+     [
+      11,
+      1.0,
+      0.75
+     ],
+     [
+      13,
+      1.0,
+      0.6
      ],
      [
       14,
@@ -626,14 +927,14 @@
     "formato": "Directa 4 dobles + 8 sencillas optimizadas",
     "apuestas": 24,
     "coste": 18.0,
-    "p14": 0.004722,
-    "p13": 0.0395,
-    "p12": 0.15415,
-    "p10": 0.6249,
+    "p14": 0.001448,
+    "p13": 0.0145,
+    "p12": 0.07045,
+    "p10": 0.4327,
     "cumple_R3": false,
     "incumple": [
      [
-      3,
+      13,
       0.667,
       0.6
      ]
@@ -643,16 +944,16 @@
     "formato": "Directa 1 doble + 2 triples · 18 ap.",
     "apuestas": 18,
     "coste": 13.5,
-    "p14": 0.005361,
-    "p13": 0.043,
-    "p12": 0.1547,
-    "p10": 0.60615,
+    "p14": 0.001622,
+    "p13": 0.01565,
+    "p12": 0.07195,
+    "p10": 0.4115,
     "cumple_R3": false,
     "incumple": [
      [
       1,
       1.0,
-      0.75
+      0.9
      ],
      [
       3,
@@ -660,19 +961,39 @@
       0.6
      ],
      [
-      7,
-      1.0,
-      0.6
-     ],
-     [
-      8,
+      4,
       1.0,
       0.9
      ],
      [
-      13,
+      5,
+      1.0,
+      0.9
+     ],
+     [
+      7,
       1.0,
       0.75
+     ],
+     [
+      9,
+      1.0,
+      0.9
+     ],
+     [
+      10,
+      1.0,
+      0.9
+     ],
+     [
+      11,
+      1.0,
+      0.75
+     ],
+     [
+      13,
+      1.0,
+      0.6
      ],
      [
       14,
@@ -685,10 +1006,10 @@
     "formato": "Directa 1 doble + 2 triples + 6 sencillas optimizadas",
     "apuestas": 24,
     "coste": 18.0,
-    "p14": 0.005398,
-    "p13": 0.04365,
-    "p12": 0.1615,
-    "p10": 0.65005,
+    "p14": 0.001651,
+    "p13": 0.01625,
+    "p12": 0.076,
+    "p10": 0.44885,
     "cumple_R3": false,
     "incumple": [
      [
@@ -697,7 +1018,7 @@
       0.6
      ],
      [
-      7,
+      13,
       0.75,
       0.6
      ]
@@ -707,19 +1028,39 @@
     "formato": "Reducida 3 (3 dobles + 3 triples) · 24 ap.",
     "apuestas": 24,
     "coste": 18.0,
-    "p14": 0.002938,
-    "p13": 0.04135,
-    "p12": 0.17775,
-    "p10": 0.6743,
+    "p14": 0.001003,
+    "p13": 0.01535,
+    "p12": 0.0855,
+    "p10": 0.4894,
     "cumple_R3": false,
     "incumple": [
      [
       1,
       1.0,
-      0.75
+      0.9
      ],
      [
-      13,
+      4,
+      1.0,
+      0.9
+     ],
+     [
+      5,
+      1.0,
+      0.9
+     ],
+     [
+      9,
+      1.0,
+      0.9
+     ],
+     [
+      10,
+      1.0,
+      0.9
+     ],
+     [
+      11,
       1.0,
       0.75
      ],
@@ -734,16 +1075,36 @@
     "formato": "Reducida 2 (7 dobles) · 16 ap.",
     "apuestas": 16,
     "coste": 12.0,
-    "p14": 0.001615,
-    "p13": 0.0249,
-    "p12": 0.1244,
-    "p10": 0.58225,
+    "p14": 0.000623,
+    "p13": 0.01045,
+    "p12": 0.05945,
+    "p10": 0.4131,
     "cumple_R3": false,
     "incumple": [
      [
       1,
       1.0,
-      0.75
+      0.9
+     ],
+     [
+      4,
+      1.0,
+      0.9
+     ],
+     [
+      5,
+      1.0,
+      0.9
+     ],
+     [
+      9,
+      1.0,
+      0.9
+     ],
+     [
+      10,
+      1.0,
+      0.9
      ],
      [
       14,
@@ -756,10 +1117,10 @@
     "formato": "Reducida 2 (7 dobles) + 8 sencillas optimizadas",
     "apuestas": 24,
     "coste": 18.0,
-    "p14": 0.002388,
-    "p13": 0.03605,
-    "p12": 0.16915,
-    "p10": 0.67785,
+    "p14": 0.001051,
+    "p13": 0.0147,
+    "p12": 0.07775,
+    "p10": 0.47825,
     "cumple_R3": true,
     "incumple": []
    },
@@ -767,31 +1128,51 @@
     "formato": "Reducida 1 (4 triples) · 9 ap.",
     "apuestas": 9,
     "coste": 6.75,
-    "p14": 0.001827,
-    "p13": 0.0258,
-    "p12": 0.1254,
-    "p10": 0.59855,
+    "p14": 0.000556,
+    "p13": 0.00805,
+    "p12": 0.05395,
+    "p10": 0.3925,
     "cumple_R3": false,
     "incumple": [
      [
       1,
       1.0,
-      0.75
+      0.9
      ],
      [
-      3,
-      1.0,
-      0.6
-     ],
-     [
-      8,
+      4,
       1.0,
       0.9
      ],
      [
-      13,
+      5,
+      1.0,
+      0.9
+     ],
+     [
+      7,
       1.0,
       0.75
+     ],
+     [
+      9,
+      1.0,
+      0.9
+     ],
+     [
+      10,
+      1.0,
+      0.9
+     ],
+     [
+      11,
+      1.0,
+      0.75
+     ],
+     [
+      13,
+      1.0,
+      0.6
      ],
      [
       14,
@@ -804,10 +1185,10 @@
     "formato": "Reducida 1 (4 triples) + 15 sencillas optimizadas",
     "apuestas": 24,
     "coste": 18.0,
-    "p14": 0.003101,
-    "p13": 0.04245,
-    "p12": 0.18295,
-    "p10": 0.70355,
+    "p14": 0.001162,
+    "p13": 0.01545,
+    "p12": 0.08585,
+    "p10": 0.50345,
     "cumple_R3": true,
     "incumple": []
    },
@@ -815,10 +1196,10 @@
     "formato": "24 sencillas optimizadas",
     "apuestas": 24,
     "coste": 18.0,
-    "p14": 0.004306,
-    "p13": 0.04365,
-    "p12": 0.1737,
-    "p10": 0.67795,
+    "p14": 0.001147,
+    "p13": 0.01465,
+    "p12": 0.07995,
+    "p10": 0.4872,
     "cumple_R3": true,
     "incumple": []
    },
@@ -826,36 +1207,61 @@
     "formato": "24 sencillas más probables",
     "apuestas": 24,
     "coste": 18.0,
-    "p14": 0.007089,
-    "p13": 0.0517,
-    "p12": 0.1763,
-    "p10": 0.6347,
+    "p14": 0.002158,
+    "p13": 0.0187,
+    "p12": 0.0831,
+    "p10": 0.4306,
     "cumple_R3": false,
     "incumple": [
      [
       1,
       1.0,
-      0.75
+      0.9
+     ],
+     [
+      2,
+      0.667,
+      0.6
      ],
      [
       3,
-      0.917,
+      0.833,
       0.6
      ],
      [
-      7,
-      0.875,
-      0.6
-     ],
-     [
-      8,
+      4,
       1.0,
       0.9
      ],
      [
-      13,
+      5,
+      1.0,
+      0.9
+     ],
+     [
+      7,
+      0.958,
+      0.75
+     ],
+     [
+      9,
+      1.0,
+      0.9
+     ],
+     [
+      10,
+      1.0,
+      0.9
+     ],
+     [
+      11,
       1.0,
       0.75
+     ],
+     [
+      13,
+      0.917,
+      0.6
      ],
      [
       14,
@@ -864,39 +1270,6 @@
      ]
     ]
    }
-  ],
-  "boletos": [
-   [
-    "21222212222222",
-    "22222212222122",
-    "22222112222222",
-    "2X122212222222",
-    "21122X12222122",
-    "21X22122222X22",
-    "X2222212222212",
-    "X2122X2X2222X1"
-   ],
-   [
-    "21222212222122",
-    "21222212222X22",
-    "2X222212222122",
-    "2X2222X2222222",
-    "22222XX2222122",
-    "21X22X22222X22",
-    "X11222122221X2",
-    "X21221XX2221XX"
-   ],
-   [
-    "21222X12222222",
-    "21222112222222",
-    "22122212222222",
-    "22222112222X22",
-    "21X222X2222122",
-    "2222222X222222",
-    "112222222222X2",
-    "111222X22221XX"
-   ]
-  ],
-  "orden_boletos": "serpentina por P de las casas (R5b): 3 boletos de 8, cada uno con favoritos y protección"
+  ]
  }
 }
