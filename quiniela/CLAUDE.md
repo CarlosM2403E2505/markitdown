@@ -90,6 +90,7 @@ python3 herramientas/app_datos.py && python3 herramientas/exportar.py
 - 12 de Copa del Rey (2.ª eliminatoria; la Quiniela cuenta los 90') + Real Sociedad–Real Madrid; Pleno Barcelona–Atlético (mié 2/12 21:30). Lista quinielafutbol.info y loteriascamar (B), horarios rfef.es (A).
 - `modelo/j26_run.py`: Liga y Copa con datos → modelo; 8 modestos sin datos → base Copa (7/17/76 vs Primera, 17/23/60 vs Segunda); Cartagena, Mirandés y Zaragoza (1.ª RFEF) con datos de Segunda antiguos (confianza baja). Cuotas OddsPortal 29/11 en 11 de 15 (`cuotas_oddsportal_2911.json`, R5b); faltan Majadahonda–Mallorca, Sestao–Villarreal, Paso–Sevilla, Amorebieta–Osasuna.
 - Boleto: 24 sencillas optimizadas, 18 €, 3 boletos de 8 en serpentina; Pleno M-1 (15,3 %). P(≥13) 4,4 %. Seguro de favoritos no aplica (2 favoritos en 55-75 %).
+- Definitivo: aplicar R9 (mesa % a ≤ 8 puntos de las casas por signo, salvo baja/rotación A/B posterior; no en los 4 sin cuota).
 - Pendiente: bet365 y % LAE (Chrome, no conectado el 29/11), cuotas de los 4 que faltan, resultados J25 del domingo/lunes, convocatorias de Copa (rotaciones de los de Primera).
 
 ## 5a. Estado anterior: **J25 (28-30/11/2026) · QUINIELA DEFINITIVA publicada (28/11 11:45): 24 sencillas en 3 boletos de 8, Pleno 1-0** · definitivo 11:45 · cierre sábado 28/11 13:00 (particulares)
