@@ -171,6 +171,9 @@ def optimizadas(probs, n, Y, ya=()):
     return elegidas
 
 
+SOLO_REDUCIDAS_LAE = True  # Carlos 1/12/2026: solo reducciones autorizadas LAE (1.ª-6.ª), solas o + sencillas; nada de directas ni solo sencillas
+
+
 def formatos(probs, Y, presupuesto=PRESUPUESTO_MAX):
     """Todos los formatos de R6 que caben en el presupuesto. Se optimiza con muestras distintas de las de evaluar."""
     Y = muestras(probs, N_OPT, semilla=7)
@@ -180,6 +183,8 @@ def formatos(probs, Y, presupuesto=PRESUPUESTO_MAX):
     for nombre, d, t, cod in [("Directa 3 dobles + 1 triple", 3, 1, None), ("Directa 4 dobles", 4, 0, None),
                               ("Directa 1 doble + 2 triples", 1, 2, None), ("Reducida 3 (3 dobles + 3 triples)", 3, 3, "R3"),
                               ("Reducida 2 (7 dobles)", 7, 0, "R2"), ("Reducida 1 (4 triples)", 0, 4, "R1")]:
+        if SOLO_REDUCIDAS_LAE and cod is None:
+            continue
         _, dob, tri, cols = bo.candidatos(probs, d, t, cod, set())
         if len(cols) > max_ap:
             continue
@@ -188,6 +193,8 @@ def formatos(probs, Y, presupuesto=PRESUPUESTO_MAX):
         if resto >= 4:
             extra = optimizadas(probs, resto, Y, ya=cols)
             out[f"{nombre} + {len(extra)} sencillas optimizadas"] = cols + extra
+    if SOLO_REDUCIDAS_LAE:
+        return out
     out[f"{max_ap} sencillas optimizadas"] = optimizadas(probs, max_ap, Y)
     out[f"{max_ap} sencillas más probables"] = qc.columnas_mas_probables(probs, max_ap)
     return out
