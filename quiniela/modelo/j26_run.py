@@ -113,7 +113,7 @@ OUTF = os.path.join(Q, "jornadas", "j26", "j26.json")
 prev = json.load(open(OUTF, encoding="utf-8")) if os.path.exists(OUTF) else {}
 pv = {x["n"]: x for x in prev.get("partidos", [])}
 cu = json.load(open(os.path.join(Q, "jornadas", "j26", "cuotas_oddsportal_2911.json"), encoding="utf-8"))
-CH = json.load(open(os.path.join(Q, "jornadas", "j26", "chrome_3011_1252.json"), encoding="utf-8"))
+CH = json.load(open(os.path.join(Q, "jornadas", "j26", "chrome_0112_1322.json"), encoding="utf-8"))
 def r9(p, m, tope=0.08):
     """R9 (30/11): la P publicada por la mesa no se separa más de 8 puntos de las casas en ningún signo."""
     q = list(p)
@@ -131,7 +131,7 @@ for fx in FIX:
     k = str(r["n"])
     if k in cu["cuotas"]: r["mercado_oddsportal"] = sin_margen(cu["cuotas"][k])
     if k in CH["bet365"]:
-        r["mercado"], r["mercado_fuente"] = sin_margen(CH["bet365"][k]), "bet365 lun 30/11 12:52 (Chrome, sin margen)"
+        r["mercado"], r["mercado_fuente"] = sin_margen(CH["bet365"][k]), "bet365 mar 1/12 13:22 (Chrome, sin margen)"
     elif "mercado_oddsportal" in r:
         r["mercado"], r["mercado_fuente"] = r["mercado_oddsportal"], "OddsPortal 29/11 ~20:05 (sin margen)"
     if k in CH["publico_lae"]: r["publico"] = CH["publico_lae"][k]
@@ -151,8 +151,8 @@ l2 = lambda v: "M" if v == 3 else str(v)
 pleno = {"n": 15, "partido": PLENO[1], "competicion": "Primera", "hora": HORA[15], "p": pr["p"], "lambda_local": round(lam, 3),
          "lambda_visitante": round(mu, 3), "factor_x": 1.08, "mezcla": 0.2, "bajas": pr["bajas"], "notas": pr["notas"],
          "cats": {f"{l2(x)}-{l2(y)}": round(v, 4) for (x, y), v in cats.items()}, "mk": pr["mk"],
-         "mercado": sin_margen(CH["bet365"]["15"]), "mercado_fuente": "bet365 lun 30/11 12:52 (Chrome, sin margen)",
-         "mercado_oddsportal": sin_margen(cu["cuotas"]["15"]), "publico_goles": dict(CH["publico_goles_pleno"], fuente="quiniela15 LAE 30/11 12:50")}
+         "mercado": sin_margen(CH["bet365"]["15"]), "mercado_fuente": "bet365 mar 1/12 13:22 (Chrome, sin margen)",
+         "mercado_oddsportal": sin_margen(cu["cuotas"]["15"]), "publico_goles": dict(CH["publico_goles_pleno"], fuente="quiniela15 LAE 1/12 13:25")}
 pleno["p_modelo"] = pleno["p"]; pleno["p"] = r9(pleno["p"], pleno["mercado"])
 pleno["mercado_pleno"], pleno["mercado_pleno_fuente"] = 0.182, "bet365 marcador correcto 30/11 12:52 (M-1, sin margen)"
 for k in ("datos", "marcador", "resultado"):
@@ -173,7 +173,7 @@ probs = [r["p"] for r in rows]
 out = {k: v for k, v in prev.items() if k in ("pendientes", "jugado_real")}
 out.update({"jornada": 26, "fechas": "1-3/12/2026", "tipo": "Copa del Rey 2.ª eliminatoria (12, resultado a 90') + LaLiga (2); Pleno Barcelona–Atlético",
             "cierre": "martes 1/12 20:00 (quiniela15)", "primer_partido": "mar 1/12 20:00",
-            "definitivo": "mar 1/12 17:45", "bote": None, "estado": "Provisional 2 (lunes 30/11, bet365 + LAE + R9)", "presupuesto": 18,
+            "definitivo": "mar 1/12 17:45", "bote": None, "estado": "Provisional 3 (martes 1/12 13:30)", "presupuesto": 18,
             "lista": "quinielafutbol.info 29/11 (B) y loteriascamar.es (B); horarios Copa rfef.es (A)",
             "datos_modelo": {"fichero": f"euro_j24.json + {n_extra} resultados de la J25 (j25.json)",
                              "huecos": "J25 del domingo/lunes; 8 equipos modestos sin datos (base medida); 1.ª RFEF con datos de Segunda antiguos"},
