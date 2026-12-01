@@ -87,7 +87,7 @@
    "defensa": 93,
    "proximo": "Extremadura – Betis",
    "proximo_n": 4,
-   "p_ganar_proximo": 0.6166,
+   "p_ganar_proximo": 0.5883,
    "bajas": 1,
    "dudas": 1,
    "elo": null
@@ -133,7 +133,7 @@
    "defensa": 108,
    "proximo": "Atlético Paso – Sevilla",
    "proximo_n": 10,
-   "p_ganar_proximo": 0.6163,
+   "p_ganar_proximo": 0.5882,
    "bajas": null,
    "dudas": null,
    "elo": null
@@ -156,7 +156,7 @@
    "defensa": 90,
    "proximo": "Numancia – Athletic",
    "proximo_n": 5,
-   "p_ganar_proximo": 0.5978,
+   "p_ganar_proximo": 0.5789,
    "bajas": null,
    "dudas": null,
    "elo": null
@@ -179,7 +179,7 @@
    "defensa": 103,
    "proximo": "Sestao – Villarreal",
    "proximo_n": 9,
-   "p_ganar_proximo": 0.6256,
+   "p_ganar_proximo": 0.5928,
    "bajas": 1,
    "dudas": null,
    "elo": null
@@ -340,7 +340,7 @@
    "defensa": 105,
    "proximo": "Amorebieta – Osasuna",
    "proximo_n": 11,
-   "p_ganar_proximo": 0.5744,
+   "p_ganar_proximo": 0.5672,
    "bajas": null,
    "dudas": null,
    "elo": null
@@ -432,7 +432,7 @@
    "defensa": 102,
    "proximo": "Jaén – Valencia",
    "proximo_n": 14,
-   "p_ganar_proximo": 0.5482,
+   "p_ganar_proximo": 0.5541,
    "bajas": 3,
    "dudas": null,
    "elo": null
@@ -455,7 +455,7 @@
    "defensa": 128,
    "proximo": "Coria – Málaga",
    "proximo_n": 13,
-   "p_ganar_proximo": 0.5273,
+   "p_ganar_proximo": 0.5437,
    "bajas": 2,
    "dudas": null,
    "elo": null

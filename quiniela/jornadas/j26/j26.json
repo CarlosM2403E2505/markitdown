@@ -177,9 +177,9 @@
       "competicion": "Copa",
       "hora": "mar 1/12 21:00",
       "p": [
-        0.1267,
-        0.2567,
-        0.6166
+        0.1251,
+        0.2866,
+        0.5883
       ],
       "fuente_p": "base Copa (modesto vs Primera)",
       "ajuste": [
@@ -210,9 +210,9 @@
       ],
       "mercado_fuente": "bet365 mar 1/12 13:22 (Chrome, sin margen)",
       "p_boleto": [
-        0.1267,
-        0.2567,
-        0.6166
+        0.1251,
+        0.2866,
+        0.5883
       ],
       "r9_excepcion": "Copa 2.ª eliminatoria: 50 % casas + 50 % histórico (28 partidos)"
     },
@@ -222,9 +222,9 @@
       "competicion": "Copa",
       "hora": "mar 1/12 21:00",
       "p": [
-        0.1145,
-        0.2878,
-        0.5978
+        0.119,
+        0.3021,
+        0.5789
       ],
       "fuente_p": "base Copa (modesto vs Primera)",
       "ajuste": [
@@ -255,9 +255,9 @@
       ],
       "mercado_fuente": "bet365 mar 1/12 13:22 (Chrome, sin margen)",
       "p_boleto": [
-        0.1145,
-        0.2878,
-        0.5978
+        0.119,
+        0.3021,
+        0.5789
       ],
       "r9_excepcion": "Copa 2.ª eliminatoria: 50 % casas + 50 % histórico (28 partidos)"
     },
@@ -409,8 +409,8 @@
       "hora": "mié 2/12 21:00",
       "p": [
         0.1236,
-        0.2507,
-        0.6256
+        0.2836,
+        0.5928
       ],
       "fuente_p": "base Copa (modesto vs Primera)",
       "ajuste": [
@@ -437,8 +437,8 @@
       "mercado_fuente": "bet365 mar 1/12 13:22 (Chrome, sin margen)",
       "p_boleto": [
         0.1236,
-        0.2507,
-        0.6256
+        0.2836,
+        0.5928
       ],
       "r9_excepcion": "Copa 2.ª eliminatoria: 50 % casas + 50 % histórico (28 partidos)"
     },
@@ -449,8 +449,8 @@
       "hora": "jue 3/12 19:00",
       "p": [
         0.1236,
-        0.2601,
-        0.6163
+        0.2883,
+        0.5882
       ],
       "fuente_p": "base Copa (modesto vs Primera)",
       "ajuste": [
@@ -477,8 +477,8 @@
       "mercado_fuente": "bet365 mar 1/12 13:22 (Chrome, sin margen)",
       "p_boleto": [
         0.1236,
-        0.2601,
-        0.6163
+        0.2883,
+        0.5882
       ],
       "r9_excepcion": "Copa 2.ª eliminatoria: 50 % casas + 50 % histórico (28 partidos)"
     },
@@ -488,9 +488,9 @@
       "competicion": "Copa",
       "hora": "jue 3/12 21:00",
       "p": [
-        0.1433,
-        0.2823,
-        0.5744
+        0.1334,
+        0.2994,
+        0.5672
       ],
       "fuente_p": "base Copa (modesto vs Primera)",
       "ajuste": [
@@ -516,9 +516,9 @@
       ],
       "mercado_fuente": "bet365 mar 1/12 13:22 (Chrome, sin margen)",
       "p_boleto": [
-        0.1433,
-        0.2823,
-        0.5744
+        0.1334,
+        0.2994,
+        0.5672
       ],
       "r9_excepcion": "Copa 2.ª eliminatoria: 50 % casas + 50 % histórico (28 partidos)"
     },
@@ -580,9 +580,9 @@
       "competicion": "Copa",
       "hora": "jue 3/12 21:00",
       "p": [
-        0.1763,
-        0.2964,
-        0.5273
+        0.1499,
+        0.3064,
+        0.5437
       ],
       "fuente_p": "base Copa (modesto vs Primera)",
       "ajuste": [
@@ -613,9 +613,9 @@
       ],
       "mercado_fuente": "bet365 mar 1/12 13:22 (Chrome, sin margen)",
       "p_boleto": [
-        0.1763,
-        0.2964,
-        0.5273
+        0.1499,
+        0.3064,
+        0.5437
       ],
       "r9_excepcion": "Copa 2.ª eliminatoria: 50 % casas + 50 % histórico (28 partidos)"
     },
@@ -625,9 +625,9 @@
       "competicion": "Copa",
       "hora": "jue 3/12 21:00",
       "p": [
-        0.1651,
-        0.2866,
-        0.5482
+        0.1443,
+        0.3016,
+        0.5541
       ],
       "fuente_p": "base Copa (modesto vs Primera)",
       "ajuste": [
@@ -658,9 +658,9 @@
       ],
       "mercado_fuente": "bet365 mar 1/12 13:22 (Chrome, sin margen)",
       "p_boleto": [
-        0.1651,
-        0.2866,
-        0.5482
+        0.1443,
+        0.3016,
+        0.5541
       ],
       "r9_excepcion": "Copa 2.ª eliminatoria: 50 % casas + 50 % histórico (28 partidos)"
     }
@@ -769,46 +769,54 @@
     }
   ],
   "empates": {
-    "x_esperadas": 3.62,
-    "p_ninguna_x": 0.015
+    "x_esperadas": 3.77,
+    "p_ninguna_x": 0.0122
   },
   "boleto_mesa": {
     "reglas": "herramientas/reglas_mesa.py (R1-R7, 22/11/2026; R5b casas 24/11)",
     "probabilidad": "casas en 14 partidos, mesa en el resto",
-    "formato": "16 sencillas optimizadas",
-    "apuestas": 16,
-    "coste": 12.0,
+    "formato": "24 sencillas optimizadas",
+    "apuestas": 24,
+    "coste": 18.0,
     "columnas": [
-      "21222112222122",
       "21222112222222",
-      "21222112222X22",
-      "21222XX2222122",
-      "22X22X12222122",
-      "21222X12222222",
+      "21222X12222122",
       "212222122221X2",
-      "2122221222212X",
+      "21222112222X22",
+      "21222X12222222",
+      "21222122222122",
       "2122211222X222",
-      "21XX2212222122",
-      "2X222X12222XX2",
-      "2XX22222222XX2",
-      "2XX22X1X2X21X2",
-      "2X1XXX122XX1X1",
-      "XXX221XXX2XXXX",
-      "1XX2X1X2XXX1XX"
+      "22X22X12222122",
+      "212XX112222122",
+      "2X2222X2222122",
+      "212222222X2222",
+      "21222XX2X22222",
+      "2122211222212X",
+      "2122221222212X",
+      "22222112222222",
+      "2XXX2X122221X2",
+      "21X221122221X2",
+      "21122X122222X2",
+      "2XXX22122222X2",
+      "221221122X12X2",
+      "22X2211222X1X2",
+      "XXX221X122X2X2",
+      "X2XXX111X2X1X2",
+      "1XX2X1X1XXX1XX"
     ],
     "pleno": "M-1",
-    "p14": 0.000781,
-    "p13": 0.0101,
-    "p12": 0.0556,
+    "p14": 0.000903,
+    "p13": 0.0115,
+    "p12": 0.065,
     "comparativa": [
       {
-        "formato": "Directa 4 dobles · 16 ap.",
-        "apuestas": 16,
-        "coste": 12.0,
-        "p14": 0.001183,
-        "p13": 0.0113,
-        "p12": 0.05295,
-        "p10": 0.3383,
+        "formato": "Directa 3 dobles + 1 triple · 24 ap.",
+        "apuestas": 24,
+        "coste": 18.0,
+        "p14": 0.00146,
+        "p13": 0.0138,
+        "p12": 0.0645,
+        "p10": 0.37775,
         "cumple_R3": false,
         "incumple": [
           [
@@ -858,6 +866,231 @@
           ],
           [
             14,
+            1.0,
+            0.9
+          ]
+        ]
+      },
+      {
+        "formato": "Directa 4 dobles · 16 ap.",
+        "apuestas": 16,
+        "coste": 12.0,
+        "p14": 0.001017,
+        "p13": 0.01035,
+        "p12": 0.04825,
+        "p10": 0.3191,
+        "cumple_R3": false,
+        "incumple": [
+          [
+            1,
+            1.0,
+            0.9
+          ],
+          [
+            3,
+            1.0,
+            0.6
+          ],
+          [
+            4,
+            1.0,
+            0.9
+          ],
+          [
+            5,
+            1.0,
+            0.9
+          ],
+          [
+            8,
+            1.0,
+            0.9
+          ],
+          [
+            9,
+            1.0,
+            0.9
+          ],
+          [
+            10,
+            1.0,
+            0.9
+          ],
+          [
+            11,
+            1.0,
+            0.75
+          ],
+          [
+            13,
+            1.0,
+            0.6
+          ],
+          [
+            14,
+            1.0,
+            0.9
+          ]
+        ]
+      },
+      {
+        "formato": "Directa 4 dobles + 8 sencillas optimizadas",
+        "apuestas": 24,
+        "coste": 18.0,
+        "p14": 0.001085,
+        "p13": 0.01165,
+        "p12": 0.05725,
+        "p10": 0.38825,
+        "cumple_R3": false,
+        "incumple": [
+          [
+            3,
+            0.667,
+            0.6
+          ],
+          [
+            13,
+            0.667,
+            0.6
+          ]
+        ]
+      },
+      {
+        "formato": "Directa 1 doble + 2 triples · 18 ap.",
+        "apuestas": 18,
+        "coste": 13.5,
+        "p14": 0.00133,
+        "p13": 0.0129,
+        "p12": 0.0642,
+        "p10": 0.37995,
+        "cumple_R3": false,
+        "incumple": [
+          [
+            1,
+            1.0,
+            0.9
+          ],
+          [
+            3,
+            1.0,
+            0.6
+          ],
+          [
+            4,
+            1.0,
+            0.9
+          ],
+          [
+            5,
+            1.0,
+            0.9
+          ],
+          [
+            7,
+            1.0,
+            0.75
+          ],
+          [
+            8,
+            1.0,
+            0.9
+          ],
+          [
+            9,
+            1.0,
+            0.9
+          ],
+          [
+            10,
+            1.0,
+            0.9
+          ],
+          [
+            11,
+            1.0,
+            0.75
+          ],
+          [
+            13,
+            1.0,
+            0.6
+          ],
+          [
+            14,
+            1.0,
+            0.9
+          ]
+        ]
+      },
+      {
+        "formato": "Directa 1 doble + 2 triples + 6 sencillas optimizadas",
+        "apuestas": 24,
+        "coste": 18.0,
+        "p14": 0.00135,
+        "p13": 0.0134,
+        "p12": 0.0682,
+        "p10": 0.4137,
+        "cumple_R3": false,
+        "incumple": [
+          [
+            3,
+            0.75,
+            0.6
+          ],
+          [
+            13,
+            0.75,
+            0.6
+          ]
+        ]
+      },
+      {
+        "formato": "Reducida 3 (3 dobles + 3 triples) · 24 ap.",
+        "apuestas": 24,
+        "coste": 18.0,
+        "p14": 0.000767,
+        "p13": 0.0115,
+        "p12": 0.0696,
+        "p10": 0.4519,
+        "cumple_R3": false,
+        "incumple": [
+          [
+            1,
+            1.0,
+            0.9
+          ],
+          [
+            3,
+            1.0,
+            0.6
+          ],
+          [
+            4,
+            1.0,
+            0.9
+          ],
+          [
+            5,
+            1.0,
+            0.9
+          ],
+          [
+            8,
+            1.0,
+            0.9
+          ],
+          [
+            9,
+            1.0,
+            0.9
+          ],
+          [
+            10,
+            1.0,
+            0.9
+          ],
+          [
+            11,
             1.0,
             0.75
           ]
@@ -867,16 +1100,21 @@
         "formato": "Reducida 2 (7 dobles) · 16 ap.",
         "apuestas": 16,
         "coste": 12.0,
-        "p14": 0.000534,
-        "p13": 0.0084,
-        "p12": 0.0536,
-        "p10": 0.38565,
+        "p14": 0.00047,
+        "p13": 0.0077,
+        "p12": 0.04775,
+        "p10": 0.3716,
         "cumple_R3": false,
         "incumple": [
           [
             1,
             1.0,
             0.9
+          ],
+          [
+            3,
+            1.0,
+            0.6
           ],
           [
             4,
@@ -902,11 +1140,23 @@
             10,
             1.0,
             0.9
-          ],
+          ]
+        ]
+      },
+      {
+        "formato": "Reducida 2 (7 dobles) + 8 sencillas optimizadas",
+        "apuestas": 24,
+        "coste": 18.0,
+        "p14": 0.000626,
+        "p13": 0.0103,
+        "p12": 0.0612,
+        "p10": 0.4534,
+        "cumple_R3": false,
+        "incumple": [
           [
-            11,
-            1.0,
-            0.75
+            3,
+            0.667,
+            0.6
           ]
         ]
       },
@@ -914,10 +1164,10 @@
         "formato": "Reducida 1 (4 triples) · 9 ap.",
         "apuestas": 9,
         "coste": 6.75,
-        "p14": 0.00049,
-        "p13": 0.00795,
-        "p12": 0.0481,
-        "p10": 0.3691,
+        "p14": 0.000422,
+        "p13": 0.0069,
+        "p12": 0.04415,
+        "p10": 0.3459,
         "cumple_R3": false,
         "incumple": [
           [
@@ -968,40 +1218,40 @@
           [
             14,
             1.0,
-            0.75
+            0.9
           ]
         ]
       },
       {
-        "formato": "Reducida 1 (4 triples) + 7 sencillas optimizadas",
-        "apuestas": 16,
-        "coste": 12.0,
-        "p14": 0.000569,
-        "p13": 0.00935,
-        "p12": 0.0591,
-        "p10": 0.43505,
-        "cumple_R3": true,
-        "incumple": []
-      },
-      {
-        "formato": "16 sencillas optimizadas",
-        "apuestas": 16,
-        "coste": 12.0,
+        "formato": "Reducida 1 (4 triples) + 15 sencillas optimizadas",
+        "apuestas": 24,
+        "coste": 18.0,
         "p14": 0.000781,
-        "p13": 0.01015,
-        "p12": 0.0556,
-        "p10": 0.40055,
+        "p13": 0.01185,
+        "p12": 0.0704,
+        "p10": 0.46755,
         "cumple_R3": true,
         "incumple": []
       },
       {
-        "formato": "16 sencillas más probables",
-        "apuestas": 16,
-        "coste": 12.0,
-        "p14": 0.001461,
-        "p13": 0.0141,
-        "p12": 0.0655,
-        "p10": 0.38105,
+        "formato": "24 sencillas optimizadas",
+        "apuestas": 24,
+        "coste": 18.0,
+        "p14": 0.000903,
+        "p13": 0.01155,
+        "p12": 0.065,
+        "p10": 0.43835,
+        "cumple_R3": true,
+        "incumple": []
+      },
+      {
+        "formato": "24 sencillas más probables",
+        "apuestas": 24,
+        "coste": 18.0,
+        "p14": 0.001719,
+        "p13": 0.0162,
+        "p12": 0.0708,
+        "p10": 0.3906,
         "cumple_R3": false,
         "incumple": [
           [
@@ -1011,7 +1261,7 @@
           ],
           [
             2,
-            0.75,
+            0.708,
             0.6
           ],
           [
@@ -1031,7 +1281,7 @@
           ],
           [
             7,
-            0.875,
+            0.917,
             0.75
           ],
           [
@@ -1051,99 +1301,57 @@
           ],
           [
             11,
-            1.0,
+            0.917,
             0.75
           ],
           [
             12,
-            0.625,
+            0.667,
             0.6
           ],
           [
             13,
-            0.938,
+            0.917,
             0.6
           ],
           [
             14,
-            1.0,
-            0.75
+            0.917,
+            0.9
           ]
         ]
       }
     ],
-    "seguro_favoritos": {
-      "favoritos": [
-        {
-          "n": 9,
-          "partido": "Sestao – Villarreal",
-          "p_mesa": 0.626,
-          "segundo": "X"
-        },
-        {
-          "n": 4,
-          "partido": "Extremadura – Betis",
-          "p_mesa": 0.617,
-          "segundo": "X"
-        },
-        {
-          "n": 10,
-          "partido": "Atlético Paso – Sevilla",
-          "p_mesa": 0.616,
-          "segundo": "X"
-        },
-        {
-          "n": 8,
-          "partido": "Rayo Majadahonda – Mallorca",
-          "p_mesa": 0.6,
-          "segundo": "X"
-        }
-      ],
-      "quitadas": [
-        "1XX2X1X1XXX1XX",
-        "XXX221XXXXXXXX",
-        "2X12XX1222X1X1",
-        "2XXX2X122221X2"
-      ],
-      "nuevas": [
-        "1XX2X1X2XXX1XX",
-        "XXX221XXX2XXXX",
-        "2X1XXX122XX1X1",
-        "2XX22X1X2X21X2"
-      ],
-      "antes": {
-        "p13": 0.0101,
-        "p12": 0.0566,
-        "p10": 0.4002
-      },
-      "despues": {
-        "p13": 0.01,
-        "p12": 0.0558,
-        "p10": 0.4001
-      },
-      "aplica": true
-    },
-    "p13_simulada": 0.01,
     "boletos": [
       [
-        "21222112222122",
-        "21222X12222222",
-        "212222122221X2",
-        "2122211222X222",
+        "21222X12222122",
+        "2122211222212X",
+        "2122221222212X",
+        "21X221122221X2",
         "22X22X12222122",
-        "2XX22222222XX2",
-        "2XX22X1X2X21X2",
-        "1XX2X1X2XXX1XX"
+        "22X2211222X1X2",
+        "2XXX2X122221X2",
+        "1XX2X1X1XXX1XX"
       ],
       [
         "21222112222222",
+        "212222122221X2",
+        "22222112222222",
+        "2X2222X2222122",
+        "212XX112222122",
+        "21222XX2X22222",
+        "2XXX22122222X2",
+        "X2XXX111X2X1X2"
+      ],
+      [
         "21222112222X22",
-        "2122221222212X",
-        "21222XX2222122",
-        "2X222X12222XX2",
-        "21XX2212222122",
-        "2X1XXX122XX1X1",
-        "XXX221XXX2XXXX"
+        "21222X12222222",
+        "21222122222122",
+        "2122211222X222",
+        "212222222X2222",
+        "21122X122222X2",
+        "221221122X12X2",
+        "XXX221X122X2X2"
       ]
     ]
   }

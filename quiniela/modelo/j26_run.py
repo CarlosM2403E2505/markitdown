@@ -41,7 +41,8 @@ PLENO = (15, "Barcelona – Atlético", "barcelona", "atletico", "es.1", "Primer
 CONF_BAJA = {3, 6, 12}
 # Copa 2.ª eliminatoria, equipo de Primera visitando a un modesto (Wikipedia 2024-25 y 2025-26, 28 partidos a 90'):
 # gana 14 (50 %), X 10 (36 %), pierde 4 (14 %); 2024-25: 7/6/2 · 2025-26: 7/4/2. Casas dan ~70 %.
-COPA2_HIST = [0.143, 0.357, 0.500]; COPA2_PRIMERA = {4, 5, 9, 10, 11, 13, 14}
+COPA2_HIST = [0.13, 0.33, 0.54]  # 38 partidos con cuota 24-26 (analisis/datos_copa); peso 0,75 aprobado por Carlos 1/12
+COPA2_PRIMERA = {4, 5, 9, 10, 11, 13, 14}
 COPA2_ON = os.environ.get("COPA2", "1") == "1"   # COPA2=0 → sin la excepción (R5b/R9 puros)
 AJ = {}
 fb = os.path.join(Q, "jornadas", "j26", "bajas.json")
@@ -136,7 +137,7 @@ for fx in FIX:
         r["mercado"], r["mercado_fuente"] = r["mercado_oddsportal"], "OddsPortal 29/11 ~20:05 (sin margen)"
     if k in CH["publico_lae"]: r["publico"] = CH["publico_lae"][k]
     if COPA2_ON and r["n"] in COPA2_PRIMERA and r.get("mercado"):
-        r["p_boleto"] = [round((a + b) / 2, 4) for a, b in zip(r["mercado"], COPA2_HIST)]
+        r["p_boleto"] = [round(0.25 * a + 0.75 * b, 4) for a, b in zip(r["mercado"], COPA2_HIST)]
         r["r9_excepcion"] = "Copa 2.ª eliminatoria: 50 % casas + 50 % histórico (28 partidos)"
         r["p"] = r["p_boleto"]; r["notas"].append("Copa 2.ª ronda: mitad casas, mitad histórico")
     if r.get("mercado") and not r.get("r9_excepcion"):
