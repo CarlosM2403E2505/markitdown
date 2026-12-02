@@ -206,6 +206,27 @@
    "log_loss_mercado": null,
    "log_loss_publico": null,
    "premio": null
+  },
+  {
+   "jornada": 26,
+   "fechas": "1-3/12/2026",
+   "tipo": "Copa del Rey (partido único); Pleno Barcelona–Atlético",
+   "estado": "QUINIELA DEFINITIVA (martes 1/12, ~19:00) — preparada deprisa: cierre 20:00",
+   "boleto": "24 sencillas más probables, 3 boletos de 8, 18 €",
+   "coste": 18,
+   "p14": 0.147673,
+   "p13": 0.45484,
+   "p10": 0.9783,
+   "mejor_columna": null,
+   "sueltas_aciertos": null,
+   "sueltas_total": null,
+   "sueltas_p_todas": null,
+   "pleno_jugado": "M-1",
+   "pleno_resultado": "2-1",
+   "log_loss_modelo": null,
+   "log_loss_mercado": null,
+   "log_loss_publico": null,
+   "premio": null
   }
  ]
 }
