@@ -213,7 +213,7 @@
    "tipo": "Copa del Rey (partido único); Pleno Barcelona–Atlético",
    "estado": "QUINIELA DEFINITIVA (martes 1/12, ~19:00) — preparada deprisa: cierre 20:00",
    "boleto": "24 sencillas más probables, 3 boletos de 8, 18 €",
-   "coste": 18,
+   "coste": 18.0,
    "p14": 0.147673,
    "p13": 0.45484,
    "p10": 0.9783,
