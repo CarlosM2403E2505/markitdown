@@ -751,6 +751,22 @@
    "origen": "Decisión de Carlos · Analista de Premios",
    "aporte": "R13 aprobada: el % LAE desempata entre boletos con la misma P(≥13). J27: Reducida 2 con Osasuna 12, Sabadell 1X y Sporting 12 (antes 1X, 12 y 1X); P(≥13) 0,76 % (antes 0,77 %, mismo nivel), premio esperado 26,0 → 28,9 €. Barça protegido con la X en C23.",
    "cambia": "Sí"
+  },
+  {
+   "id": "j25-pleno-0312",
+   "fecha": "2026-12-03 23:20",
+   "jornada": 25,
+   "origen": "Resultados",
+   "aporte": "Pleno J25: Espanyol 0-0 Getafe (jugamos 1-0; el 0-0 tenía un 11,2 %).",
+   "cambia": "No"
+  },
+  {
+   "id": "j26-cierre-0312",
+   "fecha": "2026-12-03 23:20",
+   "jornada": 26,
+   "origen": "Resultados",
+   "aporte": "J26 cerrada: 2 1 1 2 2 1 2 X 2 2 2 1 2 2, Pleno 2-1. Mejor columna de la definitiva (Reducida 1 + 15 sencillas): 11 aciertos (2 columnas). Cartagena y Mirandés ganaron en la prórroga (3-3 a los 90').",
+   "cambia": "No"
   }
  ]
 }

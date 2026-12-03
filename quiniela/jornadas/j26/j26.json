@@ -6,7 +6,7 @@
  "primer_partido": "mar 1/12 20:00",
  "definitivo": "mar 1/12 17:45",
  "bote": null,
- "estado": "Provisional 3 (martes 1/12 13:30)",
+ "estado": "CERRADA (3/12): 14 de 14",
  "presupuesto": 18,
  "lista": "quinielafutbol.info 29/11 (B) y loteriascamar.es (B); horarios Copa rfef.es (A)",
  "datos_modelo": {
@@ -499,7 +499,9 @@
     0.2883,
     0.5882
    ],
-   "r9_excepcion": "Copa 2.ª eliminatoria: 50 % casas + 50 % histórico (28 partidos)"
+   "r9_excepcion": "Copa 2.ª eliminatoria: 50 % casas + 50 % histórico (28 partidos)",
+   "marcador": "1-8",
+   "resultado": "2"
   },
   {
    "n": 11,
@@ -539,7 +541,9 @@
     0.2994,
     0.5672
    ],
-   "r9_excepcion": "Copa 2.ª eliminatoria: 50 % casas + 50 % histórico (28 partidos)"
+   "r9_excepcion": "Copa 2.ª eliminatoria: 50 % casas + 50 % histórico (28 partidos)",
+   "marcador": "0-3",
+   "resultado": "2"
   },
   {
    "n": 12,
@@ -591,7 +595,9 @@
     0.3165,
     0.289,
     0.3945
-   ]
+   ],
+   "marcador": "5-0",
+   "resultado": "1"
   },
   {
    "n": 13,
@@ -636,7 +642,9 @@
     0.3064,
     0.5437
    ],
-   "r9_excepcion": "Copa 2.ª eliminatoria: 50 % casas + 50 % histórico (28 partidos)"
+   "r9_excepcion": "Copa 2.ª eliminatoria: 50 % casas + 50 % histórico (28 partidos)",
+   "marcador": "0-2",
+   "resultado": "2"
   },
   {
    "n": 14,
@@ -681,7 +689,9 @@
     0.3016,
     0.5541
    ],
-   "r9_excepcion": "Copa 2.ª eliminatoria: 50 % casas + 50 % histórico (28 partidos)"
+   "r9_excepcion": "Copa 2.ª eliminatoria: 50 % casas + 50 % histórico (28 partidos)",
+   "marcador": "0-2",
+   "resultado": "2"
   }
  ],
  "pleno": {
@@ -1042,5 +1052,5 @@
    ]
   ]
  },
- "resultados_fuente": "Capturas de Carlos de loteriasyapuestas.es (2 y 3/12). Resultado con prórroga (norma oficial): Cartagena 4-3 Elche = 1 (antes figuraba X por error)"
+ "resultados_fuente": "Capturas de Carlos de loteriasyapuestas.es (2 y 3/12). Resultado con prórroga (norma oficial): Cartagena 4-3 Elche = 1 (antes figuraba X por error) | 10-14: El Desmarque 3/12 22:54 (B): Paso 1-8 Sevilla, Amorebieta 0-3 Osasuna, Zaragoza 5-0 Burgos, Coria 0-2 Málaga, Jaén 0-2 Valencia. Flashscore confirma Cartagena 3-3 y Mirandés 3-3 a los 90' (la prórroga decide: 1 y 1)"
 }
