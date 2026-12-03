@@ -47,7 +47,8 @@
    ],
    "nota": "",
    "marcador": "2-1",
-   "resultado": "1"
+   "resultado": "1",
+   "no_usar_j27": true
   },
   {
    "n": 3,
@@ -68,7 +69,8 @@
    ],
    "nota": "modesto sin datos: modelo de categoría (C)",
    "marcador": "4-3",
-   "resultado": "1"
+   "resultado": "1",
+   "no_usar_j27": true
   },
   {
    "n": 4,
@@ -89,7 +91,8 @@
    ],
    "nota": "modesto sin datos: modelo de categoría (C)",
    "marcador": "1-3",
-   "resultado": "2"
+   "resultado": "2",
+   "no_usar_j27": true
   },
   {
    "n": 5,
@@ -110,7 +113,8 @@
    ],
    "nota": "modesto sin datos: modelo de categoría (C)",
    "marcador": "0-2",
-   "resultado": "2"
+   "resultado": "2",
+   "no_usar_j27": true
   },
   {
    "n": 6,
@@ -131,7 +135,8 @@
    ],
    "nota": "modesto sin datos: modelo de categoría (C)",
    "marcador": "5-4",
-   "resultado": "1"
+   "resultado": "1",
+   "no_usar_j27": true
   },
   {
    "n": 7,
@@ -152,7 +157,8 @@
    ],
    "nota": "",
    "marcador": "0-2",
-   "resultado": "2"
+   "resultado": "2",
+   "no_usar_j27": true
   },
   {
    "n": 8,
@@ -171,7 +177,11 @@
     1,
     0
    ],
-   "nota": "modesto sin datos: modelo de categoría (C)"
+   "nota": "modesto sin datos: modelo de categoría (C)",
+   "marcador": "1-1",
+   "resultado": "X",
+   "nota_resultado": "1-1 tras prórroga; pasa el Majadahonda 4-3 en penaltis (no cuentan). Fuentes: ultimahora.es y rcdmallorca.es (2/12)",
+   "no_usar_j27": true
   },
   {
    "n": 9,
@@ -192,7 +202,8 @@
    ],
    "nota": "modesto sin datos: modelo de categoría (C)",
    "marcador": "1-2",
-   "resultado": "2"
+   "resultado": "2",
+   "no_usar_j27": true
   },
   {
    "n": 10,
@@ -211,7 +222,8 @@
     3,
     0
    ],
-   "nota": "modesto sin datos: modelo de categoría (C)"
+   "nota": "modesto sin datos: modelo de categoría (C)",
+   "no_usar_j27": true
   },
   {
    "n": 11,
@@ -230,7 +242,8 @@
     2,
     0
    ],
-   "nota": "modesto sin datos: modelo de categoría (C)"
+   "nota": "modesto sin datos: modelo de categoría (C)",
+   "no_usar_j27": true
   },
   {
    "n": 12,
@@ -249,7 +262,8 @@
     1,
     0
    ],
-   "nota": "modesto sin datos: modelo de categoría (C)"
+   "nota": "modesto sin datos: modelo de categoría (C)",
+   "no_usar_j27": true
   },
   {
    "n": 13,
@@ -268,7 +282,8 @@
     3,
     0
    ],
-   "nota": "modesto sin datos: modelo de categoría (C)"
+   "nota": "modesto sin datos: modelo de categoría (C)",
+   "no_usar_j27": true
   },
   {
    "n": 14,
@@ -287,7 +302,8 @@
     3,
     0
    ],
-   "nota": "modesto sin datos: modelo de categoría (C)"
+   "nota": "modesto sin datos: modelo de categoría (C)",
+   "no_usar_j27": true
   }
  ],
  "pleno": {
@@ -384,5 +400,5 @@
   "p10": 0.9783191497441657
  },
  "estado": "QUINIELA DEFINITIVA (martes 1/12, ~19:00) — preparada deprisa: cierre 20:00",
- "resultados_fuente": "Captura de Carlos de loteriasyapuestas.es (02/12/2026): 8 de 14 y el Pleno; faltan 8 (mié 21:00) y 10-14 (jue 3/12)"
+ "resultados_fuente": "Captura de Carlos (2/12) para 8 de 14 y Pleno; partido 8 de ultimahora.es y rcdmallorca.es (3/12). Faltan 10-14 (jue 3/12). Copa (2-14) no se usa como forma ni regla en la J27 (Carlos 2/12)."
 }
