@@ -156,27 +156,27 @@
    "competicion": "Primera",
    "hora": "sáb 5/12 21:00",
    "p": [
-    0.856,
-    0.0842,
-    0.0598
+    0.8382,
+    0.0935,
+    0.0683
    ],
    "xg": [
-    3.176,
+    3.017,
     0.967
    ],
    "ajuste": [
-    1.0,
+    0.95,
     1.0
    ],
-   "bajas": "",
+   "bajas": "Barça sin Lamine Yamal (parte médico oficial 3/12: bíceps femoral, baja hasta 2027) ×0,95 (tope ±5 %); Champions mar 8/12 ante el City",
    "notas": [],
    "forma_favorito": 15,
    "mk": {
-    "Mas 2.5": 0.7789,
-    "Ambos marcan": 0.5964,
-    "Menos 3.5": 0.4075,
-    "Local marca": 0.9574,
-    "Visit marca": 0.6221
+    "Mas 2.5": 0.7562,
+    "Ambos marcan": 0.5921,
+    "Menos 3.5": 0.438,
+    "Local marca": 0.9501,
+    "Visit marca": 0.6222
    },
    "mercado_oddsportal": [
     0.8341,
@@ -190,9 +190,9 @@
    ],
    "mercado_fuente": "oddsportal.com listados LaLiga y LaLiga2, jueves 3/12/2026 ~",
    "p_modelo": [
-    0.8559,
-    0.0842,
-    0.0598
+    0.8382,
+    0.0935,
+    0.0683
    ]
   },
   {
@@ -721,7 +721,7 @@
   {
    "partido": "Barcelona – Celta",
    "apuesta": "Marca el Barcelona",
-   "p": 0.957
+   "p": 0.95
   },
   {
    "partido": "Villarreal – Real Sociedad",
@@ -745,8 +745,8 @@
   }
  ],
  "empates": {
-  "x_esperadas": 3.43,
-  "p_ninguna_x": 0.0188
+  "x_esperadas": 3.44,
+  "p_ninguna_x": 0.0187
  },
  "boleto_mesa": {
   "reglas": "herramientas/reglas_mesa.py (R1-R7, 22/11/2026; R5b casas 24/11); R10 coherencia 3/12 (≤4 X y ≤4 cambios por sencilla, reparto de R3 desde las primeras columnas)",
@@ -967,7 +967,7 @@
   ],
   "ficha_favorito": {
    "partido": 4,
-   "motivo": "Barcelona: Champions mar 8/12 y Yamal duda (se retiró ante el Atlético, C). Se protege con la X en C21.",
+   "motivo": "Barcelona: Champions mar 8/12 ante el City y Yamal BAJA oficial hasta 2027 (A, parte médico 3/12). Se protege con la X en C21.",
    "columna": "C21"
   }
  }
