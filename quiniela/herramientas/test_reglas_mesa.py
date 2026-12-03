@@ -45,3 +45,13 @@ class TestR5b(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class TestR11(unittest.TestCase):
+    def test_favorito_que_se_aleja(self):
+        import reglas_mesa as rm
+        x = {"p": [0.5, 0.3, 0.2], "mercado": [0.40, 0.30, 0.30], "mercado_apertura": [0.50, 0.28, 0.22]}
+        p = rm.probabilidades([x])[0]
+        self.assertAlmostEqual(p[0], 0.44, places=3)   # 0,40 + 0,4·(0,50 − 0,40)
+        y = dict(x, mercado=[0.48, 0.29, 0.23])          # se aleja solo 2 puntos: sin cambio
+        self.assertAlmostEqual(rm.probabilidades([y])[0][0], 0.48, places=3)

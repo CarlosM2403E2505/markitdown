@@ -259,6 +259,9 @@ def decidir(probs, presupuesto=PRESUPUESTO_MAX):
     return el, tabla
 
 
+R11 = True  # modelo/movimiento_cuotas.py: 5.878 partidos de Primera y Segunda, mejora fuera de muestra con w = 0,4
+
+
 def probabilidades(partidos, casas=True):
     """R5b: la P de las casas (sin margen) si el partido la trae; si no, la de la mesa."""
     out = []
@@ -266,7 +269,16 @@ def probabilidades(partidos, casas=True):
         if x.get("p_boleto"):  # excepción medida y aprobada para ese partido (p. ej. Copa 2.ª eliminatoria, J26)
             out.append(x["p_boleto"]); continue
         m = x.get("mercado") if casas else None
-        out.append([v / sum(m) for v in m] if m and len(m) == 3 else x["p"])
+        if m and len(m) == 3:
+            m = [v / sum(m) for v in m]
+            a = x.get("mercado_apertura")  # R11 (3/12/2026): favorito de la apertura (2+ días antes) que se aleja ≥ 4 puntos
+            if a and len(a) == 3 and R11:
+                a = [v / sum(a) for v in a]; f = max(range(3), key=lambda i: a[i])
+                if m[f] - a[f] <= -0.04:
+                    m = [mi + 0.4 * (ai - mi) for mi, ai in zip(m, a)]
+            out.append(m)
+        else:
+            out.append(x["p"])
     return out
 
 

@@ -63,7 +63,13 @@
     0.521,
     0.2455,
     0.2335
-   ]
+   ],
+   "mercado_apertura": [
+    0.4041,
+    0.2567,
+    0.3392
+   ],
+   "mercado_apertura_fuente": "bet365 jue 3/12 21:05 (Chrome)"
   },
   {
    "n": 2,
@@ -113,7 +119,13 @@
     0.4977,
     0.2871,
     0.2152
-   ]
+   ],
+   "mercado_apertura": [
+    0.5407,
+    0.249,
+    0.2103
+   ],
+   "mercado_apertura_fuente": "bet365 jue 3/12 21:05 (Chrome)"
   },
   {
    "n": 3,
@@ -163,7 +175,13 @@
     0.6211,
     0.1875,
     0.1914
-   ]
+   ],
+   "mercado_apertura": [
+    0.5504,
+    0.2186,
+    0.2309
+   ],
+   "mercado_apertura_fuente": "bet365 jue 3/12 21:05 (Chrome)"
   },
   {
    "n": 4,
@@ -213,7 +231,13 @@
     0.8382,
     0.0935,
     0.0683
-   ]
+   ],
+   "mercado_apertura": [
+    0.834,
+    0.1038,
+    0.0623
+   ],
+   "mercado_apertura_fuente": "bet365 jue 3/12 21:05 (Chrome)"
   },
   {
    "n": 5,
@@ -263,7 +287,13 @@
     0.4462,
     0.2966,
     0.2572
-   ]
+   ],
+   "mercado_apertura": [
+    0.4569,
+    0.2755,
+    0.2676
+   ],
+   "mercado_apertura_fuente": "bet365 jue 3/12 21:05 (Chrome)"
   },
   {
    "n": 6,
@@ -315,7 +345,13 @@
     0.2152,
     0.2491,
     0.5358
-   ]
+   ],
+   "mercado_apertura": [
+    0.1888,
+    0.2098,
+    0.6014
+   ],
+   "mercado_apertura_fuente": "bet365 jue 3/12 21:05 (Chrome)"
   },
   {
    "n": 7,
@@ -367,7 +403,13 @@
     0.4378,
     0.3331,
     0.2291
-   ]
+   ],
+   "mercado_apertura": [
+    0.3914,
+    0.3239,
+    0.2847
+   ],
+   "mercado_apertura_fuente": "bet365 jue 3/12 21:05 (Chrome)"
   },
   {
    "n": 8,
@@ -417,7 +459,13 @@
     0.6328,
     0.2033,
     0.1639
-   ]
+   ],
+   "mercado_apertura": [
+    0.5845,
+    0.2173,
+    0.1981
+   ],
+   "mercado_apertura_fuente": "bet365 jue 3/12 21:05 (Chrome)"
   },
   {
    "n": 9,
@@ -467,7 +515,13 @@
     0.488,
     0.2707,
     0.2413
-   ]
+   ],
+   "mercado_apertura": [
+    0.5141,
+    0.2722,
+    0.2137
+   ],
+   "mercado_apertura_fuente": "bet365 jue 3/12 21:05 (Chrome)"
   },
   {
    "n": 10,
@@ -517,7 +571,13 @@
     0.4671,
     0.2254,
     0.3076
-   ]
+   ],
+   "mercado_apertura": [
+    0.5521,
+    0.2503,
+    0.1976
+   ],
+   "mercado_apertura_fuente": "bet365 jue 3/12 21:05 (Chrome)"
   },
   {
    "n": 11,
@@ -567,7 +627,13 @@
     0.325,
     0.2411,
     0.4339
-   ]
+   ],
+   "mercado_apertura": [
+    0.3747,
+    0.2677,
+    0.3576
+   ],
+   "mercado_apertura_fuente": "bet365 jue 3/12 21:05 (Chrome)"
   },
   {
    "n": 12,
@@ -617,7 +683,13 @@
     0.3978,
     0.237,
     0.3651
-   ]
+   ],
+   "mercado_apertura": [
+    0.5269,
+    0.2426,
+    0.2305
+   ],
+   "mercado_apertura_fuente": "bet365 jue 3/12 21:05 (Chrome)"
   },
   {
    "n": 13,
@@ -667,7 +739,13 @@
     0.3287,
     0.304,
     0.3673
-   ]
+   ],
+   "mercado_apertura": [
+    0.4064,
+    0.2921,
+    0.3015
+   ],
+   "mercado_apertura_fuente": "bet365 jue 3/12 21:05 (Chrome)"
   },
   {
    "n": 14,
@@ -717,7 +795,13 @@
     0.4137,
     0.2522,
     0.3342
-   ]
+   ],
+   "mercado_apertura": [
+    0.4156,
+    0.2922,
+    0.2922
+   ],
+   "mercado_apertura_fuente": "bet365 jue 3/12 21:05 (Chrome)"
   }
  ],
  "pleno": {
@@ -820,7 +904,12 @@
    "0-M": 0.0113,
    "1-M": 0.0189,
    "2-M": 0.0189
-  }
+  },
+  "mercado_apertura": [
+   0.6645,
+   0.2097,
+   0.1258
+  ]
  },
  "sueltas": [
   {

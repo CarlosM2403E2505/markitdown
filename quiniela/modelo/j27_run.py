@@ -116,7 +116,7 @@ for fx in FIX:
     o = pv.get(r["n"], {})
     if o.get("datos"): r["datos"] = o["datos"]
     if o.get("p_estudio") or o.get("fuente_p", "").startswith("estudio"): r["p_estudio"] = o.get("p_estudio", o.get("p"))
-    for k in ("publico", "resultado", "marcador", "mercado_bet365"):
+    for k in ("publico", "resultado", "marcador", "mercado_bet365", "mercado_apertura"):
         if k in o: r[k] = o[k]
     aplicar_mercado(r)
     rows.append(r)
