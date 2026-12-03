@@ -1,5 +1,5 @@
 {
- "_nota": "3/12 14:50. Bajas conocidas antes de la cuota del jueves: ya están en el precio de las casas (R9). Informativas, sin factor. 3/12 15:10: repaso con red del contenedor (jornadaperfecta, WebSearch): todo clase C o ya en la cuota; sin factor.",
+ "_nota": "3/12 14:50. Bajas conocidas antes de la cuota del jueves: ya están en el precio de las casas (R9). Informativas, sin factor. 3/12 15:10: repaso con red del contenedor (jornadaperfecta, WebSearch): todo clase C o ya en la cuota; sin factor. 3/12 15:15 mesa: Yamal pasa a baja oficial (A) → factor 0,95 al Barça para el repaso del viernes (no cambia el boleto: Barça ya protegido con X en C21).",
  "info": [
   {
    "partido": 2,
@@ -54,6 +54,27 @@
    "txt": "Atlético sin Sørloth y Lookman; Betis sin Lo Celso",
    "clase": "C",
    "fuente": "jornadaperfecta 3/12"
+  },
+  {
+   "partido": 4,
+   "txt": "Yamal BAJA oficial hasta después de Navidad (bíceps femoral derecho)",
+   "clase": "A",
+   "fuente": "parte médico FC Barcelona vía elpais.com y futbolfantasy.com 3/12"
+  },
+  {
+   "partido": 15,
+   "txt": "Málaga colista (5 pts, 0 victorias); cambio de entrenador Juarros→Funes sin confirmar (C). Sevilla 5.º, solo M. Sierra de baja",
+   "clase": "B",
+   "fuente": "laliga.com / futbolfantasy 3/12"
   }
- ]
+ ],
+ "4": {
+  "f": [
+   0.95,
+   1.0
+  ],
+  "txt": "Barça sin Lamine Yamal (parte médico oficial 3/12: bíceps femoral, baja hasta 2027) ×0,95 (tope ±5 %); Champions mar 8/12 ante el City",
+  "clase": "A",
+  "fuente": "futbolfantasy.com parte oficial / elpais.com 3/12"
+ }
 }
