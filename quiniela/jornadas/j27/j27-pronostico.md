@@ -103,3 +103,6 @@ Comparativa R2: Reducida 3 sola daría P(≥13) 1,13 % pero incumple R3 en 7 par
 | Pendiente | Viernes 18:00: cuotas otra vez, resultado exacto bet365 por Chrome y % del público (informativo). Sábado 11:45: definitivo |
 
 *No se sella ni se apuesta nada: sella Carlos en su administración.*
+
+## v2 · Provisional 3 (jueves 3/12, 21:15, hora peninsular)
+Bet365 de los 15 y % LAE leídos con Claude in Chrome (`chrome_0312_2105.json`). Barça 1,12 con Yamal ya fuera. Boleto: Reducida 2 (dobles Racing 12, Osasuna 1X, Getafe 1X, Burgos 1X, Ceuta 12, Sabadell 12, **Sporting 1X**) + 8 sencillas, 18 €, Pleno M-1; X del Barça en C20. P(≥13) 0,79 %. Pleno: mesa M-1 11,8 % (M-0 11,8 %); bet365 M-0 15,6 %, M-1 12,4 %; público LAE goles Sevilla 0/1/2/M = 3/17/48/32, Málaga 34/52/11/3. Tablas en el artefacto «Pronósticos definitivos» (v35).
