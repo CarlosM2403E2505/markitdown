@@ -735,6 +735,14 @@
    "origen": "Decisión de Carlos · Pleno",
    "aporte": "R12c Pleno al estilo casas aprobado: con cuota, el Pleno sale del 1X2 + más/menos 2,5 de las casas. Sevilla–Málaga pasa de M-1 a M-0 (15,5 % frente a 13,2 %).",
    "cambia": "Sí"
+  },
+  {
+   "id": "j27-0312-rentab",
+   "fecha": "2026-12-03 22:35",
+   "jornada": 27,
+   "origen": "Petición de Carlos · Matemático, Trader y Analista de Premios",
+   "aporte": "Sesión para subir probabilidad y rentabilidad (18 €, reglas): la P(≥13) ya está en su techo (~0,77 %); solo la Reducida 3 sola la sube (0,98 %) pero rompe la diversidad y baja el premio esperado un 23 %. Con el % LAE de desempate, otra Reducida 2 (Osasuna 12, Sabadell 1X, Sporting 12) da +12 % de premio esperado con la misma P(≥13): pendiente de Carlos.",
+   "cambia": "No"
   }
  ]
 }
