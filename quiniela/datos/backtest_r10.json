@@ -1,0 +1,8 @@
+{"fecha": "2026-12-03", "bloques": 133, "desde": "2024-09", "hasta": "2026-11-13", "sencillas": 24, "x_real_pct": 25.1,
+ "variantes": {
+  "antiguo_R3": {"media": 9.27, ">=10": 57, ">=11": 22, ">=12": 8, ">=13": 1, "p13_mesa": 0.59, "x_pct": 12.3, "cambios_max": 10.8},
+  "R10_4_cambios_vigente": {"media": 9.20, ">=10": 52, ">=11": 24, ">=12": 8, ">=13": 2, "p13_mesa": 0.66, "x_pct": 8.8, "cambios_max": 4, "cambios_mejor_columna": 3.2},
+  "R10_6_cambios": {"media": 9.17, ">=10": 51, ">=11": 21, ">=12": 8, ">=13": 2, "p13_mesa": 0.63, "x_pct": 10.0, "cambios_max": 5.9},
+  "R10_6_cambios_topes_R3": {"media": 9.31, ">=10": 56, ">=11": 22, ">=12": 6, ">=13": 1, "p13_mesa": 0.50, "x_pct": 13.0, "cambios_max": 6},
+  "solo_3_cambios_topes_suaves": {"media": 8.88, ">=10": 43, ">=11": 17, ">=12": 4, ">=13": 1, "p13_mesa": 0.76, "x_pct": 4.9, "cambios_max": 3},
+  "solo_4_cambios_topes_suaves": {"media": 8.96, ">=10": 46, ">=11": 22, ">=12": 4, ">=13": 1, "p13_mesa": 0.71, "x_pct": 6.0, "cambios_max": 4}}}

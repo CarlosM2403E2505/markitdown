@@ -14,6 +14,7 @@ Carlos, 22/11 a las 2:23: «tiene que ser la mesa quien decida», el máximo son
 | R7 Cuánto jugar | 18 € es un tope, no un objetivo. Se juega por bloques de 8 columnas (6, 12 o 18 €) y solo se añade un bloque si su P(≥13) por euro es al menos la mitad de la del primer bloque |
 | R8 Autopsia de rojos (26/11) | Tras cada rojo, cada miembro contesta su pregunta fija y el Periodista deportivo (miembro 12) clasifica el rojo (varianza o causa con etiqueta) en `datos/autopsias.json`. Una etiqueta con 5 casos o más pasa a prueba fuera de muestra y solo entra si mejora. Detalle y prompt de Google en `analisis/autopsia-rojos.md` |
 | R9 Tope ±8 frente a las casas (30/11, autopsia J25) | En partidos de España (Liga, Segunda, Copa), si hay cuota, la probabilidad que publica la mesa no se separa más de 8 puntos de la de las casas en ningún signo, salvo baja o rotación comprobada (clase A/B) posterior a la cuota. Medido: 16 partidos J23-J25 con desvío ≥ 8 → Brier casas 0,49 y mesa 0,56 (J25: 6 de 6 a favor de las casas); en 268 casos históricos (revision-jornadas.md, punto 4) también ganan las casas. En UEFA (J24) no se aplica: allí la mesa ganó (0,60 frente a 0,64). El boleto ya usa las casas (R5b); R9 corrige la columna «mesa %», el acierto esperado y el Pleno |
+| R10 Coherencia (3/12, inspección interna tras J23-J26) | Cada sencilla lleva como mucho tantas X como las esperadas de la jornada (redondeo arriba, mínimo 3) y se aparta de la columna base (los favoritos) en **4 partidos como mucho**. El reparto de R3 se hace desde las primeras columnas y con topes más suaves: favorito < 45 % → 75 % de columnas; 45-55 % → 85 %; 55-65 % → 95 %. R10 manda sobre R3. Validada en 133 bloques reales (ver abajo) |
 | R6 Formatos | Se comparan siempre todos: directas, reducidas oficiales, directa o reducida con sencillas, y 24 sencillas optimizadas. Las sencillas optimizadas se buscan para la máxima P(≥13) dentro de los topes de R3 |
 
 ## ¿Sirven los formatos de 12 y 18 €? Prueba con resultados reales
@@ -58,3 +59,24 @@ Cada euro jugado pierde de media 0,45 €, así que la pérdida esperada crece c
 | J23 | 8 / 16 / 24 | 6 / 12 / 18 | 1,48 / 2,27 / 2,73 % | 0,25 / 0,19 / 0,15 | — | 2,70 / 5,40 / 8,10 € |
 
 Las columnas de la 9 a la 16 rinden el 57 % de lo que rinden las 8 primeras. Las de la 17 a la 24 rinden solo el 48 %. Con la regla R7, **la J24 se juega con 16 sencillas (12 €)**: P(≥13) 2,64 % y P(14) 1 entre 405.
+
+## R10: inspección interna (3/12/2026, queja de Carlos: «tiramos columnas con tantas X y tantas modificaciones»)
+
+**Diagnóstico con lo jugado (J23-J25 y provisional J27).** Con el reparto antiguo, al llegar al tope de R3 el favorito se cambiaba por el 2.º signo en todas las candidatas, y los cambios se amontonaban en las últimas columnas: J25 tenía 6 sencillas con 8-12 cambios (aciertos reales 1-5), J23 5 con 5-8 cambios (media 6,4) y el provisional 1 de la J27, 5 con 9-14 cambios (acierto esperado 25-35 %). Las sencillas con ≤ 3 cambios dieron 8,4-8,9 aciertos de media. X puestas en las sencillas: J23 12 %, J24 9 %, J25 18 %, J27 prov. 24 %; X reales J23-J26 (sin Copa) 7 de 42 (17 %); en 133 bloques de Liga, 25 %.
+
+**Prueba con resultados reales** (`modelo/backtest_formatos.py` adaptado: 133 bloques de 14 partidos de Primera y Segunda, sep. 2024-nov. 2026, 24 sencillas, probabilidades fuera de muestra; mejor columna de cada bloque):
+
+| Reparto | Media aciertos | ≥10 | ≥11 | ≥12 | ≥13 | P(≥13) mesa | X en columnas | Cambios máx. |
+|---|---|---|---|---|---|---|---|---|
+| Antiguo (R3, sin R10) | 9,27 | 57 | 22 | 8 | 1 | 0,59 % | 12 % | 10,8 |
+| **R10 con 4 cambios (vigente)** | 9,20 | 52 | **24** | **8** | **2** | **0,66 %** | 9 % | 4 |
+| R10 con 6 cambios | 9,17 | 51 | 21 | 8 | 2 | 0,63 % | 10 % | 6 |
+| R10 6 cambios + topes R3 duros | 9,31 | 56 | 22 | 6 | 1 | 0,50 % | 13 % | 6 |
+| Solo 3 cambios, sin reparto | 8,88 | 43 | 17 | 4 | 1 | 0,76 % | 5 % | 3 |
+| Solo 4 cambios, sin reparto | 8,96 | 46 | 22 | 4 | 1 | 0,71 % | 6 % | 4 |
+
+**Veredicto de la mesa:**
+- R10 con 4 cambios se queda: iguala o mejora al reparto antiguo en lo que da premio (≥11, ≥12, ≥13) y quita las columnas basura. La mejor columna de cada bloque lleva de media 3,2 cambios: las de 7 o más casi nunca ganan.
+- Concentrar demasiado (3 cambios y favoritos en casi todas) es peor con resultados reales (≥10: 43 frente a 57), aunque el modelo diga lo contrario: hay que seguir repartiendo en los abiertos. Por eso los topes suaves de R10 se mantienen (en un partido con favorito < 45 % el favorito no pasa del 75 % de las columnas).
+- Honestidad: el 13 sale en 1-2 de cada 133 bloques con 24 columnas. R10 sube la probabilidad, pero ningún reparto lo garantiza.
+- Datos: `datos/backtest_r10.json`.
