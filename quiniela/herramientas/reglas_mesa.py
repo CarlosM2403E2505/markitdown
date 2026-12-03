@@ -324,6 +324,13 @@ def main():
     pl = d.get("pleno", {})
     marc = pl.get("cats") or pl.get("empirica") or {}
     pleno = max(marc, key=marc.get) if marc else pl.get("marcador")
+    if not a.solo_mesa and R12:  # R12c (Carlos 3/12/2026): con 1X2 + más/menos de las casas, el Pleno sale del método de las casas
+        try:
+            from pleno_casas import aplicar
+            pc = aplicar(pl)
+            if pc: print(f"\nR12c Pleno casas: {pc} (mesa {pleno})"); pleno = pc
+        except ImportError:
+            pass
     print(f"\nPleno (R4): {pleno} en todas las apuestas")
     if a.guardar:
         d["boleto_mesa"] = {"reglas": "herramientas/reglas_mesa.py (R1-R7, 22/11/2026; R5b casas 24/11)" if n_casas else "herramientas/reglas_mesa.py (R1-R7, 22/11/2026)",

@@ -138,6 +138,7 @@ pleno = {"n": 15, "partido": PLENO[1], "competicion": "Primera", "hora": HORA[15
          "cats": {f"{l2(x)}-{l2(y)}": round(v, 4) for (x, y), v in cats.items()}, "mk": pr["mk"]}
 top = sorted(pleno["cats"].items(), key=lambda kv: -kv[1])
 pleno["marcador_mesa"] = top[0][0]
+if B365.get("pleno_marcador_bet365"): pleno["marcador_correcto_cuotas"] = B365["pleno_marcador_bet365"]  # R12c (herramientas/pleno_casas.py)
 if prev.get("pleno", {}).get("datos"): pleno["datos"] = prev["pleno"]["datos"]
 pleno["estudio"] = {"marcador": prev.get("pleno", {}).get("marcador_mesa"), "p": prev.get("pleno", {}).get("p")}
 print(f"15 Pleno {PLENO[1]:20s} 1 {100*pr['p'][0]:4.1f} X {100*pr['p'][1]:4.1f} 2 {100*pr['p'][2]:4.1f}  xG {lam:.2f}-{mu:.2f} {' '.join(pr['notas'])}")

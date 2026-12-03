@@ -242,7 +242,7 @@
    "sueltas_aciertos": null,
    "sueltas_total": null,
    "sueltas_p_todas": 0.5694,
-   "pleno_jugado": "M-1",
+   "pleno_jugado": "M-0",
    "pleno_resultado": null,
    "log_loss_modelo": null,
    "log_loss_mercado": null,

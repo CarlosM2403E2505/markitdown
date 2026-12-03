@@ -13,10 +13,10 @@
    "id": "j27-01",
    "n": 1,
    "partido": "Racing – Deportivo",
-   "casas": "41 · 25 · 33",
-   "mesa": "49 · 25 · 26",
+   "casas": "40 · 26 · 34",
+   "mesa": "48 · 25 · 26",
    "signos_boleto": "12",
-   "sencillas": "1 1 1 1 2 1 1 1",
+   "sencillas": "2 1 1 2 1 1 1 1",
    "resultado": null
   },
   {
@@ -35,7 +35,7 @@
    "casas": "54 · 25 · 21",
    "mesa": "50 · 29 · 22",
    "signos_boleto": "1",
-   "sencillas": "X 2 1 1 X 1 1 X",
+   "sencillas": "1 2 X 1 2 1 1 2",
    "resultado": null
   },
   {
@@ -54,7 +54,7 @@
    "casas": "55 · 22 · 23",
    "mesa": "62 · 19 · 19",
    "signos_boleto": "1",
-   "sencillas": "1 1 X 1 X X 1 2",
+   "sencillas": "1 1 1 1 1 X 1 2",
    "resultado": null
   },
   {
@@ -70,10 +70,10 @@
    "id": "j27-04",
    "n": 4,
    "partido": "Barcelona – Celta",
-   "casas": "83 · 10 · 7",
-   "mesa": "86 · 8 · 6",
+   "casas": "83 · 10 · 6",
+   "mesa": "84 · 9 · 7",
    "signos_boleto": "1",
-   "sencillas": "1 1 1 X 1 1 1 1",
+   "sencillas": "1 1 1 1 X 1 1 1",
    "resultado": null
   },
   {
@@ -89,7 +89,7 @@
    "id": "j27-05",
    "n": 5,
    "partido": "Osasuna – Elche",
-   "casas": "46 · 27 · 27",
+   "casas": "46 · 28 · 27",
    "mesa": "45 · 30 · 26",
    "signos_boleto": "1X",
    "sencillas": "1 1 1 1 1 1 1 1",
@@ -108,7 +108,7 @@
    "id": "j27-06",
    "n": 6,
    "partido": "Athletic – Real Madrid",
-   "casas": "18 · 21 · 61",
+   "casas": "19 · 21 · 60",
    "mesa": "22 · 25 · 54",
    "signos_boleto": "2",
    "sencillas": "2 X X 2 2 2 X X",
@@ -127,10 +127,10 @@
    "id": "j27-07",
    "n": 7,
    "partido": "Getafe – Valencia",
-   "casas": "38 · 32 · 30",
+   "casas": "39 · 32 · 28",
    "mesa": "44 · 33 · 23",
    "signos_boleto": "1X",
-   "sencillas": "X 1 1 X 1 2 1 1",
+   "sencillas": "1 1 X 2 1 2 2 1",
    "resultado": null
   },
   {
@@ -149,7 +149,7 @@
    "casas": "58 · 22 · 20",
    "mesa": "63 · 20 · 16",
    "signos_boleto": "1",
-   "sencillas": "1 1 1 1 1 1 X 2",
+   "sencillas": "1 1 1 X 1 1 2 1",
    "resultado": null
   },
   {
@@ -165,7 +165,7 @@
    "id": "j27-09",
    "n": 9,
    "partido": "Burgos – Cádiz",
-   "casas": "53 · 26 · 21",
+   "casas": "51 · 27 · 21",
    "mesa": "49 · 27 · 24",
    "signos_boleto": "1X",
    "sencillas": "1 1 1 1 1 1 1 1",
@@ -187,7 +187,7 @@
    "casas": "55 · 25 · 20",
    "mesa": "49 · 23 · 28",
    "signos_boleto": "1",
-   "sencillas": "1 1 X X 1 X X 1",
+   "sencillas": "1 1 1 1 1 X X X",
    "resultado": null
   },
   {
@@ -203,10 +203,10 @@
    "id": "j27-11",
    "n": 11,
    "partido": "Ceuta – Albacete",
-   "casas": "38 · 27 · 35",
-   "mesa": "33 · 24 · 43",
+   "casas": "37 · 27 · 36",
+   "mesa": "32 · 24 · 43",
    "signos_boleto": "12",
-   "sencillas": "1 2 1 2 1 1 1 1",
+   "sencillas": "2 2 1 1 2 1 1 1",
    "resultado": null
   },
   {
@@ -222,10 +222,10 @@
    "id": "j27-12",
    "n": 12,
    "partido": "Córdoba – Las Palmas",
-   "casas": "54 · 23 · 22",
-   "mesa": "46 · 24 · 30",
+   "casas": "53 · 24 · 23",
+   "mesa": "45 · 24 · 31",
    "signos_boleto": "1",
-   "sencillas": "1 X 1 1 2 X X 1",
+   "sencillas": "1 X 1 2 2 X 1 1",
    "resultado": null
   },
   {
@@ -241,10 +241,10 @@
    "id": "j27-13",
    "n": 13,
    "partido": "Sabadell – Eibar",
-   "casas": "40 · 29 · 31",
+   "casas": "41 · 29 · 30",
    "mesa": "33 · 30 · 37",
    "signos_boleto": "12",
-   "sencillas": "1 1 X 1 1 1 1 1",
+   "sencillas": "1 1 1 1 1 1 1 1",
    "resultado": null
   },
   {
@@ -262,8 +262,8 @@
    "partido": "Sporting – Granada",
    "casas": "42 · 29 · 29",
    "mesa": "41 · 25 · 33",
-   "signos_boleto": "12",
-   "sencillas": "X 1 1 1 1 1 1 1",
+   "signos_boleto": "1X",
+   "sencillas": "2 1 X 1 1 1 1 1",
    "resultado": null
   },
   {
@@ -279,10 +279,10 @@
    "id": "j27-15",
    "n": 15,
    "partido": "Sevilla – Málaga (Pleno)",
-   "casas": "sin dato",
+   "casas": "16 %",
    "mesa": "12 %",
-   "signos_boleto": "M-1",
-   "sencillas": "M-1 M-1 M-1 M-1 M-1 M-1 M-1 M-1",
+   "signos_boleto": "M-0",
+   "sencillas": "M-0 M-0 M-0 M-0 M-0 M-0 M-0 M-0",
    "resultado": null
   },
   {
@@ -299,9 +299,9 @@
    "n": 16,
    "partido": "Acierto esperado por la mesa (%)",
    "casas": "",
-   "mesa": "media 41,0 · mejor 44,5",
-   "signos_boleto": "63",
-   "sencillas": "44 43 41 41 41 40 40 38",
+   "mesa": "media 41,3 · mejor 46,1",
+   "signos_boleto": "62",
+   "sencillas": "46 43 42 41 40 40 39 39",
    "resultado": null
   },
   {
