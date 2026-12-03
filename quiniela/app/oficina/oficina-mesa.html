@@ -1,0 +1,298 @@
+<title>Oficina de la mesa</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+/* Plano de oficina: salas con borde de plano, mesas dentro; estado de cada puesto con piloto de color */
+:root{
+  --bg:#eef0ec; --floor:#e3e7e0; --desk:#ffffff; --ink:#1c241f; --muted:#5d6a62; --line:#b9c2bb;
+  --accent:#0f6b4a; --accent-soft:#d6ebe1;
+  --live:#0c8a4f; --live-soft:#d3f0e1; --done:#2c5d9e; --done-soft:#dce7f6; --wait:#7a817c; --wait-soft:#e6e9e6;
+  --warn:#a5560b; --warn-soft:#f7e6d3;
+  --f-display:"Barlow Condensed","Arial Narrow",sans-serif;
+  --f-body:"IBM Plex Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --f-mono:"IBM Plex Mono",ui-monospace,Menlo,Consolas,monospace;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --bg:#121714; --floor:#18201b; --desk:#1f2823; --ink:#e4ebe6; --muted:#9aa89f; --line:#34413a;
+  --accent:#5cc79a; --accent-soft:#1d3a2d;
+  --live:#4fd393; --live-soft:#173a29; --done:#86b2ef; --done-soft:#1c2c44; --wait:#8f9892; --wait-soft:#262e29;
+  --warn:#f0a85e; --warn-soft:#3a2a17; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#121714; --floor:#18201b; --desk:#1f2823; --ink:#e4ebe6; --muted:#9aa89f; --line:#34413a;
+  --accent:#5cc79a; --accent-soft:#1d3a2d;
+  --live:#4fd393; --live-soft:#173a29; --done:#86b2ef; --done-soft:#1c2c44; --wait:#8f9892; --wait-soft:#262e29;
+  --warn:#f0a85e; --warn-soft:#3a2a17; color-scheme:dark}
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--ink);font-family:var(--f-body);font-size:15px;line-height:1.5}
+.wrap{max-width:1240px;margin:0 auto;padding-block:28px 48px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));display:grid;gap:28px}
+h1,h2,h3{font-family:var(--f-display);text-wrap:balance;margin:0;letter-spacing:.01em}
+h1{font-size:clamp(2.2rem,5vw,3.4rem);font-weight:700;line-height:1}
+.eyebrow{font-family:var(--f-mono);font-size:.75rem;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+.mono{font-family:var(--f-mono);font-variant-numeric:tabular-nums}
+header.top{display:grid;gap:14px}
+.sub{color:var(--muted);max-width:68ch;margin:0}
+.board{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:10px}
+.tile{background:var(--desk);border:1px solid var(--line);border-radius:6px;padding:12px 14px;display:grid;gap:2px;min-width:0}
+.tile b{font-family:var(--f-display);font-size:1.35rem;font-weight:600;line-height:1.15}
+.tile span{font-size:.82rem;color:var(--muted)}
+.tile.live{border-color:var(--live);background:var(--live-soft)}
+.legend{display:flex;flex-wrap:wrap;gap:8px 18px;font-size:.85rem;color:var(--muted);align-items:center}
+.pill{display:inline-flex;align-items:center;gap:6px;font-family:var(--f-mono);font-size:.72rem;letter-spacing:.06em;text-transform:uppercase;padding:3px 8px;border-radius:999px;white-space:nowrap}
+.pill::before{content:"";width:8px;height:8px;border-radius:50%;background:currentColor}
+.pill.live{color:var(--live);background:var(--live-soft)}
+.pill.live::before{animation:pulse 1.6s ease-in-out infinite}
+.pill.done{color:var(--done);background:var(--done-soft)}
+.pill.wait{color:var(--wait);background:var(--wait-soft)}
+@keyframes pulse{0%,100%{opacity:1}50%{opacity:.25}}
+@media (prefers-reduced-motion:reduce){.pill.live::before{animation:none}}
+.flow{background:var(--floor);border:1px dashed var(--line);border-radius:6px;padding:12px 14px;display:flex;flex-wrap:wrap;gap:6px 8px;align-items:center;font-size:.88rem}
+.flow .st{background:var(--desk);border:1px solid var(--line);border-radius:4px;padding:3px 8px;font-weight:500}
+.flow .ar{color:var(--muted);font-family:var(--f-mono)}
+.plan{display:grid;grid-template-columns:repeat(12,1fr);gap:18px}
+.room{grid-column:span 6;background:var(--floor);border:2px solid var(--line);border-radius:2px;padding:14px;position:relative;display:grid;gap:12px;align-content:start;min-width:0}
+.room.w4{grid-column:span 4}.room.w8{grid-column:span 8}.room.w12{grid-column:span 12}
+.room-h{display:flex;justify-content:space-between;align-items:baseline;gap:10px;flex-wrap:wrap;border-bottom:1px solid var(--line);padding-bottom:8px}
+.room-h h2{font-size:1.5rem;font-weight:600;text-transform:uppercase}
+.room-h .eyebrow{font-size:.7rem}
+.desks{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:12px}
+.desk{background:var(--desk);border:1px solid var(--line);border-radius:6px;padding:14px;display:grid;gap:10px;align-content:start;min-width:0;transition:box-shadow .15s,border-color .15s}
+.desk.s-live{border-color:var(--live);box-shadow:inset 4px 0 0 var(--live)}
+.desk.hl{border-color:var(--accent);box-shadow:0 0 0 3px var(--accent-soft)}
+.desk:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.dh{display:flex;gap:10px;align-items:center}
+.av{flex:none;width:40px;height:40px;border-radius:50%;display:grid;place-items:center;font-family:var(--f-display);font-weight:700;font-size:1.05rem;background:var(--accent-soft);color:var(--accent)}
+.dh h3{font-size:1.25rem;font-weight:600;line-height:1.1}
+.dh .rol{font-size:.78rem;color:var(--muted)}
+.dh .pill{margin-left:auto}
+.now{font-size:.95rem;font-weight:500;margin:0}
+.lbl{font-family:var(--f-mono);font-size:.68rem;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);margin-bottom:2px}
+.last{font-size:.86rem;margin:0}
+.last .t{font-family:var(--f-mono);font-size:.78rem;color:var(--accent);margin-right:4px}
+.trig{font-size:.84rem;background:var(--warn-soft);color:var(--ink);border-radius:4px;padding:6px 8px;margin:0}
+.trig b{color:var(--warn);font-weight:600}
+.chips{display:flex;flex-wrap:wrap;gap:5px}
+.chip{font-family:var(--f-mono);font-size:.72rem;background:var(--wait-soft);border-radius:3px;padding:2px 6px;color:var(--ink);overflow-wrap:anywhere}
+.to{font-size:.8rem;border:1px solid var(--line);background:transparent;color:var(--ink);border-radius:999px;padding:2px 9px;cursor:pointer;font-family:var(--f-body)}
+.to::before{content:"→ ";color:var(--muted)}
+.to:hover,.to:focus-visible{border-color:var(--accent);color:var(--accent);outline:none}
+.hall{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:8px}
+.hall div{background:var(--desk);border:1px solid var(--line);border-radius:4px;padding:8px 10px;font-size:.85rem;min-width:0}
+.hall b{display:block;font-weight:600}
+.hall span{color:var(--muted)}
+.agenda{display:grid;gap:0;border-left:2px solid var(--line);margin-left:6px}
+.ag{display:grid;grid-template-columns:120px 1fr;gap:12px;padding:6px 0 6px 14px;position:relative;font-size:.9rem}
+.ag::before{content:"";position:absolute;left:-7px;top:12px;width:12px;height:12px;border-radius:50%;background:var(--bg);border:2px solid var(--line)}
+.ag.past::before{background:var(--done);border-color:var(--done)}
+.ag.now::before{background:var(--live);border-color:var(--live)}
+.ag .mono{color:var(--muted);font-size:.8rem}
+footer{font-size:.82rem;color:var(--muted);border-top:1px solid var(--line);padding-top:12px}
+@media (max-width:860px){.room,.room.w4,.room.w8{grid-column:span 12}}
+@media (max-width:420px){.ag{grid-template-columns:1fr;gap:0}}
+</style>
+
+<div class="wrap">
+  <header class="top">
+    <div class="eyebrow" id="stamp"></div>
+    <h1>Oficina de la mesa · <span id="jor"></span></h1>
+    <p class="sub" id="resumen"></p>
+    <div class="board" id="board"></div>
+    <div class="legend">
+      <span class="pill live">Trabajando ahora</span>
+      <span class="pill done">Aporte hecho hoy</span>
+      <span class="pill wait">En espera</span>
+      <span>Pasa el ratón o toca una mesa para ver a quién pasa sus datos.</span>
+    </div>
+  </header>
+
+  <section aria-label="Cadena de trabajo">
+    <div class="flow" id="flow"></div>
+  </section>
+
+  <main class="plan" id="plan"></main>
+
+  <section class="room w12" aria-labelledby="hall-h">
+    <div class="room-h"><h2 id="hall-h">Pasillo</h2><span class="eyebrow">Mentes del prompt v8 sin mesa propia · su tarea la hace</span></div>
+    <div class="hall" id="hall"></div>
+  </section>
+
+  <section class="room w12" aria-labelledby="ag-h">
+    <div class="room-h"><h2 id="ag-h">Agenda de la jornada</h2><span class="eyebrow">Hora peninsular</span></div>
+    <div class="agenda" id="agenda"></div>
+  </section>
+
+  <footer id="foot"></footer>
+</div>
+
+<!-- DATOS: lo único que se toca en cada repaso (procedimiento en quiniela/CLAUDE.md §4 «Oficina de la mesa») -->
+<script type="application/json" id="datos">
+{
+  "actualizado": "jue 3/12/2026 · 21:05 (hora peninsular)",
+  "jornada": "J27",
+  "resumen": "Liga, sáb 5 – lun 7/12. 8 de Primera y 6 de Segunda, Pleno Sevilla – Málaga. Boleto vigente del primer repaso (jue 17:50); esta noche Chrome está encendido y la mesa lee bet365 y el % del público.",
+  "tablero": [
+    {"v": "Reducida 2 + 8 sencillas", "t": "Boleto vigente · 24 apuestas · 18 €"},
+    {"v": "M-1", "t": "Pleno Sevilla – Málaga · 11,82 % (M-0 11,80 %)"},
+    {"v": "0,73 %", "t": "P(≥13) · P(14) 1/2.506"},
+    {"v": "Chrome encendido", "t": "Desde las 21:00 · bet365 y quiniela15", "live": true},
+    {"v": "Vie 4/12 · 18:00", "t": "Próximo repaso · definitivo sáb 11:45"}
+  ],
+  "cadena": ["Investigador · Periodista · Científico de datos", "Compilador · Trader", "Matemático · Físico", "Risk Manager · Analista LAE · Analista de Premios", "Auditor", "Director", "Boleto y app"],
+  "salas": [
+    {"nombre": "Campo y noticias", "nota": "Hechos con fuente A–D", "ancho": "w12", "mesas": ["investigador", "periodista", "cientifico"]},
+    {"nombre": "Mercado", "nota": "Cuotas y movimientos", "ancho": "w8", "mesas": ["compilador", "trader"]},
+    {"nombre": "Dirección", "nota": "Firma un único boleto", "ancho": "w4", "mesas": ["director"]},
+    {"nombre": "Laboratorio", "nota": "Modelo, Pleno y boleto", "ancho": "w8", "mesas": ["matematico", "fisico"]},
+    {"nombre": "Control", "nota": "Vetos", "ancho": "w4", "mesas": ["auditor"]},
+    {"nombre": "Riesgo y LAE", "nota": "Dinero, norma y premios", "ancho": "w12", "mesas": ["risk", "lae", "premios"]}
+  ],
+  "mesas": {
+    "director": {"nombre": "Director", "ini": "D", "rol": "Cruza los aportes y firma", "estado": "wait",
+      "ahora": "Espera lo que traigan esta noche Compilador, Trader, Matemático y Analista de Premios para decidir en el repaso si el Pleno sigue en M-1.",
+      "ultimo": [["15:20", "Mesa completa: el boleto no cambia, Pleno M-1 (M-0 a 0,02 puntos). Lo que apunta a menos goles del Sevilla queda como 4.º caso de H2."], ["17:50", "Primer repaso firmado: Reducida 2 + 8 sencillas, 18 €, X del Barça en C21, P(≥13) 0,73 %."]],
+      "activa": "Repaso del viernes 18:00 y definitivo del sábado 11:45.",
+      "datos": ["j27-pronostico.md v1", "mesa-0312.md", "reglas_mesa.py"],
+      "pasa": ["auditor", "carlos"]},
+    "investigador": {"nombre": "Investigador", "ini": "IN", "rol": "Bajas, sanciones y calendario", "estado": "done",
+      "ahora": "Sin tarea abierta esta noche.",
+      "ultimo": [["15:20", "Yamal, baja oficial hasta 2027 (parte médico, clase A) → factor 0,95 al Barça en bajas.json. Calendario Champions: Barça–City mar 8/12, Arsenal–Madrid y PSV–Atlético mié 9, Betis–Como mié 9, Villarreal–Sabah mar 8."]],
+      "activa": "Repaso del viernes 18:00 (convocatorias y bajas A/B) o una noticia oficial antes.",
+      "datos": ["bajas.json", "partes médicos (A)", "webs de los clubes"],
+      "pasa": ["compilador", "matematico", "director"]},
+    "periodista": {"nombre": "Periodista deportivo", "ini": "PD", "rol": "Contexto y autopsia de rojos (R8)", "estado": "done",
+      "ahora": "Sin tarea abierta en la J27: todavía no hay partidos jugados.",
+      "ultimo": [["15:20", "Con el Investigador: Málaga colista (5 puntos, 0 victorias) y cambio de entrenador, clase C (no mueve precio)."]],
+      "activa": "Cada rojo de la J26 cuando entren los resultados que faltan (5 de Copa del jueves y Pleno Barça–Atlético), y los de la J27 desde el sábado.",
+      "datos": ["autopsias.json", "prompt de Google (R8)"],
+      "pasa": ["auditor", "director"]},
+    "cientifico": {"nombre": "Científico de datos", "ini": "CD", "rol": "Datos limpios y forma (Flashscore)", "estado": "done",
+      "ahora": "Sin tarea abierta esta noche.",
+      "ultimo": [["15:15", "Modelo con 36 resultados hasta el 2/12; la Copa de la J26 fuera, como pidió Carlos."], ["15:20", "Sevilla en casa 3-2-2, 0 de 7 con 3+ goles; Málaga fuera 0-2-5. Alertas: Ceuta colista y favorito de las casas, Sabadell 57 % de X en casa, Granada 3.º visita al Sporting."]],
+      "activa": "Resultados nuevos antes del repaso del viernes.",
+      "datos": ["resultados_extra_0312.json", "euro_j24", "Flashscore"],
+      "pasa": ["matematico", "director"]},
+    "compilador": {"nombre": "Compilador", "ini": "CO", "rol": "Cuotas sin margen (R5b, R9)", "estado": "live",
+      "ahora": "Leyendo las cuotas 1X2 de bet365 en Chrome para los 15 partidos.",
+      "ultimo": [["15:20", "OddsPortal releído: las 15 cuotas iguales que a las 14:45. Ceuta–Albacete comprobado en 4 casas (2,45 / 3,40 / 2,63)."]],
+      "activa": "Ya activo: Carlos encendió el ordenador a las 21:00.",
+      "datos": ["cuotas_oddsportal_0312.json", "bet365 (Chrome)", "chrome_*.json"],
+      "pasa": ["trader", "fisico"]},
+    "trader": {"nombre": "Trader", "ini": "TR", "rol": "Movimientos de cuota e integridad", "estado": "live",
+      "ahora": "Comparando bet365 de esta noche con OddsPortal de las 14:59 y guardando la lectura en el histórico de cuotas.",
+      "ultimo": [["15:20", "Ningún movimiento de 3 puntos o más entre las 14:45 y las 14:59."]],
+      "activa": "Ya activo con la lectura de bet365.",
+      "datos": ["historico_cuotas.py", "datos/cuotas_bet365/historico.json"],
+      "pasa": ["director", "risk"]},
+    "matematico": {"nombre": "Matemático", "ini": "MA", "rol": "Precio del modelo y del Pleno", "estado": "live",
+      "ahora": "Esperando el resultado exacto Sevilla–Málaga de bet365 para comparar M-1 (11,82 %) con M-0 (11,80 %).",
+      "ultimo": [["15:20", "Pleno de la mesa: M-1 11,82 · M-0 11,80 · 1-1 10,1 · 2-1 9,5 · 1-0 9,2 · 2-0 9,1 %. Con las cuotas (λ 1,96–0,74) sale M-0 14,9 %."]],
+      "activa": "Ya activo con la lectura de bet365.",
+      "datos": ["j27_run.py", "j27.json", "Poisson + 20 % empírica"],
+      "pasa": ["fisico", "director"]},
+    "fisico": {"nombre": "Físico", "ini": "FI", "rol": "Robustez y Monte Carlo del boleto", "estado": "done",
+      "ahora": "Sin tarea abierta: el boleto no ha cambiado.",
+      "ultimo": [["17:50", "reglas_mesa.py reejecutado con Yamal: mismo boleto, P(≥13) 0,73 %, R3 y R10 cumplidos (ninguna sencilla con más de 4 X ni 4 cambios)."]],
+      "activa": "Una probabilidad que cambie 3 puntos o más, o cuotas nuevas de bet365.",
+      "datos": ["reglas_mesa.py", "j27.json"],
+      "pasa": ["risk", "auditor"]},
+    "auditor": {"nombre": "Auditor", "ini": "AU", "rol": "Comprueba cada número (veto)", "estado": "wait",
+      "ahora": "Revisará la clase y la fuente de lo que llegue de Chrome antes de que entre en el modelo.",
+      "ultimo": [["15:20", "Cuotas y fuentes comprobadas. H2 (goles del grande en casa) ya se probó el 26/11 y se rechazó: no se reabre por un partido."]],
+      "activa": "Cualquier dato nuevo o boleto nuevo; siempre antes del definitivo.",
+      "datos": ["informe del Auditor", "autopsias.json"],
+      "pasa": ["director"]},
+    "risk": {"nombre": "Risk Manager", "ini": "RM", "rol": "Presupuesto, vetos y bank", "estado": "done",
+      "ahora": "Sin tarea abierta: 18 € confirmados y nada que vetar.",
+      "ultimo": [["15:07", "Carlos: «18 entonces». La J27 va a 18 € y se cierra la pregunta de 36 €."], ["15:20", "Bank en 513 €: ninguna apuesta de la J26 con cuota leída."]],
+      "activa": "Un boleto nuevo o una apuesta suelta con cuota de bet365 que pase la mínima (1,80).",
+      "datos": ["tope 18 €", "bank.json", "apuestas.json"],
+      "pasa": ["director"]},
+    "lae": {"nombre": "Analista LAE", "ini": "AL", "rol": "Norma, calendario y botes (veto)", "estado": "wait",
+      "ahora": "En espera: lista oficial y cierre ya fijados, sin avisos de LAE.",
+      "ultimo": [["3/12", "Lista de la J27 (B), primer partido sáb 14:00 → definitivo 11:45, bote 1,9 M€. Reducida 2 es reducción autorizada LAE."]],
+      "activa": "Un aviso de LAE de aplazamiento, sustitución o sorteo de un partido.",
+      "datos": ["analista_lae.py", "lae-a-fondo.md"],
+      "pasa": ["director"]},
+    "premios": {"nombre": "Analista de Premios", "ini": "AP", "rol": "% del público y premios esperados", "estado": "live",
+      "ahora": "Leyendo en quiniela15 el % del público de los 15 partidos. Solo informa: nunca cambia un signo.",
+      "ultimo": [["3/12", "Pendiente desde la mesa de las 15:20: % del público para el repaso."]],
+      "activa": "Ya activo con Chrome.",
+      "datos": ["quiniela15 (Chrome)", "premios.json"],
+      "pasa": ["director"]}
+  },
+  "pasillo": [
+    ["Live Trader (bajas)", "Investigador"],
+    ["Calendario y fatiga", "Investigador"],
+    ["Táctico", "Investigador (ficha de favorito)"],
+    ["Contexto y motivación", "Periodista deportivo"],
+    ["Market Analyst", "Compilador"],
+    ["Integridad", "Trader"],
+    ["Pleno Specialist + Portfolio", "Matemático y Físico"],
+    ["Contrario / Red Team", "Auditor"]
+  ],
+  "agenda": [
+    ["past", "jue 3/12 14:56", "Carlos: «juntos por el pleno». Arranca la mesa de la J27."],
+    ["past", "jue 3/12 15:07", "Carlos fija 18 € para la J27."],
+    ["past", "jue 3/12 15:20", "Mesa completa: boleto sin cambios, Pleno M-1."],
+    ["past", "jue 3/12 17:50", "Primer repaso del jueves: mismo boleto, P(≥13) 0,73 %."],
+    ["now", "jue 3/12 21:00", "Chrome encendido: bet365, % del público y resultado exacto del Pleno."],
+    ["", "vie 4/12 18:00", "Repaso: cuotas, bajas A/B y Pleno otra vez."],
+    ["", "sáb 5/12 11:45", "Quiniela definitiva (2 h 15 antes del primer partido)."],
+    ["", "sáb 5/12 14:00", "Primer partido de la J27."],
+    ["", "lun 7/12 21:00", "Pleno Sevilla – Málaga."]
+  ],
+  "fuentes": "Fuentes: hilo «Ir a por el pleno en la J27», jornadas/j27/mesa-0312.md y j27-pronostico.md (rama quiniela-prompt-v6), novedades de la app Control Quiniela. Nada inventado: un puesto sin tarea dice qué le activa."
+}
+</script>
+
+<script>
+(function(){
+  var D = JSON.parse(document.getElementById('datos').textContent);
+  var $ = function(id){return document.getElementById(id)};
+  var esc = function(s){var d=document.createElement('div');d.textContent=s;return d.innerHTML};
+  var EST = {live:'Trabajando ahora', done:'Aporte hecho hoy', wait:'En espera'};
+  var nombre = function(k){return k==='carlos' ? 'Carlos (artefacto y app)' : (D.mesas[k]?D.mesas[k].nombre:k)};
+
+  $('stamp').textContent = 'Actualizado ' + D.actualizado;
+  $('jor').textContent = D.jornada;
+  $('resumen').textContent = D.resumen;
+  $('board').innerHTML = D.tablero.map(function(t){
+    return '<div class="tile'+(t.live?' live':'')+'"><b>'+esc(t.v)+'</b><span>'+esc(t.t)+'</span></div>';}).join('');
+  $('flow').innerHTML = D.cadena.map(function(c,i){
+    return (i?'<span class="ar">→</span>':'')+'<span class="st">'+esc(c)+'</span>';}).join('');
+
+  function desk(k){
+    var m = D.mesas[k];
+    var ult = m.ultimo.map(function(u){return '<p class="last"><span class="t">'+esc(u[0])+'</span>'+esc(u[1])+'</p>';}).join('');
+    return '<article class="desk s-'+m.estado+'" id="d-'+k+'" tabindex="0" data-pasa="'+m.pasa.join(' ')+'">'+
+      '<div class="dh"><div class="av" aria-hidden="true">'+esc(m.ini)+'</div><div><h3>'+esc(m.nombre)+'</h3><div class="rol">'+esc(m.rol)+'</div></div>'+
+      '<span class="pill '+m.estado+'">'+EST[m.estado]+'</span></div>'+
+      '<div><div class="lbl">Ahora</div><p class="now">'+esc(m.ahora)+'</p></div>'+
+      '<div><div class="lbl">Último aporte</div>'+ult+'</div>'+
+      (m.estado!=='live' ? '<p class="trig"><b>Le activa:</b> '+esc(m.activa)+'</p>' : '')+
+      '<div><div class="lbl">Datos que maneja</div><div class="chips">'+m.datos.map(function(x){return '<span class="chip">'+esc(x)+'</span>'}).join('')+'</div></div>'+
+      '<div><div class="lbl">Pasa información a</div><div class="chips">'+m.pasa.map(function(p){return '<button type="button" class="to" data-go="'+p+'">'+esc(nombre(p))+'</button>'}).join('')+'</div></div>'+
+    '</article>';
+  }
+  $('plan').innerHTML = D.salas.map(function(s){
+    var vivos = s.mesas.filter(function(k){return D.mesas[k].estado==='live'}).length;
+    return '<section class="room '+s.ancho+'"><div class="room-h"><h2>'+esc(s.nombre)+'</h2><span class="eyebrow">'+esc(s.nota)+(vivos?' · '+vivos+' trabajando':'')+'</span></div>'+
+      '<div class="desks">'+s.mesas.map(desk).join('')+'</div></section>';}).join('');
+  $('hall').innerHTML = D.pasillo.map(function(p){return '<div><b>'+esc(p[0])+'</b><span>→ '+esc(p[1])+'</span></div>'}).join('');
+  $('agenda').innerHTML = D.agenda.map(function(a){return '<div class="ag '+a[0]+'"><span class="mono">'+esc(a[1])+'</span><span>'+esc(a[2])+'</span></div>'}).join('');
+  $('foot').textContent = D.fuentes;
+
+  function clear(){document.querySelectorAll('.desk.hl').forEach(function(e){e.classList.remove('hl')})}
+  function mark(el){clear();(el.dataset.pasa||'').split(' ').forEach(function(k){var t=$('d-'+k);if(t)t.classList.add('hl')})}
+  document.querySelectorAll('.desk').forEach(function(el){
+    el.addEventListener('mouseenter',function(){mark(el)});
+    el.addEventListener('focus',function(){mark(el)});
+    el.addEventListener('mouseleave',clear);
+  });
+  document.addEventListener('click',function(e){
+    var b=e.target.closest('.to'); if(!b)return;
+    var t=$('d-'+b.dataset.go); if(!t)return;
+    t.scrollIntoView({behavior:'smooth',block:'center'}); clear(); t.classList.add('hl');
+  });
+})();
+</script>
