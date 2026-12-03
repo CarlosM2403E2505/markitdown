@@ -1,0 +1,17 @@
+{
+ "fuente": "oddsportal.com listados Copa del Rey y LaLiga, domingo 29/11/2026 ~20:05 (media de lista, casa sin identificar, clase B; leído con Firecrawl)",
+ "cuotas": {
+  "1": [6.50, 5.25, 1.46],
+  "2": [2.37, 3.40, 2.95],
+  "3": [3.40, 3.70, 2.00],
+  "4": [7.50, 5.50, 1.36],
+  "5": [9.00, 6.00, 1.33],
+  "6": [3.25, 3.20, 2.45],
+  "7": [2.10, 3.50, 3.40],
+  "12": [2.70, 3.10, 2.30],
+  "13": [5.00, 4.00, 1.46],
+  "14": [6.75, 4.50, 1.46],
+  "15": [1.41, 5.70, 6.50]
+ },
+ "faltan": "8 Rayo Majadahonda–Mallorca, 9 Sestao–Villarreal, 10 Atlético Paso–Sevilla, 11 Amorebieta–Osasuna (aún sin cuotas en OddsPortal)"
+}

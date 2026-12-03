@@ -18,7 +18,7 @@
    "defensa": 84,
    "proximo": "Barcelona – Atlético",
    "proximo_n": 15,
-   "p_ganar_proximo": 0.6794,
+   "p_ganar_proximo": 0.7194,
    "bajas": null,
    "dudas": 1,
    "elo": null
@@ -41,7 +41,7 @@
    "defensa": 78,
    "proximo": "Real Sociedad – Real Madrid",
    "proximo_n": 1,
-   "p_ganar_proximo": 0.6441,
+   "p_ganar_proximo": 0.5963,
    "bajas": 1,
    "dudas": 1,
    "elo": null
@@ -64,7 +64,7 @@
    "defensa": 79,
    "proximo": "Barcelona – Atlético",
    "proximo_n": 15,
-   "p_ganar_proximo": 0.2434,
+   "p_ganar_proximo": 0.1484,
    "bajas": 4,
    "dudas": 2,
    "elo": null
@@ -87,7 +87,7 @@
    "defensa": 93,
    "proximo": "Extremadura – Betis",
    "proximo_n": 4,
-   "p_ganar_proximo": 0.9266,
+   "p_ganar_proximo": 0.5883,
    "bajas": 1,
    "dudas": 1,
    "elo": null
@@ -110,7 +110,7 @@
    "defensa": 106,
    "proximo": "Real Sociedad – Real Madrid",
    "proximo_n": 1,
-   "p_ganar_proximo": 0.2664,
+   "p_ganar_proximo": 0.1981,
    "bajas": null,
    "dudas": null,
    "elo": null
@@ -133,7 +133,7 @@
    "defensa": 108,
    "proximo": "Atlético Paso – Sevilla",
    "proximo_n": 10,
-   "p_ganar_proximo": 0.9282,
+   "p_ganar_proximo": 0.5882,
    "bajas": null,
    "dudas": null,
    "elo": null
@@ -156,7 +156,7 @@
    "defensa": 90,
    "proximo": "Numancia – Athletic",
    "proximo_n": 5,
-   "p_ganar_proximo": 0.8914,
+   "p_ganar_proximo": 0.5789,
    "bajas": null,
    "dudas": null,
    "elo": null
@@ -179,7 +179,7 @@
    "defensa": 103,
    "proximo": "Sestao – Villarreal",
    "proximo_n": 9,
-   "p_ganar_proximo": 0.8859,
+   "p_ganar_proximo": 0.5928,
    "bajas": 1,
    "dudas": null,
    "elo": null
@@ -340,7 +340,7 @@
    "defensa": 105,
    "proximo": "Amorebieta – Osasuna",
    "proximo_n": 11,
-   "p_ganar_proximo": 0.8594,
+   "p_ganar_proximo": 0.5672,
    "bajas": null,
    "dudas": null,
    "elo": null
@@ -409,7 +409,7 @@
    "defensa": 101,
    "proximo": "Cartagena – Elche",
    "proximo_n": 3,
-   "p_ganar_proximo": 0.7929,
+   "p_ganar_proximo": 0.5763,
    "bajas": null,
    "dudas": null,
    "elo": null
@@ -432,7 +432,7 @@
    "defensa": 102,
    "proximo": "Jaén – Valencia",
    "proximo_n": 14,
-   "p_ganar_proximo": 0.9117,
+   "p_ganar_proximo": 0.5541,
    "bajas": 3,
    "dudas": null,
    "elo": null
@@ -453,9 +453,9 @@
    "forma": "EDEDD",
    "ataque": 76,
    "defensa": 128,
-   "proximo": "CD Coria – Málaga",
+   "proximo": "Coria – Málaga",
    "proximo_n": 13,
-   "p_ganar_proximo": 0.8546,
+   "p_ganar_proximo": 0.5437,
    "bajas": 2,
    "dudas": null,
    "elo": null
@@ -478,7 +478,7 @@
    "defensa": 102,
    "proximo": "Almería – Granada",
    "proximo_n": 7,
-   "p_ganar_proximo": 0.6015,
+   "p_ganar_proximo": 0.5378,
    "bajas": null,
    "dudas": 1,
    "elo": null
@@ -524,7 +524,7 @@
    "defensa": 100,
    "proximo": "Almería – Granada",
    "proximo_n": 7,
-   "p_ganar_proximo": 0.2942,
+   "p_ganar_proximo": 0.2463,
    "bajas": 2,
    "dudas": null,
    "elo": null
@@ -591,9 +591,9 @@
    "forma": "VVEVD",
    "ataque": 89,
    "defensa": 82,
-   "proximo": "Real Zaragoza – Burgos",
+   "proximo": "Zaragoza – Burgos",
    "proximo_n": 12,
-   "p_ganar_proximo": 0.6304,
+   "p_ganar_proximo": 0.3945,
    "bajas": null,
    "dudas": null,
    "elo": null
@@ -616,7 +616,7 @@
    "defensa": 73,
    "proximo": "Rayo Majadahonda – Mallorca",
    "proximo_n": 8,
-   "p_ganar_proximo": 0.7755,
+   "p_ganar_proximo": 0.6,
    "bajas": null,
    "dudas": null,
    "elo": null
@@ -708,7 +708,7 @@
    "defensa": 94,
    "proximo": "Albacete – Las Palmas",
    "proximo_n": 2,
-   "p_ganar_proximo": 0.4305,
+   "p_ganar_proximo": 0.3483,
    "bajas": 1,
    "dudas": 1,
    "elo": null
@@ -823,7 +823,7 @@
    "defensa": 101,
    "proximo": "Mirandés – Leganés",
    "proximo_n": 6,
-   "p_ganar_proximo": 0.5816,
+   "p_ganar_proximo": 0.306,
    "bajas": null,
    "dudas": null,
    "elo": null
@@ -938,7 +938,7 @@
    "defensa": 109,
    "proximo": "Albacete – Las Palmas",
    "proximo_n": 2,
-   "p_ganar_proximo": 0.4385,
+   "p_ganar_proximo": 0.3911,
    "bajas": null,
    "dudas": null,
    "elo": null

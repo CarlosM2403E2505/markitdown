@@ -183,6 +183,8 @@ def _signos_quiniela(d):
 def _partidos(d):
     out = []
     for p in d["partidos"]:
+        if not p.get("xg"):  # J26: modestos de Copa sin datos (base histórica) → la mesa no sabe preciar sus mercados
+            continue
         out.append((p["n"], p["partido"], p.get("competicion"), p["p"], p["xg"][0], p["xg"][1]))
     pl = d.get("pleno")
     if pl:

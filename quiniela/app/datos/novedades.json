@@ -305,14 +305,6 @@
    "cambia": "No"
   },
   {
-   "id": "j24-lunes-investigacion",
-   "fecha": "2026-11-23 12:00",
-   "jornada": 24,
-   "origen": "Hilo J24 (investigación del lunes)",
-   "aporte": "Resultados del domingo metidos (13 partidos). Cuotas de 13 casas (Flashscore) sin margen en los 15 y marcador del Pleno. Bajas publicadas: ajustes en Arsenal–Dortmund, City–Nápoles (Nápoles sin 5 titulares), Madrid–PSV y Slavia–Villarreal. % LAE de quiniela15. Boleto por reglas: 16 sencillas, 12 €, P(≥13) 2,62 %, fijos City, Madrid, Betis y Barça. Pleno M-1 (mesa 18 %, casas 20 %; las casas dan M-0 30 %). Las casas ven a los grandes más favoritos que la mesa (Madrid 81 vs 68, PSG 69 vs 58, City 76 vs 70).",
-   "cambia": "Sí"
-  },
-  {
    "id": "j24-ap-def",
    "fecha": "2026-11-23 11:35",
    "jornada": 24,
@@ -329,11 +321,11 @@
    "cambia": "No"
   },
   {
-   "id": "j24-analisis-q15-comprobado",
-   "fecha": "2026-11-23 13:45",
+   "id": "j24-lunes-investigacion",
+   "fecha": "2026-11-23 12:00",
    "jornada": 24,
-   "origen": "Análisis de quiniela15 que pasó Carlos (comprobado por la mesa)",
-   "aporte": "Comprobado y aplicado: PSG sin Doué (cruzado), Barça sin Lamine Yamal y Shakhtar–Fenerbahçe en Stamford Bridge (sin ventaja de local). El United en crisis ya estaba en los datos (0-4 en Anfield). Sin confirmar: Kvaratskhelia y las bajas del United, que no se aplican. Boleto por reglas: 16 sencillas, 12 €, P(≥13) 2,59 %; en el 11 el 2 baja al 60 % de las columnas. Pleno M-1 (las casas dan aún más 0 goles al Viking que el público).",
+   "origen": "Hilo J24 (investigación del lunes)",
+   "aporte": "Resultados del domingo metidos (13 partidos). Cuotas de 13 casas (Flashscore) sin margen en los 15 y marcador del Pleno. Bajas publicadas: ajustes en Arsenal–Dortmund, City–Nápoles (Nápoles sin 5 titulares), Madrid–PSV y Slavia–Villarreal. % LAE de quiniela15. Boleto por reglas: 16 sencillas, 12 €, P(≥13) 2,62 %, fijos City, Madrid, Betis y Barça. Pleno M-1 (mesa 18 %, casas 20 %; las casas dan M-0 30 %). Las casas ven a los grandes más favoritos que la mesa (Madrid 81 vs 68, PSG 69 vs 58, City 76 vs 70).",
    "cambia": "Sí"
   },
   {
@@ -343,6 +335,14 @@
    "origen": "Apuestas bet365 (cuotas de bwin de Carlos, 13:29)",
    "aporte": "Con las cuotas de bwin, 8 de las 9 apuestas que quedaban pagan muy por debajo de la mínima (1,41-1,63 frente a 1,80-2,02) y se descartan. Ningún mercado leído (bet365 + bwin) tiene valor. Queda 1: Slavia–Villarreal más de 2,5 (mín. 1,84), 3,5 €. Cuotas al histórico.",
    "cambia": "No"
+  },
+  {
+   "id": "j24-analisis-q15-comprobado",
+   "fecha": "2026-11-23 13:45",
+   "jornada": 24,
+   "origen": "Análisis de quiniela15 que pasó Carlos (comprobado por la mesa)",
+   "aporte": "Comprobado y aplicado: PSG sin Doué (cruzado), Barça sin Lamine Yamal y Shakhtar–Fenerbahçe en Stamford Bridge (sin ventaja de local). El United en crisis ya estaba en los datos (0-4 en Anfield). Sin confirmar: Kvaratskhelia y las bajas del United, que no se aplican. Boleto por reglas: 16 sencillas, 12 €, P(≥13) 2,59 %; en el 11 el 2 baja al 60 % de las columnas. Pleno M-1 (las casas dan aún más 0 goles al Viking que el público).",
+   "cambia": "Sí"
   },
   {
    "id": "n-2026-11-23-historico-europeo",
@@ -377,12 +377,12 @@
    "cambia": "No"
   },
   {
-   "id": "sorpresas-2026-11-23",
-   "fecha": "2026-11-23 18:15",
-   "jornada": 24,
-   "origen": "Hilo «Estudiar la probabilidad de sorpresas»",
-   "aporte": "Estudio de sorpresas (7.912 favoritos 45-70 % de Primera y Segunda + 15.773 de otras ligas): ningún factor sube la sorpresa por encima de la cuota. Regla R3b: el tope de columnas del favorito se mira también con la P de las casas y manda el más estricto (J24: Feyenoord–Oporto y Sporting CP–Man. United pasan del 75 al 60 %).",
-   "cambia": "Sí"
+   "id": "j25-02",
+   "fecha": "2026-11-23 17:50",
+   "jornada": 25,
+   "origen": "Mesa (revisión del estudio de estilos)",
+   "aporte": "El choque de estilos no se puede medir: donde hay fuente el estudio copia al mercado. Peso 0 hasta ganar al mercado en 3 jornadas (puntuar_externo.py); se usan sus bajas y rotaciones tras comprobarlas y el % de público.",
+   "cambia": "No"
   },
   {
    "id": "j24-r3b-2311",
@@ -393,12 +393,12 @@
    "cambia": "Sí"
   },
   {
-   "id": "j25-02",
-   "fecha": "2026-11-23 17:50",
-   "jornada": 25,
-   "origen": "Mesa (revisión del estudio de estilos)",
-   "aporte": "El choque de estilos no se puede medir: donde hay fuente el estudio copia al mercado. Peso 0 hasta ganar al mercado en 3 jornadas (puntuar_externo.py); se usan sus bajas y rotaciones tras comprobarlas y el % de público.",
-   "cambia": "No"
+   "id": "sorpresas-2026-11-23",
+   "fecha": "2026-11-23 18:15",
+   "jornada": 24,
+   "origen": "Hilo «Estudiar la probabilidad de sorpresas»",
+   "aporte": "Estudio de sorpresas (7.912 favoritos 45-70 % de Primera y Segunda + 15.773 de otras ligas): ningún factor sube la sorpresa por encima de la cuota. Regla R3b: el tope de columnas del favorito se mira también con la P de las casas y manda el más estricto (J24: Feyenoord–Oporto y Sporting CP–Man. United pasan del 75 al 60 %).",
+   "cambia": "Sí"
   },
   {
    "id": "j24-grok-2411",
@@ -465,14 +465,6 @@
    "cambia": "Sí"
   },
   {
-   "id": "j25-02",
-   "fecha": "2026-11-25 01:45",
-   "jornada": 25,
-   "origen": "Hilo Pronósticos por reducida",
-   "aporte": "Enfrentamientos (6 años) y mismo partido la temporada pasada de los 15 partidos; medidos frente a las cuotas en 7.673 partidos 2016-26: no mejoran (log-loss −0,0002 a −0,0015), no cambian nada. Nuevo artefacto Pronósticos por reducida y Reducida 1 corregida a la tabla oficial (J24 rehecha).",
-   "cambia": "No"
-  },
-  {
    "id": "j24-escrutinio-12",
    "fecha": "2026-11-26 03:05",
    "jornada": 24,
@@ -489,20 +481,20 @@
    "cambia": "No"
   },
   {
-   "id": "j25-03",
-   "fecha": "2026-11-26 12:15",
-   "jornada": 25,
-   "origen": "Carlos (encargo J25)",
-   "aporte": "Encargo J25 ampliado: últimos 10 partidos y cambios en el once de los equipos con Europa (Barça, Madrid, Villarreal, Atlético, Betis, Celta, Real Sociedad, Getafe) y últimos 6 del resto, con Copa. Getafe (Conference) añadido al riesgo de rotación. Se mide frente a las casas antes de cambiar signos.",
-   "cambia": "No"
-  },
-  {
    "id": "j25-seguro",
    "fecha": "2026-11-26 12:00",
    "jornada": 25,
    "origen": "Mesa (idea de Carlos)",
    "aporte": "Seguro de favoritos: 4 sencillas con la X en 2 de los favoritos del 55-75 % y el 1 en otros 2. Probado en J24 (mejor columna 9→10) y J23 (igual), sin bajar la P(≥13). Pasa a regla desde la J25.",
    "cambia": "Sí"
+  },
+  {
+   "id": "j25-03",
+   "fecha": "2026-11-26 12:15",
+   "jornada": 25,
+   "origen": "Carlos (encargo J25)",
+   "aporte": "Encargo J25 ampliado: últimos 10 partidos y cambios en el once de los equipos con Europa (Barça, Madrid, Villarreal, Atlético, Betis, Celta, Real Sociedad, Getafe) y últimos 6 del resto, con Copa. Getafe (Conference) añadido al riesgo de rotación. Se mide frente a las casas antes de cambiar signos.",
+   "cambia": "No"
   },
   {
    "id": "j25-04",
@@ -593,11 +585,67 @@
    "cambia": "No"
   },
   {
+   "id": "j26-provisional-2911",
+   "fecha": "2026-11-29 20:15",
+   "jornada": 26,
+   "origen": "Hilo revisión J26",
+   "aporte": "Provisional J26 (12 de Copa a 90' + RS–Madrid; Pleno Barça–Atlético): cuotas OddsPortal en 11 de 15 (R5b), modestos sin datos con la base de Copa. 24 sencillas en 3 boletos de 8 (18 €), Pleno M-1, P(≥13) 4,4 %.",
+   "cambia": "Sí"
+  },
+  {
    "id": "j25-autopsia-3011",
    "fecha": "2026-11-30 11:50",
    "jornada": 25,
    "origen": "Hilo autopsia J25",
    "aporte": "Resultados de los 14 (Pleno pendiente): mejor columna 10 de 14 (C1 y C3). Rojos: Betis–Rayo 2 y Madrid–Alavés 2 (0/24, varianza y expulsión), Real Sociedad–Sevilla 2 (error de la mesa, 63 % frente a 45 % de las casas), Mallorca–Castellón X. Simulado con las casas, 10 es la mediana para 18 €. Nueva regla R9: la mesa no se separa más de 8 puntos de las casas en partidos de España (16 casos J23-J25, Brier casas 0,49 frente a 0,56).",
+   "cambia": "No"
+  },
+  {
+   "id": "j26-provisional2-3011",
+   "fecha": "2026-11-30 13:15",
+   "jornada": 26,
+   "origen": "Hilo revisión J26",
+   "aporte": "bet365 de los 15 y % LAE leídos con Chrome (12:52); J25 completa en el modelo; R9 aplicada. Histórico Copa 2.ª eliminatoria (28 partidos, Primera fuera): gana 50 %, X 36 %, pierde 14 % → en los 7 Primera-vs-modesto el boleto usa mitad casas, mitad histórico (pendiente de Carlos). Boleto: Reducida 1 + 15 sencillas, 18 €, Pleno M-1.",
+   "cambia": "Sí"
+  },
+  {
+   "id": "j26-prov3-0112",
+   "fecha": "2026-12-01 13:45",
+   "jornada": "J26",
+   "origen": "Hilo J26 (lectura del martes)",
+   "aporte": "bet365 y % LAE del martes 13:22 (Chrome). R7 elige 16 sencillas (12 €), 2 boletos de 8 en serpentina, Seguro de favoritos aplicado, Pleno M-1. Mallorca de 1,25 a 1,70 sin noticia.",
+   "cambia": "Sí"
+  },
+  {
+   "id": "j26-prov4-0112",
+   "fecha": "2026-12-01 14:00",
+   "jornada": "J26",
+   "origen": "Hilo J26 (cuotas Copa)",
+   "aporte": "38 partidos de Copa con cuota: casas X 17 %, real 34 %. Carlos aprueba histórico al 75 % en los 7 de Primera fuera: R7 elige 24 sencillas (18 €), 3 boletos, Pleno M-1, P(≥13) 1,15 %.",
+   "cambia": "Sí"
+  },
+  {
+   "id": "j26-prov5-0112",
+   "fecha": "2026-12-01 14:15",
+   "jornada": "J26",
+   "origen": "Hilo J26 (Carlos: reducciones LAE)",
+   "aporte": "Solo reducciones autorizadas LAE (1.ª-6.ª), solas o con sencillas: la mesa elige Reducida 1 (triples 2·6·7·12) + 15 sencillas, 18 €, Pleno M-1, P(≥13) 1,19 %. Apuestas bet365 J26 en la app (Mirandés 1 @2,70 propuesta).",
+   "cambia": "Sí"
+  },
+  {
+   "id": "j26-def-0112",
+   "fecha": "2026-12-01 17:45",
+   "jornada": "J26",
+   "origen": "Hilo J26 (definitivo)",
+   "aporte": "Definitivo J26: Reducida 1 (triples Albacete, Mirandés, Almería, Zaragoza) + 15 sencillas, 18 €, Pleno M-1, P(≥13) 1,19 %. Sin bajas A/B nuevas (Athletic sin Vivian, Guruzeta y Sannadi, ya en cuota). Chrome no conectado: cuotas bet365 de las 13:22.",
+   "cambia": "No"
+  },
+  {
+   "id": "j26-res-0112",
+   "fecha": "2026-12-02 00:15",
+   "jornada": "J26",
+   "origen": "Hilo J26 (resultados martes)",
+   "aporte": "Martes: Albacete 2-1 (1), Cartagena–Elche X a 90' (prórroga), Extremadura 1-3 (2), Numancia 0-2 (2). Reducida 1 lleva 3 de 4 en 3 columnas; 3 sencillas van 4 de 4.",
    "cambia": "No"
   },
   {

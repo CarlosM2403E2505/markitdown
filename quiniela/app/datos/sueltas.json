@@ -279,6 +279,46 @@
    "partido": "Granada – Ceuta",
    "p": 0.86,
    "resultado": null
+  },
+  {
+   "jornada": 26,
+   "n": 1,
+   "apuesta": "Marca el Barcelona",
+   "partido": "Barcelona – Atlético",
+   "p": 0.933,
+   "resultado": null
+  },
+  {
+   "jornada": 26,
+   "n": 2,
+   "apuesta": "Marca el Real Madrid",
+   "partido": "Real Sociedad – Real Madrid",
+   "p": 0.876,
+   "resultado": null
+  },
+  {
+   "jornada": 26,
+   "n": 3,
+   "apuesta": "Marca el Elche",
+   "partido": "Cartagena – Elche",
+   "p": 0.858,
+   "resultado": null
+  },
+  {
+   "jornada": 26,
+   "n": 4,
+   "apuesta": "Marca el Almería",
+   "partido": "Almería – Granada",
+   "p": 0.855,
+   "resultado": null
+  },
+  {
+   "jornada": 26,
+   "n": 5,
+   "apuesta": "Marca el Mirandés",
+   "partido": "Mirandés – Leganés",
+   "p": 0.755,
+   "resultado": null
   }
  ]
 }
