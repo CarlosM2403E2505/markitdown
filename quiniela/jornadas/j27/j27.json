@@ -6,7 +6,7 @@
  "primer_partido": "sáb 5/12 14:00",
  "definitivo": "sáb 5/12 11:45",
  "bote": "1.900.000 € (quinielafutbol.info, 3/12)",
- "estado": "Provisional (jueves 3/12)",
+ "estado": "Provisional 3 (jueves 3/12 21:15): bet365 y % LAE",
  "presupuesto": 18,
  "lista": "quinielafutbol.info y combinacionganadora, 3/12/2026 (B)",
  "nota_j26": "Copa de la J26 fuera (Carlos 2/12): solo RS 0-4 RM y Barça 2-1 Atlético entran",
@@ -21,9 +21,9 @@
    "competicion": "Primera",
    "hora": "sáb 5/12 14:00",
    "p": [
-    0.4917,
-    0.25,
-    0.2583
+    0.4841,
+    0.2509,
+    0.265
    ],
    "xg": [
     2.02,
@@ -49,11 +49,16 @@
     0.3336
    ],
    "mercado": [
-    0.4117,
-    0.2546,
-    0.3336
+    0.4041,
+    0.2567,
+    0.3392
    ],
-   "mercado_fuente": "oddsportal.com listados LaLiga y LaLiga2, jueves 3/12/2026 ~",
+   "mercado_fuente": "Claude in Chrome 3/12/2026 ~21:05 peninsular: bet365.es sin sesión (LaLiga, Segunda, resultado final) y quiniela15.com/pronostico-quiniela (% LAE)",
+   "publico": [
+    51,
+    27,
+    22
+   ],
    "p_modelo": [
     0.521,
     0.2455,
@@ -94,11 +99,16 @@
     0.2149
    ],
    "mercado": [
-    0.5372,
-    0.2479,
-    0.2149
+    0.5407,
+    0.249,
+    0.2103
    ],
-   "mercado_fuente": "oddsportal.com listados LaLiga y LaLiga2, jueves 3/12/2026 ~",
+   "mercado_fuente": "Claude in Chrome 3/12/2026 ~21:05 peninsular: bet365.es sin sesión (LaLiga, Segunda, resultado final) y quiniela15.com/pronostico-quiniela (% LAE)",
+   "publico": [
+    65,
+    22,
+    13
+   ],
    "p_modelo": [
     0.4977,
     0.2871,
@@ -139,11 +149,16 @@
     0.2347
    ],
    "mercado": [
-    0.5467,
-    0.2187,
-    0.2347
+    0.5504,
+    0.2186,
+    0.2309
    ],
-   "mercado_fuente": "oddsportal.com listados LaLiga y LaLiga2, jueves 3/12/2026 ~",
+   "mercado_fuente": "Claude in Chrome 3/12/2026 ~21:05 peninsular: bet365.es sin sesión (LaLiga, Segunda, resultado final) y quiniela15.com/pronostico-quiniela (% LAE)",
+   "publico": [
+    57,
+    24,
+    19
+   ],
    "p_modelo": [
     0.6211,
     0.1875,
@@ -156,27 +171,27 @@
    "competicion": "Primera",
    "hora": "sáb 5/12 21:00",
    "p": [
-    0.856,
-    0.0842,
-    0.0598
+    0.8382,
+    0.0935,
+    0.0683
    ],
    "xg": [
-    3.176,
+    3.017,
     0.967
    ],
    "ajuste": [
-    1.0,
+    0.95,
     1.0
    ],
-   "bajas": "",
+   "bajas": "Barça sin Lamine Yamal (parte médico oficial 3/12: bíceps femoral, baja hasta 2027) ×0,95 (tope ±5 %); Champions mar 8/12 ante el City",
    "notas": [],
    "forma_favorito": 15,
    "mk": {
-    "Mas 2.5": 0.7789,
-    "Ambos marcan": 0.5964,
-    "Menos 3.5": 0.4075,
-    "Local marca": 0.9574,
-    "Visit marca": 0.6221
+    "Mas 2.5": 0.7562,
+    "Ambos marcan": 0.5921,
+    "Menos 3.5": 0.438,
+    "Local marca": 0.9501,
+    "Visit marca": 0.6222
    },
    "mercado_oddsportal": [
     0.8341,
@@ -184,15 +199,20 @@
     0.0691
    ],
    "mercado": [
-    0.8341,
-    0.0968,
-    0.0691
+    0.834,
+    0.1038,
+    0.0623
    ],
-   "mercado_fuente": "oddsportal.com listados LaLiga y LaLiga2, jueves 3/12/2026 ~",
+   "mercado_fuente": "Claude in Chrome 3/12/2026 ~21:05 peninsular: bet365.es sin sesión (LaLiga, Segunda, resultado final) y quiniela15.com/pronostico-quiniela (% LAE)",
+   "publico": [
+    86,
+    8,
+    6
+   ],
    "p_modelo": [
-    0.8559,
-    0.0842,
-    0.0598
+    0.8382,
+    0.0935,
+    0.0683
    ]
   },
   {
@@ -229,11 +249,16 @@
     0.2699
    ],
    "mercado": [
-    0.4563,
-    0.2738,
-    0.2699
+    0.4569,
+    0.2755,
+    0.2676
    ],
-   "mercado_fuente": "oddsportal.com listados LaLiga y LaLiga2, jueves 3/12/2026 ~",
+   "mercado_fuente": "Claude in Chrome 3/12/2026 ~21:05 peninsular: bet365.es sin sesión (LaLiga, Segunda, resultado final) y quiniela15.com/pronostico-quiniela (% LAE)",
+   "publico": [
+    63,
+    24,
+    13
+   ],
    "p_modelo": [
     0.4462,
     0.2966,
@@ -276,11 +301,16 @@
     0.6092
    ],
    "mercado": [
-    0.1816,
-    0.2092,
-    0.6092
+    0.1888,
+    0.2098,
+    0.6014
    ],
-   "mercado_fuente": "oddsportal.com listados LaLiga y LaLiga2, jueves 3/12/2026 ~",
+   "mercado_fuente": "Claude in Chrome 3/12/2026 ~21:05 peninsular: bet365.es sin sesión (LaLiga, Segunda, resultado final) y quiniela15.com/pronostico-quiniela (% LAE)",
+   "publico": [
+    15,
+    17,
+    68
+   ],
    "p_modelo": [
     0.2152,
     0.2491,
@@ -323,11 +353,16 @@
     0.2956
    ],
    "mercado": [
-    0.3842,
-    0.3202,
-    0.2956
+    0.3914,
+    0.3239,
+    0.2847
    ],
-   "mercado_fuente": "oddsportal.com listados LaLiga y LaLiga2, jueves 3/12/2026 ~",
+   "mercado_fuente": "Claude in Chrome 3/12/2026 ~21:05 peninsular: bet365.es sin sesión (LaLiga, Segunda, resultado final) y quiniela15.com/pronostico-quiniela (% LAE)",
+   "publico": [
+    34,
+    37,
+    29
+   ],
    "p_modelo": [
     0.4378,
     0.3331,
@@ -368,11 +403,16 @@
     0.2017
    ],
    "mercado": [
-    0.5771,
-    0.2212,
-    0.2017
+    0.5845,
+    0.2173,
+    0.1981
    ],
-   "mercado_fuente": "oddsportal.com listados LaLiga y LaLiga2, jueves 3/12/2026 ~",
+   "mercado_fuente": "Claude in Chrome 3/12/2026 ~21:05 peninsular: bet365.es sin sesión (LaLiga, Segunda, resultado final) y quiniela15.com/pronostico-quiniela (% LAE)",
+   "publico": [
+    68,
+    19,
+    13
+   ],
    "p_modelo": [
     0.6328,
     0.2033,
@@ -413,11 +453,16 @@
     0.2105
    ],
    "mercado": [
-    0.5263,
-    0.2632,
-    0.2105
+    0.5141,
+    0.2722,
+    0.2137
    ],
-   "mercado_fuente": "oddsportal.com listados LaLiga y LaLiga2, jueves 3/12/2026 ~",
+   "mercado_fuente": "Claude in Chrome 3/12/2026 ~21:05 peninsular: bet365.es sin sesión (LaLiga, Segunda, resultado final) y quiniela15.com/pronostico-quiniela (% LAE)",
+   "publico": [
+    70,
+    18,
+    12
+   ],
    "p_modelo": [
     0.488,
     0.2707,
@@ -430,9 +475,9 @@
    "competicion": "Segunda",
    "hora": "dom 6/12 16:15",
    "p": [
-    0.4882,
-    0.2329,
-    0.2789
+    0.489,
+    0.2334,
+    0.2776
    ],
    "xg": [
     1.783,
@@ -458,11 +503,16 @@
     0.1989
    ],
    "mercado": [
-    0.5525,
-    0.2486,
-    0.1989
+    0.5521,
+    0.2503,
+    0.1976
    ],
-   "mercado_fuente": "oddsportal.com listados LaLiga y LaLiga2, jueves 3/12/2026 ~",
+   "mercado_fuente": "Claude in Chrome 3/12/2026 ~21:05 peninsular: bet365.es sin sesión (LaLiga, Segunda, resultado final) y quiniela15.com/pronostico-quiniela (% LAE)",
+   "publico": [
+    42,
+    30,
+    28
+   ],
    "p_modelo": [
     0.4671,
     0.2254,
@@ -475,9 +525,9 @@
    "competicion": "Segunda",
    "hora": "dom 6/12 18:30",
    "p": [
-    0.3259,
-    0.2418,
-    0.4323
+    0.325,
+    0.2411,
+    0.4339
    ],
    "xg": [
     1.342,
@@ -503,11 +553,16 @@
     0.3523
    ],
    "mercado": [
-    0.381,
-    0.2667,
-    0.3523
+    0.3747,
+    0.2677,
+    0.3576
    ],
-   "mercado_fuente": "oddsportal.com listados LaLiga y LaLiga2, jueves 3/12/2026 ~",
+   "mercado_fuente": "Claude in Chrome 3/12/2026 ~21:05 peninsular: bet365.es sin sesión (LaLiga, Segunda, resultado final) y quiniela15.com/pronostico-quiniela (% LAE)",
+   "publico": [
+    24,
+    25,
+    51
+   ],
    "p_modelo": [
     0.325,
     0.2411,
@@ -520,9 +575,9 @@
    "competicion": "Segunda",
    "hora": "lun 7/12 18:30",
    "p": [
-    0.4639,
-    0.2355,
-    0.3006
+    0.4506,
+    0.2389,
+    0.3105
    ],
    "xg": [
     1.554,
@@ -548,11 +603,16 @@
     0.2226
    ],
    "mercado": [
-    0.5439,
-    0.2335,
-    0.2226
+    0.5269,
+    0.2426,
+    0.2305
    ],
-   "mercado_fuente": "oddsportal.com listados LaLiga y LaLiga2, jueves 3/12/2026 ~",
+   "mercado_fuente": "Claude in Chrome 3/12/2026 ~21:05 peninsular: bet365.es sin sesión (LaLiga, Segunda, resultado final) y quiniela15.com/pronostico-quiniela (% LAE)",
+   "publico": [
+    46,
+    29,
+    25
+   ],
    "p_modelo": [
     0.3978,
     0.237,
@@ -593,11 +653,16 @@
     0.3081
    ],
    "mercado": [
-    0.398,
-    0.2939,
-    0.3081
+    0.4064,
+    0.2921,
+    0.3015
    ],
-   "mercado_fuente": "oddsportal.com listados LaLiga y LaLiga2, jueves 3/12/2026 ~",
+   "mercado_fuente": "Claude in Chrome 3/12/2026 ~21:05 peninsular: bet365.es sin sesión (LaLiga, Segunda, resultado final) y quiniela15.com/pronostico-quiniela (% LAE)",
+   "publico": [
+    24,
+    29,
+    47
+   ],
    "p_modelo": [
     0.3287,
     0.304,
@@ -638,11 +703,16 @@
     0.2948
    ],
    "mercado": [
-    0.4193,
-    0.2859,
-    0.2948
+    0.4156,
+    0.2922,
+    0.2922
    ],
-   "mercado_fuente": "oddsportal.com listados LaLiga y LaLiga2, jueves 3/12/2026 ~",
+   "mercado_fuente": "Claude in Chrome 3/12/2026 ~21:05 peninsular: bet365.es sin sesión (LaLiga, Segunda, resultado final) y quiniela15.com/pronostico-quiniela (% LAE)",
+   "publico": [
+    35,
+    27,
+    38
+   ],
    "p_modelo": [
     0.4137,
     0.2522,
@@ -667,11 +737,11 @@
   "bajas": "",
   "notas": [],
   "mercado": [
-   0.6658,
-   0.2046,
-   0.1296
+   0.6645,
+   0.2097,
+   0.1258
   ],
-  "mercado_fuente": "oddsportal.com listados LaLiga y LaLiga2, jueves 3/12/2026 ~",
+  "mercado_fuente": "Claude in Chrome 3/12/2026 ~21:05 peninsular: bet365.es sin sesión (LaLiga, Segunda, resultado final) y quiniela15.com/pronostico-quiniela (% LAE)",
   "p_modelo": [
    0.6871,
    0.1631,
@@ -715,13 +785,48 @@
     0.1631,
     0.1498
    ]
+  },
+  "mercado_pleno": 0.1244,
+  "mercado_pleno_fuente": "bet365 marcador correcto 3/12 ~21:05 (Chrome, sin margen proporcional)",
+  "publico_goles": {
+   "local": {
+    "0": 3,
+    "1": 17,
+    "2": 48,
+    "M": 32
+   },
+   "visit": {
+    "0": 34,
+    "1": 52,
+    "2": 11,
+    "M": 3
+   },
+   "nota": "M local no visible; 100 - resto"
+  },
+  "mercado_pleno_cats": {
+   "1-0": 0.1029,
+   "2-0": 0.1108,
+   "2-1": 0.0848,
+   "M-0": 0.1564,
+   "M-1": 0.1244,
+   "M-2": 0.0624,
+   "M-M": 0.0285,
+   "0-0": 0.06,
+   "1-1": 0.0848,
+   "2-2": 0.0379,
+   "0-1": 0.0424,
+   "0-2": 0.0212,
+   "1-2": 0.0343,
+   "0-M": 0.0113,
+   "1-M": 0.0189,
+   "2-M": 0.0189
   }
  },
  "sueltas": [
   {
    "partido": "Barcelona – Celta",
    "apuesta": "Marca el Barcelona",
-   "p": 0.957
+   "p": 0.95
   },
   {
    "partido": "Villarreal – Real Sociedad",
@@ -745,54 +850,54 @@
   }
  ],
  "empates": {
-  "x_esperadas": 3.43,
-  "p_ninguna_x": 0.0188
+  "x_esperadas": 3.44,
+  "p_ninguna_x": 0.0186
  },
  "boleto_mesa": {
-  "reglas": "herramientas/reglas_mesa.py (R1-R7, 22/11/2026; R5b casas 24/11); R10 coherencia 3/12 (≤4 X y ≤4 cambios por sencilla, reparto de R3 desde las primeras columnas)",
+  "reglas": "herramientas/reglas_mesa.py (R1-R7, 22/11/2026; R5b casas 24/11)",
   "probabilidad": "casas en 14 partidos, mesa en el resto",
   "formato": "Reducida 2 (7 dobles) + 8 sencillas optimizadas",
   "apuestas": 24,
   "coste": 18.0,
   "columnas": [
    "11111211111111",
-   "11111211X12122",
-   "111112X1111122",
+   "11111211X1212X",
+   "111112X111112X",
    "111112X1X12111",
-   "1111X211112112",
+   "1111X21111211X",
    "1111X211X11121",
    "1111X2X1112121",
-   "1111X2X1X11112",
+   "1111X2X1X1111X",
    "21111211112121",
-   "21111211X11112",
-   "211112X1112112",
+   "21111211X1111X",
+   "211112X111211X",
    "211112X1X11121",
-   "2111X211111122",
+   "2111X21111112X",
    "2111X211X12111",
    "2111X2X1111111",
-   "2111X2X1X12122",
-   "1X1112X111111X",
+   "2111X2X1X1212X",
+   "1X111XX111111X",
+   "21111211112112",
    "11X112211X1X11",
+   "121X1211112211",
    "12111X11112X11",
-   "11X11X111X11X1",
-   "111X12X11X2111",
-   "2XX11211111211",
-   "1X211X12111111",
-   "11111X1X1X1X11"
+   "11111X221X1111",
+   "2111122X111211",
+   "12211X111X1111"
   ],
   "pleno": "M-1",
-  "p14": 0.000399,
-  "p13": 0.0073,
-  "p12": 0.0495,
+  "p14": 0.000418,
+  "p13": 0.0079,
+  "p12": 0.0508,
   "comparativa": [
    {
     "formato": "Reducida 3 (3 dobles + 3 triples) · 24 ap.",
     "apuestas": 24,
     "coste": 18.0,
-    "p14": 0.00061,
-    "p13": 0.0113,
-    "p12": 0.06195,
-    "p10": 0.413,
+    "p14": 0.000584,
+    "p13": 0.0111,
+    "p12": 0.06015,
+    "p10": 0.40905,
     "cumple_R3": false,
     "incumple": [
      [
@@ -803,7 +908,7 @@
      [
       3,
       1.0,
-      0.85
+      0.95
      ],
      [
       6,
@@ -836,10 +941,10 @@
     "formato": "Reducida 2 (7 dobles) · 16 ap.",
     "apuestas": 16,
     "coste": 12.0,
-    "p14": 0.000363,
-    "p13": 0.00675,
-    "p12": 0.04345,
-    "p10": 0.34315,
+    "p14": 0.000357,
+    "p13": 0.0068,
+    "p12": 0.04235,
+    "p10": 0.33905,
     "cumple_R3": false,
     "incumple": [
      [
@@ -850,7 +955,7 @@
      [
       3,
       1.0,
-      0.85
+      0.95
      ],
      [
       6,
@@ -879,9 +984,9 @@
     "apuestas": 24,
     "coste": 18.0,
     "p14": 0.000418,
-    "p13": 0.00765,
-    "p12": 0.0509,
-    "p10": 0.41165,
+    "p13": 0.0078,
+    "p12": 0.05085,
+    "p10": 0.40685,
     "cumple_R3": true,
     "incumple": []
    },
@@ -889,10 +994,10 @@
     "formato": "Reducida 1 (4 triples) · 9 ap.",
     "apuestas": 9,
     "coste": 6.75,
-    "p14": 0.000291,
+    "p14": 0.000277,
     "p13": 0.00495,
-    "p12": 0.0342,
-    "p10": 0.30795,
+    "p12": 0.03325,
+    "p10": 0.30165,
     "cumple_R3": false,
     "incumple": [
      [
@@ -903,7 +1008,7 @@
      [
       3,
       1.0,
-      0.85
+      0.95
      ],
      [
       5,
@@ -946,29 +1051,18 @@
     "formato": "Reducida 1 (4 triples) + 15 sencillas optimizadas",
     "apuestas": 24,
     "coste": 18.0,
-    "p14": 0.000483,
-    "p13": 0.00755,
-    "p12": 0.05535,
-    "p10": 0.4323,
-    "cumple_R3": false,
-    "incumple": [
-     [
-      6,
-      0.875,
-      0.85
-     ],
-     [
-      8,
-      0.958,
-      0.95
-     ]
-    ]
+    "p14": 0.00048,
+    "p13": 0.0075,
+    "p12": 0.0543,
+    "p10": 0.4296,
+    "cumple_R3": true,
+    "incumple": []
    }
   ],
   "ficha_favorito": {
    "partido": 4,
-   "motivo": "Barcelona: Champions mar 8/12 y Yamal duda (se retiró ante el Atlético, C). Se protege con la X en C21.",
-   "columna": "C21"
+   "motivo": "Barcelona sin Lamine Yamal (baja oficial 3/12, A) y Champions mar 8/12 ante el City. Se protege con la X en C20 (en lugar de la X del Castellón, para cumplir R10: ≤4 cambios).",
+   "columna": "C20"
   }
  }
 }

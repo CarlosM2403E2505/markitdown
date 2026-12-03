@@ -18,7 +18,7 @@
    "defensa": 84,
    "proximo": "Barcelona – Celta",
    "proximo_n": 4,
-   "p_ganar_proximo": 0.856,
+   "p_ganar_proximo": 0.8382,
    "bajas": null,
    "dudas": 1,
    "elo": null
@@ -202,7 +202,7 @@
    "defensa": 117,
    "proximo": "Racing – Deportivo",
    "proximo_n": 1,
-   "p_ganar_proximo": 0.2583,
+   "p_ganar_proximo": 0.265,
    "bajas": null,
    "dudas": null,
    "elo": null
@@ -225,7 +225,7 @@
    "defensa": 149,
    "proximo": "Racing – Deportivo",
    "proximo_n": 1,
-   "p_ganar_proximo": 0.4917,
+   "p_ganar_proximo": 0.4841,
    "bajas": 1,
    "dudas": null,
    "elo": null
@@ -248,7 +248,7 @@
    "defensa": 93,
    "proximo": "Barcelona – Celta",
    "proximo_n": 4,
-   "p_ganar_proximo": 0.0598,
+   "p_ganar_proximo": 0.0683,
    "bajas": 2,
    "dudas": null,
    "elo": null
@@ -478,7 +478,7 @@
    "defensa": 102,
    "proximo": "Castellón – Almería",
    "proximo_n": 10,
-   "p_ganar_proximo": 0.2789,
+   "p_ganar_proximo": 0.2776,
    "bajas": null,
    "dudas": 1,
    "elo": null
@@ -501,7 +501,7 @@
    "defensa": 92,
    "proximo": "Castellón – Almería",
    "proximo_n": 10,
-   "p_ganar_proximo": 0.4882,
+   "p_ganar_proximo": 0.489,
    "bajas": null,
    "dudas": 1,
    "elo": null
@@ -685,7 +685,7 @@
    "defensa": 118,
    "proximo": "Córdoba – Las Palmas",
    "proximo_n": 12,
-   "p_ganar_proximo": 0.4639,
+   "p_ganar_proximo": 0.4506,
    "bajas": null,
    "dudas": null,
    "elo": null
@@ -708,7 +708,7 @@
    "defensa": 94,
    "proximo": "Córdoba – Las Palmas",
    "proximo_n": 12,
-   "p_ganar_proximo": 0.3006,
+   "p_ganar_proximo": 0.3105,
    "bajas": 1,
    "dudas": 1,
    "elo": null
@@ -938,7 +938,7 @@
    "defensa": 109,
    "proximo": "Ceuta – Albacete",
    "proximo_n": 11,
-   "p_ganar_proximo": 0.4323,
+   "p_ganar_proximo": 0.4339,
    "bajas": null,
    "dudas": null,
    "elo": null
@@ -961,7 +961,7 @@
    "defensa": 129,
    "proximo": "Ceuta – Albacete",
    "proximo_n": 11,
-   "p_ganar_proximo": 0.3259,
+   "p_ganar_proximo": 0.325,
    "bajas": null,
    "dudas": null,
    "elo": null
