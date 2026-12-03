@@ -679,6 +679,22 @@
    "origen": "Mesa (hilo J27)",
    "aporte": "J27 provisional: modelo con 36 resultados hasta el 2/12 (Copa fuera), cuotas OddsPortal de los 15 (R5b y R9). Boleto Reducida 1 (triples 1·7·11·13) + 15 sencillas, 18 €, Pleno M-1; Barcelona protegido con la X en C24 (Champions el martes). P(≥13) 0,8 %.",
    "cambia": "Sí"
+  },
+  {
+   "id": "j27-0312-red",
+   "fecha": "2026-12-03 15:10",
+   "jornada": "J27",
+   "origen": "Hilo J27 red abierta",
+   "aporte": "Repaso de bajas (jornadaperfecta, futbolfantasy, rotowire): Yamal duda tras retirarse ante el Atlético, Celta con dudas arriba, Racing sin Andrés Martín. Todo clase C o ya en la cuota del 3/12 (R9): sin cambios; el Barça sigue protegido con la X en C24.",
+   "cambia": "No"
+  },
+  {
+   "id": "j27-0312-r10",
+   "fecha": "2026-12-03 15:30",
+   "jornada": 27,
+   "origen": "Hilo J27 (crítica de Carlos)",
+   "aporte": "R10 coherencia: en J23-J26 las sencillas con 5+ X dieron 3,9 aciertos de media (máx. 6) y las de 0-2 X, 7,5 (máx. 11). Nuevo boleto: Reducida 2 (7 dobles) + 8 sencillas, 18 €, máx. 4 X y 4 cambios por columna, reparto de los abiertos desde las primeras columnas; Barça protegido con X en C21. P(≥13) 0,74 %.",
+   "cambia": "Sí"
   }
  ]
 }

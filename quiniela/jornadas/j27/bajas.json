@@ -1,6 +1,59 @@
-{"_nota": "3/12 14:50. Bajas conocidas antes de la cuota del jueves: ya están en el precio de las casas (R9). Informativas, sin factor.",
+{
+ "_nota": "3/12 14:50. Bajas conocidas antes de la cuota del jueves: ya están en el precio de las casas (R9). Informativas, sin factor. 3/12 15:10: repaso con red del contenedor (jornadaperfecta, WebSearch): todo clase C o ya en la cuota; sin factor.",
  "info": [
-  {"partido": 2, "txt": "Rayo sin Camello (5.ª amarilla)", "clase": "B", "fuente": "comuniate.com 1/12"},
-  {"partido": 7, "txt": "Valencia sin Guido Rodríguez (5.ª amarilla)", "clase": "B", "fuente": "comuniate.com 1/12"},
-  {"partido": 6, "txt": "Athletic sin Ruiz de Galarreta (sanción)", "clase": "B", "fuente": "comuniate.com 1/12"},
-  {"partido": 4, "txt": "Barcelona: Balde, Bardghji, Xavi Espart lesionados; De Jong hasta enero", "clase": "B", "fuente": "snippets futbolfantasy/ESPN 2/12"}]}
+  {
+   "partido": 2,
+   "txt": "Rayo sin Camello (5.ª amarilla)",
+   "clase": "B",
+   "fuente": "comuniate.com 1/12"
+  },
+  {
+   "partido": 7,
+   "txt": "Valencia sin Guido Rodríguez (5.ª amarilla)",
+   "clase": "B",
+   "fuente": "comuniate.com 1/12"
+  },
+  {
+   "partido": 6,
+   "txt": "Athletic sin Ruiz de Galarreta (sanción)",
+   "clase": "B",
+   "fuente": "comuniate.com 1/12"
+  },
+  {
+   "partido": 4,
+   "txt": "Barcelona: Balde, Bardghji, Xavi Espart lesionados; De Jong hasta enero",
+   "clase": "B",
+   "fuente": "snippets futbolfantasy/ESPN 2/12"
+  },
+  {
+   "partido": 4,
+   "txt": "Yamal retirado ante el Atlético (2/12) por molestias; Flick: «cansado, no hay lesión»; jueves en gimnasio, sin pruebas, duda con opciones de jugar. jornadaperfecta lo lista hasta enero",
+   "clase": "C",
+   "fuente": "futbolfantasy 3/12, rotowire, jornadaperfecta 3/12"
+  },
+  {
+   "partido": 4,
+   "txt": "Celta con dudas: Aspas, Borja Iglesias, Miguel Román (vuelta principios de diciembre); Hugo González fuera",
+   "clase": "C",
+   "fuente": "jornadaperfecta 3/12"
+  },
+  {
+   "partido": 1,
+   "txt": "Racing sin Andrés Martín (duda, principios de dic.), Maguette Gueye y Mantilla",
+   "clase": "C",
+   "fuente": "jornadaperfecta 3/12"
+  },
+  {
+   "partido": 6,
+   "txt": "Real Madrid sin Rodrygo, Konaté, Asencio, Endrick; Athletic sin Sannadi (duda), Vivian (duda), Guruzeta, Galarreta",
+   "clase": "C",
+   "fuente": "jornadaperfecta 3/12"
+  },
+  {
+   "partido": 8,
+   "txt": "Atlético sin Sørloth y Lookman; Betis sin Lo Celso",
+   "clase": "C",
+   "fuente": "jornadaperfecta 3/12"
+  }
+ ]
+}

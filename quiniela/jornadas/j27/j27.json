@@ -749,41 +749,41 @@
   "p_ninguna_x": 0.0188
  },
  "boleto_mesa": {
-  "reglas": "herramientas/reglas_mesa.py (R1-R7, 22/11/2026; R5b casas 24/11)",
+  "reglas": "herramientas/reglas_mesa.py (R1-R7, 22/11/2026; R5b casas 24/11); R10 coherencia 3/12 (≤4 X y ≤4 cambios por sencilla, reparto de R3 desde las primeras columnas)",
   "probabilidad": "casas en 14 partidos, mesa en el resto",
-  "formato": "Reducida 1 (4 triples) + 15 sencillas optimizadas",
+  "formato": "Reducida 2 (7 dobles) + 8 sencillas optimizadas",
   "apuestas": 24,
   "coste": 18.0,
   "columnas": [
    "11111211111111",
-   "111112X111X1X1",
-   "11111221112121",
-   "X111121111X121",
-   "X11112X1112111",
-   "X11112211111X1",
-   "211112111121X1",
-   "211112X1111121",
-   "2111122111X111",
-   "111112X111211X",
-   "21111211X12111",
-   "11111221112112",
-   "2111X221112111",
-   "1X1112X1111111",
-   "1111X21111X1X2",
-   "11111211112122",
-   "2111221111112X",
-   "2121X21111X111",
-   "11112XX11X2211",
-   "1X212XX1X21X12",
-   "2X21XXX1XX1X1X",
-   "12212X2XXX1XX2",
-   "1X21XXXX2X2X22",
-   "2X2X2XXXXX2XX2"
+   "11111211X12122",
+   "111112X1111122",
+   "111112X1X12111",
+   "1111X211112112",
+   "1111X211X11121",
+   "1111X2X1112121",
+   "1111X2X1X11112",
+   "21111211112121",
+   "21111211X11112",
+   "211112X1112112",
+   "211112X1X11121",
+   "2111X211111122",
+   "2111X211X12111",
+   "2111X2X1111111",
+   "2111X2X1X12122",
+   "1X1112X111111X",
+   "11X112211X1X11",
+   "12111X11112X11",
+   "11X11X111X11X1",
+   "111X12X11X2111",
+   "2XX11211111211",
+   "1X211X12111111",
+   "11111X1X1X1X11"
   ],
   "pleno": "M-1",
-  "p14": 0.000496,
-  "p13": 0.0077,
-  "p12": 0.0537,
+  "p14": 0.000399,
+  "p13": 0.0073,
+  "p12": 0.0495,
   "comparativa": [
    {
     "formato": "Reducida 3 (3 dobles + 3 triples) · 24 ap.",
@@ -798,37 +798,37 @@
      [
       2,
       1.0,
-      0.75
+      0.85
      ],
      [
       3,
       1.0,
-      0.75
+      0.85
      ],
      [
       6,
       1.0,
-      0.75
+      0.85
      ],
      [
       8,
       1.0,
-      0.9
+      0.95
      ],
      [
       9,
       1.0,
-      0.75
+      0.85
      ],
      [
       10,
       1.0,
-      0.75
+      0.85
      ],
      [
       12,
       1.0,
-      0.75
+      0.85
      ]
     ]
    },
@@ -845,32 +845,32 @@
      [
       2,
       1.0,
-      0.75
+      0.85
      ],
      [
       3,
       1.0,
-      0.75
+      0.85
      ],
      [
       6,
       1.0,
-      0.75
+      0.85
      ],
      [
       8,
       1.0,
-      0.9
+      0.95
      ],
      [
       10,
       1.0,
-      0.75
+      0.85
      ],
      [
       12,
       1.0,
-      0.75
+      0.85
      ]
     ]
    },
@@ -878,10 +878,10 @@
     "formato": "Reducida 2 (7 dobles) + 8 sencillas optimizadas",
     "apuestas": 24,
     "coste": 18.0,
-    "p14": 0.000437,
-    "p13": 0.00755,
-    "p12": 0.0494,
-    "p10": 0.3857,
+    "p14": 0.000418,
+    "p13": 0.00765,
+    "p12": 0.0509,
+    "p10": 0.41165,
     "cumple_R3": true,
     "incumple": []
    },
@@ -898,47 +898,47 @@
      [
       2,
       1.0,
-      0.75
+      0.85
      ],
      [
       3,
       1.0,
-      0.75
+      0.85
      ],
      [
       5,
       1.0,
-      0.6
+      0.75
      ],
      [
       6,
       1.0,
-      0.75
+      0.85
      ],
      [
       8,
       1.0,
-      0.9
+      0.95
      ],
      [
       9,
       1.0,
-      0.75
+      0.85
      ],
      [
       10,
       1.0,
-      0.75
+      0.85
      ],
      [
       12,
       1.0,
-      0.75
+      0.85
      ],
      [
       14,
       1.0,
-      0.6
+      0.75
      ]
     ]
    },
@@ -946,18 +946,29 @@
     "formato": "Reducida 1 (4 triples) + 15 sencillas optimizadas",
     "apuestas": 24,
     "coste": 18.0,
-    "p14": 0.000496,
-    "p13": 0.0077,
-    "p12": 0.0537,
-    "p10": 0.411,
-    "cumple_R3": true,
-    "incumple": []
+    "p14": 0.000483,
+    "p13": 0.00755,
+    "p12": 0.05535,
+    "p10": 0.4323,
+    "cumple_R3": false,
+    "incumple": [
+     [
+      6,
+      0.875,
+      0.85
+     ],
+     [
+      8,
+      0.958,
+      0.95
+     ]
+    ]
    }
   ],
   "ficha_favorito": {
    "partido": 4,
-   "motivo": "Barcelona fijo en 24/24; ficha (Carlos 3/12): Champions el mar 8/12 (Barça–Man City), 3 días después → riesgo de rotación (C, sin onces). Se protege con la X en C24 (columna de sorpresas).",
-   "columna": "C24"
+   "motivo": "Barcelona: Champions mar 8/12 y Yamal duda (se retiró ante el Atlético, C). Se protege con la X en C21.",
+   "columna": "C21"
   }
  }
 }

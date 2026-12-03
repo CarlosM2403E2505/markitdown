@@ -48,10 +48,18 @@ S = "1X2"
 PRECIO = 0.75
 PRESUPUESTO_MAX = 36.0  # Carlos 24/11: J24 a 36 € (antes 18 €)
 TOPES = [(0.45, 0.60), (0.55, 0.75), (0.65, 0.90), (1.01, 1.00)]  # (P favorito por debajo de, tope)
+TOPES_R10 = [(0.45, 0.75), (0.55, 0.85), (0.65, 0.95), (1.01, 1.00)]  # con R10 (3/12): reparto medido, sin amontonar cambios
 N_MUESTRAS = 20000
 N_CANDIDATAS = 1000
 N_EXTRA = 2000      # columnas sacadas de las muestras de optimización
 N_OPT = 6000        # muestras para optimizar (las de evaluar son otras: N_MUESTRAS)
+# R10 coherencia (Carlos 3/12/2026: «seguimos tirando columnas con tantas X y tantas modificaciones»).
+# Medido en las 109 sencillas jugadas J23-J26: con 0-2 X dan 7,5 aciertos de media (máx. 11); con 5 o más X, 3,9 (máx. 6).
+# Cada sencilla lleva como mucho R10_X empates (las X esperadas de la jornada, redondeadas arriba, mín. 3)
+# y se aparta de la columna base (favoritos) en R10_CAMBIOS partidos como mucho. R10 manda sobre R3.
+R10 = True
+R10_CAMBIOS = 4
+R3_PESO = 0.6
 
 
 AVISO_MERCADO = 0.08
@@ -146,18 +154,33 @@ def optimizadas(probs, n, Y, ya=()):
     lim = [math.floor(tope_i(i, p) * total + 1e-9) for i, p in enumerate(probs)]
     cuenta = [sum(S.index(c[i]) == fav[i] for c in ya) for i in range(14)]
     P = np.array(probs)
+    max_x = max(3, math.ceil(sum(p[1] for p in probs) - 1e-9))
+    base = np.array(fav)
+    def r10_ok(M):
+        return ((M == 1).sum(axis=1) <= max_x) & ((M != base[None, :]).sum(axis=1) <= R10_CAMBIOS)
     elegidas, puestas = [], set(ya)
-    for _ in range(n):
-        # R3: en los partidos que ya llegaron a su tope, el favorito de la candidata se cambia por el 2.º signo
+    for k_ in range(n):
+        restantes = n - k_
+        # R3 repartido (3/12): urgencia = parte de las columnas que quedan que TIENE que salir del favorito en cada partido.
+        # Se cambia a la fuerza solo cuando ya no hay margen (urgencia ≥ 1); antes se premia salir donde hay urgencia,
+        # para que los cambios se repartan entre columnas y no se amontonen al final (columnas con 7-10 X).
+        urg = np.array([max(0.0, (cuenta[i] + restantes - lim[i]) / restantes) for i in range(14)])
         C = C0.copy()
         for i in range(14):
-            if cuenta[i] + 1 > lim[i]:
+            if urg[i] >= 1 - 1e-9:
                 C[C[:, i] == fav[i], i] = seg[i]
+        if R10:  # coherencia: si el cambio forzado rompe R10, se queda la candidata original; si tampoco cabe, fuera
+            ok_s, ok_0 = r10_ok(C), r10_ok(C0)
+            C = np.where(ok_s[:, None], C, C0)
+            fuera = ~(ok_s | ok_0)
         gan = np.zeros(len(C))
         for k in range(0, len(C), 200):
             gan[k:k + 200] = (((Y[:, None, :] == C[None, k:k + 200, :]).sum(axis=2) >= 13) & ~hecho[:, None]).sum(axis=0)
         pc = np.prod(P[np.arange(14), C], axis=1)
-        gan = gan + pc / pc.max() * 0.5
+        dev = (C != base[None, :]).astype(float)
+        gan = gan / max(gan.max(), 1) + pc / pc.max() * 0.5 + R3_PESO * (dev @ urg)
+        if R10:
+            gan[fuera] = -1
         txt = ["".join(S[v] for v in row) for row in C]
         for j, t in enumerate(txt):
             if t in puestas: gan[j] = -1
@@ -226,6 +249,10 @@ def decidir(probs, presupuesto=PRESUPUESTO_MAX):
         tabla.append({"formato": nombre, "apuestas": len(cols), "coste": PRECIO * len(cols), **r,
                       "cumple_R3": not inc, "incumple": inc, "columnas": cols})
     validos = [t for t in tabla if t["cumple_R3"] and t["coste"] <= presupuesto + 1e-9]
+    if not validos and R10:  # R10 manda: el formato con menos partidos fuera de R3
+        caben = [t for t in tabla if t["coste"] <= presupuesto + 1e-9]
+        m = min(len(t["incumple"]) for t in caben)
+        validos = [t for t in caben if len(t["incumple"]) == m]
     if not validos:  # no debería pasar: las sencillas optimizadas se construyen dentro de los topes
         raise SystemExit("Ningún formato cumple R3: revisar " + ", ".join(f"{t['formato']} {t['incumple']}" for t in tabla))
     el = max(validos, key=lambda t: (round(t["p13"], 3), t["p14"], t["p12"]))
@@ -248,7 +275,11 @@ def main():
     ap.add_argument("jornada"); ap.add_argument("--guardar", action="store_true")
     ap.add_argument("--presupuesto", type=float, help="por defecto lo fija R7")
     ap.add_argument("--solo-mesa", action="store_true", help="no aplicar R5b (probabilidades de las casas)")
+    ap.add_argument("--sin-r10", action="store_true", help="sin la coherencia de R10 (X y cambios por columna)")
     a = ap.parse_args()
+    global R10, TOPES
+    if a.sin_r10: R10 = False
+    elif os.environ.get("TOPES_R10", "1") == "1": TOPES = TOPES_R10
     d = json.load(open(a.jornada, encoding="utf-8"))
     probs = probabilidades(d["partidos"], not a.solo_mesa)
     n_casas = sum(1 for x in d["partidos"] if x.get("mercado")) if not a.solo_mesa else 0
