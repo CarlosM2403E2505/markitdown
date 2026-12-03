@@ -661,7 +661,15 @@
    "fecha": "2026-12-03 13:20",
    "jornada": 26,
    "origen": "Hilo partidos de ayer",
-   "aporte": "Rayo Majadahonda 1-1 Mallorca (prórroga; los penaltis no cuentan) → X, rojo: ninguna de las 24 sencillas lo llevaba. J26: 9 de 14 jugados, mejor columna 7 de 9; Pleno 2-1 fallado (M-1). Bank sin cambios (513 €): ninguna apuesta J26 con cuota leída. Copa marcada como no usable para la J27 (solo cuentan RS–Madrid y Barça–Atlético). Faltan los 5 del jueves.",
+   "aporte": "Rayo Majadahonda 1-1 Mallorca (prórroga; los penaltis no cuentan) → X. Pleno 2-1 fallado (M-1). Bank sin cambios (513 €): ninguna apuesta J26 con cuota leída. Copa marcada como no usable para la J27 (solo cuentan RS–Madrid y Barça–Atlético). Faltan los 5 del jueves.",
+   "cambia": "No"
+  },
+  {
+   "id": "regla-quitar-columnas-0312",
+   "fecha": "2026-12-03 13:50",
+   "jornada": 26,
+   "origen": "Petición de Carlos",
+   "aporte": "Regla fija: en «Quiniela definitiva» se quitan solas las sencillas que ya no pueden llegar a 10 aciertos (aciertos + partidos pendientes < 10); las que quedan conservan su nombre (C1, C9…). J26: quedan 9 de 15 (C1 C2 C3 C5 C6 C8 C10 C12 C15); quitadas C4 C7 C9 C11 C13 C14.",
    "cambia": "No"
   }
  ]

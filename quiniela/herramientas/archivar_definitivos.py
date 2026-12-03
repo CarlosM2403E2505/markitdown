@@ -50,10 +50,20 @@ def filas_jornada(d):
         cols, etiquetas = list(real["sencillas"]), list(real.get("etiquetas") or [f"C{i + 1}" for i in range(len(real["sencillas"]))])
         boleto = {**boleto, **{k: v for k, v in real["boleto"].items() if k in ("tipo", "signos", "pleno", "apuestas", "coste")}}
         titulo_s = f'Sencillas jugadas (sellado real) · {len(cols)} apuestas · {len(cols) * 0.75:.2f} €'.replace(".", ",")
+    # Carlos 3/12: en el escrutinio se quitan solas las columnas que ya no pueden llegar a 10 aciertos
+    # (aciertos + partidos sin resultado < 10, sobre los 14); las demás conservan su nombre (C1, C9...).
+    res = {p["n"]: p.get("resultado") for p in d["partidos"]}
+    pend = sum(1 for n in range(1, 15) if not res.get(n))
+    vivas = [i for i, c in enumerate(cols)
+             if sum(1 for n in range(1, 15) if res.get(n) and res[n] in c[n - 1]) + pend >= 10]
+    quitadas = [etiquetas[i] for i in range(len(cols)) if i not in vivas]
+    cols, etiquetas = [cols[i] for i in vivas], [etiquetas[i] for i in vivas]
+    nota_q = (f"Quitadas por no poder llegar a 10 aciertos: {' '.join(quitadas)}" if quitadas else None)
     comun = {"jornada": j, "fechas": d.get("fechas"),
              "boleto": f'{boleto["tipo"]} · {boleto["apuestas"]} apuestas · ' + f'{boleto["coste"]:.2f}'.replace(".", ",").replace(",00", "") + ' €' + (" · sellado real" if real else ""),
              "coste_total": (real or {}).get("coste") or d.get("coste_total_previsto") or d.get("coste_jugado"), "n_sencillas": len(cols),
-             "etiquetas": " ".join(etiquetas), "titulo_sencillas": titulo_s, "nota": (real or {}).get("diferencias")}
+             "etiquetas": " ".join(etiquetas), "titulo_sencillas": titulo_s, "nota": " · ".join(x for x in ((real or {}).get("diferencias"), nota_q) if x) or None,
+             "quitadas": " ".join(quitadas)}
     filas = []
     for p in d["partidos"]:
         n = p["n"]
