@@ -671,6 +671,14 @@
    "origen": "Petición de Carlos",
    "aporte": "Regla fija: en «Quiniela definitiva» se quitan solas las sencillas que ya no pueden llegar a 10 aciertos (aciertos + partidos pendientes < 10); las que quedan conservan su nombre (C1, C9…). J26: quedan 9 de 15 (C1 C2 C3 C5 C6 C8 C10 C12 C15); quitadas C4 C7 C9 C11 C13 C14.",
    "cambia": "No"
+  },
+  {
+   "id": "j27-provisional-0312",
+   "fecha": "2026-12-03 15:15",
+   "jornada": 27,
+   "origen": "Mesa (hilo J27)",
+   "aporte": "J27 provisional: modelo con 36 resultados hasta el 2/12 (Copa fuera), cuotas OddsPortal de los 15 (R5b y R9). Boleto Reducida 1 (triples 1·7·11·13) + 15 sencillas, 18 €, Pleno M-1; Barcelona protegido con la X en C24 (Champions el martes). P(≥13) 0,8 %.",
+   "cambia": "Sí"
   }
  ]
 }

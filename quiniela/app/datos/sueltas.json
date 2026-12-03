@@ -319,6 +319,46 @@
    "partido": "Mirandés – Leganés",
    "p": 0.755,
    "resultado": null
+  },
+  {
+   "jornada": 27,
+   "n": 1,
+   "apuesta": "Marca el Barcelona",
+   "partido": "Barcelona – Celta",
+   "p": 0.957,
+   "resultado": null
+  },
+  {
+   "jornada": 27,
+   "n": 2,
+   "apuesta": "Marca el Villarreal",
+   "partido": "Villarreal – Real Sociedad",
+   "p": 0.902,
+   "resultado": null
+  },
+  {
+   "jornada": 27,
+   "n": 3,
+   "apuesta": "Marca el Sevilla",
+   "partido": "Sevilla – Málaga",
+   "p": 0.881,
+   "resultado": null
+  },
+  {
+   "jornada": 27,
+   "n": 4,
+   "apuesta": "Marca el Atlético",
+   "partido": "Atlético – Betis",
+   "p": 0.87,
+   "resultado": null
+  },
+  {
+   "jornada": 27,
+   "n": 5,
+   "apuesta": "Marca el Racing",
+   "partido": "Racing – Deportivo",
+   "p": 0.867,
+   "resultado": null
   }
  ]
 }

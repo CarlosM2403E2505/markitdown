@@ -227,6 +227,27 @@
    "log_loss_mercado": null,
    "log_loss_publico": null,
    "premio": null
+  },
+  {
+   "jornada": 27,
+   "fechas": "5-7/12/2026",
+   "tipo": "Liga (8 Primera + 6 Segunda); Pleno Sevilla–Málaga",
+   "estado": "Provisional (jueves 3/12)",
+   "boleto": "Reducida 1 (4 triples) + 15 sencillas optimizadas",
+   "coste": 18.0,
+   "p14": 0.000378,
+   "p13": 0.0063,
+   "p10": 0.3831,
+   "mejor_columna": null,
+   "sueltas_aciertos": null,
+   "sueltas_total": null,
+   "sueltas_p_todas": 0.5736,
+   "pleno_jugado": "M-1",
+   "pleno_resultado": null,
+   "log_loss_modelo": null,
+   "log_loss_mercado": null,
+   "log_loss_publico": null,
+   "premio": null
   }
  ]
 }
