@@ -259,6 +259,7 @@ def decidir(probs, presupuesto=PRESUPUESTO_MAX):
     return el, tabla
 
 
+R12 = True  # modelo/medir_como_casas.py (3/12/2026): X ×0,82 con favorito de las casas al 65-75 % en Liga
 R11 = True  # modelo/movimiento_cuotas.py: 5.878 partidos de Primera y Segunda, mejora fuera de muestra con w = 0,4
 
 
@@ -276,6 +277,10 @@ def probabilidades(partidos, casas=True):
                 a = [v / sum(a) for v in a]; f = max(range(3), key=lambda i: a[i])
                 if m[f] - a[f] <= -0.04:
                     m = [mi + 0.4 * (ai - mi) for mi, ai in zip(m, a)]
+            # R12b (3/12/2026, modelo/medir_como_casas.py): favorito de las casas entre 65 y 75 % en Liga → X ×0,82.
+            # Las casas dan X 19 % y sale 15 % (393 partidos 2019-26, igual en las dos mitades; 16.862 partidos 2005-26 en cuotas-historicas.md).
+            if R12 and 0.65 <= max(m) < 0.75 and x.get("competicion") in ("Primera", "Segunda"):
+                m = [m[0], m[1] * 0.82, m[2]]; m = [v / sum(m) for v in m]
             out.append(m)
         else:
             out.append(x["p"])

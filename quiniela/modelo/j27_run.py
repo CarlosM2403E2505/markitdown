@@ -93,7 +93,16 @@ def r9(p, m, tope=0.08):
         q = [min(max(v, c - tope), c + tope) for v, c in zip(q, m)]; z = sum(q); q = [v / z for v in q]
         if all(abs(v - c) <= tope + 1e-6 for v, c in zip(q, m)): break
     return [round(v, 4) for v in q]
-def sin_margen(c): q = [1 / v for v in c]; z = sum(q); return [round(v / z, 4) for v in q]
+def sin_margen(c):
+    """R12a (3/12/2026, modelo/medir_como_casas.py): margen quitado con Shin, no proporcional (mejor en las dos mitades)."""
+    q = [1 / v for v in c]; S = sum(q)
+    if S <= 1.0001: return [round(v / S, 4) for v in q]
+    g = lambda z: [((z * z + 4 * (1 - z) * v * v / S) ** .5 - z) / (2 * (1 - z)) for v in q]
+    lo, hi = 0.0, 0.4
+    for _ in range(60):
+        mid = (lo + hi) / 2
+        lo, hi = (mid, hi) if sum(g(mid)) > 1 else (lo, mid)
+    p = g((lo + hi) / 2); z = sum(p); return [round(v / z, 4) for v in p]
 J27 = os.path.join(Q, "jornadas", "j27")
 CU = sorted(f for f in os.listdir(J27) if f.startswith("cuotas_oddsportal_"))
 CU = json.load(open(os.path.join(J27, CU[-1]), encoding="utf-8")) if CU else {"cuotas": {}, "fuente": ""}

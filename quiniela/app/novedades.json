@@ -719,6 +719,14 @@
    "origen": "Idea de Carlos · Trader",
    "aporte": "R11 movimiento de cuotas: en 5.878 partidos de Primera y Segunda (bet365 apertura y cierre, 2019-26), cuando el favorito se aleja ≥4 puntos el mercado exagera (con ≥6 puntos gana 43-46 % frente al 40-41 % del cierre, en las dos mitades). Entra en el boleto: última cuota + 0,4 × (apertura − última). J27 registra apertura (jue), viernes, sábado y cierre.",
    "cambia": "No"
+  },
+  {
+   "id": "j27-0312-r12",
+   "fecha": "2026-12-03 22:15",
+   "jornada": 27,
+   "origen": "Petición de Carlos · Matemático y Trader",
+   "aporte": "R12 medir como las casas (5.894 partidos 2019-26): margen con Shin (R12a) y X ×0,82 con favorito de las casas al 65-75 % (R12b). Ningún modelo propio mejora la cuota de cierre. Pleno con 1X2 + más/menos 2,5 de las casas: Sevilla–Málaga M-0 16,5 % (mesa M-1 11,8); pendiente de Carlos.",
+   "cambia": "No"
   }
  ]
 }
