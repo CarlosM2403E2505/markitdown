@@ -1457,5 +1457,6 @@
   "pleno": "M-1",
   "coste": 30.75,
   "diferencias": "Igual al definitivo salvo el boleto 5 de sencillas (C33-C39), que no se jugó. 41 apuestas, 30,75 €: P(≥13) 6,80 % (definitivo 6,95 %), P(14) 1/181 (1/176), con la P de las casas."
- }
+ },
+ "mejor_columna": 11
 }

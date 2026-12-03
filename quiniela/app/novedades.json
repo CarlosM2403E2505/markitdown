@@ -743,6 +743,14 @@
    "origen": "Petición de Carlos · Matemático, Trader y Analista de Premios",
    "aporte": "Sesión para subir probabilidad y rentabilidad (18 €, reglas): la P(≥13) ya está en su techo (~0,77 %); solo la Reducida 3 sola la sube (0,98 %) pero rompe la diversidad y baja el premio esperado un 23 %. Con el % LAE de desempate, otra Reducida 2 (Osasuna 12, Sabadell 1X, Sporting 12) da +12 % de premio esperado con la misma P(≥13): pendiente de Carlos.",
    "cambia": "No"
+  },
+  {
+   "id": "j27-0312-r13",
+   "fecha": "2026-12-03 22:50",
+   "jornada": 27,
+   "origen": "Decisión de Carlos · Analista de Premios",
+   "aporte": "R13 aprobada: el % LAE desempata entre boletos con la misma P(≥13). J27: Reducida 2 con Osasuna 12, Sabadell 1X y Sporting 12 (antes 1X, 12 y 1X); P(≥13) 0,76 % (antes 0,77 %, mismo nivel), premio esperado 26,0 → 28,9 €. Barça protegido con la X en C23.",
+   "cambia": "Sí"
   }
  ]
 }

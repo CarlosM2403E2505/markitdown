@@ -722,5 +722,6 @@
   "coste": 27.0,
   "diferencias": "Iguales al definitivo: boleto de 18 €, C1-C5, C9 y el Pleno 1-1 en todas. No se jugaron C6, C7 ni C8. Se añadieron 6 columnas propias (E1-E6). 36 columnas, 27 €: P(14) 1/188 (definitivo 1/176), P(≥13) 4,07 % (definitivo 4,27 %).",
   "dudosas": "Boleto 2, columna 6 (C9), partido 8: la cruz cae en el borde de la casilla 2 (coincide con la C9). Boleto 3 con la foto algo desenfocada, todas las casillas legibles."
- }
+ },
+ "mejor_columna": 11
 }
