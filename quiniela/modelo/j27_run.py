@@ -112,7 +112,7 @@ NO_R9 = {}  # n -> motivo (baja/rotación A/B posterior a la cuota)
 def aplicar_mercado(r):
     k = str(r["n"])
     if k in CU["cuotas"]: r["mercado_oddsportal"] = sin_margen(CU["cuotas"][k])
-    if k in B365.get("bet365", {}):
+    if k in B365.get("bet365", {}) and os.environ.get("MERCADO") != "oddsportal":  # MERCADO=oddsportal: la lectura de OddsPortal es la más reciente
         r["mercado"], r["mercado_fuente"] = sin_margen(B365["bet365"][k]), B365.get("fuente", "bet365 (Chrome)")
     elif "mercado_oddsportal" in r:
         r["mercado"], r["mercado_fuente"] = r["mercado_oddsportal"], CU["fuente"][:60]

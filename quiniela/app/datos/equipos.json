@@ -41,7 +41,7 @@
    "defensa": 78,
    "proximo": "Athletic – Real Madrid",
    "proximo_n": 6,
-   "p_ganar_proximo": 0.5357,
+   "p_ganar_proximo": 0.5432,
    "bajas": 1,
    "dudas": 1,
    "elo": null
@@ -110,7 +110,7 @@
    "defensa": 106,
    "proximo": "Villarreal – Real Sociedad",
    "proximo_n": 3,
-   "p_ganar_proximo": 0.1914,
+   "p_ganar_proximo": 0.202,
    "bajas": null,
    "dudas": null,
    "elo": null
@@ -156,7 +156,7 @@
    "defensa": 90,
    "proximo": "Athletic – Real Madrid",
    "proximo_n": 6,
-   "p_ganar_proximo": 0.2152,
+   "p_ganar_proximo": 0.2117,
    "bajas": null,
    "dudas": null,
    "elo": null
@@ -179,7 +179,7 @@
    "defensa": 103,
    "proximo": "Villarreal – Real Sociedad",
    "proximo_n": 3,
-   "p_ganar_proximo": 0.6211,
+   "p_ganar_proximo": 0.6001,
    "bajas": 1,
    "dudas": null,
    "elo": null
@@ -202,7 +202,7 @@
    "defensa": 117,
    "proximo": "Racing – Deportivo",
    "proximo_n": 1,
-   "p_ganar_proximo": 0.265,
+   "p_ganar_proximo": 0.2605,
    "bajas": null,
    "dudas": null,
    "elo": null
@@ -225,7 +225,7 @@
    "defensa": 149,
    "proximo": "Racing – Deportivo",
    "proximo_n": 1,
-   "p_ganar_proximo": 0.4841,
+   "p_ganar_proximo": 0.4901,
    "bajas": 1,
    "dudas": null,
    "elo": null
@@ -478,7 +478,7 @@
    "defensa": 102,
    "proximo": "Castellón – Almería",
    "proximo_n": 10,
-   "p_ganar_proximo": 0.2776,
+   "p_ganar_proximo": 0.2786,
    "bajas": null,
    "dudas": 1,
    "elo": null
@@ -501,7 +501,7 @@
    "defensa": 92,
    "proximo": "Castellón – Almería",
    "proximo_n": 10,
-   "p_ganar_proximo": 0.489,
+   "p_ganar_proximo": 0.4905,
    "bajas": null,
    "dudas": 1,
    "elo": null
@@ -685,7 +685,7 @@
    "defensa": 118,
    "proximo": "Córdoba – Las Palmas",
    "proximo_n": 12,
-   "p_ganar_proximo": 0.4506,
+   "p_ganar_proximo": 0.4662,
    "bajas": null,
    "dudas": null,
    "elo": null
@@ -708,7 +708,7 @@
    "defensa": 94,
    "proximo": "Córdoba – Las Palmas",
    "proximo_n": 12,
-   "p_ganar_proximo": 0.3105,
+   "p_ganar_proximo": 0.2995,
    "bajas": 1,
    "dudas": 1,
    "elo": null
