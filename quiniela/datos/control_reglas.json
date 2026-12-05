@@ -1,0 +1,33 @@
+{
+ "nota": "Control de reglas, prompt v9 §5b: esperado (antes) contra real (después). Se completa al cerrar cada jornada.",
+ "jornadas": [
+  {
+   "jornada": 27,
+   "estado": "parcial sáb 5/12 23:55 (5 de 14 + Pleno pendiente)",
+   "fuente": "ESPN API (B)",
+   "signos": {
+    "favoritos_esperados": 2.63,
+    "favoritos_acertados": 3,
+    "detalle": [
+     "1 Racing–Deportivo fav 1 42 % → 2",
+     "2 Rayo–Levante fav 1 54 % → 1",
+     "3 Villarreal–RS fav 1 48 % → 1 (R11 47 %)",
+     "4 Barça–Celta fav 1 84 % → 1",
+     "13 Sabadell–Eibar fav 1 36 % → X (triple)"
+    ]
+   },
+   "x": {
+    "x_esperadas": 1.13,
+    "x_reales": 1,
+    "x_cubiertas": 1
+   },
+   "boleto": {
+    "mejor_sencilla_hasta_ahora": "C4 5/5",
+    "reducida": "1 fallo en fijos (Racing), Sabadell cubierto por triple",
+    "columnas_muertas": []
+   },
+   "pleno": null,
+   "alarma": "Ninguna (jornada sin cerrar)"
+  }
+ ]
+}
