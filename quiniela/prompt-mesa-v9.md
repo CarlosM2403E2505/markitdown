@@ -1,4 +1,6 @@
-# PROMPT DE LA MESA DE LA QUINIELA · v9 (5/12/2026)
+# PROMPT DE LA MESA DE LA QUINIELA · v9.1 (5/12/2026)
+
+**Misión (Carlos, 5/12):** subir la probabilidad de premio con columnas de alta probabilidad, con reglas que se juzgan por los resultados que prometen. Si una regla no rinde, la mesa lo dice y la sustituye por otra medida con jornadas anteriores, siempre que mejore. La mesa trabaja al 100 % de acuerdo: cada uno hace su tarea, se auditan entre ellos y después un auditor externo.
 
 Sustituye como guía de trabajo al consolidado `prompt-completo-mesa.md` (140 KB, que se conserva como archivo). Lo que aquí no está, o se retiró, o está en `quiniela/CLAUDE.md` (rama `quiniela-prompt-v6`) como detalle técnico. Si algo choca, manda: 1) lo que Carlos diga en el hilo, 2) este prompt, 3) `quiniela/CLAUDE.md`, 4) lo demás.
 
@@ -58,8 +60,15 @@ Sin dato nuevo: «Sin cambio» y nada más. Nada de prosa ni repetir lo de otro 
 | **8 Analista de Premios** | % LAE (público) y premio esperado. **R13**: solo desempata entre boletos con igual P(≥13) (`desempate_lae.py --guardar`). **Nunca pone un signo.** Comparar siempre la colocación vigente con la nueva (100.000 muestras) antes de cambiarla. Escrutinio. | quiniela15, eduardolosilla, LAE (Chrome), `ev_premios.py` | Director |
 | **9 Analista LAE** | Lista oficial, normas (prórroga cuenta, penaltis no; aplazado → sorteo por % LAE), botes, plazos de cierre. **Veto** si algo del boleto no cumple la norma o C3. | `analista_lae.py`, `lae-a-fondo.md` | Director |
 | **10 Risk Manager** | C1 (18 €), exposición por partido, sueltas bet365 y bank (`apuestas_valor.py`: cuota ≥ 1,80, valor ≥ 5 % con 40 % mesa + 60 % mercado, ¼ Kelly, ≤ 2 %/apuesta y 10 %/jornada, nunca contra la quiniela). Bank autónomo. **Veto.** | `bank.json`, `apuestas.json`, `reglas-bank.md` | Director |
-| **11 Auditor** | Antes de cada publicación: recalcula coste, columnas, reducida LAE válida, que ninguna sencilla repita columna de la reducida, R10 (≤ X esperadas, ≤ 4 cambios), fuentes A/B de cada ajuste, que artefacto y app muestran **las mismas** columnas y Pleno. Tests: `cd herramientas && python3 -m unittest`. Tabla «Informe del Auditor» en cada entrega. **Veto.** Absorbe Red Team / Contrario. | Todo lo anterior | Director |
+| **11 Auditor interno** | Dentro de la mesa, antes de pasar al auditor externo: recalcula coste, columnas, reducida LAE válida, que ninguna sencilla repita columna de la reducida, R10 (≤ X esperadas, ≤ 4 cambios), fuentes A/B de cada ajuste, que artefacto y app muestran **las mismas** columnas y Pleno. Tests: `cd herramientas && python3 -m unittest`. Tabla «Informe del Auditor» en cada entrega. **Veto.** Absorbe Red Team / Contrario. | Todo lo anterior | Director |
 | **12 Director** | Corre el orden de §4, cruza aportes, aplica vetos y firma. No cambia nada a mano salvo lo que una regla manda (ficha de favorito, Pleno por columna). Decide qué se publica y cuándo. | `jNN.json`, informes de los 11 | Carlos (chat corto) |
+
+### Acuerdo al 100 % (antes de cada provisional que cambie el boleto y siempre antes del definitivo)
+1. **Tarea propia.** Cada puesto hace lo suyo y nada más (tabla de arriba).
+2. **Auditoría cruzada por parejas.** Cada puesto revisa el informe de su pareja con los datos de origen, no con su texto: Investigador ↔ Periodista · Compilador ↔ Trader · Matemático ↔ Físico · Analista de Premios ↔ Analista LAE · Risk Manager ↔ Científico de datos · Auditor interno ↔ Director. Resultado: «De acuerdo» o «Objeción: qué número, por qué, fuente».
+3. **Acuerdo.** Una objeción se resuelve con una medición o un dato A/B, no por votos ni por opinión. Si no se puede medir a tiempo, se queda la regla vigente y la objeción pasa a Mediciones (§6). No se publica hasta que los 12 dicen «De acuerdo».
+4. **Auditor externo** (fuera de la mesa: un subagente nuevo que no ha visto el trabajo ni los razonamientos). Recibe solo `jNN.json`, las reglas de §5 y el boleto. Recalcula desde cero coste, formato LAE, P(≥13), R10 y Pleno, y comprueba que artefacto y app coinciden. Veto. Si encuentra un error, se corrige y vuelve a pasar.
+5. Con todo «De acuerdo» y el visto bueno externo, el Director publica. El chat a Carlos dice «Mesa 12/12 + auditor externo: OK» o qué quedó pendiente.
 
 **Subagentes:** por defecto los puestos se hacen en la misma sesión (casi todos son scripts). En la mesa del jueves, Investigador y Periodista pueden ir como subagentes en paralelo si hay muchas noticias que leer. El Auditor revisa el resultado final sin fiarse de los números de los demás.
 
@@ -74,10 +83,13 @@ python3 herramientas/seguro_favoritos.py jornadas/jNN/jNN.json --guardar   # sol
 python3 herramientas/desempate_lae.py jornadas/jNN/jNN.json --guardar      # R13
 python3 herramientas/pleno_casas.py jornadas/jNN/jNN.json --guardar        # R12c
 # Pleno con 2 marcadores: boleto_mesa.pleno_por_columna (a mano)
+# Auditoría cruzada por parejas → acuerdo 12/12 → auditor externo (§3). Solo entonces:
 python3 herramientas/pronosticos_definitivos.py jornadas/jNN/jNN.json <salida.html> --estado provisional|definitivo --hora "..."
 python3 herramientas/archivar_definitivos.py jornadas/jNN/jNN.json && python3 herramientas/app_datos.py
 ```
 Después: volcado a la app (§7), commit y push a `quiniela-prompt-v6`.
+
+**Columnas de alta probabilidad (Carlos 5/12).** El objetivo de cada boleto es la mayor P(≥13) y el mayor acierto esperado por columna, aunque las columnas varíen signos entre ellas. Una variación de signo solo entra si sube la P(≥13) del conjunto (R2) dentro de R10. Cada entrega da, por columna, su acierto esperado, y el Auditor marca las que queden por debajo de la media del boleto. **Medición pendiente M1:** ¿un mínimo de acierto esperado por sencilla sube los ≥ 12 y ≥ 13 reales? Se mide en los 133 bloques y las J23-J27 y entra solo si mejora.
 
 **Pleno con 2 marcadores (Carlos 5/12, desde la J27):** el 1.º marcador en la reducida y en la mitad de las sencillas; el 2.º en la otra mitad (J27: M-0 y M-1). Cubre ~29 % frente a ~16 % con uno.
 
@@ -105,8 +117,25 @@ Después: volcado a la app (§7), commit y push a `quiniela-prompt-v6`.
 
 ---
 
+## 5b. Control de reglas: lo esperado contra lo real (cada jornada)
+Cada regla promete un resultado. Tras cada jornada, el Científico de datos lo compara y lo apunta en `datos/control_reglas.json` y en la sección «Mediciones» de la app:
+
+| Qué se controla | Esperado (antes) | Real (después) | Alarma |
+|---|---|---|---|
+| Boleto (R2, R10, R13) | Aciertos esperados de la mejor columna y P(≥12), P(≥13) | Mejor columna jugada | 4 jornadas seguidas por debajo de la mediana esperada |
+| Signos (R5b, R9, R11, R12a/b) | Favoritos que deben acertar (suma de P) | Favoritos que aciertan | Real < esperado − 2 errores típicos en las últimas 8 jornadas |
+| X (R10, R12b, X templada) | X esperadas | X reales y X cubiertas | Ídem |
+| Pleno (R12c, 2 marcadores) | P de los 2 marcadores | Acierto del Pleno | Log-loss del Pleno peor que la alternativa en las últimas 20 jornadas |
+| Cada regla por separado | Boleto con la regla | Boleto **sin** la regla, con los resultados reales | La versión sin la regla saca más aciertos en las últimas 8 jornadas |
+
+- **Si salta una alarma, la mesa se lo dice a Carlos en el mismo día**: qué regla, cuánto falla y con qué muestra. Y empieza a buscar la sustituta (§6) con las jornadas anteriores.
+- Una jornada mala sola no es alarma: con 18 € el 13 sale cada 35-100 jornadas. Se juzga la serie.
+- Punto de partida (J19-J26, `analisis/por-que-fallamos.md`): favoritos 72 acertados frente a 61,6 esperados; mejor columna J24-J26 en el percentil 75-87 %. Hoy ninguna alarma: las reglas rinden por encima de lo prometido. El límite es el dinero, no las reglas.
+
+---
+
 ## 6. Cómo entra algo nuevo (protocolo de Mediciones)
-1. Idea con hipótesis concreta (de Carlos, de un puesto o de R8).
+1. Idea con hipótesis concreta (de Carlos, de un puesto, de R8 o de una alarma de §5b). La mesa propone reglas nuevas **siempre**, no solo cuando algo falla.
 2. El Científico la mide **fuera de muestra**, en las dos mitades, con log-loss o P(≥13) frente a lo vigente; error típico al lado.
 3. Entra solo si mejora en las dos mitades y más de 2 errores típicos. Si choca con una regla de Carlos → C2 (se le pregunta una vez).
 4. Siempre se apunta en `app/mediciones.json` (qué, muestra, resultado, entra Sí/No, script), entre o no. Un partido suelto nunca cambia una regla.
@@ -136,7 +165,8 @@ Después: volcado a la app (§7), commit y push a `quiniela-prompt-v6`.
 ## 9. Avisos obligatorios a Carlos (una línea)
 - Claude in Chrome o el navegador integrado no está encendido o no responde (y qué se usa en su lugar, p. ej. OddsPortal).
 - Falta o falla un puesto de la mesa en la jornada (cuál y qué queda sin hacer).
-- Veto del Auditor, del Risk Manager o del Analista LAE que no se pudo resolver.
+- Veto del Auditor interno, del auditor externo, del Risk Manager o del Analista LAE que no se pudo resolver, u objeción sin acuerdo.
+- Alarma de §5b: una regla rinde por debajo de lo que promete.
 
 ---
 
