@@ -90,7 +90,8 @@ def main():
     pc = [((Ys[:, None, :] == rm.a_idx(c)[None]).sum(2).max(1) >= 13).mean() for _, _, c in criba]
     orden = sorted(range(len(criba)), key=lambda k: -pc[k])[:a.top]
     ficha = b.get("ficha_favorito")
-    cands = [{"nombre": "actual", "cols": b["columnas"], "dobles": None, "triples": None, "ficha_col": None}]
+    act, jact = proteger(P, list(b["columnas"]), n_red, ficha, Ye)  # la ficha de favorito vale también para la colocación actual
+    cands = [{"nombre": "actual", "cols": act, "dobles": None, "triples": None, "ficha_col": jact}]
     for k in orden:
         dd, tri, c = criba[k]
         full = c + rm.optimizadas(P, 24 - n_red, Yo, ya=c)
@@ -107,6 +108,13 @@ def main():
     empate = [c for c in cands if c["p13"] >= mejor - 2 * se]
     el = max(empate, key=lambda c: c["ev"])
     print(f"\nEmpatan ({len(empate)}) a ±2 errores típicos ({100 * 2 * se:.3f} puntos). Gana por premio esperado: {el['nombre']}")
+    if a.guardar and el["nombre"] == "actual" and el["cols"] != b["columnas"]:
+        b["columnas"] = el["cols"]
+        b.update(p13=round(el["p13"], 4), p14=round(el["p14"], 6), p12=round(el["p12"], 4))
+        if ficha and el["ficha_col"] is not None:
+            ficha["columna"] = f"C{el['ficha_col'] + 1}"
+        json.dump(d, open(a.jornada, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+        print("Guardado en", a.jornada, "(colocación actual con la ficha de favorito)")
     if a.guardar and el["nombre"] != "actual":
         b["columnas"] = el["cols"]
         b.update(p13=round(el["p13"], 4), p14=round(el["p14"], 6), p12=round(el["p12"], 4),

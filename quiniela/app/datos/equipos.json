@@ -41,7 +41,7 @@
    "defensa": 78,
    "proximo": "Athletic – Real Madrid",
    "proximo_n": 6,
-   "p_ganar_proximo": 0.5432,
+   "p_ganar_proximo": 0.5444,
    "bajas": 1,
    "dudas": 1,
    "elo": null
@@ -110,7 +110,7 @@
    "defensa": 106,
    "proximo": "Villarreal – Real Sociedad",
    "proximo_n": 3,
-   "p_ganar_proximo": 0.202,
+   "p_ganar_proximo": 0.2068,
    "bajas": null,
    "dudas": null,
    "elo": null
@@ -156,7 +156,7 @@
    "defensa": 90,
    "proximo": "Athletic – Real Madrid",
    "proximo_n": 6,
-   "p_ganar_proximo": 0.2117,
+   "p_ganar_proximo": 0.2112,
    "bajas": null,
    "dudas": null,
    "elo": null
@@ -179,7 +179,7 @@
    "defensa": 103,
    "proximo": "Villarreal – Real Sociedad",
    "proximo_n": 3,
-   "p_ganar_proximo": 0.6001,
+   "p_ganar_proximo": 0.5907,
    "bajas": 1,
    "dudas": null,
    "elo": null
@@ -685,7 +685,7 @@
    "defensa": 118,
    "proximo": "Córdoba – Las Palmas",
    "proximo_n": 12,
-   "p_ganar_proximo": 0.4662,
+   "p_ganar_proximo": 0.4618,
    "bajas": null,
    "dudas": null,
    "elo": null
@@ -708,7 +708,7 @@
    "defensa": 94,
    "proximo": "Córdoba – Las Palmas",
    "proximo_n": 12,
-   "p_ganar_proximo": 0.2995,
+   "p_ganar_proximo": 0.3042,
    "bajas": 1,
    "dudas": 1,
    "elo": null
