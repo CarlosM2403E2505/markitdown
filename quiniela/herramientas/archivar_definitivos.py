@@ -81,7 +81,7 @@ def filas_jornada(d):
                   "casas": f'{round(pl["mercado_pleno"] * 100)} %' if pl.get("mercado_pleno") else "sin dato",
                   "mesa": f"{round(pm * 100)} %" if pm is not None else "—",
                   "signos_boleto": boleto["pleno"],
-                  "sencillas": " ".join(boleto["pleno"] for _ in cols),
+                  "sencillas": " ".join((d.get("boleto_mesa", {}).get("pleno_por_columna") or {}).get(c, boleto["pleno"]) for c in cols),
                   "resultado": pl.get("resultado_pleno")})
     # Fila final (Carlos, 23/11): acierto esperado por la mesa, de 0 a 100 (media de la prob. de lo marcado en los 15).
     probs = {p["n"]: p["p"] for p in d["partidos"]}

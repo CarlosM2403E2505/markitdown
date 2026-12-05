@@ -97,9 +97,12 @@ def main():
             (f'<b>{round(v * 100)}</b>' if x in marcados else str(round(v * 100))) for x, v in zip('1X2', probs[n])) + '</td>'
     pp = p_pleno or 0.0
 
+    _ppc = d.get("boleto_mesa", {}).get("pleno_por_columna") or {}
+
     def acierto(signos):
         """% esperado de los 15 signos acertados (0-100): media de la prob. de la mesa de lo marcado."""
-        tot = sum(sum(v for x, v in zip('1X2', probs[n]) if x in signos[n - 1]) for n in range(1, 15)) + pp
+        pc = _ppc.get(signos) if isinstance(signos, str) else None
+        tot = sum(sum(v for x, v in zip('1X2', probs[n]) if x in signos[n - 1]) for n in range(1, 15)) + (marc.get(pc, pp) if pc else pp)
         return 100 * tot / 15
 
     def tr_acierto(celdas, cols_antes=4):
@@ -160,7 +163,8 @@ def main():
     for n in range(1, 15):
         cells = "".join(f'<td class="sg{" c9" if (i and i % 8 == 0) else ""}">{c[n - 1]}</td>' for i, c in enumerate(cols))
         out.append(f'<tr><td class="n">{n}</td><td class="p">{e(partidos[n])}</td>{td_casas(n)}{td_pr(n, "")}{cells}</tr>')
-    cells = "".join(f'<td class="{"c9" if (i and i % 8 == 0) else ""}"><span class="score">{e(boleto["pleno"])}</span></td>' for i in range(len(cols)))
+    ppc = d.get("boleto_mesa", {}).get("pleno_por_columna") or {}  # Carlos 5/12: Pleno con 2 marcadores repartidos en las sencillas
+    cells = "".join(f'<td class="{"c9" if (i and i % 8 == 0) else ""}"><span class="score">{e(ppc.get(c, boleto["pleno"]))}</span></td>' for i, c in enumerate(cols))
     out.append(f'<tr class="pleno"><td class="n">P15</td><td class="p">{e(pleno["partido"])}</td>{td_pleno_casas}{td_pleno}{cells}</tr>')
     ac = [acierto(c) for c in cols]
     cells = "".join(f'<td class="{"c9" if (i and i % 8 == 0) else ""}"><b>{v:.0f}</b></td>' for i, v in enumerate(ac))

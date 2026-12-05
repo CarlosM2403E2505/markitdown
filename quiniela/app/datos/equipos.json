@@ -110,7 +110,7 @@
    "defensa": 106,
    "proximo": "Villarreal – Real Sociedad",
    "proximo_n": 3,
-   "p_ganar_proximo": 0.2068,
+   "p_ganar_proximo": 0.2323,
    "bajas": null,
    "dudas": null,
    "elo": null
@@ -179,7 +179,7 @@
    "defensa": 103,
    "proximo": "Villarreal – Real Sociedad",
    "proximo_n": 3,
-   "p_ganar_proximo": 0.5907,
+   "p_ganar_proximo": 0.5595,
    "bajas": 1,
    "dudas": null,
    "elo": null
@@ -202,7 +202,7 @@
    "defensa": 117,
    "proximo": "Racing – Deportivo",
    "proximo_n": 1,
-   "p_ganar_proximo": 0.2605,
+   "p_ganar_proximo": 0.2507,
    "bajas": null,
    "dudas": null,
    "elo": null
@@ -225,7 +225,7 @@
    "defensa": 149,
    "proximo": "Racing – Deportivo",
    "proximo_n": 1,
-   "p_ganar_proximo": 0.4901,
+   "p_ganar_proximo": 0.5011,
    "bajas": 1,
    "dudas": null,
    "elo": null
@@ -317,7 +317,7 @@
    "defensa": 87,
    "proximo": "Getafe – Valencia",
    "proximo_n": 7,
-   "p_ganar_proximo": 0.4378,
+   "p_ganar_proximo": 0.4351,
    "bajas": 1,
    "dudas": null,
    "elo": null
@@ -432,7 +432,7 @@
    "defensa": 102,
    "proximo": "Getafe – Valencia",
    "proximo_n": 7,
-   "p_ganar_proximo": 0.2291,
+   "p_ganar_proximo": 0.2338,
    "bajas": 3,
    "dudas": null,
    "elo": null
@@ -685,7 +685,7 @@
    "defensa": 118,
    "proximo": "Córdoba – Las Palmas",
    "proximo_n": 12,
-   "p_ganar_proximo": 0.4618,
+   "p_ganar_proximo": 0.4672,
    "bajas": null,
    "dudas": null,
    "elo": null
@@ -708,7 +708,7 @@
    "defensa": 94,
    "proximo": "Córdoba – Las Palmas",
    "proximo_n": 12,
-   "p_ganar_proximo": 0.3042,
+   "p_ganar_proximo": 0.3,
    "bajas": 1,
    "dudas": 1,
    "elo": null

@@ -783,6 +783,22 @@
    "origen": "Repaso de madrugada (Carlos)",
    "aporte": "Cuotas OddsPortal de las 02:17: ningún movimiento de 3 puntos o más (máx. Villarreal, 1 punto); R11 igual. Bajas del Barça ya en la cuota (1,15). Boleto del viernes se mantiene (R13: misma P(≥13), más premio esperado). Pleno M-0.",
    "cambia": "No"
+  },
+  {
+   "id": "datos-nuevos-pleno-0512",
+   "fecha": "2026-12-05 03:20",
+   "jornada": 27,
+   "origen": "Hilo «Buscar datos nuevos para acertar el Pleno»",
+   "aporte": "Medidos fuera de muestra (2.526 partidos) hándicap asiático, descanso, tiros a puerta, sesgo de goles y movimiento del más/menos: ninguno mejora el Pleno de las casas (R12c, acierta 15,7 %). Todo lo que llega tras sellar vale +0,004. Sin regla nueva.",
+   "cambia": "No"
+  },
+  {
+   "id": "j27-definitivo-0512",
+   "fecha": "2026-12-05 11:45",
+   "jornada": 27,
+   "origen": "Definitivo",
+   "aporte": "Definitivo J27: Reducida 1 (triples Getafe, Ceuta, Sabadell y Sporting) + 15 sencillas, 18 €. Villarreal cae a 47 % (R11). Pleno con 2 marcadores (Carlos): M-0 en la reducida y 8 sencillas, M-1 en 7. P(≥13) 0,92 %.",
+   "cambia": "Sí"
   }
  ]
 }
