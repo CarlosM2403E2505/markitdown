@@ -1,0 +1,74 @@
+{
+ "rows": [
+  {
+   "id": "dc-pleno-0512",
+   "fecha": "2026-12-05 20:30",
+   "jornada": 27,
+   "medicion": "Dixon-Coles en el Pleno (sube 0-0 y 1-1 frente a Poisson)",
+   "muestra": "5.894 partidos Primera/Segunda: ajuste 2019-23 (3.368), prueba 2023-26 (2.526)",
+   "resultado": "rho −0,05. Log-loss −0,0002 ± 0,0008 (no mejora). Acierta 15,7 → 15,3 % con 1 marcador y 28,7 → 28,5 % con 2. J27 Sevilla–Málaga igual: M-0 16,2 %, M-1 13,4 %.",
+   "entra": "No",
+   "script": "modelo/dixon_coles_pleno.py"
+  },
+  {
+   "id": "fallos-0512",
+   "fecha": "2026-12-05 17:30",
+   "jornada": 27,
+   "medicion": "Por qué fallamos: esperado vs real y minuto a minuto (12 factores)",
+   "muestra": "J19-J26 (112 partidos) y 2.525 partidos 2023-26 (ESPN); prueba fuera de muestra 824 partidos 2025-26",
+   "resultado": "Favorito acertó 72 (61,6 esperadas); mejores columnas en percentil 75-87 %. Mejor factor +0,0017 de log-loss (ruido, ee ~0,002). Afilar las P de las casas no es estable.",
+   "entra": "No",
+   "script": "modelo/fallos/"
+  },
+  {
+   "id": "datos-pleno-0512",
+   "fecha": "2026-12-05 12:00",
+   "jornada": 27,
+   "medicion": "Datos nuevos para el Pleno (hándicap asiático, descanso, xG pobre, sesgo de goles, movimiento del más/menos)",
+   "muestra": "Prueba 2023-26 (2.526 partidos)",
+   "resultado": "Hándicap asiático +0,0003 ± 0,0003; el resto, ruido o peor. Base R12c acierta el 15,7 %. Lo que llega tras el jueves vale +0,004 como mucho.",
+   "entra": "No",
+   "script": "modelo/datos_nuevos_pleno.py"
+  },
+  {
+   "id": "r12c-0312",
+   "fecha": "2026-12-03 20:44",
+   "jornada": 27,
+   "medicion": "R12c Pleno al estilo casas (λ del 1X2 + más/menos 2,5)",
+   "muestra": "2.526 partidos 2023-26; frente a la mesa en 580 partidos 2024-26",
+   "resultado": "Log-loss 2,5735 (solo 1X2) → 2,5436; frente a la mesa +0,022 ± 0,011. J27: Pleno M-0.",
+   "entra": "Sí (aprobada por Carlos)",
+   "script": "herramientas/pleno_casas.py"
+  },
+  {
+   "id": "r12ab-0312",
+   "fecha": "2026-12-03 20:00",
+   "jornada": 27,
+   "medicion": "R12a/b medir como las casas: Shin y X del favorito 65-75 %",
+   "muestra": "5.894 partidos Primera/Segunda 2019-26 (football-data)",
+   "resultado": "Shin para quitar margen; con favorito 65-75 % en Liga la X sale menos de lo que dicen las cuotas → X ×0,82. Modelos propios no ganan a la cuota de cierre.",
+   "entra": "Sí",
+   "script": "modelo/medir_como_casas.py"
+  },
+  {
+   "id": "r11-0312",
+   "fecha": "2026-12-03 21:40",
+   "jornada": 27,
+   "medicion": "R11 movimiento de cuotas (favorito que se aleja ≥ 4 puntos)",
+   "muestra": "5.878 partidos 2019-26: ajuste 2019-23, prueba 2023-26 (259 casos)",
+   "resultado": "Mezcla 40 % apertura: log-loss 1,0196 → 1,0178 fuera de muestra; el favorito que se aleja ≥ 6 pts gana 45,6 % (cierre decía 41,2 %).",
+   "entra": "Sí",
+   "script": "modelo/movimiento_cuotas.py"
+  },
+  {
+   "id": "r10-0312",
+   "fecha": "2026-12-03 18:00",
+   "jornada": 27,
+   "medicion": "R10 coherencia de columnas (≤ X esperadas y ≤ 4 cambios por sencilla)",
+   "muestra": "133 bloques reales J19-J26",
+   "resultado": "P(≥13) 0,59 → 0,66 %; columnas con ≥ 12: 22 → 24; quita las columnas de 7+ cambios, que casi nunca ganan.",
+   "entra": "Sí",
+   "script": "modelo/backtest_r10.py"
+  }
+ ]
+}

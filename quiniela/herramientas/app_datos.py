@@ -177,6 +177,8 @@ def main():
     novedades = _leer(ruta_nov)["rows"] if os.path.exists(ruta_nov) else []
     ruta_def = os.path.join(RAIZ, "app", "definitivos.json")
     definitivos = _leer(ruta_def)["rows"] if os.path.exists(ruta_def) else []
+    ruta_med = os.path.join(RAIZ, "app", "mediciones.json")  # Carlos 5/12: «Mediciones por jornada»
+    mediciones = _leer(ruta_med)["rows"] if os.path.exists(ruta_med) else []
 
     apuestas, bank = _apuestas_y_bank()
     ruta_c = os.path.join(RAIZ, "datos", "cuotas_bet365", "historico.json")
@@ -199,7 +201,7 @@ def main():
     equipos = app_equipos.construir()
     print(f"equipos: {len(equipos)} filas")
     for nombre, filas in (("jornadas", jornadas), ("partidos", partidos), ("sueltas", sueltas), ("bajas", bajas), ("novedades", novedades), ("definitivos", definitivos),
-                         ("apuestas", apuestas), ("bank", bank), ("cuotas", cuotas), ("cuotas_hist", cuotas_hist)):
+                         ("apuestas", apuestas), ("bank", bank), ("cuotas", cuotas), ("cuotas_hist", cuotas_hist), ("mediciones", mediciones)):
         with open(os.path.join(salida, f"{nombre}.json"), "w", encoding="utf-8") as f:
             json.dump({"rows": filas}, f, ensure_ascii=False, indent=1)
         print(f"{nombre}: {len(filas)} filas")
