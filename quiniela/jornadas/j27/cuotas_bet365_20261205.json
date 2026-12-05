@@ -1,0 +1,141 @@
+{
+ "fuente": "bet365.es",
+ "leido_el": "2026-12-05 10:45 (Claude in Chrome de Carlos)",
+ "partidos": [
+  {
+   "n": 1,
+   "partido": "Racing – Deportivo",
+   "cuotas": {
+    "1X2|1": 2.25,
+    "1X2|X": 3.7,
+    "1X2|2": 2.9
+   }
+  },
+  {
+   "n": 2,
+   "partido": "Rayo – Levante",
+   "cuotas": {
+    "1X2|1": 1.8,
+    "1X2|X": 3.9,
+    "1X2|2": 4.2
+   }
+  },
+  {
+   "n": 3,
+   "partido": "Villarreal – Real Sociedad",
+   "cuotas": {
+    "1X2|1": 2.0,
+    "1X2|X": 4.1,
+    "1X2|2": 3.25
+   }
+  },
+  {
+   "n": 4,
+   "partido": "Barcelona – Celta",
+   "cuotas": {
+    "1X2|1": 1.12,
+    "1X2|X": 9.0,
+    "1X2|2": 15.0
+   }
+  },
+  {
+   "n": 5,
+   "partido": "Osasuna – Elche",
+   "cuotas": {
+    "1X2|1": 1.95,
+    "1X2|X": 3.5,
+    "1X2|2": 3.75
+   }
+  },
+  {
+   "n": 6,
+   "partido": "Athletic – Real Madrid",
+   "cuotas": {
+    "1X2|1": 5.0,
+    "1X2|X": 4.75,
+    "1X2|2": 1.55
+   }
+  },
+  {
+   "n": 7,
+   "partido": "Getafe – Valencia",
+   "cuotas": {
+    "1X2|1": 2.62,
+    "1X2|X": 2.87,
+    "1X2|2": 3.0
+   }
+  },
+  {
+   "n": 8,
+   "partido": "Atlético – Betis",
+   "cuotas": {
+    "1X2|1": 1.57,
+    "1X2|X": 4.33,
+    "1X2|2": 5.25
+   }
+  },
+  {
+   "n": 9,
+   "partido": "Burgos – Cádiz",
+   "cuotas": {
+    "1X2|1": 1.95,
+    "1X2|X": 3.25,
+    "1X2|2": 4.2
+   }
+  },
+  {
+   "n": 10,
+   "partido": "Castellón – Almería",
+   "cuotas": {
+    "1X2|1": 1.72,
+    "1X2|X": 3.75,
+    "1X2|2": 4.5
+   }
+  },
+  {
+   "n": 11,
+   "partido": "Ceuta – Albacete",
+   "cuotas": {
+    "1X2|1": 2.87,
+    "1X2|X": 3.5,
+    "1X2|2": 2.3
+   }
+  },
+  {
+   "n": 12,
+   "partido": "Córdoba – Las Palmas",
+   "cuotas": {
+    "1X2|1": 1.72,
+    "1X2|X": 4.0,
+    "1X2|2": 4.2
+   }
+  },
+  {
+   "n": 13,
+   "partido": "Sabadell – Eibar",
+   "cuotas": {
+    "1X2|1": 2.62,
+    "1X2|X": 3.1,
+    "1X2|2": 2.75
+   }
+  },
+  {
+   "n": 14,
+   "partido": "Sporting – Granada",
+   "cuotas": {
+    "1X2|1": 2.3,
+    "1X2|X": 3.2,
+    "1X2|2": 3.1
+   }
+  },
+  {
+   "n": 15,
+   "partido": "Sevilla – Málaga",
+   "cuotas": {
+    "1X2|1": 1.42,
+    "1X2|X": 4.5,
+    "1X2|2": 7.5
+   }
+  }
+ ]
+}
