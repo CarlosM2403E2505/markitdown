@@ -807,6 +807,14 @@
    "origen": "Repaso partido a partido (bet365 Chrome 10:45 + prensa)",
    "aporte": "bet365 10:45 confirma la lectura de OddsPortal (Villarreal 56→48 %, R11; Ceuta 2 sube a 41 %, Sabadell–Eibar abierto). Bajas revisadas: Barça con muchas bajas y canteranos (X protegida), Villarreal con 5 lesionados, Atlético sin Lookman ni Sørloth, Ceuta y Cádiz con Copa y prórroga el miércoles, Elche sin Buonanotte; sin avisos de tiempo. Todo ya está en las cuotas: el definitivo publicado es igual o mejor también con bet365 (P(≥13) 0,88 % frente a 0,84 % de la alternativa). Sin cambios.",
    "cambia": "No"
+  },
+  {
+   "id": "fallos-0512",
+   "fecha": "2026-12-05 17:30",
+   "jornada": 27,
+   "origen": "Estudio «por qué fallamos» (minuto a minuto)",
+   "aporte": "J19-J26: el favorito acertó 72 veces (61,6 esperadas) y las mejores columnas quedaron por encima de su media (percentil 75-87 %): no es mala suerte ni sesgo. En 2.525 partidos, el 25 % cambia de signo tras el 75'; 12 factores del minuto a minuto probados fuera de muestra no mejoran la cuota. Con 18 € el 13 sale ~1 vez cada 35-100 jornadas. Sin regla nueva.",
+   "cambia": "No"
   }
  ]
 }

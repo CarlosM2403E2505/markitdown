@@ -1,0 +1,450 @@
+{
+ "esperado_vs_real": [
+  {
+   "j": "j19",
+   "n": 14,
+   "fav_esp": 7.1,
+   "fav_acierto": 10,
+   "sorpresas": 2,
+   "sorpresas_esp": 2.8,
+   "z_sorpresa": 1.39,
+   "mejor_columna": 11,
+   "mejor_esperada": null,
+   "percentil": null,
+   "dist_mejor": null
+  },
+  {
+   "j": "j20",
+   "n": 14,
+   "fav_esp": 7.0,
+   "fav_acierto": 6,
+   "sorpresas": 3,
+   "sorpresas_esp": 3.4,
+   "z_sorpresa": -0.51,
+   "mejor_columna": 7,
+   "mejor_esperada": null,
+   "percentil": null,
+   "dist_mejor": null
+  },
+  {
+   "j": "j21",
+   "n": 14,
+   "fav_esp": 6.9,
+   "fav_acierto": 7,
+   "sorpresas": 3,
+   "sorpresas_esp": 2.9,
+   "z_sorpresa": 0.16,
+   "mejor_columna": 9,
+   "mejor_esperada": null,
+   "percentil": null,
+   "dist_mejor": null
+  },
+  {
+   "j": "j22",
+   "n": 14,
+   "fav_esp": 8.4,
+   "fav_acierto": 11,
+   "sorpresas": 2,
+   "sorpresas_esp": 3.3,
+   "z_sorpresa": 1.17,
+   "mejor_columna": 12,
+   "mejor_esperada": null,
+   "percentil": null,
+   "dist_mejor": null
+  },
+  {
+   "j": "j23",
+   "n": 14,
+   "fav_esp": 8.0,
+   "fav_acierto": 9,
+   "sorpresas": 2,
+   "sorpresas_esp": 3.2,
+   "z_sorpresa": 1.13,
+   "mejor_columna": 11,
+   "mejor_esperada": null,
+   "percentil": null,
+   "dist_mejor": null
+  },
+  {
+   "j": "j24",
+   "n": 14,
+   "fav_esp": 8.4,
+   "fav_acierto": 9,
+   "sorpresas": 3,
+   "sorpresas_esp": 2.7,
+   "z_sorpresa": 0.18,
+   "mejor_columna": 11,
+   "mejor_esperada": 10.6,
+   "percentil": 0.75325,
+   "dist_mejor": {
+    "6": 0.001,
+    "7": 0.008,
+    "8": 0.042,
+    "9": 0.15,
+    "10": 0.257,
+    "11": 0.295,
+    "12": 0.185,
+    "13": 0.056,
+    "14": 0.006
+   }
+  },
+  {
+   "j": "j25",
+   "n": 14,
+   "fav_esp": 7.7,
+   "fav_acierto": 9,
+   "sorpresas": 2,
+   "sorpresas_esp": 2.4,
+   "z_sorpresa": -0.18,
+   "mejor_columna": 10,
+   "mejor_esperada": 9.5,
+   "percentil": 0.76225,
+   "dist_mejor": {
+    "5": 0.001,
+    "6": 0.012,
+    "7": 0.061,
+    "8": 0.166,
+    "9": 0.254,
+    "10": 0.268,
+    "11": 0.161,
+    "12": 0.063,
+    "13": 0.013,
+    "14": 0.001
+   }
+  },
+  {
+   "j": "j26",
+   "n": 14,
+   "fav_esp": 8.1,
+   "fav_acierto": 11,
+   "sorpresas": 3,
+   "sorpresas_esp": 3.5,
+   "z_sorpresa": 1.36,
+   "mejor_columna": 11,
+   "mejor_esperada": 9.9,
+   "percentil": 0.8695,
+   "dist_mejor": {
+    "5": 0.0,
+    "6": 0.007,
+    "7": 0.031,
+    "8": 0.116,
+    "9": 0.211,
+    "10": 0.28,
+    "11": 0.225,
+    "12": 0.103,
+    "13": 0.026,
+    "14": 0.001
+   }
+  }
+ ],
+ "fallos_nuestros_minuto": [
+  {
+   "j": "j23",
+   "n": 2,
+   "partido": "Rayo – Valencia",
+   "P": [
+    49,
+    27,
+    24
+   ],
+   "fav": "1",
+   "res": "2",
+   "marcador": "0-1",
+   "minuto": "41' gol V"
+  },
+  {
+   "j": "j23",
+   "n": 5,
+   "partido": "Racing – Real Sociedad",
+   "P": [
+    30,
+    23,
+    47
+   ],
+   "fav": "2",
+   "res": "1",
+   "marcador": "3-2",
+   "minuto": "6' gol L · 8' gol L · 45'+1' gol V · 60' gol V · 68' gol L (pen)"
+  },
+  {
+   "j": "j23",
+   "n": 8,
+   "partido": "Tenerife – Mallorca",
+   "P": [
+    28,
+    29,
+    43
+   ],
+   "fav": "2",
+   "res": "X",
+   "marcador": "0-0",
+   "minuto": "sin goles"
+  },
+  {
+   "j": "j23",
+   "n": 9,
+   "partido": "Sporting – Las Palmas",
+   "P": [
+    45,
+    27,
+    28
+   ],
+   "fav": "1",
+   "res": "2",
+   "marcador": "0-2",
+   "minuto": "35' gol V · 81' gol V"
+  },
+  {
+   "j": "j23",
+   "n": 14,
+   "partido": "Tenerife F – Madrid CFF",
+   "P": [
+    52,
+    26,
+    22
+   ],
+   "fav": "1",
+   "res": "2",
+   "marcador": "0-3",
+   "minuto": "sin goles"
+  },
+  {
+   "j": "j24",
+   "n": 1,
+   "partido": "Arsenal – Dortmund",
+   "P": [
+    65,
+    20,
+    15
+   ],
+   "fav": "1",
+   "res": "X",
+   "marcador": "1-1",
+   "minuto": "10' gol L · 55' gol V"
+  },
+  {
+   "j": "j24",
+   "n": 3,
+   "partido": "Man. City – Nápoles",
+   "P": [
+    74,
+    15,
+    11
+   ],
+   "fav": "1",
+   "res": "X",
+   "marcador": "2-2",
+   "minuto": "55' gol V · 67' gol L · 76' gol V · 86' gol L"
+  },
+  {
+   "j": "j24",
+   "n": 10,
+   "partido": "PSG – Roma",
+   "P": [
+    67,
+    20,
+    14
+   ],
+   "fav": "1",
+   "res": "X",
+   "marcador": "2-2",
+   "minuto": "5' gol V · 31' gol L · 62' gol L (pen) · 78' gol V (pen)"
+  },
+  {
+   "j": "j24",
+   "n": 11,
+   "partido": "Shakhtar – Fenerbahçe",
+   "P": [
+    37,
+    27,
+    36
+   ],
+   "fav": "1",
+   "res": "2",
+   "marcador": "0-1",
+   "minuto": "56' gol V"
+  },
+  {
+   "j": "j24",
+   "n": 12,
+   "partido": "Sporting CP – Man. United",
+   "P": [
+    38,
+    26,
+    36
+   ],
+   "fav": "1",
+   "res": "X",
+   "marcador": "2-2",
+   "minuto": "33' gol L (pen) · 48' gol V (pen) · 50' gol V · 80' gol L · 90'+3' roja V"
+  },
+  {
+   "j": "j25",
+   "n": 1,
+   "partido": "Betis – Rayo",
+   "P": [
+    59,
+    23,
+    18
+   ],
+   "fav": "1",
+   "res": "2",
+   "marcador": "0-1",
+   "minuto": "72' gol V"
+  },
+  {
+   "j": "j25",
+   "n": 4,
+   "partido": "Real Madrid – Alavés",
+   "P": [
+    84,
+    9,
+    6
+   ],
+   "fav": "1",
+   "res": "2",
+   "marcador": "1-2",
+   "minuto": "22' gol V · 61' gol V · 69' gol L · 88' roja L"
+  },
+  {
+   "j": "j25",
+   "n": 5,
+   "partido": "Valencia – Osasuna",
+   "P": [
+    44,
+    30,
+    26
+   ],
+   "fav": "1",
+   "res": "X",
+   "marcador": "1-1",
+   "minuto": "63' gol V · 74' gol L"
+  },
+  {
+   "j": "j25",
+   "n": 8,
+   "partido": "Real Sociedad – Sevilla",
+   "P": [
+    45,
+    26,
+    29
+   ],
+   "fav": "1",
+   "res": "2",
+   "marcador": "2-4",
+   "minuto": "2' gol V · 37' gol V · 49' gol L · 84' gol V · 90' gol L · 90'+6' gol V"
+  },
+  {
+   "j": "j25",
+   "n": 13,
+   "partido": "Mallorca – Castellón",
+   "P": [
+    40,
+    29,
+    31
+   ],
+   "fav": "1",
+   "res": "X",
+   "marcador": "0-0",
+   "minuto": "41' roja L"
+  }
+ ],
+ "factores_minuto_test2526": {
+  "favwin|fav_ventaja_perdida": [
+   0.07548569295841047,
+   -0.0006655211897261815
+  ],
+  "favwin|fav_goles_tardios_contra": [
+   -0.04619510025587756,
+   0.0002252457260158991
+  ],
+  "favwin|fav_goles_tardios_favor": [
+   -0.0800824189181818,
+   0.0022162525065947403
+  ],
+  "favwin|fav_rojas": [
+   0.12831897168591905,
+   0.0026574857844174904
+  ],
+  "favwin|fav_remontadas": [
+   -0.00033994917593977163,
+   6.455991858889121e-06
+  ],
+  "favwin|fav_empates_tardios": [
+   0.016467801734231423,
+   -0.00056941477832817
+  ],
+  "favwin|riv_ventaja_perdida": [
+   -0.11186827108498079,
+   -0.0017195971436574364
+  ],
+  "favwin|riv_goles_tardios_contra": [
+   0.0038432024825439414,
+   0.00011106834843621627
+  ],
+  "favwin|riv_goles_tardios_favor": [
+   -0.08092818718049222,
+   0.0016096052416076922
+  ],
+  "favwin|riv_rojas": [
+   -0.012946103381334891,
+   -0.00017290380146917084
+  ],
+  "favwin|riv_remontadas": [
+   -0.012086344607417454,
+   -4.819382724008392e-07
+  ],
+  "favwin|riv_empates_tardios": [
+   -0.03144915770739623,
+   -0.00015712524087108104
+  ],
+  "draw|fav_ventaja_perdida": [
+   -0.047704616051826125,
+   4.3611023039846764e-05
+  ],
+  "draw|fav_goles_tardios_contra": [
+   0.08901570102675158,
+   0.0005997607127459226
+  ],
+  "draw|fav_goles_tardios_favor": [
+   0.037455198018312624,
+   0.0008850546735174047
+  ],
+  "draw|fav_rojas": [
+   -0.08423366041870715,
+   0.0007780699575864469
+  ],
+  "draw|fav_remontadas": [
+   -0.020581821504887222,
+   -2.557914479051071e-05
+  ],
+  "draw|fav_empates_tardios": [
+   -0.03286861011956311,
+   -0.0005552594533286825
+  ],
+  "draw|riv_ventaja_perdida": [
+   0.0716088393963703,
+   8.814071428353554e-05
+  ],
+  "draw|riv_goles_tardios_contra": [
+   0.022130467048866072,
+   -0.0007109511211365049
+  ],
+  "draw|riv_goles_tardios_favor": [
+   0.02087100137497296,
+   -8.858733184513579e-05
+  ],
+  "draw|riv_rojas": [
+   0.11123727828981259,
+   -0.0015571115433643534
+  ],
+  "draw|riv_remontadas": [
+   -0.05140591444018742,
+   0.0006939806044832242
+  ],
+  "draw|riv_empates_tardios": [
+   -0.01915324832059578,
+   0.00010654546731958536
+  ]
+ }
+}
