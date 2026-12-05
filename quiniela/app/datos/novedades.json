@@ -823,6 +823,14 @@
    "origen": "Medición Dixon-Coles (Pleno)",
    "aporte": "Dixon-Coles (corrección de 0-0/1-1) medido fuera de muestra en 2.526 partidos 2023-26: no mejora el Pleno de las casas (log-loss −0,0002 ± 0,0008; acierto 15,7 → 15,3 %). No entra. Pleno J27 Sevilla–Málaga sin cambios: M-0 16,2 % y M-1 13,4 %, los dos que ya llevamos.",
    "cambia": "No"
+  },
+  {
+   "id": "j28-01",
+   "fecha": "2026-12-05 21:05",
+   "jornada": 28,
+   "origen": "Apertura J28 (mesa, sáb 5/12)",
+   "aporte": "Lista J28 europea (quiniela15, B): Champions mar-mié, EL y Conference jue; Pleno Barcelona–Man City (mar 21:00); definitivo mar 8/12 16:30. Cuotas OddsPortal de los 15 (R5b, Shin) y % LAE. Provisional: Reducida 2 (dobles 1-2 en Man Utd, Betis, Dortmund, PSV, Lens, Arsenal, Marsella) + 8 sencillas, 18 €, P(≥13) 2,1 %; Pleno M-1 y M-2 (mesa 10,9 + 9,3 %). Auditor externo: veto por orden de sencillas, corregido.",
+   "cambia": "Sí"
   }
  ]
 }

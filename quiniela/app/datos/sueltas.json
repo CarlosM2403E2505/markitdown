@@ -359,6 +359,46 @@
    "partido": "Racing – Deportivo",
    "p": 0.867,
    "resultado": null
+  },
+  {
+   "jornada": 28,
+   "n": 1,
+   "apuesta": "Marca el Villarreal",
+   "partido": "Villarreal – Sabah",
+   "p": 0.948,
+   "resultado": null
+  },
+  {
+   "jornada": 28,
+   "n": 2,
+   "apuesta": "Marca el Real Sociedad",
+   "partido": "Real Sociedad – Torreense",
+   "p": 0.939,
+   "resultado": null
+  },
+  {
+   "jornada": 28,
+   "n": 3,
+   "apuesta": "Marca el Barcelona",
+   "partido": "Barcelona – Man City",
+   "p": 0.897,
+   "resultado": null
+  },
+  {
+   "jornada": 28,
+   "n": 4,
+   "apuesta": "Marca el Man United",
+   "partido": "Man United – Leipzig",
+   "p": 0.894,
+   "resultado": null
+  },
+  {
+   "jornada": 28,
+   "n": 5,
+   "apuesta": "Marca el Liverpool",
+   "partido": "Liverpool – Oporto",
+   "p": 0.867,
+   "resultado": null
   }
  ]
 }

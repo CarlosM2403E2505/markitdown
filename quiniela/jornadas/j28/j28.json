@@ -1,0 +1,1095 @@
+{
+ "jornada": 28,
+ "fechas": "8-10/12/2026",
+ "tipo": "Europea (Champions mar-mié, Europa League y Conference jue); Pleno Barcelona–Man City",
+ "cierre": "martes 8/12 18:45 (quiniela15)",
+ "primer_partido": "mar 8/12 18:45",
+ "definitivo": "mar 8/12 16:30",
+ "estado": "Provisional (sábado 5/12)",
+ "presupuesto": 18,
+ "lista": "quiniela15.com/pronostico-quiniela, 5/12/2026 (B); falta confirmar con loteriasyapuestas.es (A)",
+ "datos_modelo": {
+  "fichero": "euro_j24.json + 36 resultados (J27)",
+  "hasta": "22/11 (+ Liga a 3/12)",
+  "huecos": "UEFA J5 (24-26/11) y ligas extranjeras 23/11-5/12 sin cargar"
+ },
+ "partidos": [
+  {
+   "n": 1,
+   "partido": "Villarreal – Sabah",
+   "competicion": "Champions",
+   "hora": "mar 8/12 18:45",
+   "p": [
+    0.8077,
+    0.118,
+    0.0743
+   ],
+   "xg": [
+    2.961,
+    0.886
+   ],
+   "ajuste": [
+    1.0,
+    1.0
+   ],
+   "bajas": "",
+   "n_partidos_datos": [
+    102,
+    58
+   ],
+   "forma_favorito": 9,
+   "mk": {
+    "Mas 2.5": 0.7385,
+    "Ambos marcan": 0.5573,
+    "Menos 3.5": 0.4641,
+    "Local marca": 0.9482,
+    "Visit marca": 0.5877
+   },
+   "mercado_oddsportal": [
+    0.8191,
+    0.1124,
+    0.0686
+   ],
+   "mercado": [
+    0.8191,
+    0.1124,
+    0.0686
+   ],
+   "mercado_fuente": "oddsportal.com listados Champions, Europa y Conference Leagu",
+   "publico": [
+    78,
+    13,
+    8
+   ]
+  },
+  {
+   "n": 2,
+   "partido": "Man United – Leipzig",
+   "competicion": "Champions",
+   "hora": "mar 8/12 21:00",
+   "p": [
+    0.5711,
+    0.1947,
+    0.2342
+   ],
+   "xg": [
+    2.241,
+    1.426
+   ],
+   "ajuste": [
+    1.0,
+    1.0
+   ],
+   "bajas": "",
+   "n_partidos_datos": [
+    105,
+    90
+   ],
+   "forma_favorito": 2,
+   "mk": {
+    "Mas 2.5": 0.709,
+    "Ambos marcan": 0.6789,
+    "Menos 3.5": 0.501,
+    "Local marca": 0.8937,
+    "Visit marca": 0.7597
+   },
+   "mercado_oddsportal": [
+    0.4763,
+    0.2214,
+    0.3023
+   ],
+   "mercado": [
+    0.4763,
+    0.2214,
+    0.3023
+   ],
+   "mercado_fuente": "oddsportal.com listados Champions, Europa y Conference Leagu",
+   "publico": [
+    47,
+    23,
+    30
+   ]
+  },
+  {
+   "n": 3,
+   "partido": "Roma – Sporting CP",
+   "competicion": "Champions",
+   "hora": "mar 8/12 21:00",
+   "p": [
+    0.4767,
+    0.2281,
+    0.2952
+   ],
+   "xg": [
+    1.759,
+    1.358
+   ],
+   "ajuste": [
+    1.0,
+    1.0
+   ],
+   "bajas": "",
+   "n_partidos_datos": [
+    103,
+    104
+   ],
+   "forma_favorito": 13,
+   "mk": {
+    "Mas 2.5": 0.6026,
+    "Ambos marcan": 0.615,
+    "Menos 3.5": 0.621,
+    "Local marca": 0.8278,
+    "Visit marca": 0.7429
+   },
+   "mercado_oddsportal": [
+    0.6299,
+    0.1993,
+    0.1708
+   ],
+   "mercado": [
+    0.6299,
+    0.1993,
+    0.1708
+   ],
+   "mercado_fuente": "oddsportal.com listados Champions, Europa y Conference Leagu",
+   "publico": [
+    60,
+    22,
+    18
+   ]
+  },
+  {
+   "n": 4,
+   "partido": "Aston Villa – PSG",
+   "competicion": "Champions",
+   "hora": "mar 8/12 21:00",
+   "p": [
+    0.3687,
+    0.2237,
+    0.4076
+   ],
+   "xg": [
+    1.629,
+    1.717
+   ],
+   "ajuste": [
+    1.0,
+    1.0
+   ],
+   "bajas": "",
+   "n_partidos_datos": [
+    103,
+    115
+   ],
+   "forma_favorito": 15,
+   "mk": {
+    "Mas 2.5": 0.6496,
+    "Ambos marcan": 0.6594,
+    "Menos 3.5": 0.5703,
+    "Local marca": 0.8038,
+    "Visit marca": 0.8204
+   },
+   "mercado_oddsportal": [
+    0.2558,
+    0.224,
+    0.5202
+   ],
+   "mercado": [
+    0.2558,
+    0.224,
+    0.5202
+   ],
+   "mercado_fuente": "oddsportal.com listados Champions, Europa y Conference Leagu",
+   "publico": [
+    26,
+    24,
+    49
+   ]
+  },
+  {
+   "n": 5,
+   "partido": "Nápoles – Brujas",
+   "competicion": "Champions",
+   "hora": "mar 8/12 21:00",
+   "p": [
+    0.455,
+    0.2304,
+    0.3147
+   ],
+   "xg": [
+    1.712,
+    1.403
+   ],
+   "ajuste": [
+    1.0,
+    1.0
+   ],
+   "bajas": "",
+   "n_partidos_datos": [
+    99,
+    95
+   ],
+   "forma_favorito": 8,
+   "mk": {
+    "Mas 2.5": 0.6022,
+    "Ambos marcan": 0.6181,
+    "Menos 3.5": 0.6214,
+    "Local marca": 0.8195,
+    "Visit marca": 0.7542
+   },
+   "mercado_oddsportal": [
+    0.5492,
+    0.216,
+    0.2348
+   ],
+   "mercado": [
+    0.5492,
+    0.216,
+    0.2348
+   ],
+   "mercado_fuente": "oddsportal.com listados Champions, Europa y Conference Leagu",
+   "publico": [
+    52,
+    24,
+    24
+   ]
+  },
+  {
+   "n": 6,
+   "partido": "Betis – Como",
+   "competicion": "Champions",
+   "hora": "mié 9/12 18:45",
+   "p": [
+    0.3445,
+    0.2449,
+    0.4106
+   ],
+   "xg": [
+    1.363,
+    1.503
+   ],
+   "ajuste": [
+    1.0,
+    1.0
+   ],
+   "bajas": "",
+   "n_partidos_datos": [
+    110,
+    91
+   ],
+   "forma_favorito": 12,
+   "mk": {
+    "Mas 2.5": 0.546,
+    "Ambos marcan": 0.5785,
+    "Menos 3.5": 0.6773,
+    "Local marca": 0.7441,
+    "Visit marca": 0.7775
+   },
+   "mercado_oddsportal": [
+    0.3631,
+    0.2434,
+    0.3936
+   ],
+   "mercado": [
+    0.3631,
+    0.2434,
+    0.3936
+   ],
+   "mercado_fuente": "oddsportal.com listados Champions, Europa y Conference Leagu",
+   "publico": [
+    35,
+    26,
+    39
+   ]
+  },
+  {
+   "n": 7,
+   "partido": "Dortmund – Inter",
+   "competicion": "Champions",
+   "hora": "mié 9/12 21:00",
+   "p": [
+    0.3824,
+    0.223,
+    0.3946
+   ],
+   "xg": [
+    1.67,
+    1.698
+   ],
+   "ajuste": [
+    1.0,
+    1.0
+   ],
+   "bajas": "",
+   "n_partidos_datos": [
+    106,
+    116
+   ],
+   "forma_favorito": 10,
+   "mk": {
+    "Mas 2.5": 0.6541,
+    "Ambos marcan": 0.6632,
+    "Menos 3.5": 0.5654,
+    "Local marca": 0.8118,
+    "Visit marca": 0.8169
+   },
+   "mercado_oddsportal": [
+    0.3803,
+    0.2394,
+    0.3803
+   ],
+   "mercado": [
+    0.3803,
+    0.2394,
+    0.3803
+   ],
+   "mercado_fuente": "oddsportal.com listados Champions, Europa y Conference Leagu",
+   "publico": [
+    37,
+    26,
+    37
+   ]
+  },
+  {
+   "n": 8,
+   "partido": "PSV – Atlético",
+   "competicion": "Champions",
+   "hora": "mié 9/12 21:00",
+   "p": [
+    0.3766,
+    0.2095,
+    0.4139
+   ],
+   "xg": [
+    1.826,
+    1.915
+   ],
+   "ajuste": [
+    1.0,
+    1.0
+   ],
+   "bajas": "",
+   "n_partidos_datos": [
+    105,
+    120
+   ],
+   "forma_favorito": 9,
+   "mk": {
+    "Mas 2.5": 0.7214,
+    "Ambos marcan": 0.7153,
+    "Menos 3.5": 0.4857,
+    "Local marca": 0.8389,
+    "Visit marca": 0.8526
+   },
+   "mercado_oddsportal": [
+    0.2797,
+    0.2243,
+    0.496
+   ],
+   "mercado": [
+    0.2797,
+    0.2243,
+    0.496
+   ],
+   "mercado_fuente": "oddsportal.com listados Champions, Europa y Conference Leagu",
+   "publico": [
+    28,
+    24,
+    48
+   ]
+  },
+  {
+   "n": 9,
+   "partido": "Liverpool – Oporto",
+   "competicion": "Champions",
+   "hora": "mié 9/12 21:00",
+   "p": [
+    0.6034,
+    0.2057,
+    0.1909
+   ],
+   "xg": [
+    2.019,
+    1.081
+   ],
+   "ajuste": [
+    1.0,
+    1.0
+   ],
+   "bajas": "",
+   "n_partidos_datos": [
+    112,
+    93
+   ],
+   "forma_favorito": 12,
+   "mk": {
+    "Mas 2.5": 0.5988,
+    "Ambos marcan": 0.5729,
+    "Menos 3.5": 0.6249,
+    "Local marca": 0.8672,
+    "Visit marca": 0.6607
+   },
+   "mercado_oddsportal": [
+    0.6522,
+    0.1978,
+    0.1499
+   ],
+   "mercado": [
+    0.6522,
+    0.1978,
+    0.1499
+   ],
+   "mercado_fuente": "oddsportal.com listados Champions, Europa y Conference Leagu",
+   "publico": [
+    62,
+    20,
+    18
+   ]
+  },
+  {
+   "n": 10,
+   "partido": "Lens – Bodø/Glimt",
+   "competicion": "Champions",
+   "hora": "mié 9/12 21:00",
+   "p": [
+    0.4528,
+    0.221,
+    0.3262
+   ],
+   "xg": [
+    1.821,
+    1.533
+   ],
+   "ajuste": [
+    1.0,
+    1.0
+   ],
+   "bajas": "",
+   "n_partidos_datos": [
+    85,
+    100
+   ],
+   "forma_favorito": 7,
+   "mk": {
+    "Mas 2.5": 0.6514,
+    "Ambos marcan": 0.6573,
+    "Menos 3.5": 0.5684,
+    "Local marca": 0.8381,
+    "Visit marca": 0.7842
+   },
+   "mercado_oddsportal": [
+    0.4345,
+    0.2414,
+    0.3241
+   ],
+   "mercado": [
+    0.4345,
+    0.2414,
+    0.3241
+   ],
+   "mercado_fuente": "oddsportal.com listados Champions, Europa y Conference Leagu",
+   "publico": [
+    42,
+    25,
+    32
+   ]
+  },
+  {
+   "n": 11,
+   "partido": "Arsenal – Real Madrid",
+   "competicion": "Champions",
+   "hora": "mié 9/12 21:00",
+   "p": [
+    0.5137,
+    0.2358,
+    0.2505
+   ],
+   "xg": [
+    1.694,
+    1.133
+   ],
+   "ajuste": [
+    1.0,
+    1.0
+   ],
+   "bajas": "",
+   "n_partidos_datos": [
+    155,
+    122
+   ],
+   "forma_favorito": 13,
+   "mk": {
+    "Mas 2.5": 0.5368,
+    "Ambos marcan": 0.5532,
+    "Menos 3.5": 0.686,
+    "Local marca": 0.8161,
+    "Visit marca": 0.6779
+   },
+   "mercado_oddsportal": [
+    0.4452,
+    0.2301,
+    0.3247
+   ],
+   "mercado": [
+    0.4452,
+    0.2301,
+    0.3247
+   ],
+   "mercado_fuente": "oddsportal.com listados Champions, Europa y Conference Leagu",
+   "publico": [
+    44,
+    25,
+    32
+   ]
+  },
+  {
+   "n": 12,
+   "partido": "Marsella – Celta",
+   "competicion": "Europa League",
+   "hora": "jue 10/12 18:45",
+   "p": [
+    0.5008,
+    0.2265,
+    0.2727
+   ],
+   "xg": [
+    1.793,
+    1.29
+   ],
+   "ajuste": [
+    1.0,
+    1.0
+   ],
+   "bajas": "",
+   "n_partidos_datos": [
+    89,
+    94
+   ],
+   "forma_favorito": 15,
+   "mk": {
+    "Mas 2.5": 0.5953,
+    "Ambos marcan": 0.6042,
+    "Menos 3.5": 0.6285,
+    "Local marca": 0.8336,
+    "Visit marca": 0.7248
+   },
+   "mercado_oddsportal": [
+    0.3938,
+    0.2809,
+    0.3253
+   ],
+   "mercado": [
+    0.3938,
+    0.2809,
+    0.3253
+   ],
+   "mercado_fuente": "oddsportal.com listados Champions, Europa y Conference Leagu",
+   "publico": [
+    40,
+    29,
+    32
+   ]
+  },
+  {
+   "n": 13,
+   "partido": "Real Sociedad – Torreense",
+   "competicion": "Europa League",
+   "hora": "jue 10/12 21:00",
+   "p": [
+    0.7654,
+    0.1362,
+    0.0984
+   ],
+   "xg": [
+    2.799,
+    0.991
+   ],
+   "ajuste": [
+    1.0,
+    1.0
+   ],
+   "bajas": "",
+   "n_partidos_datos": [
+    107,
+    3
+   ],
+   "forma_favorito": 3,
+   "mk": {
+    "Mas 2.5": 0.7294,
+    "Ambos marcan": 0.5904,
+    "Menos 3.5": 0.4757,
+    "Local marca": 0.9391,
+    "Visit marca": 0.6287
+   },
+   "mercado_oddsportal": [
+    0.7863,
+    0.1449,
+    0.0688
+   ],
+   "mercado": [
+    0.7863,
+    0.1449,
+    0.0688
+   ],
+   "mercado_fuente": "oddsportal.com listados Champions, Europa y Conference Leagu",
+   "publico": [
+    76,
+    16,
+    8
+   ]
+  },
+  {
+   "n": 14,
+   "partido": "Getafe – Inter d'Escaldes",
+   "competicion": "Conference League",
+   "hora": "jue 10/12 18:45",
+   "p": [
+    0.669,
+    0.2034,
+    0.1276
+   ],
+   "xg": [
+    1.919,
+    0.733
+   ],
+   "ajuste": [
+    1.0,
+    1.0
+   ],
+   "bajas": "",
+   "n_partidos_datos": [
+    93,
+    37
+   ],
+   "forma_favorito": 4,
+   "mk": {
+    "Mas 2.5": 0.4945,
+    "Ambos marcan": 0.4433,
+    "Menos 3.5": 0.7247,
+    "Local marca": 0.8532,
+    "Visit marca": 0.5196
+   },
+   "mercado_oddsportal": [
+    0.8118,
+    0.1291,
+    0.059
+   ],
+   "mercado": [
+    0.8118,
+    0.1291,
+    0.059
+   ],
+   "mercado_fuente": "oddsportal.com listados Champions, Europa y Conference Leagu",
+   "publico": [
+    79,
+    14,
+    7
+   ]
+  }
+ ],
+ "pleno": {
+  "n": 15,
+  "partido": "Barcelona – Man City",
+  "competicion": "Champions",
+  "hora": "mar 8/12 21:00",
+  "p": [
+   0.5007,
+   0.1943,
+   0.305
+  ],
+  "lambda_local": 2.277,
+  "lambda_visitante": 1.789,
+  "factor_x": 1.0,
+  "bajas": "",
+  "mk": {
+   "Mas 2.5": 0.7714,
+   "Ambos marcan": 0.7474,
+   "Menos 3.5": 0.4207,
+   "Local marca": 0.8974,
+   "Visit marca": 0.8329
+  },
+  "mercado": [
+   0.4986,
+   0.206,
+   0.2954
+  ],
+  "mercado_fuente": "oddsportal.com listados Champions, Europa y Conference Leagu",
+  "mercado_oddsportal": [
+   0.4986,
+   0.206,
+   0.2954
+  ],
+  "cats": {
+   "0-0": 0.0277,
+   "0-1": 0.04,
+   "0-2": 0.032,
+   "0-M": 0.0303,
+   "1-0": 0.0508,
+   "1-1": 0.0784,
+   "1-2": 0.0641,
+   "1-M": 0.0582,
+   "2-0": 0.0494,
+   "2-1": 0.0808,
+   "2-2": 0.0675,
+   "2-M": 0.0624,
+   "M-0": 0.0674,
+   "M-1": 0.1088,
+   "M-2": 0.0931,
+   "M-M": 0.089
+  },
+  "marcador_mesa": "M-1",
+  "publico_q15": {
+   "M-1": 22,
+   "M-2": 19,
+   "2-1": 14
+  }
+ },
+ "sueltas": [
+  {
+   "partido": "Villarreal – Sabah",
+   "apuesta": "Marca el Villarreal",
+   "p": 0.948
+  },
+  {
+   "partido": "Real Sociedad – Torreense",
+   "apuesta": "Marca el Real Sociedad",
+   "p": 0.939
+  },
+  {
+   "partido": "Barcelona – Man City",
+   "apuesta": "Marca el Barcelona",
+   "p": 0.897
+  },
+  {
+   "partido": "Man United – Leipzig",
+   "apuesta": "Marca el Man United",
+   "p": 0.894
+  },
+  {
+   "partido": "Liverpool – Oporto",
+   "apuesta": "Marca el Liverpool",
+   "p": 0.867
+  }
+ ],
+ "empates": {
+  "x_esperadas": 2.9,
+  "p_ninguna_x": 0.0377
+ },
+ "boleto_mesa": {
+  "reglas": "herramientas/reglas_mesa.py (R1-R7, 22/11/2026; R5b casas 24/11)",
+  "probabilidad": "casas en 14 partidos, mesa en el resto",
+  "formato": "Reducida 2 (7 dobles) + 8 sencillas optimizadas",
+  "apuestas": 24,
+  "coste": 18.0,
+  "columnas": [
+   "11121111111111",
+   "11121112122211",
+   "11121121112211",
+   "11121122121111",
+   "11121211121211",
+   "11121212112111",
+   "11121221122111",
+   "11121222111211",
+   "12121111122111",
+   "12121112111211",
+   "12121121121211",
+   "12121122112111",
+   "12121211112211",
+   "12121212121111",
+   "12121221111111",
+   "12121222122211",
+   "11112222111111",
+   "11121212111X11",
+   "11111122X11111",
+   "11221222121X11",
+   "11112212122111",
+   "11XXX212111111",
+   "11X1221211111X",
+   "11211212X1111X"
+  ],
+  "pleno": "M-1",
+  "p14": 0.001349,
+  "p13": 0.021,
+  "p12": 0.1134,
+  "comparativa": [
+   {
+    "formato": "Reducida 3 (3 dobles + 3 triples) · 24 ap.",
+    "apuestas": 24,
+    "coste": 18.0,
+    "p14": 0.00156,
+    "p13": 0.02415,
+    "p12": 0.11415,
+    "p10": 0.58375,
+    "cumple_R3": false,
+    "incumple": [
+     [
+      3,
+      1.0,
+      0.85
+     ],
+     [
+      4,
+      1.0,
+      0.75
+     ],
+     [
+      5,
+      1.0,
+      0.85
+     ],
+     [
+      8,
+      1.0,
+      0.75
+     ],
+     [
+      9,
+      1.0,
+      0.95
+     ],
+     [
+      14,
+      1.0,
+      0.95
+     ]
+    ]
+   },
+   {
+    "formato": "Reducida 2 (7 dobles) · 16 ap.",
+    "apuestas": 16,
+    "coste": 12.0,
+    "p14": 0.001119,
+    "p13": 0.0178,
+    "p12": 0.0954,
+    "p10": 0.5232,
+    "cumple_R3": false,
+    "incumple": [
+     [
+      3,
+      1.0,
+      0.85
+     ],
+     [
+      4,
+      1.0,
+      0.75
+     ],
+     [
+      5,
+      1.0,
+      0.85
+     ],
+     [
+      9,
+      1.0,
+      0.95
+     ],
+     [
+      14,
+      1.0,
+      0.95
+     ]
+    ]
+   },
+   {
+    "formato": "Reducida 2 (7 dobles) + 8 sencillas optimizadas",
+    "apuestas": 24,
+    "coste": 18.0,
+    "p14": 0.001349,
+    "p13": 0.02105,
+    "p12": 0.11335,
+    "p10": 0.59365,
+    "cumple_R3": true,
+    "incumple": []
+   },
+   {
+    "formato": "Reducida 1 (4 triples) · 9 ap.",
+    "apuestas": 9,
+    "coste": 6.75,
+    "p14": 0.000718,
+    "p13": 0.01075,
+    "p12": 0.065,
+    "p10": 0.4519,
+    "cumple_R3": false,
+    "incumple": [
+     [
+      2,
+      1.0,
+      0.75
+     ],
+     [
+      3,
+      1.0,
+      0.85
+     ],
+     [
+      4,
+      1.0,
+      0.75
+     ],
+     [
+      5,
+      1.0,
+      0.85
+     ],
+     [
+      8,
+      1.0,
+      0.75
+     ],
+     [
+      9,
+      1.0,
+      0.95
+     ],
+     [
+      11,
+      1.0,
+      0.75
+     ],
+     [
+      14,
+      1.0,
+      0.95
+     ]
+    ]
+   },
+   {
+    "formato": "Reducida 1 (4 triples) + 15 sencillas optimizadas",
+    "apuestas": 24,
+    "coste": 18.0,
+    "p14": 0.001296,
+    "p13": 0.0201,
+    "p12": 0.11015,
+    "p10": 0.61115,
+    "cumple_R3": false,
+    "incumple": [
+     [
+      9,
+      0.958,
+      0.95
+     ],
+     [
+      14,
+      0.958,
+      0.95
+     ]
+    ]
+   }
+  ],
+  "pleno_por_columna": {
+   "11112222111111": "M-1",
+   "11121212111X11": "M-2",
+   "11111122X11111": "M-1",
+   "11112212122111": "M-2",
+   "11221222121X11": "M-1",
+   "11XXX212111111": "M-2",
+   "11X1221211111X": "M-1",
+   "11211212X1111X": "M-2"
+  },
+  "pleno_nota": "Pleno con 2 marcadores (Carlos 5/12): M-1 en la reducida y en las sencillas C1, C3, C4, C7; M-2 en C2, C5, C6, C8 (orden de la página, por acierto esperado). Mesa M-1 10.9 % + M-2 9.3 % = 20.2 %. R12c (casas) pendiente del más/menos 2,5 de bet365."
+ },
+ "publico": {
+  "fuente": "quiniela15.com/pronostico-quiniela, columna APU (% apostado), sábado 5/12/2026 21:00 (B)",
+  "porcentajes": {
+   "1": {
+    "lae": [
+     78,
+     13,
+     8
+    ]
+   },
+   "2": {
+    "lae": [
+     47,
+     23,
+     30
+    ]
+   },
+   "3": {
+    "lae": [
+     60,
+     22,
+     18
+    ]
+   },
+   "4": {
+    "lae": [
+     26,
+     24,
+     49
+    ]
+   },
+   "5": {
+    "lae": [
+     52,
+     24,
+     24
+    ]
+   },
+   "6": {
+    "lae": [
+     35,
+     26,
+     39
+    ]
+   },
+   "7": {
+    "lae": [
+     37,
+     26,
+     37
+    ]
+   },
+   "8": {
+    "lae": [
+     28,
+     24,
+     48
+    ]
+   },
+   "9": {
+    "lae": [
+     62,
+     20,
+     18
+    ]
+   },
+   "10": {
+    "lae": [
+     42,
+     25,
+     32
+    ]
+   },
+   "11": {
+    "lae": [
+     44,
+     25,
+     32
+    ]
+   },
+   "12": {
+    "lae": [
+     40,
+     29,
+     32
+    ]
+   },
+   "13": {
+    "lae": [
+     76,
+     16,
+     8
+    ]
+   },
+   "14": {
+    "lae": [
+     79,
+     14,
+     7
+    ]
+   }
+  }
+ }
+}

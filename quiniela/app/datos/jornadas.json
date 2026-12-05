@@ -248,6 +248,27 @@
    "log_loss_mercado": null,
    "log_loss_publico": null,
    "premio": null
+  },
+  {
+   "jornada": 28,
+   "fechas": "8-10/12/2026",
+   "tipo": "Europea (Champions mar-mié, Europa League y Conference jue); Pleno Barcelona–Man City",
+   "estado": "Provisional (sábado 5/12)",
+   "boleto": "Reducida 2 (7 dobles) + 8 sencillas optimizadas",
+   "coste": 18.0,
+   "p14": 0.00067,
+   "p13": 0.01151,
+   "p10": 0.5007,
+   "mejor_columna": null,
+   "sueltas_aciertos": null,
+   "sueltas_total": null,
+   "sueltas_p_todas": 0.6189,
+   "pleno_jugado": "M-1",
+   "pleno_resultado": null,
+   "log_loss_modelo": null,
+   "log_loss_mercado": null,
+   "log_loss_publico": null,
+   "premio": null
   }
  ]
 }

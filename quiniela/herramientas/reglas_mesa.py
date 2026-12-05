@@ -46,7 +46,7 @@ import boletos_oficiales as bo
 
 S = "1X2"
 PRECIO = 0.75
-PRESUPUESTO_MAX = 36.0  # Carlos 24/11: J24 a 36 € (antes 18 €)
+PRESUPUESTO_MAX = 18.0  # C1: tope 18 € (Carlos 22/11); la J24 subió a 36 € solo esa jornada
 TOPES = [(0.45, 0.60), (0.55, 0.75), (0.65, 0.90), (1.01, 1.00)]  # (P favorito por debajo de, tope)
 TOPES_R10 = [(0.45, 0.75), (0.55, 0.85), (0.65, 0.95), (1.01, 1.00)]  # con R10 (3/12): reparto medido, sin amontonar cambios
 N_MUESTRAS = 20000

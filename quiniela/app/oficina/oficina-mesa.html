@@ -127,29 +127,29 @@ footer{font-size:.82rem;color:var(--muted);border-top:1px solid var(--line);padd
 <!-- DATOS: lo único que se toca en cada repaso (procedimiento en quiniela/CLAUDE.md §4 «Oficina de la mesa») -->
 <script type="application/json" id="datos">
 {
- "actualizado": "sáb 5/12/2026 · 11:45 (hora peninsular)",
- "jornada": "J27",
- "resumen": "QUINIELA DEFINITIVA de la J27. Cuotas de OddsPortal de las 10:46: el Villarreal cae al 47 % (R11). La mesa pasa a Reducida 1 (triples en Getafe, Ceuta, Sabadell y Sporting) + 15 sencillas, 18 €. Pleno con 2 marcadores, como pidió Carlos: M-0 y M-1. Ahora la mesa espera los resultados.",
+ "actualizado": "sáb 5/12/2026 · 21:10 (hora peninsular)",
+ "jornada": "J28",
+ "resumen": "J28 abierta (europea: Champions mar-mié, Europa League y Conference jue; Pleno Barcelona–Man City). Provisional con cuotas de OddsPortal: Reducida 2 + 8 sencillas, 18 €, Pleno M-1 y M-2. La J27 sigue en juego hasta el lunes (boleto sin tocar). Definitivo: mar 8/12 16:30.",
  "tablero": [
   {
-   "v": "Reducida 1 + 15 sencillas",
-   "t": "Definitivo · 24 apuestas · 18 €"
+   "v": "Reducida 2 + 8 sencillas",
+   "t": "Provisional · 24 apuestas · 18 €"
   },
   {
-   "v": "M-0 / M-1",
-   "t": "Pleno en 2 marcadores · ~30 % cubierto"
+   "v": "M-1 / M-2",
+   "t": "Pleno en 2 marcadores · ~20 % cubierto"
   },
   {
-   "v": "0,92 %",
-   "t": "P(≥13) · viernes 0,83 %"
+   "v": "2,1 %",
+   "t": "P(≥13) con las casas"
   },
   {
-   "v": "Chrome: sin conexión",
-   "t": "cuotas por OddsPortal 10:46"
+   "v": "Chrome: conectado",
+   "t": "OddsPortal pide verificación de edad: cuotas por curl"
   },
   {
-   "v": "Sáb 5/12 · 14:00",
-   "t": "Primer partido"
+   "v": "Mar 8/12 · 18:45",
+   "t": "Primer partido · definitivo 16:30"
   }
  ],
  "cadena": [
@@ -223,22 +223,14 @@ footer{font-size:.82rem;color:var(--muted);border-top:1px solid var(--line);padd
    "ini": "D",
    "rol": "Cruza los aportes y firma",
    "estado": "done",
-   "ahora": "Sin tarea abierta: definitivo publicado.",
+   "ahora": "Provisional J28 firmado tras el auditor externo.",
    "ultimo": [
     [
-     "21:15",
-     "Provisional 3: Reducida 2 con Sporting–Granada en 1X (casas 28 % en X y en 2) + 8 sencillas, 18 €, X del Barça en C20, Pleno M-1. Artefacto (v35) y app al día."
-    ],
-    [
-     "vie 18:20",
-     "Repaso firmado: boleto con sencillas nuevas, X del Barça en C22, Pleno M-0, 18 €. Artefacto v38 y app al día."
-    ],
-    [
-     "sáb 11:45",
-     "QUINIELA DEFINITIVA firmada y publicada (artefacto v39, app)."
+     "sáb 21:05",
+     "Provisional J28 firmado: Reducida 2 + 8 sencillas, 18 €, Pleno M-1/M-2. Artefacto y app al día."
     ]
    ],
-   "activa": "Resultados de la J27.",
+   "activa": "Repaso del lunes y definitivo del martes 16:30.",
    "datos": [
     "j27.json",
     "mesa-0312.md",
@@ -253,23 +245,15 @@ footer{font-size:.82rem;color:var(--muted);border-top:1px solid var(--line);padd
    "nombre": "Investigador",
    "ini": "IN",
    "rol": "Bajas, sanciones y calendario",
-   "estado": "done",
-   "ahora": "Sin tarea abierta.",
+   "estado": "wait",
+   "ahora": "Sin tarea abierta: bajas A/B de la J28 aún sin leer.",
    "ultimo": [
     [
-     "15:20",
-     "Yamal, baja oficial hasta 2027 (parte médico, clase A) → factor 0,95 al Barça en bajas.json. Calendario Champions: Barça–City mar 8/12, Arsenal–Madrid y PSV–Atlético mié 9, Betis–Como mié 9, Villarreal–Sabah mar 8."
-    ],
-    [
-     "vie 17:50",
-     "Repaso de bajas: ninguna noticia A/B nueva desde el jueves (Yamal ya en el precio)."
-    ],
-    [
-     "sáb 10:48",
-     "Villarreal sin Diatta, Saliba, Foyth, Veiga y Akhomach (clase C, ya en la cuota). Rayo sin bajas A/B."
+     "sáb 21:05",
+     "Lista J28 comprobada en quiniela15 (B); bajas pendientes."
     ]
    ],
-   "activa": "Onces oficiales antes de cada partido.",
+   "activa": "Convocatorias y bajas A/B (lun-mar); ficha de Villarreal y Real Sociedad (fijos).",
    "datos": [
     "bajas.json",
     "partes médicos (A)",
@@ -285,15 +269,15 @@ footer{font-size:.82rem;color:var(--muted);border-top:1px solid var(--line);padd
    "nombre": "Periodista deportivo",
    "ini": "PD",
    "rol": "Contexto y autopsia de rojos (R8)",
-   "estado": "done",
-   "ahora": "Sin tarea abierta en la J27: todavía no hay partidos jugados.",
+   "estado": "wait",
+   "ahora": "Sin tarea abierta.",
    "ultimo": [
     [
-     "15:20",
-     "Con el Investigador: Málaga colista (5 puntos, 0 victorias) y cambio de entrenador, clase C (no mueve precio)."
+     "sáb 21:05",
+     "Sin aporte en la J28."
     ]
    ],
-   "activa": "Cada rojo de la J26 cuando entren los resultados que faltan (5 de Copa del jueves y Pleno Barça–Atlético), y los de la J27 desde el sábado.",
+   "activa": "Rojos de la J27 (autopsia R8 tras el lunes).",
    "datos": [
     "autopsias.json",
     "prompt de Google (R8)"
@@ -307,19 +291,15 @@ footer{font-size:.82rem;color:var(--muted);border-top:1px solid var(--line);padd
    "nombre": "Científico de datos",
    "ini": "CD",
    "rol": "Datos limpios y forma (Flashscore)",
-   "estado": "done",
-   "ahora": "Sin tarea abierta esta noche.",
+   "estado": "wait",
+   "ahora": "Sin tarea abierta.",
    "ultimo": [
     [
-     "15:15",
-     "Modelo con 36 resultados hasta el 2/12; la Copa de la J26 fuera, como pidió Carlos."
-    ],
-    [
-     "15:20",
-     "Sevilla en casa 3-2-2, 0 de 7 con 3+ goles; Málaga fuera 0-2-5. Alertas: Ceuta colista y favorito de las casas, Sabadell 57 % de X en casa, Granada 3.º visita al Sporting."
+     "sáb 21:05",
+     "Datos del modelo hasta 22/11 (+ Liga a 3/12); UEFA J5 sin cargar."
     ]
    ],
-   "activa": "Resultados nuevos antes del repaso del viernes.",
+   "activa": "Resultados de la J27 y de la UEFA J5 antes del definitivo.",
    "datos": [
     "resultados_extra_0312.json",
     "euro_j24",
@@ -335,22 +315,14 @@ footer{font-size:.82rem;color:var(--muted);border-top:1px solid var(--line);padd
    "ini": "CO",
    "rol": "Cuotas sin margen (R5b, R9)",
    "estado": "done",
-   "ahora": "Sin tarea abierta.",
+   "ahora": "Cuotas OddsPortal de los 15 en j28.json (R5b, Shin).",
    "ultimo": [
     [
-     "21:05",
-     "bet365 de los 15 partidos leído en Chrome. Barça 1,12, ya con Yamal fuera de la cuota."
-    ],
-    [
-     "vie 17:50",
-     "OddsPortal de los 15 (cuotas medias) guardado en cuotas_oddsportal_0412.json; con Shin (R12a). Chrome no estaba conectado."
-    ],
-    [
-     "sáb 10:46",
-     "OddsPortal de los 15 (cuotas_oddsportal_0512b.json). Villarreal 56 → 47 % desde el jueves; el resto se mueve ≤ 3 puntos."
+     "sáb 21:05",
+     "OddsPortal 21:05 de los 15 (Champions, EL, Conference); % LAE de quiniela15."
     ]
    ],
-   "activa": "Resultados de la jornada.",
+   "activa": "bet365 y más/menos 2,5 del Pleno (R12c) en el repaso.",
    "datos": [
     "chrome_0312_2105.json",
     "cuotas_bet365_20261203.json",
@@ -365,23 +337,15 @@ footer{font-size:.82rem;color:var(--muted);border-top:1px solid var(--line);padd
    "nombre": "Trader",
    "ini": "TR",
    "rol": "Movimientos de cuota e integridad",
-   "estado": "done",
-   "ahora": "Sin tarea abierta.",
+   "estado": "wait",
+   "ahora": "Apertura J28 = OddsPortal sáb 21:05.",
    "ultimo": [
     [
-     "21:15",
-     "bet365 guardado en el histórico de cuotas como apertura de la J27."
-    ],
-    [
-     "vie 18:00",
-     "R11: el favorito de la apertura cae ≥4 puntos en Ceuta–Albacete y Sabadell–Eibar → boleto con última + 0,4·(apertura − última). Villarreal cae unos 4 puntos (56→52), justo por debajo."
-    ],
-    [
-     "sáb 10:50",
-     "R11 en Villarreal, Ceuta y Sabadell (caída del favorito ≥ 4 puntos desde la apertura)."
+     "sáb 21:05",
+     "Apertura registrada para R11."
     ]
    ],
-   "activa": "Cierre: guardar las cuotas finales en el histórico.",
+   "activa": "Caída ≥ 4 puntos de un favorito antes del martes.",
    "datos": [
     "historico.json (bet365)",
     "cuotas_bet365_20261203.json"
@@ -396,22 +360,14 @@ footer{font-size:.82rem;color:var(--muted);border-top:1px solid var(--line);padd
    "ini": "MA",
    "rol": "Precio del modelo y del Pleno",
    "estado": "done",
-   "ahora": "Sin tarea abierta.",
+   "ahora": "Modelo UEFA J28 corrido; Pleno de la mesa M-1 10,9 % / M-2 9,3 %.",
    "ultimo": [
     [
-     "21:15",
-     "Marcador correcto de bet365: M-0 15,6 %, M-1 12,4 %. Mesa: M-1 11,8 % y M-0 11,8 %. Manda la mesa."
-    ],
-    [
-     "vie 18:10",
-     "Pleno R12c (1X2 + más/menos 2,5 de las casas): M-0 16,2 %, M-1 13,4 % → M-0."
-    ],
-    [
-     "sáb 11:25",
-     "Pleno con 2 marcadores (Carlos): M-0 16,2 % en la reducida y 8 sencillas, M-1 13,4 % en 7."
+     "sáb 21:05",
+     "Modelo UEFA (T=1,05, X ×1,0) y Pleno de la mesa."
     ]
    ],
-   "activa": "Resultado del Pleno (lun 21:00).",
+   "activa": "Más/menos 2,5 de las casas para R12c.",
    "datos": [
     "j27_run.py",
     "j27.json",
@@ -427,22 +383,14 @@ footer{font-size:.82rem;color:var(--muted);border-top:1px solid var(--line);padd
    "ini": "FI",
    "rol": "Robustez y Monte Carlo del boleto",
    "estado": "done",
-   "ahora": "Sin tarea abierta.",
+   "ahora": "Boleto por reglas_mesa: Reducida 2 + 8 sencillas, P(≥13) 2,1 %.",
    "ultimo": [
     [
-     "21:15",
-     "reglas_mesa.py con las cuotas de bet365: Sporting–Granada a 1X; la X del Barça pasa de C21 a C20 (R10, máximo 4 cambios). P(≥13) 0,79 %."
-    ],
-    [
-     "vie 18:15",
-     "reglas_mesa + desempate_lae: Reducida 2 + 8 sencillas nuevas, X del Barça en C22, R3 y R10 cumplidos. P(≥13) 0,76 → 0,83 %."
-    ],
-    [
-     "sáb 11:20",
-     "reglas_mesa: Reducida 1 (4 triples) + 15 sencillas, P(≥13) 0,92 % frente a 0,76 % del boleto del viernes con las cuotas nuevas. Ninguna sencilla repetida."
+     "sáb 21:05",
+     "Reducida 2 (dobles 1-2 en 7 partidos) + 8 sencillas, R10 ok. Seguro de favoritos: no aplica (3)."
     ]
    ],
-   "activa": "Resultados: columnas muertas.",
+   "activa": "Cambio de una P ≥ 3 puntos.",
    "datos": [
     "reglas_mesa.py",
     "j27.json"
@@ -457,18 +405,14 @@ footer{font-size:.82rem;color:var(--muted);border-top:1px solid var(--line);padd
    "ini": "AU",
    "rol": "Comprueba cada número (veto)",
    "estado": "done",
-   "ahora": "Sin tarea abierta.",
+   "ahora": "Auditor externo: veto por orden de sencillas, corregido y verificado.",
    "ultimo": [
     [
-     "15:20",
-     "Cuotas y fuentes comprobadas. H2 (goles del grande en casa) ya se probó el 26/11 y se rechazó: no se reabre por un partido."
-    ],
-    [
-     "sáb 11:40",
-     "Boleto revisado: 18 €, reducción oficial LAE, R10 cumplido, ninguna sencilla repetida con la reducida."
+     "sáb 21:05",
+     "Coste, reducida LAE, R10, P(≥13) exacta 2,14 % y Pleno ✓; orden de sencillas corregido."
     ]
    ],
-   "activa": "Cualquier dato nuevo o boleto nuevo; siempre antes del definitivo.",
+   "activa": "Cada provisional y el definitivo.",
    "datos": [
     "informe del Auditor",
     "autopsias.json"
@@ -482,22 +426,14 @@ footer{font-size:.82rem;color:var(--muted);border-top:1px solid var(--line);padd
    "ini": "RM",
    "rol": "Presupuesto, vetos y bank",
    "estado": "done",
-   "ahora": "Sin tarea abierta: 18 € y nada que vetar.",
+   "ahora": "18 € (C1).",
    "ultimo": [
     [
-     "15:07",
-     "Carlos: «18 entonces». La J27 va a 18 € y se cierra la pregunta de 36 €."
-    ],
-    [
-     "15:20",
-     "Bank en 513 €: ninguna apuesta de la J26 con cuota leída."
-    ],
-    [
-     "vie 18:15",
-     "18 € confirmados; nada que vetar."
+     "sáb 21:05",
+     "Tope 18 € comprobado; constante del código vuelta a 18 €."
     ]
    ],
-   "activa": "Un boleto nuevo o una apuesta suelta con cuota de bet365 que pase la mínima (1,80).",
+   "activa": "Sueltas bet365 con el definitivo.",
    "datos": [
     "tope 18 €",
     "bank.json",
@@ -511,15 +447,15 @@ footer{font-size:.82rem;color:var(--muted);border-top:1px solid var(--line);padd
    "nombre": "Analista LAE",
    "ini": "AL",
    "rol": "Norma, calendario y botes (veto)",
-   "estado": "wait",
-   "ahora": "En espera: lista oficial y cierre ya fijados, sin avisos de LAE.",
+   "estado": "done",
+   "ahora": "Lista J28 y cierre mar 8/12 18:45 (quiniela15).",
    "ultimo": [
     [
-     "3/12",
-     "Lista de la J27 (B), primer partido sáb 14:00 → definitivo 11:45, bote 1,9 M€. Reducida 2 es reducción autorizada LAE."
+     "sáb 21:05",
+     "Lista y horarios J28; falta confirmar en loteriasyapuestas.es (A)."
     ]
    ],
-   "activa": "Un aviso de LAE de aplazamiento, sustitución o sorteo de un partido.",
+   "activa": "Lista oficial A y aplazamientos.",
    "datos": [
     "analista_lae.py",
     "lae-a-fondo.md"
@@ -533,22 +469,14 @@ footer{font-size:.82rem;color:var(--muted);border-top:1px solid var(--line);padd
    "ini": "AP",
    "rol": "% del público y premios esperados",
    "estado": "done",
-   "ahora": "Sin tarea abierta.",
+   "ahora": "R13: la colocación actual gana (premio esperado 27,3 €).",
    "ultimo": [
     [
-     "21:05",
-     "% del público en quiniela15. Pleno: el público juega M-1 ~17 % y M-0 ~11 %."
-    ],
-    [
-     "vie 18:15",
-     "R13: desempate por % LAE entre colocaciones con igual P(≥13). Solo elige entre empatadas."
-    ],
-    [
-     "sáb 11:20",
-     "R13: la colocación nueva gana por P(≥13) (no hay empate con la del viernes)."
+     "sáb 21:05",
+     "R13 con % LAE de quiniela15: sin cambio de colocación."
     ]
    ],
-   "activa": "Escrutinio.",
+   "activa": "% LAE nuevo antes del definitivo.",
    "datos": [
     "chrome_0312_2105.json (publico_lae)",
     "premios.json"
@@ -595,58 +523,28 @@ footer{font-size:.82rem;color:var(--muted);border-top:1px solid var(--line);padd
  "agenda": [
   [
    "past",
-   "jue 3/12 14:56",
-   "Carlos: «juntos por el pleno». Arranca la mesa de la J27."
+   "sáb 5/12 20:52",
+   "Carlos: «Empezamos con la jornada número 28». Usa todo lo acumulado; v9 como mejoras."
   ],
   [
    "past",
-   "jue 3/12 15:07",
-   "Carlos fija 18 € para la J27."
+   "sáb 5/12 21:05",
+   "Lista J28, cuotas OddsPortal y % LAE; provisional Reducida 2 + 8 sencillas, Pleno M-1/M-2."
   ],
   [
-   "past",
-   "jue 3/12 15:20",
-   "Mesa completa: boleto sin cambios, Pleno M-1."
-  ],
-  [
-   "past",
-   "jue 3/12 17:50",
-   "Primer repaso del jueves: mismo boleto, P(≥13) 0,73 %."
-  ],
-  [
-   "past",
-   "jue 3/12 21:00",
-   "Chrome encendido: bet365, marcador correcto del Pleno y % del público."
-  ],
-  [
-   "past",
-   "jue 3/12 21:15",
-   "Provisional 3: Sporting 1X, X del Barça en C20, P(≥13) 0,79 %."
-  ],
-  [
-   "past",
-   "vie 4/12 18:00",
-   "Repaso: R11 en Ceuta y Sabadell, sencillas nuevas, Pleno M-0, P(≥13) 0,83 %."
-  ],
-  [
-   "past",
-   "sáb 5/12 02:20",
-   "Repaso de madrugada (Carlos): sin cambios."
-  ],
-  [
-   "past",
-   "sáb 5/12 11:45",
-   "Quiniela definitiva publicada: Reducida 1 + 15 sencillas, Pleno M-0/M-1."
+   "now",
+   "lun 7/12",
+   "Resultados J27; repaso con bet365, bajas y más/menos del Pleno."
   ],
   [
    "",
-   "sáb 5/12 14:00",
-   "Primer partido de la J27."
+   "mar 8/12 16:30",
+   "Quiniela definitiva J28."
   ],
   [
    "",
-   "lun 7/12 21:00",
-   "Pleno Sevilla – Málaga."
+   "mar 8/12 18:45",
+   "Primer partido: Villarreal–Sabah."
   ]
  ],
  "fuentes": "Fuentes: hilo «Ir a por el pleno en la J27», jornadas/j27/mesa-0312.md, chrome_0312_2105.json, cuotas_oddsportal_0412.json y j27.json (rama quiniela-prompt-v6), novedades de la app Control Quiniela. Nada inventado: un puesto sin tarea dice qué le activa."
