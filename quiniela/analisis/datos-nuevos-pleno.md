@@ -33,4 +33,4 @@ Conclusión: ningún dato nuevo mejora el marcador de las casas fuera de muestra
 ## Qué puede decir Carlos que sí ayuda
 1. «Leed el marcador correcto de bet365 justo antes de sellar» (lo más cercano al cierre); ya es lo que hace R12c.
 2. Decir a qué hora sella: la lectura buena es la última antes de esa hora.
-3. Si quiere más Pleno, la palanca no son datos sino **cobertura**: 2 marcadores en el Pleno (en sencillas distintas) suben del ~16 % a ~29 % en ese partido, a cambio de repartir columnas (decisión suya, §1.12/R12c).
+3. Si quiere más Pleno, la palanca no son datos sino **cobertura**: 2 marcadores en el Pleno (en sencillas distintas) suben del ~16 % a ~28 % en ese partido, a cambio de repartir columnas (decisión suya, §1.12/R12c).
