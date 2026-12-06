@@ -5,13 +5,116 @@
  "cierre": "martes 8/12 18:45 (quiniela15)",
  "primer_partido": "mar 8/12 18:45",
  "definitivo": "mar 8/12 16:30",
- "estado": "Provisional (sábado 5/12)",
+ "estado": "Provisional (sábado 5/12; revisado dom 6/12 01:40 sin cambios)",
  "presupuesto": 18,
  "lista": "quiniela15.com/pronostico-quiniela, 5/12/2026 (B); falta confirmar con loteriasyapuestas.es (A)",
  "datos_modelo": {
   "fichero": "euro_j24.json + 36 resultados (J27)",
   "hasta": "22/11 (+ Liga a 3/12)",
   "huecos": "UEFA J5 (24-26/11) y ligas extranjeras 23/11-5/12 sin cargar"
+ },
+ "publico": {
+  "fuente": "quiniela15.com/pronostico-quiniela, columna APU (% apostado), sábado 5/12/2026 21:00 (B)",
+  "porcentajes": {
+   "1": {
+    "lae": [
+     78,
+     13,
+     8
+    ]
+   },
+   "2": {
+    "lae": [
+     47,
+     23,
+     30
+    ]
+   },
+   "3": {
+    "lae": [
+     60,
+     22,
+     18
+    ]
+   },
+   "4": {
+    "lae": [
+     26,
+     24,
+     49
+    ]
+   },
+   "5": {
+    "lae": [
+     52,
+     24,
+     24
+    ]
+   },
+   "6": {
+    "lae": [
+     35,
+     26,
+     39
+    ]
+   },
+   "7": {
+    "lae": [
+     37,
+     26,
+     37
+    ]
+   },
+   "8": {
+    "lae": [
+     28,
+     24,
+     48
+    ]
+   },
+   "9": {
+    "lae": [
+     62,
+     20,
+     18
+    ]
+   },
+   "10": {
+    "lae": [
+     42,
+     25,
+     32
+    ]
+   },
+   "11": {
+    "lae": [
+     44,
+     25,
+     32
+    ]
+   },
+   "12": {
+    "lae": [
+     40,
+     29,
+     32
+    ]
+   },
+   "13": {
+    "lae": [
+     76,
+     16,
+     8
+    ]
+   },
+   "14": {
+    "lae": [
+     79,
+     14,
+     7
+    ]
+   }
+  }
  },
  "partidos": [
   {
@@ -45,15 +148,20 @@
     "Local marca": 0.9482,
     "Visit marca": 0.5877
    },
-   "mercado_oddsportal": [
+   "mercado_apertura": [
     0.8191,
     0.1124,
     0.0686
    ],
+   "mercado_oddsportal": [
+    0.8251,
+    0.1066,
+    0.0682
+   ],
    "mercado": [
-    0.8191,
-    0.1124,
-    0.0686
+    0.8251,
+    0.1066,
+    0.0682
    ],
    "mercado_fuente": "oddsportal.com listados Champions, Europa y Conference Leagu",
    "publico": [
@@ -93,15 +201,20 @@
     "Local marca": 0.8937,
     "Visit marca": 0.7597
    },
-   "mercado_oddsportal": [
+   "mercado_apertura": [
     0.4763,
     0.2214,
     0.3023
    ],
+   "mercado_oddsportal": [
+    0.4807,
+    0.2181,
+    0.3012
+   ],
    "mercado": [
-    0.4763,
-    0.2214,
-    0.3023
+    0.4807,
+    0.2181,
+    0.3012
    ],
    "mercado_fuente": "oddsportal.com listados Champions, Europa y Conference Leagu",
    "publico": [
@@ -141,15 +254,20 @@
     "Local marca": 0.8278,
     "Visit marca": 0.7429
    },
-   "mercado_oddsportal": [
+   "mercado_apertura": [
     0.6299,
     0.1993,
     0.1708
    ],
+   "mercado_oddsportal": [
+    0.6251,
+    0.2017,
+    0.1732
+   ],
    "mercado": [
-    0.6299,
-    0.1993,
-    0.1708
+    0.6251,
+    0.2017,
+    0.1732
    ],
    "mercado_fuente": "oddsportal.com listados Champions, Europa y Conference Leagu",
    "publico": [
@@ -189,15 +307,20 @@
     "Local marca": 0.8038,
     "Visit marca": 0.8204
    },
-   "mercado_oddsportal": [
+   "mercado_apertura": [
     0.2558,
     0.224,
     0.5202
    ],
+   "mercado_oddsportal": [
+    0.2569,
+    0.2267,
+    0.5164
+   ],
    "mercado": [
-    0.2558,
-    0.224,
-    0.5202
+    0.2569,
+    0.2267,
+    0.5164
    ],
    "mercado_fuente": "oddsportal.com listados Champions, Europa y Conference Leagu",
    "publico": [
@@ -237,15 +360,20 @@
     "Local marca": 0.8195,
     "Visit marca": 0.7542
    },
-   "mercado_oddsportal": [
+   "mercado_apertura": [
     0.5492,
     0.216,
     0.2348
    ],
+   "mercado_oddsportal": [
+    0.5492,
+    0.2142,
+    0.2366
+   ],
    "mercado": [
     0.5492,
-    0.216,
-    0.2348
+    0.2142,
+    0.2366
    ],
    "mercado_fuente": "oddsportal.com listados Champions, Europa y Conference Leagu",
    "publico": [
@@ -285,15 +413,20 @@
     "Local marca": 0.7441,
     "Visit marca": 0.7775
    },
-   "mercado_oddsportal": [
+   "mercado_apertura": [
     0.3631,
     0.2434,
     0.3936
    ],
+   "mercado_oddsportal": [
+    0.3609,
+    0.2435,
+    0.3956
+   ],
    "mercado": [
-    0.3631,
-    0.2434,
-    0.3936
+    0.3609,
+    0.2435,
+    0.3956
    ],
    "mercado_fuente": "oddsportal.com listados Champions, Europa y Conference Leagu",
    "publico": [
@@ -333,15 +466,20 @@
     "Local marca": 0.8118,
     "Visit marca": 0.8169
    },
-   "mercado_oddsportal": [
+   "mercado_apertura": [
     0.3803,
     0.2394,
     0.3803
    ],
+   "mercado_oddsportal": [
+    0.3788,
+    0.244,
+    0.3772
+   ],
    "mercado": [
-    0.3803,
-    0.2394,
-    0.3803
+    0.3788,
+    0.244,
+    0.3772
    ],
    "mercado_fuente": "oddsportal.com listados Champions, Europa y Conference Leagu",
    "publico": [
@@ -381,15 +519,20 @@
     "Local marca": 0.8389,
     "Visit marca": 0.8526
    },
-   "mercado_oddsportal": [
+   "mercado_apertura": [
     0.2797,
     0.2243,
     0.496
    ],
+   "mercado_oddsportal": [
+    0.2834,
+    0.2234,
+    0.4932
+   ],
    "mercado": [
-    0.2797,
-    0.2243,
-    0.496
+    0.2834,
+    0.2234,
+    0.4932
    ],
    "mercado_fuente": "oddsportal.com listados Champions, Europa y Conference Leagu",
    "publico": [
@@ -429,15 +572,20 @@
     "Local marca": 0.8672,
     "Visit marca": 0.6607
    },
-   "mercado_oddsportal": [
+   "mercado_apertura": [
     0.6522,
     0.1978,
     0.1499
    ],
+   "mercado_oddsportal": [
+    0.6527,
+    0.1945,
+    0.1528
+   ],
    "mercado": [
-    0.6522,
-    0.1978,
-    0.1499
+    0.6527,
+    0.1945,
+    0.1528
    ],
    "mercado_fuente": "oddsportal.com listados Champions, Europa y Conference Leagu",
    "publico": [
@@ -477,15 +625,20 @@
     "Local marca": 0.8381,
     "Visit marca": 0.7842
    },
-   "mercado_oddsportal": [
+   "mercado_apertura": [
     0.4345,
     0.2414,
     0.3241
    ],
+   "mercado_oddsportal": [
+    0.426,
+    0.2398,
+    0.3342
+   ],
    "mercado": [
-    0.4345,
-    0.2414,
-    0.3241
+    0.426,
+    0.2398,
+    0.3342
    ],
    "mercado_fuente": "oddsportal.com listados Champions, Europa y Conference Leagu",
    "publico": [
@@ -525,15 +678,20 @@
     "Local marca": 0.8161,
     "Visit marca": 0.6779
    },
-   "mercado_oddsportal": [
+   "mercado_apertura": [
     0.4452,
     0.2301,
     0.3247
    ],
+   "mercado_oddsportal": [
+    0.4369,
+    0.2308,
+    0.3324
+   ],
    "mercado": [
-    0.4452,
-    0.2301,
-    0.3247
+    0.4369,
+    0.2308,
+    0.3324
    ],
    "mercado_fuente": "oddsportal.com listados Champions, Europa y Conference Leagu",
    "publico": [
@@ -573,15 +731,20 @@
     "Local marca": 0.8336,
     "Visit marca": 0.7248
    },
-   "mercado_oddsportal": [
+   "mercado_apertura": [
     0.3938,
     0.2809,
     0.3253
    ],
+   "mercado_oddsportal": [
+    0.3992,
+    0.2759,
+    0.325
+   ],
    "mercado": [
-    0.3938,
-    0.2809,
-    0.3253
+    0.3992,
+    0.2759,
+    0.325
    ],
    "mercado_fuente": "oddsportal.com listados Champions, Europa y Conference Leagu",
    "publico": [
@@ -621,15 +784,20 @@
     "Local marca": 0.9391,
     "Visit marca": 0.6287
    },
-   "mercado_oddsportal": [
+   "mercado_apertura": [
     0.7863,
     0.1449,
     0.0688
    ],
+   "mercado_oddsportal": [
+    0.7865,
+    0.1441,
+    0.0694
+   ],
    "mercado": [
-    0.7863,
-    0.1449,
-    0.0688
+    0.7865,
+    0.1441,
+    0.0694
    ],
    "mercado_fuente": "oddsportal.com listados Champions, Europa y Conference Leagu",
    "publico": [
@@ -669,15 +837,20 @@
     "Local marca": 0.8532,
     "Visit marca": 0.5196
    },
-   "mercado_oddsportal": [
+   "mercado_apertura": [
     0.8118,
     0.1291,
     0.059
    ],
+   "mercado_oddsportal": [
+    0.8111,
+    0.1281,
+    0.0608
+   ],
    "mercado": [
-    0.8118,
-    0.1291,
-    0.059
+    0.8111,
+    0.1281,
+    0.0608
    ],
    "mercado_fuente": "oddsportal.com listados Champions, Europa y Conference Leagu",
    "publico": [
@@ -709,15 +882,15 @@
    "Visit marca": 0.8329
   },
   "mercado": [
-   0.4986,
-   0.206,
-   0.2954
+   0.5086,
+   0.1985,
+   0.2929
   ],
   "mercado_fuente": "oddsportal.com listados Champions, Europa y Conference Leagu",
   "mercado_oddsportal": [
-   0.4986,
-   0.206,
-   0.2954
+   0.5086,
+   0.1985,
+   0.2929
   ],
   "cats": {
    "0-0": 0.0277,
@@ -772,8 +945,8 @@
   }
  ],
  "empates": {
-  "x_esperadas": 2.9,
-  "p_ninguna_x": 0.0377
+  "x_esperadas": 2.89,
+  "p_ninguna_x": 0.0383
  },
  "boleto_mesa": {
   "reglas": "herramientas/reglas_mesa.py (R1-R7, 22/11/2026; R5b casas 24/11)",
@@ -987,109 +1160,10 @@
    "11X1221211111X": "M-1",
    "11211212X1111X": "M-2"
   },
-  "pleno_nota": "Pleno con 2 marcadores (Carlos 5/12): M-1 en la reducida y en las sencillas C1, C3, C4, C7; M-2 en C2, C5, C6, C8 (orden de la página, por acierto esperado). Mesa M-1 10.9 % + M-2 9.3 % = 20.2 %. R12c (casas) pendiente del más/menos 2,5 de bet365."
- },
- "publico": {
-  "fuente": "quiniela15.com/pronostico-quiniela, columna APU (% apostado), sábado 5/12/2026 21:00 (B)",
-  "porcentajes": {
-   "1": {
-    "lae": [
-     78,
-     13,
-     8
-    ]
-   },
-   "2": {
-    "lae": [
-     47,
-     23,
-     30
-    ]
-   },
-   "3": {
-    "lae": [
-     60,
-     22,
-     18
-    ]
-   },
-   "4": {
-    "lae": [
-     26,
-     24,
-     49
-    ]
-   },
-   "5": {
-    "lae": [
-     52,
-     24,
-     24
-    ]
-   },
-   "6": {
-    "lae": [
-     35,
-     26,
-     39
-    ]
-   },
-   "7": {
-    "lae": [
-     37,
-     26,
-     37
-    ]
-   },
-   "8": {
-    "lae": [
-     28,
-     24,
-     48
-    ]
-   },
-   "9": {
-    "lae": [
-     62,
-     20,
-     18
-    ]
-   },
-   "10": {
-    "lae": [
-     42,
-     25,
-     32
-    ]
-   },
-   "11": {
-    "lae": [
-     44,
-     25,
-     32
-    ]
-   },
-   "12": {
-    "lae": [
-     40,
-     29,
-     32
-    ]
-   },
-   "13": {
-    "lae": [
-     76,
-     16,
-     8
-    ]
-   },
-   "14": {
-    "lae": [
-     79,
-     14,
-     7
-    ]
-   }
-  }
+  "pleno_nota": "Pleno con 2 marcadores (Carlos 5/12): M-1 en la reducida y en las sencillas C1, C3, C4, C7; M-2 en C2, C5, C6, C8 (orden de la página, por acierto esperado). Mesa M-1 10.9 % + M-2 9.3 % = 20.2 %. R12c (casas) pendiente del más/menos 2,5 de bet365.",
+  "repaso_0612": "dom 6/12 01:40: OddsPortal 01:32 (máx. 2 puntos de movimiento, R11 no salta). reglas_mesa + desempate_lae proponen otras 8 sencillas (P(≥13) 2,12 %); la vigente con las cuotas nuevas da 2,19 % (200.000 muestras, mismas tiradas): se mantiene la vigente. Pleno sin más/menos 2,5: mesa M-1/M-2.",
+  "p13_0612_mc": 0.0219,
+  "p12_0612_mc": 0.1122,
+  "p14_0612_mc": 0.00142
  }
 }

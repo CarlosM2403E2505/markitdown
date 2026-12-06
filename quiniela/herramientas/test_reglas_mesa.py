@@ -15,6 +15,12 @@ class TestReglas(unittest.TestCase):
         self.assertEqual(rm.tope(0.54, forma=5), 0.60)   # Rayo J23: 54 % y 5 puntos de 15 → 60 %
         self.assertEqual(rm.tope(0.54, forma=9), 0.75)
         self.assertEqual(rm.tope(0.80, forma=0), 1.0)    # favorito claro: sin tope
+
+    def test_m2_forma_solo_sin_cuota(self):
+        # M2 (6/12): con mercado la mala forma no endurece el tope; sin mercado sí
+        con = {"p": [0.54, 0.26, 0.20], "mercado": [0.54, 0.26, 0.20], "forma_favorito": 3}
+        sin = {"p": [0.54, 0.26, 0.20], "forma_favorito": 3}
+        self.assertEqual(rm.topes_partidos([con, sin]), [0.75, 0.60])
     def test_r3b_tramo_con_las_casas(self):
         # Tenerife–Mallorca J23: mesa 50 % al 2, casas 43,2 % → tramo < 45 % → 60 %
         x = {"p": [0.23, 0.27, 0.50], "mercado": [0.28, 0.288, 0.432]}

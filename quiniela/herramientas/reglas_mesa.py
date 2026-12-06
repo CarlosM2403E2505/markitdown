@@ -83,9 +83,12 @@ def topes_partidos(partidos):
     out = []
     for x in partidos:
         p = x["p"]; f = int(np.argmax(p)); m = x.get("mercado")
-        t = tope(max(p), (p[f] - m[f]) if m else 0.0, x.get("forma_favorito"))
+        # M2 (6/12/2026): con cuota, la mala forma ya está en el precio (football-data 2019-26, favoritos 45-70 %:
+        # −0,9 ± 1,9 puntos frente a las casas, no se repite en las dos mitades) → solo cuenta sin cuota.
+        fo = None if m else x.get("forma_favorito")
+        t = tope(max(p), (p[f] - m[f]) if m else 0.0, fo)
         if m:  # R3b (23/11): el tramo se mira también con la P de las casas para ese signo; manda el más estricto
-            t = min(t, tope(m[f], 0.0, x.get("forma_favorito")))
+            t = min(t, tope(m[f], 0.0, fo))
         if x.get("tope_mesa"):  # 24/11 (orden de Carlos: asegurar fijos): tope fijado por la mesa para ese partido
             t = min(t, float(x["tope_mesa"]))
         out.append(t)

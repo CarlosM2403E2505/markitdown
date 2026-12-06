@@ -127,9 +127,9 @@ footer{font-size:.82rem;color:var(--muted);border-top:1px solid var(--line);padd
 <!-- DATOS: lo único que se toca en cada repaso (procedimiento en quiniela/CLAUDE.md §4 «Oficina de la mesa») -->
 <script type="application/json" id="datos">
 {
- "actualizado": "dom 6/12/2026 · 00:55 (hora peninsular)",
+ "actualizado": "dom 6/12/2026 · 01:45 (hora peninsular)",
  "jornada": "J28",
- "resumen": "J28 abierta (europea: Champions mar-mié, Europa League y Conference jue; Pleno Barcelona–Man City). Provisional con cuotas de OddsPortal: Reducida 2 + 8 sencillas, 18 €, Pleno M-1 y M-2. La J27 sigue en juego hasta el lunes (boleto sin tocar). Definitivo: mar 8/12 16:30. J27 sábado: Racing 1-2 Deportivo, Rayo 2-1 Levante, Villarreal 3-1 RS, Barça 4-1 Celta, Sabadell 0-0 Eibar; mejor sencilla C4 5/5, las 15 sencillas siguen vivas.",
+ "resumen": "J28 repasada con las instrucciones nuevas: los 15 por las 8 comprobaciones. OddsPortal 01:32: máx. 2 puntos de movimiento, R11 no salta; bajas B ya en la cuota. La propuesta nueva (2,12 %) no mejora a la vigente (2,19 %): provisional sin cambios, Reducida 2 + 8 sencillas, 18 €, Pleno M-1/M-2. Medición M2: la mala forma con cuota no aporta, sale del tope R3. J27 sigue en juego (sin tocar). Definitivo: mar 8/12 16:30.",
  "tablero": [
   {
    "v": "Reducida 2 + 8 sencillas",
@@ -140,12 +140,12 @@ footer{font-size:.82rem;color:var(--muted);border-top:1px solid var(--line);padd
    "t": "Pleno en 2 marcadores · ~20 % cubierto"
   },
   {
-   "v": "2,1 %",
-   "t": "P(≥13) con las casas"
+   "v": "2,2 %",
+   "t": "P(≥13) con las casas (6/12 01:32)"
   },
   {
    "v": "Chrome: conectado",
-   "t": "OddsPortal pide verificación de edad: cuotas por curl"
+   "t": "bet365 sin Champions de madrugada; OddsPortal por curl"
   },
   {
    "v": "Mar 8/12 · 18:45",
@@ -223,8 +223,12 @@ footer{font-size:.82rem;color:var(--muted);border-top:1px solid var(--line);padd
    "ini": "D",
    "rol": "Cruza los aportes y firma",
    "estado": "done",
-   "ahora": "Provisional J28 firmado tras el auditor externo.",
+   "ahora": "Repaso J28 firmado: provisional sin cambios.",
    "ultimo": [
+    [
+     "dom 01:45",
+     "Revisión de los 15 × 8: sin cambio de signo ni de Pleno; se mantiene el provisional. M2 aplicada en reglas_mesa.py."
+    ],
     [
      "sáb 21:05",
      "Provisional J28 firmado: Reducida 2 + 8 sencillas, 18 €, Pleno M-1/M-2. Artefacto y app al día."
@@ -245,15 +249,19 @@ footer{font-size:.82rem;color:var(--muted);border-top:1px solid var(--line);padd
    "nombre": "Investigador",
    "ini": "IN",
    "rol": "Bajas, sanciones y calendario",
-   "estado": "wait",
-   "ahora": "Sin tarea abierta: bajas A/B de la J28 aún sin leer.",
+   "estado": "done",
+   "ahora": "Bajas B de los fijos leídas.",
    "ultimo": [
+    [
+     "dom 01:45",
+     "Barça: Yamal, De Jong, Christensen fuera; Bernal duda (Sports Mole, B). RS: Zubeldia, Herrera, Barrenetxea, Odriozola fuera, Jon Martín sancionado (previas B). Villarreal: Saliba operado. Ninguna rotación A/B: fichas sin cambio."
+    ],
     [
      "sáb 21:05",
      "Lista J28 comprobada en quiniela15 (B); bajas pendientes."
     ]
    ],
-   "activa": "Convocatorias y bajas A/B (lun-mar); ficha de Villarreal y Real Sociedad (fijos).",
+   "activa": "Convocatorias oficiales (A) lun-mar.",
    "datos": [
     "bajas.json",
     "partes médicos (A)",
@@ -292,8 +300,12 @@ footer{font-size:.82rem;color:var(--muted);border-top:1px solid var(--line);padd
    "ini": "CD",
    "rol": "Datos limpios y forma (Flashscore)",
    "estado": "done",
-   "ahora": "Resultados J27 del sábado cargados; control esperado vs real (§5b) abierto.",
+   "ahora": "Medición M2 hecha.",
    "ultimo": [
+    [
+     "dom 01:45",
+     "Mala forma con cuota: −0,9 ± 1,9 pts frente a las casas (2.610 favoritos 45-70 %, 2019-26), no se repite en las dos mitades → sale del tope R3 con cuota. En Mediciones."
+    ],
     [
      "dom 00:55",
      "J27 sábado (ESPN, B): 5 de 14. Favoritos 3 acertados / 2,6 esperados. Ninguna columna muerta."
@@ -319,14 +331,18 @@ footer{font-size:.82rem;color:var(--muted);border-top:1px solid var(--line);padd
    "ini": "CO",
    "rol": "Cuotas sin margen (R5b, R9)",
    "estado": "done",
-   "ahora": "Cuotas OddsPortal de los 15 en j28.json (R5b, Shin).",
+   "ahora": "Cuotas de los 15 con Shin.",
    "ultimo": [
+    [
+     "dom 01:45",
+     "OddsPortal 01:32 (media 4-5 casas, curl): máx. 2 puntos (Pleno Barça 48,5 → 50,9 %). bet365 no lista la Champions de madrugada; más/menos 2,5 del Pleno sin leer."
+    ],
     [
      "sáb 21:05",
      "OddsPortal 21:05 de los 15 (Champions, EL, Conference); % LAE de quiniela15."
     ]
    ],
-   "activa": "bet365 y más/menos 2,5 del Pleno (R12c) en el repaso.",
+   "activa": "bet365 + más/menos 2,5 y marcador correcto del Pleno (lun).",
    "datos": [
     "chrome_0312_2105.json",
     "cuotas_bet365_20261203.json",
@@ -341,9 +357,13 @@ footer{font-size:.82rem;color:var(--muted);border-top:1px solid var(--line);padd
    "nombre": "Trader",
    "ini": "TR",
    "rol": "Movimientos de cuota e integridad",
-   "estado": "wait",
-   "ahora": "Apertura J28 = OddsPortal sáb 21:05.",
+   "estado": "done",
+   "ahora": "R11 revisada.",
    "ultimo": [
+    [
+     "dom 01:45",
+     "Apertura = OddsPortal sáb 5/12 (3 días antes). Ningún favorito cae ≥ 4 puntos: R11 no salta."
+    ],
     [
      "sáb 21:05",
      "Apertura registrada para R11."
@@ -364,8 +384,12 @@ footer{font-size:.82rem;color:var(--muted);border-top:1px solid var(--line);padd
    "ini": "MA",
    "rol": "Precio del modelo y del Pleno",
    "estado": "done",
-   "ahora": "Modelo UEFA J28 corrido; Pleno de la mesa M-1 10,9 % / M-2 9,3 %.",
+   "ahora": "Precio y Pleno.",
    "ultimo": [
+    [
+     "dom 01:45",
+     "j28_run con cuotas nuevas: ninguna P cambia ≥ 3 puntos. Pleno sin más/menos de casas: mesa M-1 10,9 %, M-2 9,3 %."
+    ],
     [
      "sáb 21:05",
      "Modelo UEFA (T=1,05, X ×1,0) y Pleno de la mesa."
@@ -387,8 +411,12 @@ footer{font-size:.82rem;color:var(--muted);border-top:1px solid var(--line);padd
    "ini": "FI",
    "rol": "Robustez y Monte Carlo del boleto",
    "estado": "done",
-   "ahora": "Boleto por reglas_mesa: Reducida 2 + 8 sencillas, P(≥13) 2,1 %.",
+   "ahora": "Boleto comparado.",
    "ultimo": [
+    [
+     "dom 01:45",
+     "reglas_mesa propone otras 8 sencillas (2,12 %); la vigente da 2,19 % con las cuotas nuevas (200.000 tiradas): se queda. R10 ✓ (≤3 X, ≤4 cambios). 36 € darían 3,69 % (68 % del rendimiento por euro); tope 18 €."
+    ],
     [
      "sáb 21:05",
      "Reducida 2 (dobles 1-2 en 7 partidos) + 8 sencillas, R10 ok. Seguro de favoritos: no aplica (3)."
@@ -409,8 +437,12 @@ footer{font-size:.82rem;color:var(--muted);border-top:1px solid var(--line);padd
    "ini": "AU",
    "rol": "Comprueba cada número (veto)",
    "estado": "done",
-   "ahora": "Auditor externo: veto por orden de sencillas, corregido y verificado.",
+   "ahora": "Auditoría interna.",
    "ultimo": [
+    [
+     "dom 01:45",
+     "Coste 18 €, Reducida 2 LAE válida, ninguna sencilla repite la reducida (mín. 2 signos), R10 ✓, 50 tests OK. Artefacto sin republicar (nada cambia)."
+    ],
     [
      "sáb 21:05",
      "Coste, reducida LAE, R10, P(≥13) exacta 2,14 % y Pleno ✓; orden de sencillas corregido."
@@ -473,8 +505,12 @@ footer{font-size:.82rem;color:var(--muted);border-top:1px solid var(--line);padd
    "ini": "AP",
    "rol": "% del público y premios esperados",
    "estado": "done",
-   "ahora": "R13: la colocación actual gana (premio esperado 27,3 €).",
+   "ahora": "R13 revisada.",
    "ultimo": [
+    [
+     "dom 01:45",
+     "desempate_lae: 4 colocaciones empatan, gana la actual (27,2 €)."
+    ],
     [
      "sáb 21:05",
      "R13 con % LAE de quiniela15: sin cambio de colocación."
@@ -539,6 +575,11 @@ footer{font-size:.82rem;color:var(--muted);border-top:1px solid var(--line);padd
    "past",
    "dom 6/12 00:55",
    "J27 sábado: 5 resultados; C4 5/5, las 15 sencillas vivas, reducida con 1 fallo (Racing)."
+  ],
+  [
+   "past",
+   "dom 6/12 01:45",
+   "Repaso J28 15 × 8 con las instrucciones nuevas: sin cambios; M2 medida (sale)."
   ],
   [
    "now",

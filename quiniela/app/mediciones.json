@@ -1,6 +1,16 @@
 {
  "rows": [
   {
+   "id": "m2-forma-0612",
+   "fecha": "2026-12-06 01:40",
+   "jornada": "28",
+   "medicion": "M2: ¿la mala forma del favorito (≤ 5 de 15 en sus 5 últimos) avisa de algo cuando ya hay cuota?",
+   "muestra": "Primera y Segunda 2019-26 (football-data, B): 2.610 favoritos de las casas al 45-70 %, cierre bet365 con Shin; mitades 2019-23 / 2023-26",
+   "resultado": "Mala forma: gana 51,6 % y las casas daban 52,6 % (−0,9 ± 1,9 pts); 2019-23 −2,1 ± 2,6, 2023-26 +0,4 ± 2,8: no se repite ni pasa de 2 errores típicos. La cuota ya la recoge. J28: sin el tope el boleto no mejora (2,17 vs 2,19 %).",
+   "entra": "Sale: el tope por mala forma solo cuenta sin cuota (reglas_mesa.py, test M2)",
+   "script": "modelo/m2_mala_forma_cuotas.py"
+  },
+  {
    "id": "dc-pleno-0512",
    "fecha": "2026-12-05 20:30",
    "jornada": 27,

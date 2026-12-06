@@ -1,0 +1,44 @@
+{
+ "2019-23 mala (≤5)": {
+  "n": 353,
+  "gana_real": 0.5042,
+  "gana_casas": 0.5257,
+  "diferencia_pts": -2.14,
+  "error_tipico_pts": 2.64
+ },
+ "2019-23 resto": {
+  "n": 1107,
+  "gana_real": 0.5583,
+  "gana_casas": 0.5464,
+  "diferencia_pts": 1.19,
+  "error_tipico_pts": 1.48
+ },
+ "2023-26 resto": {
+  "n": 835,
+  "gana_real": 0.5689,
+  "gana_casas": 0.5451,
+  "diferencia_pts": 2.37,
+  "error_tipico_pts": 1.71
+ },
+ "2023-26 mala (≤5)": {
+  "n": 315,
+  "gana_real": 0.5302,
+  "gana_casas": 0.5262,
+  "diferencia_pts": 0.4,
+  "error_tipico_pts": 2.8
+ },
+ "total mala (≤5)": {
+  "n": 668,
+  "gana_real": 0.5165,
+  "gana_casas": 0.5259,
+  "diferencia_pts": -0.94,
+  "error_tipico_pts": 1.92
+ },
+ "total resto": {
+  "n": 1942,
+  "gana_real": 0.5628,
+  "gana_casas": 0.5458,
+  "diferencia_pts": 1.7,
+  "error_tipico_pts": 1.12
+ }
+}
