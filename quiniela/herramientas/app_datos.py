@@ -158,6 +158,16 @@ def _apuestas_y_bank():
         filas.append({"n": k, "fecha": m.get("fecha"), "jornada": m.get("jornada"), "concepto": m["concepto"],
                       "stake": m.get("stake"), "importe": m["importe"], "saldo": saldo,
                       "drawdown": round((pico - saldo) / pico, 4)})
+    # Datos para apostar (Carlos 6/12): % del bank, ganancia si acierta y beneficio esperado en €
+    for a in apuestas:
+        st = a.get("stake") or 0.0
+        cuota = a.get("cuota_tomada") or a.get("cuota") or a.get("cuota_minima")
+        bank_j = b["inicial"] + sum(m["importe"] for m in b["movimientos"]
+                                    if m.get("jornada") is not None and m["jornada"] < a["jornada"])
+        a["bank_jornada"] = round(bank_j, 2)
+        a["pct_bank"] = round(st / bank_j, 4) if st and bank_j else None
+        a["gana_si_acierta"] = round(st * (cuota - 1), 2) if st and cuota else None
+        a["ev_eur"] = round(st * a["valor"], 2) if st and a.get("valor") is not None else None
     return apuestas, filas
 
 

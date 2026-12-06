@@ -23,7 +23,11 @@
    "fuente_cuota": "bet365.es 21/11 10:37-10:45 (lectura de Carlos)",
    "resultado": "3-1",
    "ganancia": 13.0,
-   "cuota_tomada": 2.3
+   "cuota_tomada": 2.3,
+   "bank_jornada": 500.0,
+   "pct_bank": 0.02,
+   "gana_si_acierta": 13.0,
+   "ev_eur": 1.14
   },
   {
    "jornada": 23,
@@ -47,7 +51,11 @@
    "id": "J23-D02",
    "fuente_cuota": "bet365.es 21/11 10:37-10:45 (lectura de Carlos) · bet365 paga 1,95, por debajo de la mínima 2,05",
    "resultado": null,
-   "ganancia": null
+   "ganancia": null,
+   "bank_jornada": 500.0,
+   "pct_bank": null,
+   "gana_si_acierta": null,
+   "ev_eur": null
   },
   {
    "jornada": 23,
@@ -71,7 +79,11 @@
    "id": "J23-D03",
    "fuente_cuota": "Sin cuota leída que pasara la mínima: no se registra como apostada (regla de Carlos, 23/11)",
    "resultado": null,
-   "ganancia": null
+   "ganancia": null,
+   "bank_jornada": 500.0,
+   "pct_bank": null,
+   "gana_si_acierta": null,
+   "ev_eur": null
   },
   {
    "jornada": 23,
@@ -95,7 +107,11 @@
    "id": "J23-D04",
    "fuente_cuota": "Sin cuota leída que pasara la mínima: no se registra como apostada (regla de Carlos, 23/11)",
    "resultado": null,
-   "ganancia": null
+   "ganancia": null,
+   "bank_jornada": 500.0,
+   "pct_bank": null,
+   "gana_si_acierta": null,
+   "ev_eur": null
   },
   {
    "jornada": 23,
@@ -119,7 +135,11 @@
    "id": "J23-D05",
    "fuente_cuota": "Sin cuota leída que pasara la mínima: no se registra como apostada (regla de Carlos, 23/11)",
    "resultado": null,
-   "ganancia": null
+   "ganancia": null,
+   "bank_jornada": 500.0,
+   "pct_bank": null,
+   "gana_si_acierta": null,
+   "ev_eur": null
   },
   {
    "jornada": 23,
@@ -143,7 +163,11 @@
    "id": "J23-D06",
    "fuente_cuota": "Sin cuota leída que pasara la mínima: no se registra como apostada (regla de Carlos, 23/11)",
    "resultado": null,
-   "ganancia": null
+   "ganancia": null,
+   "bank_jornada": 500.0,
+   "pct_bank": null,
+   "gana_si_acierta": null,
+   "ev_eur": null
   },
   {
    "jornada": 23,
@@ -167,7 +191,11 @@
    "id": "J23-D07",
    "fuente_cuota": "Sin cuota leída que pasara la mínima: no se registra como apostada (regla de Carlos, 23/11)",
    "resultado": null,
-   "ganancia": null
+   "ganancia": null,
+   "bank_jornada": 500.0,
+   "pct_bank": null,
+   "gana_si_acierta": null,
+   "ev_eur": null
   },
   {
    "jornada": 23,
@@ -191,7 +219,11 @@
    "id": "J23-D08",
    "fuente_cuota": "bet365.es 21/11 10:37-10:45 (lectura de Carlos) · bet365 paga 1,66, por debajo de 1,80",
    "resultado": null,
-   "ganancia": null
+   "ganancia": null,
+   "bank_jornada": 500.0,
+   "pct_bank": null,
+   "gana_si_acierta": null,
+   "ev_eur": null
   },
   {
    "jornada": 23,
@@ -215,7 +247,11 @@
    "id": "J23-D09",
    "fuente_cuota": "Sin cuota leída que pasara la mínima: no se registra como apostada (regla de Carlos, 23/11)",
    "resultado": null,
-   "ganancia": null
+   "ganancia": null,
+   "bank_jornada": 500.0,
+   "pct_bank": null,
+   "gana_si_acierta": null,
+   "ev_eur": null
   },
   {
    "jornada": 23,
@@ -239,7 +275,11 @@
    "id": "J23-D10",
    "fuente_cuota": "Sin cuota leída que pasara la mínima: no se registra como apostada (regla de Carlos, 23/11)",
    "resultado": null,
-   "ganancia": null
+   "ganancia": null,
+   "bank_jornada": 500.0,
+   "pct_bank": null,
+   "gana_si_acierta": null,
+   "ev_eur": null
   },
   {
    "jornada": 23,
@@ -263,7 +303,11 @@
    "id": "J23-D11",
    "fuente_cuota": "bet365.es 21/11 ~10:50 (fotos de Carlos, 1X2) · paga 1,30, por debajo de 1,80",
    "resultado": null,
-   "ganancia": null
+   "ganancia": null,
+   "bank_jornada": 500.0,
+   "pct_bank": null,
+   "gana_si_acierta": null,
+   "ev_eur": null
   },
   {
    "jornada": 23,
@@ -287,7 +331,11 @@
    "id": "J23-D12",
    "fuente_cuota": "bet365.es 21/11 ~10:50 (fotos de Carlos, 1X2) · paga 1,25, por debajo de 1,80",
    "resultado": null,
-   "ganancia": null
+   "ganancia": null,
+   "bank_jornada": 500.0,
+   "pct_bank": null,
+   "gana_si_acierta": null,
+   "ev_eur": null
   },
   {
    "jornada": 23,
@@ -311,7 +359,11 @@
    "id": "J23-D13",
    "fuente_cuota": "Sin cuota leída que pasara la mínima: no se registra como apostada (regla de Carlos, 23/11)",
    "resultado": null,
-   "ganancia": null
+   "ganancia": null,
+   "bank_jornada": 500.0,
+   "pct_bank": null,
+   "gana_si_acierta": null,
+   "ev_eur": null
   },
   {
    "jornada": 23,
@@ -335,7 +387,11 @@
    "id": "J23-D14",
    "fuente_cuota": "Sin cuota leída que pasara la mínima: no se registra como apostada (regla de Carlos, 23/11)",
    "resultado": null,
-   "ganancia": null
+   "ganancia": null,
+   "bank_jornada": 500.0,
+   "pct_bank": null,
+   "gana_si_acierta": null,
+   "ev_eur": null
   },
   {
    "jornada": 23,
@@ -359,7 +415,11 @@
    "id": "J23-D15",
    "fuente_cuota": "bet365.es 21/11 10:37-10:45 (lectura de Carlos) · bet365 paga 1,70, por debajo de 1,80 · 1X2 actualizado 2,87/3,40/2,45",
    "resultado": null,
-   "ganancia": null
+   "ganancia": null,
+   "bank_jornada": 500.0,
+   "pct_bank": null,
+   "gana_si_acierta": null,
+   "ev_eur": null
   },
   {
    "jornada": 23,
@@ -383,7 +443,11 @@
    "id": "J23-D16",
    "fuente_cuota": "Sin cuota leída que pasara la mínima: no se registra como apostada (regla de Carlos, 23/11)",
    "resultado": null,
-   "ganancia": null
+   "ganancia": null,
+   "bank_jornada": 500.0,
+   "pct_bank": null,
+   "gana_si_acierta": null,
+   "ev_eur": null
   },
   {
    "jornada": 23,
@@ -407,7 +471,11 @@
    "id": "J23-D17",
    "fuente_cuota": "Sin cuota leída que pasara la mínima: no se registra como apostada (regla de Carlos, 23/11)",
    "resultado": null,
-   "ganancia": null
+   "ganancia": null,
+   "bank_jornada": 500.0,
+   "pct_bank": null,
+   "gana_si_acierta": null,
+   "ev_eur": null
   },
   {
    "jornada": 24,
@@ -431,7 +499,11 @@
    "id": "J24-D01",
    "fuente_cuota": "bwin 23/11 13:29 paga 1.46 (bet365 no leída), muy por debajo de la mínima 1.98",
    "resultado": null,
-   "ganancia": null
+   "ganancia": null,
+   "bank_jornada": 513.0,
+   "pct_bank": null,
+   "gana_si_acierta": null,
+   "ev_eur": null
   },
   {
    "jornada": 24,
@@ -455,7 +527,11 @@
    "id": "J24-D02",
    "fuente_cuota": "bet365 23/11 09:53 paga 1.53, por debajo de la mínima 1.84",
    "resultado": null,
-   "ganancia": null
+   "ganancia": null,
+   "bank_jornada": 513.0,
+   "pct_bank": null,
+   "gana_si_acierta": null,
+   "ev_eur": null
   },
   {
    "jornada": 24,
@@ -479,7 +555,11 @@
    "id": "J24-D03",
    "fuente_cuota": "bwin 23/11 13:29 paga 1.52 (bet365 no leída), muy por debajo de la mínima 2.02",
    "resultado": null,
-   "ganancia": null
+   "ganancia": null,
+   "bank_jornada": 513.0,
+   "pct_bank": null,
+   "gana_si_acierta": null,
+   "ev_eur": null
   },
   {
    "jornada": 24,
@@ -503,7 +583,11 @@
    "id": "J24-D04",
    "fuente_cuota": "bet365 23/11 09:53 paga 1.5, por debajo de la mínima 1.83",
    "resultado": null,
-   "ganancia": null
+   "ganancia": null,
+   "bank_jornada": 513.0,
+   "pct_bank": null,
+   "gana_si_acierta": null,
+   "ev_eur": null
   },
   {
    "jornada": 24,
@@ -527,7 +611,11 @@
    "id": "J24-D05",
    "fuente_cuota": "bwin 23/11 13:29 paga 1.55 (bet365 no leída), muy por debajo de la mínima 1.86",
    "resultado": null,
-   "ganancia": null
+   "ganancia": null,
+   "bank_jornada": 513.0,
+   "pct_bank": null,
+   "gana_si_acierta": null,
+   "ev_eur": null
   },
   {
    "jornada": 24,
@@ -551,7 +639,11 @@
    "id": "J24-D06",
    "fuente_cuota": "bwin 23/11 13:29 paga 1.62 (bet365 no leída), muy por debajo de la mínima 1.86",
    "resultado": null,
-   "ganancia": null
+   "ganancia": null,
+   "bank_jornada": 513.0,
+   "pct_bank": null,
+   "gana_si_acierta": null,
+   "ev_eur": null
   },
   {
    "jornada": 24,
@@ -575,7 +667,11 @@
    "id": "J24-D07",
    "fuente_cuota": "Sin cuota de bet365 leída: apostar solo si paga la cuota mínima o más",
    "resultado": null,
-   "ganancia": null
+   "ganancia": null,
+   "bank_jornada": 513.0,
+   "pct_bank": 0.0068,
+   "gana_si_acierta": 2.94,
+   "ev_eur": 0.18
   },
   {
    "jornada": 24,
@@ -599,7 +695,11 @@
    "id": "J24-D08",
    "fuente_cuota": "bwin 23/11 13:29 paga 1.47 (bet365 no leída), muy por debajo de la mínima 1.88",
    "resultado": null,
-   "ganancia": null
+   "ganancia": null,
+   "bank_jornada": 513.0,
+   "pct_bank": null,
+   "gana_si_acierta": null,
+   "ev_eur": null
   },
   {
    "jornada": 24,
@@ -623,7 +723,11 @@
    "id": "J24-D09",
    "fuente_cuota": "bwin 23/11 13:29 paga 1.41 (bet365 no leída), muy por debajo de la mínima 1.81",
    "resultado": null,
-   "ganancia": null
+   "ganancia": null,
+   "bank_jornada": 513.0,
+   "pct_bank": null,
+   "gana_si_acierta": null,
+   "ev_eur": null
   },
   {
    "jornada": 24,
@@ -647,7 +751,11 @@
    "id": "J24-D10",
    "fuente_cuota": "bwin 23/11 13:29 paga 1.5 (bet365 no leída), muy por debajo de la mínima 1.97",
    "resultado": null,
-   "ganancia": null
+   "ganancia": null,
+   "bank_jornada": 513.0,
+   "pct_bank": null,
+   "gana_si_acierta": null,
+   "ev_eur": null
   },
   {
    "jornada": 24,
@@ -671,7 +779,11 @@
    "id": "J24-D11",
    "fuente_cuota": "bwin 23/11 13:29 paga 1.63 (bet365 no leída), muy por debajo de la mínima 1.8",
    "resultado": null,
-   "ganancia": null
+   "ganancia": null,
+   "bank_jornada": 513.0,
+   "pct_bank": null,
+   "gana_si_acierta": null,
+   "ev_eur": null
   },
   {
    "jornada": 24,
@@ -695,7 +807,11 @@
    "id": "J24-D12",
    "fuente_cuota": "bet365 23/11 09:53 paga 1.61, por debajo de la mínima 1.93",
    "resultado": null,
-   "ganancia": null
+   "ganancia": null,
+   "bank_jornada": 513.0,
+   "pct_bank": null,
+   "gana_si_acierta": null,
+   "ev_eur": null
   },
   {
    "jornada": 24,
@@ -719,7 +835,11 @@
    "id": "J24-D13",
    "fuente_cuota": "bet365 23/11 09:53 paga 1.8, por debajo de la mínima 2.08",
    "resultado": null,
-   "ganancia": null
+   "ganancia": null,
+   "bank_jornada": 513.0,
+   "pct_bank": null,
+   "gana_si_acierta": null,
+   "ev_eur": null
   },
   {
    "jornada": 24,
@@ -743,7 +863,11 @@
    "id": "J24-D14",
    "fuente_cuota": "bet365 23/11 09:53 paga 1.57, por debajo de la mínima 1.8",
    "resultado": null,
-   "ganancia": null
+   "ganancia": null,
+   "bank_jornada": 513.0,
+   "pct_bank": null,
+   "gana_si_acierta": null,
+   "ev_eur": null
   },
   {
    "jornada": 24,
@@ -767,7 +891,11 @@
    "id": "J24-D15",
    "fuente_cuota": "bet365 23/11 09:53 paga 1.66, por debajo de la mínima 1.85",
    "resultado": null,
-   "ganancia": null
+   "ganancia": null,
+   "bank_jornada": 513.0,
+   "pct_bank": null,
+   "gana_si_acierta": null,
+   "ev_eur": null
   },
   {
    "jornada": 26,
@@ -791,7 +919,11 @@
    "id": "J26-D01",
    "fuente_cuota": "Sin cuota de bet365 leída: apostar solo si paga la cuota mínima o más",
    "resultado": null,
-   "ganancia": null
+   "ganancia": null,
+   "bank_jornada": 513.0,
+   "pct_bank": 0.0156,
+   "gana_si_acierta": 6.4,
+   "ev_eur": 0.4
   },
   {
    "jornada": 26,
@@ -815,7 +947,11 @@
    "id": "J26-D02",
    "fuente_cuota": "Sin cuota de bet365 leída: apostar solo si paga la cuota mínima o más",
    "resultado": null,
-   "ganancia": null
+   "ganancia": null,
+   "bank_jornada": 513.0,
+   "pct_bank": 0.0156,
+   "gana_si_acierta": 6.4,
+   "ev_eur": 0.4
   },
   {
    "jornada": 26,
@@ -839,7 +975,11 @@
    "id": "J26-D03",
    "fuente_cuota": "bet365 1/12 13:22 paga 1.90, por debajo de la mínima 1.91",
    "resultado": null,
-   "ganancia": null
+   "ganancia": null,
+   "bank_jornada": 513.0,
+   "pct_bank": 0.0136,
+   "gana_si_acierta": 6.3,
+   "ev_eur": 0.35
   },
   {
    "jornada": 26,
@@ -863,7 +1003,11 @@
    "id": "J26-D04",
    "fuente_cuota": "bet365 1/12 13:22 paga 2.70 (mínima 2.57); se confirma en el definitivo",
    "resultado": null,
-   "ganancia": null
+   "ganancia": null,
+   "bank_jornada": 513.0,
+   "pct_bank": 0.0078,
+   "gana_si_acierta": 6.8,
+   "ev_eur": 0.62
   },
   {
    "jornada": 26,
@@ -887,7 +1031,11 @@
    "id": "J26-D05",
    "fuente_cuota": "Sin cuota de bet365 leída: apostar solo si paga la cuota mínima o más",
    "resultado": null,
-   "ganancia": null
+   "ganancia": null,
+   "bank_jornada": 513.0,
+   "pct_bank": 0.0156,
+   "gana_si_acierta": 6.4,
+   "ev_eur": 0.4
   },
   {
    "jornada": 26,
@@ -911,7 +1059,11 @@
    "id": "J26-D06",
    "fuente_cuota": "Sin cuota de bet365 leída: apostar solo si paga la cuota mínima o más",
    "resultado": null,
-   "ganancia": null
+   "ganancia": null,
+   "bank_jornada": 513.0,
+   "pct_bank": 0.0127,
+   "gana_si_acierta": 6.3,
+   "ev_eur": 0.33
   },
   {
    "jornada": 26,
@@ -935,7 +1087,431 @@
    "id": "J26-D07",
    "fuente_cuota": "Sin cuota de bet365 leída: apostar solo si paga la cuota mínima o más",
    "resultado": null,
-   "ganancia": null
+   "ganancia": null,
+   "bank_jornada": 513.0,
+   "pct_bank": 0.0146,
+   "gana_si_acierta": 6.3,
+   "ev_eur": 0.38
+  },
+  {
+   "jornada": 28,
+   "n": 1,
+   "partido": "Villarreal – Sabah",
+   "competicion": "Champions",
+   "mercado": "Descanso 1X2",
+   "seleccion": "Descanso 1",
+   "p_mesa": 0.6142,
+   "p_nula": 0.0,
+   "cuota_justa": 1.63,
+   "signos_quiniela": "1",
+   "cuota": null,
+   "cuota_minima": 1.8,
+   "p_mercado": null,
+   "p_final": 0.6142,
+   "valor": 0.05,
+   "estado": "Definitiva",
+   "stake": 3.5,
+   "ganancia_posible": 2.8,
+   "id": "J28-D01",
+   "fuente_cuota": "Provisional 6/12 (mercado OddsPortal): sin cuota de bet365 leída; se rehace con la definitiva del martes. Apostar solo si paga la cuota mínima o más",
+   "resultado": null,
+   "ganancia": null,
+   "bank_jornada": 513.0,
+   "pct_bank": 0.0068,
+   "gana_si_acierta": 2.8,
+   "ev_eur": 0.18
+  },
+  {
+   "jornada": 28,
+   "n": 2,
+   "partido": "Man United – Leipzig",
+   "competicion": "Champions",
+   "mercado": "Goles 2.ª parte 1.5",
+   "seleccion": "2.ª parte más de 1,5",
+   "p_mesa": 0.5996,
+   "p_nula": 0.0,
+   "cuota_justa": 1.67,
+   "signos_quiniela": "1",
+   "cuota": null,
+   "cuota_minima": 1.83,
+   "p_mercado": null,
+   "p_final": 0.5996,
+   "valor": 0.05,
+   "estado": "Definitiva",
+   "stake": 3.5,
+   "ganancia_posible": 2.91,
+   "id": "J28-D02",
+   "fuente_cuota": "Provisional 6/12 (mercado OddsPortal): sin cuota de bet365 leída; se rehace con la definitiva del martes. Apostar solo si paga la cuota mínima o más",
+   "resultado": null,
+   "ganancia": null,
+   "bank_jornada": 513.0,
+   "pct_bank": 0.0068,
+   "gana_si_acierta": 2.91,
+   "ev_eur": 0.18
+  },
+  {
+   "jornada": 28,
+   "n": 3,
+   "partido": "Roma – Sporting CP",
+   "competicion": "Champions",
+   "mercado": "Goles 3.5",
+   "seleccion": "Menos de 3,5",
+   "p_mesa": 0.6207,
+   "p_nula": 0.0,
+   "cuota_justa": 1.61,
+   "signos_quiniela": "1",
+   "cuota": null,
+   "cuota_minima": 1.8,
+   "p_mercado": null,
+   "p_final": 0.6207,
+   "valor": 0.05,
+   "estado": "Definitiva",
+   "stake": 3.5,
+   "ganancia_posible": 2.8,
+   "id": "J28-D03",
+   "fuente_cuota": "Provisional 6/12 (mercado OddsPortal): sin cuota de bet365 leída; se rehace con la definitiva del martes. Apostar solo si paga la cuota mínima o más",
+   "resultado": null,
+   "ganancia": null,
+   "bank_jornada": 513.0,
+   "pct_bank": 0.0068,
+   "gana_si_acierta": 2.8,
+   "ev_eur": 0.18
+  },
+  {
+   "jornada": 28,
+   "n": 4,
+   "partido": "Aston Villa – PSG",
+   "competicion": "Champions",
+   "mercado": "Goles 3.5",
+   "seleccion": "Menos de 3,5",
+   "p_mesa": 0.5701,
+   "p_nula": 0.0,
+   "cuota_justa": 1.75,
+   "signos_quiniela": "2",
+   "cuota": null,
+   "cuota_minima": 1.93,
+   "p_mercado": null,
+   "p_final": 0.5701,
+   "valor": 0.05,
+   "estado": "Definitiva",
+   "stake": 3.0,
+   "ganancia_posible": 2.79,
+   "id": "J28-D04",
+   "fuente_cuota": "Provisional 6/12 (mercado OddsPortal): sin cuota de bet365 leída; se rehace con la definitiva del martes. Apostar solo si paga la cuota mínima o más",
+   "resultado": null,
+   "ganancia": null,
+   "bank_jornada": 513.0,
+   "pct_bank": 0.0058,
+   "gana_si_acierta": 2.79,
+   "ev_eur": 0.15
+  },
+  {
+   "jornada": 28,
+   "n": 5,
+   "partido": "Nápoles – Brujas",
+   "competicion": "Champions",
+   "mercado": "Goles 3.5",
+   "seleccion": "Menos de 3,5",
+   "p_mesa": 0.6213,
+   "p_nula": 0.0,
+   "cuota_justa": 1.61,
+   "signos_quiniela": "1",
+   "cuota": null,
+   "cuota_minima": 1.8,
+   "p_mercado": null,
+   "p_final": 0.6213,
+   "valor": 0.05,
+   "estado": "Definitiva",
+   "stake": 3.5,
+   "ganancia_posible": 2.8,
+   "id": "J28-D05",
+   "fuente_cuota": "Provisional 6/12 (mercado OddsPortal): sin cuota de bet365 leída; se rehace con la definitiva del martes. Apostar solo si paga la cuota mínima o más",
+   "resultado": null,
+   "ganancia": null,
+   "bank_jornada": 513.0,
+   "pct_bank": 0.0068,
+   "gana_si_acierta": 2.8,
+   "ev_eur": 0.18
+  },
+  {
+   "jornada": 28,
+   "n": 6,
+   "partido": "Betis – Como",
+   "competicion": "Champions",
+   "mercado": "Goles local 1.5",
+   "seleccion": "Local menos de 1,5",
+   "p_mesa": 0.6052,
+   "p_nula": 0.0,
+   "cuota_justa": 1.65,
+   "signos_quiniela": "2",
+   "cuota": null,
+   "cuota_minima": 1.82,
+   "p_mercado": null,
+   "p_final": 0.6052,
+   "valor": 0.05,
+   "estado": "Definitiva",
+   "stake": 3.5,
+   "ganancia_posible": 2.87,
+   "id": "J28-D06",
+   "fuente_cuota": "Provisional 6/12 (mercado OddsPortal): sin cuota de bet365 leída; se rehace con la definitiva del martes. Apostar solo si paga la cuota mínima o más",
+   "resultado": null,
+   "ganancia": null,
+   "bank_jornada": 513.0,
+   "pct_bank": 0.0068,
+   "gana_si_acierta": 2.87,
+   "ev_eur": 0.18
+  },
+  {
+   "jornada": 28,
+   "n": 7,
+   "partido": "Dortmund – Inter",
+   "competicion": "Champions",
+   "mercado": "Goles 3.5",
+   "seleccion": "Menos de 3,5",
+   "p_mesa": 0.5653,
+   "p_nula": 0.0,
+   "cuota_justa": 1.77,
+   "signos_quiniela": "2",
+   "cuota": null,
+   "cuota_minima": 1.95,
+   "p_mercado": null,
+   "p_final": 0.5653,
+   "valor": 0.05,
+   "estado": "Definitiva",
+   "stake": 3.0,
+   "ganancia_posible": 2.85,
+   "id": "J28-D07",
+   "fuente_cuota": "Provisional 6/12 (mercado OddsPortal): sin cuota de bet365 leída; se rehace con la definitiva del martes. Apostar solo si paga la cuota mínima o más",
+   "resultado": null,
+   "ganancia": null,
+   "bank_jornada": 513.0,
+   "pct_bank": 0.0058,
+   "gana_si_acierta": 2.85,
+   "ev_eur": 0.15
+  },
+  {
+   "jornada": 28,
+   "n": 8,
+   "partido": "PSV – Atlético",
+   "competicion": "Champions",
+   "mercado": "Goles 2.ª parte 1.5",
+   "seleccion": "2.ª parte más de 1,5",
+   "p_mesa": 0.6099,
+   "p_nula": 0.0,
+   "cuota_justa": 1.64,
+   "signos_quiniela": "2",
+   "cuota": null,
+   "cuota_minima": 1.8,
+   "p_mercado": null,
+   "p_final": 0.6099,
+   "valor": 0.05,
+   "estado": "Definitiva",
+   "stake": 3.5,
+   "ganancia_posible": 2.8,
+   "id": "J28-D08",
+   "fuente_cuota": "Provisional 6/12 (mercado OddsPortal): sin cuota de bet365 leída; se rehace con la definitiva del martes. Apostar solo si paga la cuota mínima o más",
+   "resultado": null,
+   "ganancia": null,
+   "bank_jornada": 513.0,
+   "pct_bank": 0.0068,
+   "gana_si_acierta": 2.8,
+   "ev_eur": 0.18
+  },
+  {
+   "jornada": 28,
+   "n": 9,
+   "partido": "Liverpool – Oporto",
+   "competicion": "Champions",
+   "mercado": "Goles local 1.5",
+   "seleccion": "Local más de 1,5",
+   "p_mesa": 0.6069,
+   "p_nula": 0.0,
+   "cuota_justa": 1.65,
+   "signos_quiniela": "1",
+   "cuota": null,
+   "cuota_minima": 1.81,
+   "p_mercado": null,
+   "p_final": 0.6069,
+   "valor": 0.05,
+   "estado": "Definitiva",
+   "stake": 3.5,
+   "ganancia_posible": 2.83,
+   "id": "J28-D09",
+   "fuente_cuota": "Provisional 6/12 (mercado OddsPortal): sin cuota de bet365 leída; se rehace con la definitiva del martes. Apostar solo si paga la cuota mínima o más",
+   "resultado": null,
+   "ganancia": null,
+   "bank_jornada": 513.0,
+   "pct_bank": 0.0068,
+   "gana_si_acierta": 2.83,
+   "ev_eur": 0.18
+  },
+  {
+   "jornada": 28,
+   "n": 10,
+   "partido": "Lens – Bodø/Glimt",
+   "competicion": "Champions",
+   "mercado": "Goles 3.5",
+   "seleccion": "Menos de 3,5",
+   "p_mesa": 0.5682,
+   "p_nula": 0.0,
+   "cuota_justa": 1.76,
+   "signos_quiniela": "1",
+   "cuota": null,
+   "cuota_minima": 1.94,
+   "p_mercado": null,
+   "p_final": 0.5682,
+   "valor": 0.05,
+   "estado": "Definitiva",
+   "stake": 3.0,
+   "ganancia_posible": 2.82,
+   "id": "J28-D10",
+   "fuente_cuota": "Provisional 6/12 (mercado OddsPortal): sin cuota de bet365 leída; se rehace con la definitiva del martes. Apostar solo si paga la cuota mínima o más",
+   "resultado": null,
+   "ganancia": null,
+   "bank_jornada": 513.0,
+   "pct_bank": 0.0058,
+   "gana_si_acierta": 2.82,
+   "ev_eur": 0.15
+  },
+  {
+   "jornada": 28,
+   "n": 11,
+   "partido": "Arsenal – Real Madrid",
+   "competicion": "Champions",
+   "mercado": "Goles 2.5",
+   "seleccion": "Más de 2,5",
+   "p_mesa": 0.5388,
+   "p_nula": 0.0,
+   "cuota_justa": 1.86,
+   "signos_quiniela": "1",
+   "cuota": null,
+   "cuota_minima": 2.04,
+   "p_mercado": null,
+   "p_final": 0.5388,
+   "valor": 0.05,
+   "estado": "Definitiva",
+   "stake": 2.5,
+   "ganancia_posible": 2.6,
+   "id": "J28-D11",
+   "fuente_cuota": "Provisional 6/12 (mercado OddsPortal): sin cuota de bet365 leída; se rehace con la definitiva del martes. Apostar solo si paga la cuota mínima o más",
+   "resultado": null,
+   "ganancia": null,
+   "bank_jornada": 513.0,
+   "pct_bank": 0.0049,
+   "gana_si_acierta": 2.6,
+   "ev_eur": 0.12
+  },
+  {
+   "jornada": 28,
+   "n": 12,
+   "partido": "Marsella – Celta",
+   "competicion": "Europa League",
+   "mercado": "Goles 2.5",
+   "seleccion": "Más de 2,5",
+   "p_mesa": 0.5969,
+   "p_nula": 0.0,
+   "cuota_justa": 1.68,
+   "signos_quiniela": "1",
+   "cuota": null,
+   "cuota_minima": 1.84,
+   "p_mercado": null,
+   "p_final": 0.5969,
+   "valor": 0.05,
+   "estado": "Definitiva",
+   "stake": 3.0,
+   "ganancia_posible": 2.52,
+   "id": "J28-D12",
+   "fuente_cuota": "Provisional 6/12 (mercado OddsPortal): sin cuota de bet365 leída; se rehace con la definitiva del martes. Apostar solo si paga la cuota mínima o más",
+   "resultado": null,
+   "ganancia": null,
+   "bank_jornada": 513.0,
+   "pct_bank": 0.0058,
+   "gana_si_acierta": 2.52,
+   "ev_eur": 0.15
+  },
+  {
+   "jornada": 28,
+   "n": 13,
+   "partido": "Real Sociedad – Torreense",
+   "competicion": "Europa League",
+   "mercado": "Goles 2.ª parte 1.5",
+   "seleccion": "2.ª parte más de 1,5",
+   "p_mesa": 0.619,
+   "p_nula": 0.0,
+   "cuota_justa": 1.62,
+   "signos_quiniela": "1",
+   "cuota": null,
+   "cuota_minima": 1.8,
+   "p_mercado": null,
+   "p_final": 0.619,
+   "valor": 0.05,
+   "estado": "Definitiva",
+   "stake": 3.5,
+   "ganancia_posible": 2.8,
+   "id": "J28-D13",
+   "fuente_cuota": "Provisional 6/12 (mercado OddsPortal): sin cuota de bet365 leída; se rehace con la definitiva del martes. Apostar solo si paga la cuota mínima o más",
+   "resultado": null,
+   "ganancia": null,
+   "bank_jornada": 513.0,
+   "pct_bank": 0.0068,
+   "gana_si_acierta": 2.8,
+   "ev_eur": 0.18
+  },
+  {
+   "jornada": 28,
+   "n": 14,
+   "partido": "Getafe – Inter d'Escaldes",
+   "competicion": "Conference League",
+   "mercado": "Goles local 1.5",
+   "seleccion": "Local más de 1,5",
+   "p_mesa": 0.5811,
+   "p_nula": 0.0,
+   "cuota_justa": 1.72,
+   "signos_quiniela": "1",
+   "cuota": null,
+   "cuota_minima": 1.89,
+   "p_mercado": null,
+   "p_final": 0.5811,
+   "valor": 0.05,
+   "estado": "Definitiva",
+   "stake": 3.0,
+   "ganancia_posible": 2.67,
+   "id": "J28-D14",
+   "fuente_cuota": "Provisional 6/12 (mercado OddsPortal): sin cuota de bet365 leída; se rehace con la definitiva del martes. Apostar solo si paga la cuota mínima o más",
+   "resultado": null,
+   "ganancia": null,
+   "bank_jornada": 513.0,
+   "pct_bank": 0.0058,
+   "gana_si_acierta": 2.67,
+   "ev_eur": 0.15
+  },
+  {
+   "jornada": 28,
+   "n": 15,
+   "partido": "Barcelona – Man City",
+   "competicion": "Champions",
+   "mercado": "Goles 3.5",
+   "seleccion": "Más de 3,5",
+   "p_mesa": 0.5796,
+   "p_nula": 0.0,
+   "cuota_justa": 1.73,
+   "signos_quiniela": "1",
+   "cuota": null,
+   "cuota_minima": 1.9,
+   "p_mercado": null,
+   "p_final": 0.5796,
+   "valor": 0.05,
+   "estado": "Definitiva",
+   "stake": 3.0,
+   "ganancia_posible": 2.7,
+   "id": "J28-D15",
+   "fuente_cuota": "Provisional 6/12 (mercado OddsPortal): sin cuota de bet365 leída; se rehace con la definitiva del martes. Apostar solo si paga la cuota mínima o más",
+   "resultado": null,
+   "ganancia": null,
+   "bank_jornada": 513.0,
+   "pct_bank": 0.0058,
+   "gana_si_acierta": 2.7,
+   "ev_eur": 0.15
   }
  ]
 }
