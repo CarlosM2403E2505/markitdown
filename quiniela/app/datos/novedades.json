@@ -855,6 +855,14 @@
    "origen": "Petición de Carlos (sección Apuestas bet365)",
    "aporte": "Cada apuesta muestra cuánto apostar (€), % del bank, cuota mínima, probabilidad, valor, ganancia si acierta y beneficio esperado; arriba, el saldo del bank (513 €). J28 provisional: 15 apuestas, una por partido, 2,50-3,50 € cada una (48,50 € en total, 9,5 % del bank), sin cuota de bet365 leída: solo si paga la mínima. Se rehacen con la definitiva del martes.",
    "cambia": "No"
+  },
+  {
+   "id": "n-20261206-0245-apuestas-j27",
+   "fecha": "2026-12-06 02:45",
+   "jornada": 27,
+   "origen": "Hilo apuestas sueltas J27",
+   "aporte": "Apuestas sueltas de los 10 partidos pendientes de la J27 (una por partido, coherentes con el boleto jugado): 48,50 € con cuota mínima. Chrome sin conexión y fichas de bet365 cerradas de madrugada: ninguna cuota de mercado leída aún; relectura de bet365 a las 9:30.",
+   "cambia": "No"
   }
  ]
 }

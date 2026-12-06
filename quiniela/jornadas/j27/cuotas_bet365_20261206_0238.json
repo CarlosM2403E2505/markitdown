@@ -1,0 +1,51 @@
+{
+ "fuente": "bet365.es",
+ "leido_el": "2026-12-06 02:38 (navegador integrado, sin sesión; portada La Liga, solo 1X2: las fichas de partido estaban cerradas de madrugada)",
+ "partidos": [
+  {
+   "n": 5,
+   "partido": "Osasuna – Elche",
+   "cuotas": {
+    "1X2|1": 1.95,
+    "1X2|X": 3.5,
+    "1X2|2": 3.75
+   }
+  },
+  {
+   "n": 6,
+   "partido": "Athletic – Real Madrid",
+   "cuotas": {
+    "1X2|1": 5.25,
+    "1X2|X": 4.75,
+    "1X2|2": 1.53
+   }
+  },
+  {
+   "n": 7,
+   "partido": "Getafe – Valencia",
+   "cuotas": {
+    "1X2|1": 2.62,
+    "1X2|X": 2.87,
+    "1X2|2": 3.0
+   }
+  },
+  {
+   "n": 8,
+   "partido": "Atlético – Betis",
+   "cuotas": {
+    "1X2|1": 1.6,
+    "1X2|X": 4.33,
+    "1X2|2": 5.0
+   }
+  },
+  {
+   "n": 15,
+   "partido": "Sevilla – Málaga",
+   "cuotas": {
+    "1X2|1": 1.42,
+    "1X2|X": 4.5,
+    "1X2|2": 7.5
+   }
+  }
+ ]
+}
