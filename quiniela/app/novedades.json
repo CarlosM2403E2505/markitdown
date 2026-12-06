@@ -847,6 +847,14 @@
    "origen": "Repaso de la mesa con las instrucciones nuevas (15 × 8 comprobaciones)",
    "aporte": "OddsPortal 01:32: máx. 2 puntos de movimiento, R11 no salta; bajas B (Barça sin Yamal, De Jong y Christensen; RS sin Zubeldia, Herrera, Barrenetxea, Odriozola y Jon Martín) ya en la cuota. La propuesta nueva da P(≥13) 2,12 % y la vigente 2,19 %: se mantiene el provisional. Pleno M-1/M-2 (sin más/menos 2,5 de casas). M2 medida: la mala forma con cuota no aporta → fuera del tope R3.",
    "cambia": "No"
+  },
+  {
+   "id": "j28-apuestas-importe-0612",
+   "fecha": "2026-12-06 02:35",
+   "jornada": "28",
+   "origen": "Petición de Carlos (sección Apuestas bet365)",
+   "aporte": "Cada apuesta muestra cuánto apostar (€), % del bank, cuota mínima, probabilidad, valor, ganancia si acierta y beneficio esperado; arriba, el saldo del bank (513 €). J28 provisional: 15 apuestas, una por partido, 2,50-3,50 € cada una (48,50 € en total, 9,5 % del bank), sin cuota de bet365 leída: solo si paga la mínima. Se rehacen con la definitiva del martes.",
+   "cambia": "No"
   }
  ]
 }
