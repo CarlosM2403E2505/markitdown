@@ -34,3 +34,6 @@ Las casas ajustan las cuotas con más información que la mesa. Un +5 % calculad
 
 ## Bank automático (Carlos, 23/11/2026)
 La mesa lleva el bank sin preguntar: toda apuesta definitiva con una cuota leída (bet365; si no, otra casa española leída por Carlos) igual o mayor que su mínima se registra como «Apostada» a esa cuota y se liquida con el resultado (`liquidar`). Sin cuota leída que pase la mínima, no se registra. J23: solo Alavés gana @2,30, 10 € → ganada, +13 €.
+
+## Regla de Carlos 7/12/2026 («A partir de ahora le entramos a todas las sueltas»)
+Entran en el bank TODAS las sueltas definitivas de la mesa cuyo partido no haya empezado, aunque la cuota no pase la mínima o el valor quede por debajo del +5 %. Cuota leída en bet365 → se apunta a esa cuota. Sin cuota leída → se apunta a la cuota mínima de la mesa y se marca «CUOTA SUPUESTA» (campo `cuota_supuesta`). Después se liquidan con el resultado (`apuestas_valor.py liquidar`).
