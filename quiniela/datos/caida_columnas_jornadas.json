@@ -1,0 +1,182 @@
+{
+ "J23": {
+  "fuente_columnas": "jugado (fotos de Carlos)",
+  "formato": "Directa: 3 dobles + 1 triple (sellado)",
+  "columnas": 36,
+  "resultado": "1211112X212212",
+  "esperado": {
+   "P>=10": 0.553,
+   "P>=11": 0.295,
+   "P>=12": 0.1134,
+   "P>=13": 0.0267,
+   "mejor_columna_media": 9.7
+  },
+  "real": {
+   "mejor_columna": 11,
+   "max_posible": 11,
+   "pendientes": 0,
+   "percentil_mejor": 0.887,
+   "columnas_con_10_o_mas_posibles": 7
+  },
+  "favoritos": {
+   "esperados": 8.01,
+   "acertados": 9,
+   "P(tan_pocos_o_menos)": 0.798
+  },
+  "x": {
+   "esperadas": 3.23,
+   "reales": 1,
+   "x_por_columna_media": 1.44
+  },
+  "correlacion": {
+   "solape_medio_signos": 0.74,
+   "corr_media_aciertos": 0.605,
+   "P(todas<10)_real": 0.447,
+   "P(todas<10)_si_independientes": 0.0105
+  }
+ },
+ "J24": {
+  "fuente_columnas": "jugado (Carlos 24/11)",
+  "formato": "Reducida 1 (4 triples) + 39 sencillas optimizadas",
+  "columnas": 41,
+  "resultado": "X2X122221X2X21",
+  "esperado": {
+   "P>=10": 0.787,
+   "P>=11": 0.538,
+   "P>=12": 0.2574,
+   "P>=13": 0.0696,
+   "mejor_columna_media": 10.57
+  },
+  "real": {
+   "mejor_columna": 11,
+   "max_posible": 11,
+   "pendientes": 0,
+   "percentil_mejor": 0.743,
+   "columnas_con_10_o_mas_posibles": 6
+  },
+  "favoritos": {
+   "esperados": 8.37,
+   "acertados": 9,
+   "P(tan_pocos_o_menos)": 0.737
+  },
+  "x": {
+   "esperadas": 2.78,
+   "reales": 4,
+   "x_por_columna_media": 1.32
+  },
+  "correlacion": {
+   "solape_medio_signos": 0.709,
+   "corr_media_aciertos": 0.525,
+   "P(todas<10)_real": 0.213,
+   "P(todas<10)_si_independientes": 0.0004
+  }
+ },
+ "J25": {
+  "fuente_columnas": "definitivo de la mesa (no consta lo sellado)",
+  "formato": "24 sencillas optimizadas",
+  "columnas": 24,
+  "resultado": "2222X2221111X1",
+  "esperado": {
+   "P>=10": 0.511,
+   "P>=11": 0.247,
+   "P>=12": 0.0802,
+   "P>=13": 0.0145,
+   "mejor_columna_media": 9.55
+  },
+  "real": {
+   "mejor_columna": 10,
+   "max_posible": 10,
+   "pendientes": 0,
+   "percentil_mejor": 0.753,
+   "columnas_con_10_o_mas_posibles": 2
+  },
+  "favoritos": {
+   "esperados": 7.67,
+   "acertados": 9,
+   "P(tan_pocos_o_menos)": 0.846
+  },
+  "x": {
+   "esperadas": 3.33,
+   "reales": 2,
+   "x_por_columna_media": 2.58
+  },
+  "correlacion": {
+   "solape_medio_signos": 0.592,
+   "corr_media_aciertos": 0.348,
+   "P(todas<10)_real": 0.489,
+   "P(todas<10)_si_independientes": 0.1204
+  }
+ },
+ "J26": {
+  "fuente_columnas": "definitivo de la mesa (no consta lo sellado)",
+  "formato": "Reducida 1 (4 triples) + 15 sencillas optimizadas",
+  "columnas": 24,
+  "resultado": "2112212X222122",
+  "esperado": {
+   "P>=10": 0.623,
+   "P>=11": 0.348,
+   "P>=12": 0.1289,
+   "P>=13": 0.0275,
+   "mejor_columna_media": 9.92
+  },
+  "real": {
+   "mejor_columna": 11,
+   "max_posible": 11,
+   "pendientes": 0,
+   "percentil_mejor": 0.871,
+   "columnas_con_10_o_mas_posibles": 7
+  },
+  "favoritos": {
+   "esperados": 8.09,
+   "acertados": 11,
+   "P(tan_pocos_o_menos)": 0.977
+  },
+  "x": {
+   "esperadas": 3.17,
+   "reales": 1,
+   "x_por_columna_media": 2.62
+  },
+  "correlacion": {
+   "solape_medio_signos": 0.597,
+   "corr_media_aciertos": 0.375,
+   "P(todas<10)_real": 0.377,
+   "P(todas<10)_si_independientes": 0.0516
+  }
+ },
+ "J27": {
+  "fuente_columnas": "definitivo de la mesa",
+  "formato": "Reducida 1 (4 triples) + 15 sencillas optimizadas",
+  "columnas": 24,
+  "resultado": "21111X22?1X?XX",
+  "esperado": {
+   "P>=10": 0.432,
+   "P>=11": 0.188,
+   "P>=12": 0.0537,
+   "P>=13": 0.0091,
+   "mejor_columna_media": 9.23
+  },
+  "real": {
+   "mejor_columna": 8,
+   "max_posible": 10,
+   "pendientes": 2,
+   "percentil_mejor": 0.812,
+   "columnas_con_10_o_mas_posibles": 1
+  },
+  "favoritos": {
+   "esperados": 6.09,
+   "acertados": 5,
+   "P(tan_pocos_o_menos)": 0.363
+  },
+  "x": {
+   "esperadas": 2.92,
+   "reales": 4,
+   "x_por_columna_media": 1.54
+  },
+  "correlacion": {
+   "solape_medio_signos": 0.649,
+   "corr_media_aciertos": 0.472,
+   "P(todas<10)_real": 0.568,
+   "P(todas<10)_si_independientes": 0.2416
+  }
+ }
+}

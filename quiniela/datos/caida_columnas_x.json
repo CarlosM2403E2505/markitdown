@@ -1,0 +1,141 @@
+{
+ "fuente": "football-data.co.uk (B), cierre medio sin margen (Shin), 2019/20-2025/26",
+ "calibracion_x": {
+  "SP1": {
+   "todas": {
+    "partidos": 2660,
+    "X_esperada_%": 26.2,
+    "X_real_%": 26.7,
+    "fav_esperado_%": 51.8,
+    "fav_real_%": 54.0
+   },
+   "1.ª mitad": {
+    "partidos": 1330,
+    "X_esperada_%": 26.4,
+    "X_real_%": 27.9,
+    "fav_esperado_%": 51.8,
+    "fav_real_%": 53.0
+   },
+   "2.ª mitad": {
+    "partidos": 1330,
+    "X_esperada_%": 26.1,
+    "X_real_%": 25.6,
+    "fav_esperado_%": 51.9,
+    "fav_real_%": 55.0
+   },
+   "por_tramo": {
+    "P(X) 0-24 %": {
+     "n": 729,
+     "esperada": 19.0,
+     "real": 17.0
+    },
+    "P(X) 24-27 %": {
+     "n": 478,
+     "esperada": 25.6,
+     "real": 24.3
+    },
+    "P(X) 27-30 %": {
+     "n": 775,
+     "esperada": 28.6,
+     "real": 32.1
+    },
+    "P(X) 30-40 %": {
+     "n": 678,
+     "esperada": 31.7,
+     "real": 32.7
+    }
+   }
+  },
+  "SP2": {
+   "todas": {
+    "partidos": 3234,
+    "X_esperada_%": 29.6,
+    "X_real_%": 29.8,
+    "fav_esperado_%": 45.9,
+    "fav_real_%": 46.4
+   },
+   "1.ª mitad": {
+    "partidos": 1617,
+    "X_esperada_%": 30.4,
+    "X_real_%": 31.0,
+    "fav_esperado_%": 44.9,
+    "fav_real_%": 44.2
+   },
+   "2.ª mitad": {
+    "partidos": 1617,
+    "X_esperada_%": 28.8,
+    "X_real_%": 28.7,
+    "fav_esperado_%": 46.8,
+    "fav_real_%": 48.6
+   },
+   "por_tramo": {
+    "P(X) 0-24 %": {
+     "n": 214,
+     "esperada": 21.5,
+     "real": 19.2
+    },
+    "P(X) 24-27 %": {
+     "n": 412,
+     "esperada": 25.8,
+     "real": 22.1
+    },
+    "P(X) 27-30 %": {
+     "n": 937,
+     "esperada": 28.6,
+     "real": 30.4
+    },
+    "P(X) 30-40 %": {
+     "n": 1671,
+     "esperada": 32.2,
+     "real": 32.8
+    }
+   }
+  }
+ },
+ "r10_bloques": {
+  "bloques": 329,
+  "X_esperadas_media": 3.9,
+  "X_reales_media": 3.95,
+  "tope_R10_medio": 4.25,
+  "%_bloques_con_mas_X_que_el_tope": 29.5,
+  "distribucion_X_reales": {
+   "0": 5,
+   "1": 17,
+   "2": 35,
+   "3": 73,
+   "4": 84,
+   "5": 59,
+   "6": 37,
+   "7": 13,
+   "8": 5,
+   "9": 1
+  }
+ },
+ "jornadas": {
+  "J23": {
+   "X_esperadas": 3.23,
+   "X_reales": 1,
+   "X_por_columna": 1.44
+  },
+  "J24": {
+   "X_esperadas": 2.78,
+   "X_reales": 4,
+   "X_por_columna": 1.32
+  },
+  "J25": {
+   "X_esperadas": 3.33,
+   "X_reales": 2,
+   "X_por_columna": 2.58
+  },
+  "J26": {
+   "X_esperadas": 3.17,
+   "X_reales": 1,
+   "X_por_columna": 2.62
+  },
+  "J27": {
+   "X_esperadas": 2.92,
+   "X_reales": 4,
+   "X_por_columna": 1.54
+  }
+ }
+}

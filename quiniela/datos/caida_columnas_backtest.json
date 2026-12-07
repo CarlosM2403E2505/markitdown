@@ -1,0 +1,199 @@
+{
+ "bloques": 165,
+ "desde": "2019-08-18",
+ "hasta": "2026-05-23",
+ "fuente": "football-data.co.uk (B), cuota media de cierre sin margen (Shin)",
+ "estructuras": {
+  "E0 Mesa actual: Reducida 1 + 15 sencillas a por 13 (R3+R10)": {
+   "todas": {
+    "real_%>=10": 38.8,
+    "real_%>=11": 20.6,
+    "real_%>=12": 4.24,
+    "real_%>=13": 1.21,
+    "esperado_%>=10": 39.5,
+    "esperado_%>=11": 16.7,
+    "esperado_%>=12": 4.42,
+    "esperado_%>=13": 0.646,
+    "esperado_%14": 0.0362,
+    "media_mejor": 9.04
+   },
+   "1.ª mitad": {
+    "real_%>=10": 37.8,
+    "real_%>=11": 18.3,
+    "real_%>=12": 4.88,
+    "real_%>=13": 1.22,
+    "esperado_%>=10": 39.5,
+    "esperado_%>=11": 16.5,
+    "esperado_%>=12": 4.37,
+    "esperado_%>=13": 0.621,
+    "esperado_%14": 0.0353,
+    "media_mejor": 8.95
+   },
+   "2.ª mitad": {
+    "real_%>=10": 39.8,
+    "real_%>=11": 22.9,
+    "real_%>=12": 3.61,
+    "real_%>=13": 1.2,
+    "esperado_%>=10": 39.5,
+    "esperado_%>=11": 16.8,
+    "esperado_%>=12": 4.48,
+    "esperado_%>=13": 0.67,
+    "esperado_%14": 0.0371,
+    "media_mejor": 9.13
+   }
+  },
+  "E1 Reducida 1 + 15 sencillas a por 12": {
+   "todas": {
+    "real_%>=10": 43.6,
+    "real_%>=11": 22.4,
+    "real_%>=12": 6.06,
+    "real_%>=13": 1.21,
+    "esperado_%>=10": 40.0,
+    "esperado_%>=11": 16.9,
+    "esperado_%>=12": 4.53,
+    "esperado_%>=13": 0.646,
+    "esperado_%14": 0.0357,
+    "media_mejor": 9.18
+   },
+   "1.ª mitad": {
+    "real_%>=10": 42.7,
+    "real_%>=11": 22.0,
+    "real_%>=12": 4.88,
+    "real_%>=13": 1.22,
+    "esperado_%>=10": 39.9,
+    "esperado_%>=11": 16.8,
+    "esperado_%>=12": 4.5,
+    "esperado_%>=13": 0.637,
+    "esperado_%14": 0.035,
+    "media_mejor": 9.11
+   },
+   "2.ª mitad": {
+    "real_%>=10": 44.6,
+    "real_%>=11": 22.9,
+    "real_%>=12": 7.23,
+    "real_%>=13": 1.2,
+    "esperado_%>=10": 40.1,
+    "esperado_%>=11": 17.1,
+    "esperado_%>=12": 4.56,
+    "esperado_%>=13": 0.655,
+    "esperado_%14": 0.0365,
+    "media_mejor": 9.25
+   }
+  },
+  "E2 Reducida 1 + 15 sencillas a por 11": {
+   "todas": {
+    "real_%>=10": 44.2,
+    "real_%>=11": 18.8,
+    "real_%>=12": 4.24,
+    "real_%>=13": 1.82,
+    "esperado_%>=10": 40.5,
+    "esperado_%>=11": 17.1,
+    "esperado_%>=12": 4.47,
+    "esperado_%>=13": 0.621,
+    "esperado_%14": 0.0342,
+    "media_mejor": 9.17
+   },
+   "1.ª mitad": {
+    "real_%>=10": 43.9,
+    "real_%>=11": 15.9,
+    "real_%>=12": 3.66,
+    "real_%>=13": 1.22,
+    "esperado_%>=10": 40.4,
+    "esperado_%>=11": 17.0,
+    "esperado_%>=12": 4.46,
+    "esperado_%>=13": 0.603,
+    "esperado_%14": 0.0336,
+    "media_mejor": 9.11
+   },
+   "2.ª mitad": {
+    "real_%>=10": 44.6,
+    "real_%>=11": 21.7,
+    "real_%>=12": 4.82,
+    "real_%>=13": 2.41,
+    "esperado_%>=10": 40.5,
+    "esperado_%>=11": 17.2,
+    "esperado_%>=12": 4.49,
+    "esperado_%>=13": 0.64,
+    "esperado_%14": 0.0348,
+    "media_mejor": 9.23
+   }
+  },
+  "E5 Reducida 3 oficial (3 dobles + 3 triples)": {
+   "todas": {
+    "real_%>=10": 36.4,
+    "real_%>=11": 22.4,
+    "real_%>=12": 6.06,
+    "real_%>=13": 1.21,
+    "esperado_%>=10": 35.2,
+    "esperado_%>=11": 15.5,
+    "esperado_%>=12": 4.53,
+    "esperado_%>=13": 0.748,
+    "esperado_%14": 0.0443,
+    "media_mejor": 8.91
+   },
+   "1.ª mitad": {
+    "real_%>=10": 35.4,
+    "real_%>=11": 25.6,
+    "real_%>=12": 8.54,
+    "real_%>=13": 2.44,
+    "esperado_%>=10": 35.2,
+    "esperado_%>=11": 15.5,
+    "esperado_%>=12": 4.52,
+    "esperado_%>=13": 0.746,
+    "esperado_%14": 0.0439,
+    "media_mejor": 9.05
+   },
+   "2.ª mitad": {
+    "real_%>=10": 37.3,
+    "real_%>=11": 19.3,
+    "real_%>=12": 3.61,
+    "real_%>=13": 0.0,
+    "esperado_%>=10": 35.3,
+    "esperado_%>=11": 15.5,
+    "esperado_%>=12": 4.55,
+    "esperado_%>=13": 0.75,
+    "esperado_%14": 0.0447,
+    "media_mejor": 8.77
+   }
+  },
+  "E6 Reducida 1 + 7 a por 13 + 8 a por 11": {
+   "todas": {
+    "real_%>=10": 40.0,
+    "real_%>=11": 20.6,
+    "real_%>=12": 3.64,
+    "real_%>=13": 1.21,
+    "esperado_%>=10": 40.1,
+    "esperado_%>=11": 16.8,
+    "esperado_%>=12": 4.39,
+    "esperado_%>=13": 0.614,
+    "esperado_%14": 0.034,
+    "media_mejor": 9.11
+   },
+   "1.ª mitad": {
+    "real_%>=10": 39.0,
+    "real_%>=11": 15.9,
+    "real_%>=12": 3.66,
+    "real_%>=13": 1.22,
+    "esperado_%>=10": 40.0,
+    "esperado_%>=11": 16.7,
+    "esperado_%>=12": 4.36,
+    "esperado_%>=13": 0.595,
+    "esperado_%14": 0.0333,
+    "media_mejor": 9.02
+   },
+   "2.ª mitad": {
+    "real_%>=10": 41.0,
+    "real_%>=11": 25.3,
+    "real_%>=12": 3.61,
+    "real_%>=13": 1.2,
+    "esperado_%>=10": 40.1,
+    "esperado_%>=11": 16.9,
+    "esperado_%>=12": 4.43,
+    "esperado_%>=13": 0.632,
+    "esperado_%14": 0.0348,
+    "media_mejor": 9.19
+   }
+  }
+ },
+ "n_opt": 6000
+}

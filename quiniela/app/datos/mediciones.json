@@ -89,6 +89,16 @@
    "resultado": "El equipo que se juega algo contra uno ya decidido gana 38,7 % cuando las casas le dan 46,0 % (163 partidos; en las dos mitades). Log-loss fuera de muestra mejora en las dos mitades (+0,0025 ± 0,0025, débil). La urgencia entre dos equipos vivos empeora en las dos mitades. J28: los 30 equipos tienen todo en juego → no cambia nada.",
    "entra": "Sí (R14, solo con un equipo decidido); urgencia entre vivos: No",
    "script": "modelo/urgencia_uefa.py"
+  },
+  {
+   "id": "caida-columnas-0712",
+   "fecha": "2026-12-07 02:50",
+   "jornada": 27,
+   "medicion": "Por qué caen todas las columnas a la vez (correlación, diversificación, X en Segunda, R10 y 5 estructuras de 18 €)",
+   "muestra": "J23-J27 jugadas + 165 jornadas reales 2019-26 (8 Primera + 6 Segunda, cierre sin margen, football-data B); X: 5.894 partidos",
+   "resultado": "J27: «todas <10» era lo más probable antes de empezar (57 %); columnas comparten 59-74 % de signos. Con 18 € ninguna estructura pasa del 40,5 % de P(≥10) (mesa 39,5 %). X en Segunda bien medida (29,6 vs 29,8 %). Reducida 3 sola: P(≥13) +16 %, P(14) +22 % en las dos mitades, pero P(≥10) 39,5→35,2 % y choca con la regla de diversificar → se consulta a Carlos. Sencillas a por 12/11: +0,5-1 pt en P(≥10), bajan P(14) → no entran.",
+   "entra": "No (Reducida 3 pendiente de Carlos)",
+   "script": "modelo/caida_columnas/"
   }
  ]
 }
