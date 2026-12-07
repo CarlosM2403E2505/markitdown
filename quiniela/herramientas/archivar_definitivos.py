@@ -39,12 +39,17 @@ def filas_jornada(d):
     # Igual que pronosticos_definitivos.py (29/11, la app no coincidía con el artefacto): si boleto_mesa
     # trae 'boletos', se respeta ese reparto y solo se ordena por acierto dentro de cada boleto de 8.
     _bl = d.get("boleto_mesa", {}).get("boletos")
-    if _bl and sorted(sum(_bl, [])) == sorted(cols):
+    if boleto.get("reducidas"):  # Carlos 7/12: las reducidas desarrolladas, en el orden de la tabla oficial
+        cols = [c for r in boleto["reducidas"] for c in r["columnas"]]
+    elif _bl and sorted(sum(_bl, [])) == sorted(cols):
         cols = [c for b in _bl for c in sorted(b, key=_ac)]
     else:
         cols.sort(key=_ac)
     etiquetas = [f"C{i + 1}" for i in range(len(cols))]
     titulo_s = None
+    if boleto.get("reducidas"):
+        etiquetas = [f"B{k + 1}·{i + 1}" for k, r in enumerate(boleto["reducidas"]) for i in range(len(r["columnas"]))]
+        titulo_s = f'Las {len(boleto["reducidas"])} reducidas desarrolladas en columnas sueltas · {len(cols)} apuestas (B1·1 = boleto 1, columna 1)'
     if real:
         # Boletos sellados de verdad (fotos de Carlos): las sencillas y el coste son los jugados.
         cols, etiquetas = list(real["sencillas"]), list(real.get("etiquetas") or [f"C{i + 1}" for i in range(len(real["sencillas"]))])

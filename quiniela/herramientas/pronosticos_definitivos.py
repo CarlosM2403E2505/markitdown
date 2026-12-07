@@ -57,6 +57,7 @@ tr.pleno td{border-top:2px solid var(--ink)}
 .score{font-family:var(--f-display);font-size:18px;font-weight:700;color:var(--mark)}
 th.grp{border-left:4px solid var(--ink)}
 td.c9,th.c9{border-left:4px solid var(--ink)}
+section+section{border-top:4px solid var(--ink)}
 </style>
 """
 
@@ -150,6 +151,16 @@ def main():
             out.append(f'<tr class="pleno"><td class="n">P15</td><td class="p">{e(pleno["partido"])}</td>{td_pleno_casas}{td_pleno}<td colspan="3"><span class="score">{e(r.get("pleno") or boleto["pleno"])}</span></td></tr>')
             sb = [[x for x in "1X2" if any(c[n - 1] == x for c in rc)] for n in range(1, 15)]
             out.append(tr_acierto(f'<td colspan="3"><b>{acierto(sb):.0f} %</b></td>'))
+            out.append("</tbody></table></div>")
+            # Carlos 7/12: la reducida desarrollada en sus columnas sueltas (tabla oficial), debajo de su boleto
+            out.append(f'<h2>Boleto {k + 1} desarrollado · {len(rc)} columnas sueltas</h2><div class="scroll"><table>')
+            out.append('<thead><tr><th>Nº</th><th class="p">Partido</th>' + "".join(
+                f'<th>{k + 1}·{i + 1}</th>' for i in range(len(rc))) + '</tr></thead><tbody>')
+            for n in range(1, 15):
+                out.append(f'<tr><td class="n">{n}</td><td class="p">{e(partidos[n])}</td>' + "".join(
+                    f'<td class="sg">{c[n - 1]}</td>' for i, c in enumerate(rc)) + '</tr>')
+            out.append(f'<tr class="pleno"><td class="n">P15</td><td class="p">{e(pleno["partido"])}</td>' + "".join(
+                f'<td><span class="score">{e(r.get("pleno") or boleto["pleno"])}</span></td>' for i in range(len(rc))) + '</tr>')
             out.append("</tbody></table></div></section>")
         import numpy as np
         rng = np.random.default_rng(24)

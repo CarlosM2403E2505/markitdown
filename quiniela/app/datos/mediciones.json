@@ -117,6 +117,15 @@
    "muestra": "J28, P de las casas (bet365 7/12 01:15, Shin), 400.000 tiradas iguales; 8 combinaciones de R1/R2/R3",
    "resultado": "3×R3: P(≥13) 5,32 %, P(12) 21,0 %, P(15) 1/1.812, premio esperado 93,0 €. R2+56 sencillas: 5,26 % / 21,9 % / 1/2.181 / 87,0 €. R3+3×R2: 5,26 % / 1/1.791 (1 columna repetida). Con menos de 72 apuestas, todas por debajo. Marcador distinto en algún boleto: P(15) siempre baja.",
    "entra": "Entra para la J28: 3 Reducidas 3 (empate en P(≥13), gana en P(15) y premio). M-1 en los 3 boletos."
+  },
+  {
+   "id": "sharp-vs-blanda-0712",
+   "fecha": "2026-12-07 15:40",
+   "jornada": "28",
+   "medicion": "¿Acierta más la casa sharp (Pinnacle) o la media de casas que bet365?",
+   "muestra": "Primera y Segunda 2019-26 (football-data, B): 5.411 partidos con cierre de bet365, Pinnacle y media; mitades por fecha",
+   "resultado": "Log-loss: Pinnacle cierre mejora a bet365 cierre 0,0014 ± 0,0007 (1.ª mitad) y 0,0011 ± 0,0007 (2.ª); la media de casas, 0,0008 ± 0,0006 y 0,0006 ± 0,0005. El cierre siempre mejora a la apertura. Cuando Pinnacle ve la X 2+ puntos más alta que bet365, la X sale 33,6 % (bet365 29,9 %, Pinnacle 32,0 %). J28 con la media de 5 casas en vez de bet365: mismo boleto (P(≥13) 4,40 frente a 4,39 % con las mismas tiradas).",
+   "entra": "Sí, débil: con Pinnacle de cierre disponible se usa Pinnacle; si no, la media de varias casas en vez de bet365 sola. J28 no cambia. Falta medirlo en partidos europeos."
   }
  ]
 }
