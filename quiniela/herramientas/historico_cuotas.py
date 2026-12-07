@@ -88,7 +88,10 @@ def resultados(ruta_j):
             continue
         if r["mercado"].startswith(("Descanso", "Goles 1.ª", "Goles 2.ª", "Mitad")) and not ht:
             continue
-        g = av.gana(r["mercado"], r["seleccion"], par(ft), par(ht) if ht else (0, 0))
+        if r["mercado"] == "Marcador correcto":  # 7/12: resultado exacto (p. ej. el Pleno), sin regla en apuestas_valor
+            g = par(r["seleccion"]) == par(ft)
+        else:
+            g = av.gana(r["mercado"], r["seleccion"], par(ft), par(ht) if ht else (0, 0))
         r["resultado"], r["salio"] = ft, g
     _guardar(h)
 

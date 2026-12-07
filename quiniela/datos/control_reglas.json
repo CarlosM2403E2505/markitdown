@@ -3,12 +3,12 @@
  "jornadas": [
   {
    "jornada": 27,
-   "estado": "parcial lun 7/12 01:15 (12 de 14; Burgos–Cádiz, Córdoba–Las Palmas y Pleno el lunes)",
-   "fuente": "ESPN API (B), sáb 5/12 y dom 6/12",
+   "estado": "cerrada lun 7/12 23:10 (14 de 14 + Pleno)",
+   "fuente": "ESPN API (B), sáb 5/12, dom 6/12 y lun 7/12",
    "signos": {
-    "favoritos_esperados": 6.09,
-    "favoritos_acertados": 5,
-    "desviacion_tipica": 1.7,
+    "favoritos_esperados": 7.13,
+    "favoritos_acertados": 7,
+    "desviacion_tipica": 1.81,
     "detalle": [
      "1 Racing–Deportivo fav 1 42 % → 2 (1-2)",
      "2 Rayo–Levante fav 1 54 % → 1",
@@ -21,17 +21,19 @@
      "10 Castellón–Almería fav 1 56 % → 1 (2-0)",
      "11 Ceuta–Albacete fav 2 41 % → X (0-0, triple)",
      "13 Sabadell–Eibar fav 1 36 % → X (triple)",
-     "14 Sporting–Granada fav 1 41 % → X (0-0, triple)"
+     "14 Sporting–Granada fav 1 41 % → X (0-0, triple)",
+     "9 Burgos–Cádiz fav 1 50 % → 1 (4-3)",
+     "12 Córdoba–Las Palmas fav 1 55 % → 1 (4-1)"
     ]
    },
    "x": {
-    "x_esperadas": 2.92,
+    "x_esperadas": 3.43,
     "x_reales": 4,
     "x_cubiertas_reducida": 3,
     "nota": "X de Athletic–Madrid sin cubrir en la reducida (fijo 2, casas 62 %)"
    },
    "boleto": {
-    "reducida": "mejor columna 8 aciertos (C2), máx. 10 si Burgos 1 y Córdoba 1; fallos en fijos: Racing, Athletic, Atlético",
+    "reducida": "mejor columna 10 aciertos (C2, 5.ª categoría); fallos en fijos: Racing, Athletic, Atlético",
     "sencillas": "las 15 muertas (máx. ≤ 9)",
     "columnas_muertas": [
      "C1",
@@ -51,8 +53,13 @@
      "C15"
     ]
    },
-   "pleno": null,
-   "alarma": "Ninguna: favoritos −1,1 y X +1,1 frente a lo esperado, dentro de 1 desviación típica (1,7). Sin regla nueva por un resultado (R8)."
+   "pleno": {
+    "jugado": "M-0 en la reducida y 8 sencillas, M-1 en 7 sencillas",
+    "real": "M-1 (6-1)",
+    "casas_M1": null,
+    "nota": "el Pleno solo cobra con 14; sin efecto"
+   },
+   "alarma": "Ninguna: favoritos 7 de 7.13 esperados (-0.1 desviaciones), X 4 de 3.43. Dentro de lo normal; sin regla nueva por resultados."
   }
  ]
 }

@@ -473,7 +473,7 @@
    "mesa": "49 · 27 · 24",
    "signos_boleto": "1",
    "sencillas": "",
-   "resultado": null
+   "resultado": "1"
   },
   {
    "jornada": 27,
@@ -530,7 +530,7 @@
    "mesa": "47 · 23 · 30",
    "signos_boleto": "1",
    "sencillas": "",
-   "resultado": null
+   "resultado": "1"
   },
   {
    "jornada": 27,
@@ -587,7 +587,7 @@
    "mesa": "12 %",
    "signos_boleto": "M-0",
    "sencillas": "",
-   "resultado": null
+   "resultado": "M-1"
   },
   {
    "jornada": 27,

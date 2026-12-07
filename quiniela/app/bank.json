@@ -9,6 +9,30 @@
    "concepto": "Alavés – Deportivo · 1 @ 2.3",
    "stake": 10.0,
    "importe": 13.0
+  },
+  {
+   "id": "J27-D05",
+   "fecha": "2026-12-07",
+   "jornada": 27,
+   "concepto": "Burgos – Cádiz · Menos de 2,5 @ 1.7",
+   "stake": 5.0,
+   "importe": -5.0
+  },
+  {
+   "id": "J27-D08",
+   "fecha": "2026-12-07",
+   "jornada": 27,
+   "concepto": "Córdoba – Las Palmas · Visitante menos de 1,5 @ 1.8",
+   "stake": 5.0,
+   "importe": 4.0
+  },
+  {
+   "id": "J27-D10",
+   "fecha": "2026-12-07",
+   "jornada": 27,
+   "concepto": "Sevilla – Málaga · Más de 2,5 @ 1.8",
+   "stake": 5.0,
+   "importe": 4.0
   }
  ]
 }

@@ -528,7 +528,9 @@
     0.488,
     0.2707,
     0.2413
-   ]
+   ],
+   "resultado": "1",
+   "marcador": "4-3"
   },
   {
    "n": 10,
@@ -697,7 +699,9 @@
     0.3978,
     0.237,
     0.3651
-   ]
+   ],
+   "resultado": "1",
+   "marcador": "4-1"
   },
   {
    "n": 13,
@@ -949,7 +953,10 @@
   ],
   "over25_casas": 0.5778,
   "marcador_casas": "M-0",
-  "mercado_pleno": 0.1617
+  "mercado_pleno": 0.1617,
+  "resultado_pleno": "M-1",
+  "marcador": "6-1",
+  "resultado": "M-1"
  },
  "sueltas": [
   {
@@ -1234,5 +1241,7 @@
   },
   "pleno_nota": "Carlos 5/12 («SI»): Pleno con 2 marcadores. Reducida y 8 sencillas M-0 (casas 16,2 %), 7 sencillas M-1 (13,4 %), alternando por probabilidad."
  },
- "resultados_fuente": "ESPN API (B), sáb 5/12 23:50: Racing 1-2 Deportivo, Rayo 2-1 Levante, Villarreal 3-1 R. Sociedad, Barça 4-1 Celta, Sabadell 0-0 Eibar · dom 6/12: ESPN API (B), consultada lun 7/12 01:10"
+ "resultados_fuente": "ESPN API (B), lun 7/12 23:05",
+ "mejor_columna": 10,
+ "premio": "10 aciertos (C2 de la reducida, 5.ª categoría); importe según escrutinio LAE"
 }
