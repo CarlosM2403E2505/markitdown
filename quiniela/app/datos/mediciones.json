@@ -79,6 +79,16 @@
    "resultado": "P(≥13) 0,59 → 0,66 %; columnas con ≥ 12: 22 → 24; quita las columnas de 7+ cambios, que casi nunca ganan.",
    "entra": "Sí",
    "script": "modelo/backtest_r10.py"
+  },
+  {
+   "id": "urgencia-0712",
+   "fecha": "2026-12-07 02:15",
+   "jornada": 28,
+   "medicion": "Urgencia por clasificar en Europa (idea de Carlos): vivo contra decidido y equipo en zona de eliminación",
+   "muestra": "770 partidos UCL/UEL/UECL con cuota de cierre (betexplorer, B), grupos 2019-24 J5-6 y fase de liga 2024-26 últimas 3 jornadas",
+   "resultado": "El equipo que se juega algo contra uno ya decidido gana 38,7 % cuando las casas le dan 46,0 % (163 partidos; en las dos mitades). Log-loss fuera de muestra mejora en las dos mitades (+0,0025 ± 0,0025, débil). La urgencia entre dos equipos vivos empeora en las dos mitades. J28: los 30 equipos tienen todo en juego → no cambia nada.",
+   "entra": "Sí (R14, solo con un equipo decidido); urgencia entre vivos: No",
+   "script": "modelo/urgencia_uefa.py"
   }
  ]
 }
