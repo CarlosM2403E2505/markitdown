@@ -2651,7 +2651,7 @@
    "px": 0.2304,
    "p2": 0.3147,
    "signo_modelo": "1",
-   "signo_boleto": "1",
+   "signo_boleto": "12",
    "riesgo": "Alto",
    "veto": false,
    "m1": 0.559,
