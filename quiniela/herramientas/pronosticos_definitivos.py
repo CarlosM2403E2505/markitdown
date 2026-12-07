@@ -55,8 +55,8 @@ td.p,th.p{text-align:left;white-space:normal;min-width:150px}
 tr.acierto td{border-top:2px solid currentColor}
 tr.pleno td{border-top:2px solid var(--ink)}
 .score{font-family:var(--f-display);font-size:18px;font-weight:700;color:var(--mark)}
-th.grp{border-left:2px solid var(--line)}
-td.c9,th.c9{border-left:2px solid var(--line)}
+th.grp{border-left:4px solid var(--ink)}
+td.c9,th.c9{border-left:4px solid var(--ink)}
 </style>
 """
 
@@ -135,6 +135,32 @@ def main():
         f'<span class="pill {a.estado}">{a.estado}</span>'
         f'<span class="meta">Actualizado {e(a.hora)} (hora peninsular)</span></header>'
     )
+
+    # Carlos 7/12 (J28): varias reducidas oficiales, una tabla por boleto, separadas
+    if boleto.get("reducidas"):
+        R = boleto["reducidas"]
+        for k, r in enumerate(R):
+            rc = r["columnas"]
+            out.append(f'<section><h2>Boleto {k + 1} de {len(R)} · {e(r["nombre"])} · {len(rc)} apuestas · {len(rc) * 0.75:.2f} €'.replace(".", ",") + '</h2><div class="scroll"><table>')
+            out.append('<thead><tr><th>Nº</th><th class="p">Partido</th><th>Casas % 1·X·2</th><th>Mesa % 1·X·2</th><th>1</th><th>X</th><th>2</th></tr></thead><tbody>')
+            for n in range(1, 15):
+                s = [x for x in "1X2" if any(c[n - 1] == x for c in rc)]
+                cells = "".join(f'<td><span class="box{" on" if x in s else ""}">{x}</span></td>' for x in "1X2")
+                out.append(f'<tr><td class="n">{n}</td><td class="p">{e(partidos[n])}</td>{td_casas(n)}{td_pr(n, s)}{cells}</tr>')
+            out.append(f'<tr class="pleno"><td class="n">P15</td><td class="p">{e(pleno["partido"])}</td>{td_pleno_casas}{td_pleno}<td colspan="3"><span class="score">{e(r.get("pleno") or boleto["pleno"])}</span></td></tr>')
+            sb = [[x for x in "1X2" if any(c[n - 1] == x for c in rc)] for n in range(1, 15)]
+            out.append(tr_acierto(f'<td colspan="3"><b>{acierto(sb):.0f} %</b></td>'))
+            out.append("</tbody></table></div></section>")
+        import numpy as np
+        rng = np.random.default_rng(24)
+        Pm = np.array([probs[n] for n in range(1, 15)], dtype=float)
+        Ysim = np.stack([rng.choice(3, 100000, p=v / v.sum()) for v in Pm], axis=1)
+        Cm = np.array([['1X2'.index(x) for x in c] for c in d["boleto_mesa"]["columnas"]])
+        mejor = np.stack([(Ysim == c).sum(1) for c in Cm], axis=1).max(1)
+        out.append(f'<section><table><tbody><tr class="acierto"><td class="p">Todo lo jugado ({len(R)} boletos, {len(Cm)} apuestas, {len(Cm) * 0.75:.2f} €, mejor columna en cada caso): '.replace(".", ",") +
+                   f'<b>{100 * mejor.mean() / 14:.0f} %</b> · {mejor.mean():.1f} de 14 · ≥12: {100 * (mejor >= 12).mean():.0f} % · ≥13: {100 * (mejor >= 13).mean():.1f} %</td></tr></tbody></table></section></div>'.replace('.', ','))
+        open(a.salida, "w", encoding="utf-8").write("\n".join(out))
+        return
 
     # Tabla 1: boleto de 18 € (no hay si la mesa juega solo sencillas)
     if not solo_sencillas:

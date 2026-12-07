@@ -9,6 +9,12 @@ def desde_boleto_mesa(d):
     if not b:
         return None
     cols = list(b["columnas"])
+    if b.get("reducidas"):  # Carlos 7/12 (J28): varias reducidas oficiales, cada una en su boleto, sin sencillas
+        R = b["reducidas"]
+        signos = {str(i + 1): " | ".join(" ".join(s for s in S if any(c[i] == s for c in r["columnas"])) for r in R) for i in range(14)}
+        boleto = {"tipo": f'{len(R)} reducidas oficiales', "apuestas": len(cols), "coste": len(cols) * 0.75, "signos": signos,
+                  "pleno": b["pleno"], "p14": b.get("p14"), "p13": b.get("p13"), "reducidas": R}
+        return boleto, [], False
     import re
     m = re.match(r"(.+?) \+ (\d+) sencillas", b["formato"])
     if m:  # Carlos 24/11: boleto oficial (reducida/directa) y sencillas por separado
