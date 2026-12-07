@@ -99,6 +99,15 @@
    "resultado": "J27: «todas <10» era lo más probable antes de empezar (57 %); columnas comparten 59-74 % de signos. Con 18 € ninguna estructura pasa del 40,5 % de P(≥10) (mesa 39,5 %). X en Segunda bien medida (29,6 vs 29,8 %). Reducida 3 sola: P(≥13) +16 %, P(14) +22 % en las dos mitades, pero P(≥10) 39,5→35,2 % y choca con la regla de diversificar → se consulta a Carlos. Sencillas a por 12/11: +0,5-1 pt en P(≥10), bajan P(14) → no entran.",
    "entra": "Sí (R15, Carlos 7/12): la Reducida 3 sola compite aunque no cumpla R3",
    "script": "modelo/caida_columnas/"
+  },
+  {
+   "id": "importe-54-0712",
+   "fecha": "2026-12-07 14:50",
+   "jornada": "28",
+   "medicion": "Importe 18 / 36 / 54 € y Pleno con 1 o 2 marcadores (J28)",
+   "muestra": "J28, probabilidad de las casas (bet365 Chrome 7/12 01:15, Shin), 200.000 tiradas iguales para todos; 13 formatos de 54 € (una, dos y tres reducidas LAE + sencillas)",
+   "resultado": "P(≥13) 2,54 / 3,89 / 5,27 %; P(≥12) 12,4 / 17,8 / 21,8 %; P(15) 1/5.022 / 1/3.086 / 1/2.180. R7: cada bloque de 18 € suma +1,35 y +1,38 puntos (53-54 % del primero). Premio esperado por euro −7 % con 54 €. Pleno: un 2.º marcador nunca suma (dos columnas no hacen 14 a la vez); repartir mitad y mitad baja P(15) un 5 %.",
+   "entra": "Entra: 54 € Reducida 2 + 56 sencillas (Carlos sube el tope solo en la J28) y Pleno con un solo marcador, el más probable (Carlos, tarjeta 7/12)"
   }
  ]
 }
