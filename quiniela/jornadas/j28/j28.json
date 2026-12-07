@@ -5,7 +5,7 @@
  "cierre": "martes 8/12 18:45 (quiniela15)",
  "primer_partido": "mar 8/12 18:45",
  "definitivo": "mar 8/12 16:30",
- "estado": "Provisional (sábado 5/12; revisado dom 6/12 01:40 sin cambios)",
+ "estado": "Provisional (sábado 5/12)",
  "presupuesto": 18,
  "lista": "quiniela15.com/pronostico-quiniela, 5/12/2026 (B); falta confirmar con loteriasyapuestas.es (A)",
  "datos_modelo": {
@@ -154,14 +154,14 @@
     0.0686
    ],
    "mercado_oddsportal": [
-    0.8251,
-    0.1066,
-    0.0682
+    0.8288,
+    0.1074,
+    0.0638
    ],
    "mercado": [
-    0.8251,
-    0.1066,
-    0.0682
+    0.8288,
+    0.1074,
+    0.0638
    ],
    "mercado_fuente": "oddsportal.com listados Champions, Europa y Conference Leagu",
    "publico": [
@@ -207,14 +207,14 @@
     0.3023
    ],
    "mercado_oddsportal": [
-    0.4807,
-    0.2181,
-    0.3012
+    0.4803,
+    0.2187,
+    0.301
    ],
    "mercado": [
-    0.4807,
-    0.2181,
-    0.3012
+    0.4803,
+    0.2187,
+    0.301
    ],
    "mercado_fuente": "oddsportal.com listados Champions, Europa y Conference Leagu",
    "publico": [
@@ -260,14 +260,14 @@
     0.1708
    ],
    "mercado_oddsportal": [
-    0.6251,
-    0.2017,
-    0.1732
+    0.6566,
+    0.1904,
+    0.153
    ],
    "mercado": [
-    0.6251,
-    0.2017,
-    0.1732
+    0.6566,
+    0.1904,
+    0.153
    ],
    "mercado_fuente": "oddsportal.com listados Champions, Europa y Conference Leagu",
    "publico": [
@@ -313,14 +313,14 @@
     0.5202
    ],
    "mercado_oddsportal": [
-    0.2569,
-    0.2267,
-    0.5164
+    0.2573,
+    0.2259,
+    0.5168
    ],
    "mercado": [
-    0.2569,
-    0.2267,
-    0.5164
+    0.2573,
+    0.2259,
+    0.5168
    ],
    "mercado_fuente": "oddsportal.com listados Champions, Europa y Conference Leagu",
    "publico": [
@@ -366,14 +366,14 @@
     0.2348
    ],
    "mercado_oddsportal": [
-    0.5492,
+    0.552,
     0.2142,
-    0.2366
+    0.2338
    ],
    "mercado": [
-    0.5492,
+    0.552,
     0.2142,
-    0.2366
+    0.2338
    ],
    "mercado_fuente": "oddsportal.com listados Champions, Europa y Conference Leagu",
    "publico": [
@@ -419,14 +419,14 @@
     0.3936
    ],
    "mercado_oddsportal": [
-    0.3609,
-    0.2435,
-    0.3956
+    0.3551,
+    0.2462,
+    0.3987
    ],
    "mercado": [
-    0.3609,
-    0.2435,
-    0.3956
+    0.3551,
+    0.2462,
+    0.3987
    ],
    "mercado_fuente": "oddsportal.com listados Champions, Europa y Conference Leagu",
    "publico": [
@@ -472,14 +472,14 @@
     0.3803
    ],
    "mercado_oddsportal": [
-    0.3788,
-    0.244,
-    0.3772
+    0.383,
+    0.2449,
+    0.372
    ],
    "mercado": [
-    0.3788,
-    0.244,
-    0.3772
+    0.383,
+    0.2449,
+    0.372
    ],
    "mercado_fuente": "oddsportal.com listados Champions, Europa y Conference Leagu",
    "publico": [
@@ -525,14 +525,14 @@
     0.496
    ],
    "mercado_oddsportal": [
-    0.2834,
-    0.2234,
-    0.4932
+    0.2836,
+    0.2245,
+    0.4919
    ],
    "mercado": [
-    0.2834,
-    0.2234,
-    0.4932
+    0.2836,
+    0.2245,
+    0.4919
    ],
    "mercado_fuente": "oddsportal.com listados Champions, Europa y Conference Leagu",
    "publico": [
@@ -578,14 +578,14 @@
     0.1499
    ],
    "mercado_oddsportal": [
-    0.6527,
-    0.1945,
-    0.1528
+    0.6503,
+    0.1938,
+    0.1558
    ],
    "mercado": [
-    0.6527,
-    0.1945,
-    0.1528
+    0.6503,
+    0.1938,
+    0.1558
    ],
    "mercado_fuente": "oddsportal.com listados Champions, Europa y Conference Leagu",
    "publico": [
@@ -631,14 +631,14 @@
     0.3241
    ],
    "mercado_oddsportal": [
-    0.426,
-    0.2398,
-    0.3342
+    0.4178,
+    0.2334,
+    0.3487
    ],
    "mercado": [
-    0.426,
-    0.2398,
-    0.3342
+    0.4178,
+    0.2334,
+    0.3487
    ],
    "mercado_fuente": "oddsportal.com listados Champions, Europa y Conference Leagu",
    "publico": [
@@ -684,14 +684,14 @@
     0.3247
    ],
    "mercado_oddsportal": [
-    0.4369,
-    0.2308,
-    0.3324
+    0.4349,
+    0.2337,
+    0.3314
    ],
    "mercado": [
-    0.4369,
-    0.2308,
-    0.3324
+    0.4349,
+    0.2337,
+    0.3314
    ],
    "mercado_fuente": "oddsportal.com listados Champions, Europa y Conference Leagu",
    "publico": [
@@ -737,14 +737,14 @@
     0.3253
    ],
    "mercado_oddsportal": [
-    0.3992,
-    0.2759,
-    0.325
+    0.4009,
+    0.2741,
+    0.3249
    ],
    "mercado": [
-    0.3992,
-    0.2759,
-    0.325
+    0.4009,
+    0.2741,
+    0.3249
    ],
    "mercado_fuente": "oddsportal.com listados Champions, Europa y Conference Leagu",
    "publico": [
@@ -790,14 +790,14 @@
     0.0688
    ],
    "mercado_oddsportal": [
-    0.7865,
-    0.1441,
-    0.0694
+    0.8025,
+    0.1315,
+    0.066
    ],
    "mercado": [
-    0.7865,
-    0.1441,
-    0.0694
+    0.8025,
+    0.1315,
+    0.066
    ],
    "mercado_fuente": "oddsportal.com listados Champions, Europa y Conference Leagu",
    "publico": [
@@ -882,15 +882,15 @@
    "Visit marca": 0.8329
   },
   "mercado": [
-   0.5086,
-   0.1985,
-   0.2929
+   0.4861,
+   0.2072,
+   0.3066
   ],
   "mercado_fuente": "oddsportal.com listados Champions, Europa y Conference Leagu",
   "mercado_oddsportal": [
-   0.5086,
-   0.1985,
-   0.2929
+   0.4861,
+   0.2072,
+   0.3066
   ],
   "cats": {
    "0-0": 0.0277,
@@ -945,8 +945,8 @@
   }
  ],
  "empates": {
-  "x_esperadas": 2.89,
-  "p_ninguna_x": 0.0383
+  "x_esperadas": 2.87,
+  "p_ninguna_x": 0.0395
  },
  "boleto_mesa": {
   "reglas": "herramientas/reglas_mesa.py (R1-R7, 22/11/2026; R5b casas 24/11)",
@@ -1164,6 +1164,10 @@
   "repaso_0612": "dom 6/12 01:40: OddsPortal 01:32 (máx. 2 puntos de movimiento, R11 no salta). reglas_mesa + desempate_lae proponen otras 8 sencillas (P(≥13) 2,12 %); la vigente con las cuotas nuevas da 2,19 % (200.000 muestras, mismas tiradas): se mantiene la vigente. Pleno sin más/menos 2,5: mesa M-1/M-2.",
   "p13_0612_mc": 0.0219,
   "p12_0612_mc": 0.1122,
-  "p14_0612_mc": 0.00142
+  "p14_0612_mc": 0.00142,
+  "repaso_0712": "lun 7/12 01:20: OddsPortal 5 casas (cuotas_oddsportal_0712.json), máx. 3 puntos (Roma +3), R11 no salta. Vigente 2,26 % vs propuesta reglas_mesa+R13 2,30 % (200.000 muestras, mismas tiradas): empate dentro de ±2 errores típicos (0,096) → se mantiene el provisional.",
+  "p13_0712_mc": 0.02264,
+  "p12_0712_mc": 0.11845,
+  "p14_0712_mc": 0.00136
  }
 }

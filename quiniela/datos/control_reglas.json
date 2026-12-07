@@ -3,31 +3,56 @@
  "jornadas": [
   {
    "jornada": 27,
-   "estado": "parcial sáb 5/12 23:55 (5 de 14 + Pleno pendiente)",
-   "fuente": "ESPN API (B)",
+   "estado": "parcial lun 7/12 01:15 (12 de 14; Burgos–Cádiz, Córdoba–Las Palmas y Pleno el lunes)",
+   "fuente": "ESPN API (B), sáb 5/12 y dom 6/12",
    "signos": {
-    "favoritos_esperados": 2.63,
-    "favoritos_acertados": 3,
+    "favoritos_esperados": 6.09,
+    "favoritos_acertados": 5,
+    "desviacion_tipica": 1.7,
     "detalle": [
-     "1 Racing–Deportivo fav 1 42 % → 2",
+     "1 Racing–Deportivo fav 1 42 % → 2 (1-2)",
      "2 Rayo–Levante fav 1 54 % → 1",
      "3 Villarreal–RS fav 1 48 % → 1 (R11 47 %)",
      "4 Barça–Celta fav 1 84 % → 1",
-     "13 Sabadell–Eibar fav 1 36 % → X (triple)"
+     "5 Osasuna–Elche fav 1 48 % → 1 (2-0)",
+     "6 Athletic–Madrid fav 2 62 % → X (1-1)",
+     "7 Getafe–Valencia fav 1 36 % → 2 (0-3, triple)",
+     "8 Atlético–Betis fav 1 61 % → 2 (5-6)",
+     "10 Castellón–Almería fav 1 56 % → 1 (2-0)",
+     "11 Ceuta–Albacete fav 2 41 % → X (0-0, triple)",
+     "13 Sabadell–Eibar fav 1 36 % → X (triple)",
+     "14 Sporting–Granada fav 1 41 % → X (0-0, triple)"
     ]
    },
    "x": {
-    "x_esperadas": 1.13,
-    "x_reales": 1,
-    "x_cubiertas": 1
+    "x_esperadas": 2.92,
+    "x_reales": 4,
+    "x_cubiertas_reducida": 3,
+    "nota": "X de Athletic–Madrid sin cubrir en la reducida (fijo 2, casas 62 %)"
    },
    "boleto": {
-    "mejor_sencilla_hasta_ahora": "C4 5/5",
-    "reducida": "1 fallo en fijos (Racing), Sabadell cubierto por triple",
-    "columnas_muertas": []
+    "reducida": "mejor columna 8 aciertos (C2), máx. 10 si Burgos 1 y Córdoba 1; fallos en fijos: Racing, Athletic, Atlético",
+    "sencillas": "las 15 muertas (máx. ≤ 9)",
+    "columnas_muertas": [
+     "C1",
+     "C2",
+     "C3",
+     "C4",
+     "C5",
+     "C6",
+     "C7",
+     "C8",
+     "C9",
+     "C10",
+     "C11",
+     "C12",
+     "C13",
+     "C14",
+     "C15"
+    ]
    },
    "pleno": null,
-   "alarma": "Ninguna (jornada sin cerrar)"
+   "alarma": "Ninguna: favoritos −1,1 y X +1,1 frente a lo esperado, dentro de 1 desviación típica (1,7). Sin regla nueva por un resultado (R8)."
   }
  ]
 }

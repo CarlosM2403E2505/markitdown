@@ -1313,13 +1313,13 @@
    "p_mercado": null,
    "p_final": 0.5748,
    "valor": 0.05,
-   "estado": "Definitiva",
+   "estado": "No cuenta (sin cuota leída)",
    "stake": 4.5,
    "ganancia_posible": 4.09,
    "id": "J27-D01",
-   "fuente_cuota": "Sin cuota de bet365 leída: apostar solo si paga la cuota mínima o más",
-   "resultado": null,
-   "ganancia": null
+   "fuente_cuota": "Sin cuota de bet365 leída (Chrome sin conexión dom 6/12): no entra en el bank (regla 23/11)",
+   "resultado": "2-0",
+   "ganancia": 0.0
   },
   {
    "jornada": 27,
@@ -1337,13 +1337,13 @@
    "p_mercado": null,
    "p_final": 0.6228,
    "valor": 0.05,
-   "estado": "Definitiva",
+   "estado": "No cuenta (sin cuota leída)",
    "stake": 5.0,
    "ganancia_posible": 4.0,
    "id": "J27-D02",
-   "fuente_cuota": "Sin cuota de bet365 leída: apostar solo si paga la cuota mínima o más",
-   "resultado": null,
-   "ganancia": null
+   "fuente_cuota": "Sin cuota de bet365 leída (Chrome sin conexión dom 6/12): no entra en el bank (regla 23/11)",
+   "resultado": "1-1",
+   "ganancia": 0.0
   },
   {
    "jornada": 27,
@@ -1361,13 +1361,13 @@
    "p_mercado": null,
    "p_final": 0.617,
    "valor": 0.05,
-   "estado": "Definitiva",
+   "estado": "No cuenta (sin cuota leída)",
    "stake": 5.0,
    "ganancia_posible": 4.0,
    "id": "J27-D03",
-   "fuente_cuota": "Sin cuota de bet365 leída: apostar solo si paga la cuota mínima o más",
-   "resultado": null,
-   "ganancia": null
+   "fuente_cuota": "Sin cuota de bet365 leída (Chrome sin conexión dom 6/12): no entra en el bank (regla 23/11)",
+   "resultado": "0-3",
+   "ganancia": 0.0
   },
   {
    "jornada": 27,
@@ -1385,13 +1385,13 @@
    "p_mercado": null,
    "p_final": 0.6015,
    "valor": 0.05,
-   "estado": "Definitiva",
+   "estado": "No cuenta (sin cuota leída)",
    "stake": 5.0,
    "ganancia_posible": 4.15,
    "id": "J27-D04",
-   "fuente_cuota": "Sin cuota de bet365 leída: apostar solo si paga la cuota mínima o más",
-   "resultado": null,
-   "ganancia": null
+   "fuente_cuota": "Sin cuota de bet365 leída (Chrome sin conexión dom 6/12): no entra en el bank (regla 23/11)",
+   "resultado": "5-6",
+   "ganancia": 0.0
   },
   {
    "jornada": 27,
@@ -1433,13 +1433,13 @@
    "p_mercado": null,
    "p_final": 0.5991,
    "valor": 0.05,
-   "estado": "Definitiva",
+   "estado": "No cuenta (sin cuota leída)",
    "stake": 5.0,
    "ganancia_posible": 4.2,
    "id": "J27-D06",
-   "fuente_cuota": "Sin cuota de bet365 leída: apostar solo si paga la cuota mínima o más",
-   "resultado": null,
-   "ganancia": null
+   "fuente_cuota": "Sin cuota de bet365 leída (Chrome sin conexión dom 6/12): no entra en el bank (regla 23/11)",
+   "resultado": "2-0",
+   "ganancia": 0.0
   },
   {
    "jornada": 27,
@@ -1457,13 +1457,13 @@
    "p_mercado": null,
    "p_final": 0.6221,
    "valor": 0.05,
-   "estado": "Definitiva",
+   "estado": "No cuenta (sin cuota leída)",
    "stake": 5.0,
    "ganancia_posible": 4.0,
    "id": "J27-D07",
-   "fuente_cuota": "Sin cuota de bet365 leída: apostar solo si paga la cuota mínima o más",
-   "resultado": null,
-   "ganancia": null
+   "fuente_cuota": "Sin cuota de bet365 leída (Chrome sin conexión dom 6/12): no entra en el bank (regla 23/11)",
+   "resultado": "0-0",
+   "ganancia": 0.0
   },
   {
    "jornada": 27,
@@ -1505,13 +1505,13 @@
    "p_mercado": null,
    "p_final": 0.5577,
    "valor": 0.05,
-   "estado": "Definitiva",
+   "estado": "No cuenta (sin cuota leída)",
    "stake": 4.0,
    "ganancia_posible": 3.88,
    "id": "J27-D09",
-   "fuente_cuota": "Sin cuota de bet365 leída: apostar solo si paga la cuota mínima o más",
-   "resultado": null,
-   "ganancia": null
+   "fuente_cuota": "Sin cuota de bet365 leída (Chrome sin conexión dom 6/12): no entra en el bank (regla 23/11)",
+   "resultado": "0-0",
+   "ganancia": 0.0
   },
   {
    "jornada": 27,

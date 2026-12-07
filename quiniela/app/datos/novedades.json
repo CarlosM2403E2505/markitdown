@@ -863,6 +863,22 @@
    "origen": "Hilo apuestas sueltas J27",
    "aporte": "Apuestas sueltas de los 10 partidos pendientes de la J27 (una por partido, coherentes con el boleto jugado): 48,50 € con cuota mínima. Chrome sin conexión y fichas de bet365 cerradas de madrugada: ninguna cuota de mercado leída aún; relectura de bet365 a las 9:30.",
    "cambia": "No"
+  },
+  {
+   "id": "n-20261207-0115-j27",
+   "fecha": "2026-12-07 01:15",
+   "jornada": 27,
+   "origen": "Hilo «Poner al día la J27 y la J28»",
+   "aporte": "Resultados del domingo (ESPN, B): Osasuna 2-0, Athletic 1-1 Madrid, Getafe 0-3, Atlético 5-6 Betis, Castellón 2-0, Ceuta 0-0, Sporting 0-0. Reducida: mejor columna 8 aciertos (máx. 10 si Burgos y Córdoba ganan el lunes). Las 15 sencillas quedan muertas (no llegan a 10). Sueltas sin cuota leída: no cuentan; bank 513 €.",
+   "cambia": "No"
+  },
+  {
+   "id": "n-20261207-0120-j28",
+   "fecha": "2026-12-07 01:20",
+   "jornada": 28,
+   "origen": "Hilo «Poner al día la J27 y la J28»",
+   "aporte": "Repaso 15 × 8 con OddsPortal 5 casas (cada casa al histórico de cuotas): máx. 3 puntos (Roma 63→66), R11 no salta. Vigente 2,26 % frente a 2,30 % de la propuesta: empate a ±2 errores típicos → provisional sin cambios.",
+   "cambia": "No"
   }
  ]
 }
