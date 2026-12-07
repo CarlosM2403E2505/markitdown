@@ -59,7 +59,15 @@
     "casas_M1": null,
     "nota": "el Pleno solo cobra con 14; sin efecto"
    },
-   "alarma": "Ninguna: favoritos 7 de 7.13 esperados (-0.1 desviaciones), X 4 de 3.43. Dentro de lo normal; sin regla nueva por resultados."
+   "alarma": "Ninguna: favoritos 7 de 7.13 esperados (-0.1 desviaciones), X 4 de 3.43. Dentro de lo normal; sin regla nueva por resultados.",
+   "reglas": {
+    "R11": "Villarreal 56→52 en apertura → 47 % (sale 1); Ceuta y Sabadell sin efecto (salen X). Log-loss con R11 0,9619 frente a 0,9658 sin ella (14 partidos): rinde, poco.",
+    "R12c": "Pleno casas M-0 16,2 % / M-1 13,4 %; salió M-1 (6-1), jugado en 7 sencillas. Ninguna con 14: sin efecto.",
+    "R10": "X reales 4 frente a 3,43 esperadas; columnas con ≤ X esperadas: no explica el fallo (los rojos son 2 fijos de 1 y un fijo de 2).",
+    "R13": "Desempate LAE: sin medida posible en una jornada.",
+    "favoritos": "7 de 7,13 esperados: dentro de lo normal.",
+    "rojos": "3 (Racing, Athletic, Atlético): 2 varianza y 1 cobertura (fijo al 42 %). Ninguna regla nueva; la cobertura ya la trata R15."
+   }
   }
  ]
 }

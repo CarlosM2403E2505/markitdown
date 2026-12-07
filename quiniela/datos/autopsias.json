@@ -17,7 +17,7 @@
    "id": "H1",
    "etiqueta": "cobertura_boleto",
    "texto": "Favoritos 55-75 % en Champions: la X en al menos P(X)·N columnas",
-   "casos": 2,
+   "casos": 3,
    "estado": "cubierta por la regla Seguro de favoritos (26/11, analisis/seguro-favoritos.md)"
   },
   {
@@ -191,6 +191,63 @@
    "etiqueta": "varianza",
    "fuente": "Resultado AS/Flashscore 29/11",
    "detalle": "0-0. Casas 40/29/31; X en 5/24. La mesa daba Mallorca 50 % (10 puntos sobre las casas)."
+  },
+  {
+   "jornada": 27,
+   "clasificacion": "varianza",
+   "hechos": "solo marcador y probabilidades (ESPN B); sin revisar tarjetas ni bajas de última hora",
+   "regla_nueva": "no",
+   "n": 1,
+   "partido": "Racing – Deportivo",
+   "real": "2",
+   "marcador": "1-2",
+   "p_mesa": 0.328,
+   "p_casas": 0.328,
+   "columnas": "0/9 reducida (fijo 1 al 42 %)",
+   "xg": [
+    2.02,
+    1.377
+   ],
+   "etiqueta": "cobertura_boleto",
+   "nota": "Fijo en un favorito del 42 %: es la correlación de fijos de caida-columnas.md (R15 la ataca). Varianza del signo, fallo de cobertura del boleto."
+  },
+  {
+   "jornada": 27,
+   "clasificacion": "varianza",
+   "hechos": "solo marcador y probabilidades (ESPN B); sin revisar tarjetas ni bajas de última hora",
+   "regla_nueva": "no",
+   "n": 6,
+   "partido": "Athletic – Real Madrid",
+   "real": "X",
+   "marcador": "1-1",
+   "p_mesa": 0.198,
+   "p_casas": 0.198,
+   "columnas": "0/9 reducida (fijo 2 al 62 %)",
+   "xg": [
+    1.263,
+    1.969
+   ],
+   "etiqueta": "varianza",
+   "nota": "X al 20 %; las X del 4 de 3,43 esperadas. Sin regla."
+  },
+  {
+   "jornada": 27,
+   "clasificacion": "varianza",
+   "hechos": "solo marcador y probabilidades (ESPN B); sin revisar tarjetas ni bajas de última hora",
+   "regla_nueva": "no",
+   "n": 8,
+   "partido": "Atlético – Betis",
+   "real": "2",
+   "marcador": "5-6",
+   "p_mesa": 0.183,
+   "p_casas": 0.183,
+   "columnas": "0/9 reducida (fijo 1 al 61 %)",
+   "xg": [
+    2.048,
+    1.047
+   ],
+   "etiqueta": "varianza",
+   "nota": "Partido de 11 goles; 2 al 18 %. Sin regla."
   }
  ]
 }

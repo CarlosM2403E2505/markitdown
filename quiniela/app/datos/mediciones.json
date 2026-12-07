@@ -126,6 +126,24 @@
    "muestra": "Primera y Segunda 2019-26 (football-data, B): 5.411 partidos con cierre de bet365, Pinnacle y media; mitades por fecha",
    "resultado": "Log-loss: Pinnacle cierre mejora a bet365 cierre 0,0014 ± 0,0007 (1.ª mitad) y 0,0011 ± 0,0007 (2.ª); la media de casas, 0,0008 ± 0,0006 y 0,0006 ± 0,0005. El cierre siempre mejora a la apertura. Cuando Pinnacle ve la X 2+ puntos más alta que bet365, la X sale 33,6 % (bet365 29,9 %, Pinnacle 32,0 %). J28 con la media de 5 casas en vez de bet365: mismo boleto (P(≥13) 4,40 frente a 4,39 % con las mismas tiradas).",
    "entra": "Sí, débil: con Pinnacle de cierre disponible se usa Pinnacle; si no, la media de varias casas en vez de bet365 sola. J28 no cambia. Falta medirlo en partidos europeos."
+  },
+  {
+   "id": "control-j27-0712",
+   "fecha": "2026-12-07 23:30",
+   "jornada": "27",
+   "medicion": "Control de reglas J27: esperado frente a real y autopsia de rojos (R8)",
+   "muestra": "J27, 14 partidos + Pleno (ESPN, B)",
+   "resultado": "Favoritos 7 de 7,13; X 4 de 3,43. R11 rinde (log-loss 0,9619 con ella, 0,9658 sin). Pleno salió M-1 (casas 13,4 %), jugado en 7 sencillas sin 14. Rojos: Racing (fijo 1 al 42 %, cobertura), Athletic X (20 %) y Atlético 2 (18 %, 5-6), varianza.",
+   "entra": "Sin regla nueva: ninguna regla rindió por debajo. La cobertura de fijos ya la trata R15."
+  },
+  {
+   "id": "cuotas-lunes-noche-0712",
+   "fecha": "2026-12-07 23:15",
+   "jornada": "28",
+   "medicion": "J28: movimiento de cuotas dom 01:20 → lun 23:10 y cambios 1 a 1 del boleto",
+   "muestra": "OddsPortal, 5 casas, 15 partidos; 200.000 tiradas",
+   "resultado": "Máx. 1,3 puntos (United, Arsenal): R11 no salta. Con la media de casas el boleto da P(≥13) 4,39 % (con bet365 5,25 %: bet365 da más a los fijos). Mejor cambio 1 a 1 (B1 triple Nápoles por Betis) 4,50 %, +0,11 en el borde del empate y P(15) peor (1/2.312 frente a 1/2.210).",
+   "entra": "No: empate y peor P(15). Se re-mide el martes con el cierre."
   }
  ]
 }

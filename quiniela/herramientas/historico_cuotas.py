@@ -60,13 +60,13 @@ def añadir(ruta_j, ruta_cuotas, momento):
     j = av._leer(ruta_j, None)["jornada"]
     c = av._leer(ruta_cuotas, None)
     h = _leer()
-    clave = {(r["jornada"], r["n"], r["mercado"], r["seleccion"], r["momento"]): r for r in h["rows"]}
+    clave = {(r["jornada"], r["n"], r["mercado"], r["seleccion"], r["momento"], r.get("fuente"), r.get("leido")): r for r in h["rows"]}
     for p in c["partidos"]:
         for dudosa, cuotas in ((False, p.get("cuotas", {})), (True, p.get("dudosas", {}))):
             imp = _implicitas(cuotas) if not dudosa else {}
             for k, cuota in cuotas.items():
                 m, s = k.split("|", 1)
-                clave[(j, p["n"], m, s, momento)] = {
+                clave[(j, p["n"], m, s, momento, c.get("fuente", "bet365.es"), c.get("leido_el"))] = {
                     "jornada": j, "n": p["n"], "partido": p.get("partido"), "mercado": m, "seleccion": s,
                     "cuota": cuota, "p_implicita": imp.get(k), "momento": momento, "leido": c.get("leido_el"),
                     "fuente": c.get("fuente", "bet365.es"), "dudosa": dudosa, "resultado": None, "salio": None}
