@@ -243,6 +243,11 @@ def presupuesto_r7(probs):
     return PRECIO * n, p13
 
 
+R15 = True  # Carlos 7/12/2026 (tarjeta): la Reducida 3 oficial sola compite aunque no cumpla R3 (diversificar); gana si da más P(≥13).
+# modelo/caida_columnas/backtest_estructuras.py, 165 jornadas reales 2019-26: P(≥13) 0,646→0,748 %, P(14) +22 % en las dos mitades;
+# a cambio, P(todas <10) 60,5→64,8 %.
+
+
 def decidir(probs, presupuesto=PRESUPUESTO_MAX):
     Y = muestras(probs)
     tabla = []
@@ -251,7 +256,8 @@ def decidir(probs, presupuesto=PRESUPUESTO_MAX):
         inc = diversidad(probs, cols)
         tabla.append({"formato": nombre, "apuestas": len(cols), "coste": PRECIO * len(cols), **r,
                       "cumple_R3": not inc, "incumple": inc, "columnas": cols})
-    validos = [t for t in tabla if t["cumple_R3"] and t["coste"] <= presupuesto + 1e-9]
+    validos = [t for t in tabla if (t["cumple_R3"] or (R15 and t["formato"].startswith("Reducida 3") and "sencillas" not in t["formato"]))
+               and t["coste"] <= presupuesto + 1e-9]
     if not validos and R10:  # R10 manda: el formato con menos partidos fuera de R3
         caben = [t for t in tabla if t["coste"] <= presupuesto + 1e-9]
         m = min(len(t["incumple"]) for t in caben)
