@@ -940,7 +940,8 @@
    1.785
   ],
   "over25_casas": 0.7619,
-  "marcador_casas": "M-1"
+  "marcador_casas": "M-1",
+  "mercado_pleno": 0.1141
  },
  "sueltas": [
   {
@@ -976,48 +977,48 @@
  "boleto_mesa": {
   "reglas": "herramientas/reglas_mesa.py (R1-R7, 22/11/2026; R5b casas 24/11)",
   "probabilidad": "casas en 14 partidos, mesa en el resto",
-  "formato": "Reducida 2 (7 dobles) + 8 sencillas optimizadas",
+  "formato": "Reducida 3 (3 dobles + 3 triples) · 24 ap.",
   "apuestas": 24,
   "coste": 18.0,
   "columnas": [
-   "11121111111111",
-   "11121112122211",
-   "11121121112211",
-   "11121122121111",
-   "11121211121211",
-   "11121212112111",
-   "11121221122111",
+   "11121112111111",
+   "11121XX2111X11",
    "11121222111211",
-   "12121111122111",
-   "12121112111211",
-   "12121121121211",
-   "12121122112111",
-   "12121211112211",
-   "12121212121111",
-   "12121221111111",
-   "12121222122211",
-   "11112222111111",
-   "11121212111X11",
-   "11111122X11111",
-   "11221222121X11",
-   "11112212122111",
-   "11XXX212111111",
-   "11X1221211111X",
-   "11211212X1111X"
+   "111211X2112211",
+   "11121X22112111",
+   "11121212112X11",
+   "11121112121111",
+   "11121XX2121X11",
+   "11121222121211",
+   "11121122122X11",
+   "11121X12122211",
+   "111212X2122111",
+   "12121122111X11",
+   "12121X12111211",
+   "121212X2111111",
+   "12121112112111",
+   "12121XX2112X11",
+   "12121222112211",
+   "121211X2121211",
+   "12121X22121111",
+   "12121212121X11",
+   "121211X2122211",
+   "12121X22122111",
+   "12121212122X11"
   ],
   "pleno": "M-1",
-  "p14": 0.001349,
-  "p13": 0.021,
-  "p12": 0.1134,
+  "p14": 0.00171,
+  "p13": 0.0263,
+  "p12": 0.1224,
   "comparativa": [
    {
     "formato": "Reducida 3 (3 dobles + 3 triples) · 24 ap.",
     "apuestas": 24,
     "coste": 18.0,
-    "p14": 0.00156,
-    "p13": 0.02415,
-    "p12": 0.11415,
-    "p10": 0.58375,
+    "p14": 0.00171,
+    "p13": 0.0263,
+    "p12": 0.12235,
+    "p10": 0.59995,
     "cumple_R3": false,
     "incumple": [
      [
@@ -1044,11 +1045,6 @@
       9,
       1.0,
       0.95
-     ],
-     [
-      14,
-      1.0,
-      0.95
      ]
     ]
    },
@@ -1056,10 +1052,10 @@
     "formato": "Reducida 2 (7 dobles) · 16 ap.",
     "apuestas": 16,
     "coste": 12.0,
-    "p14": 0.001119,
-    "p13": 0.0178,
-    "p12": 0.0954,
-    "p10": 0.5232,
+    "p14": 0.001197,
+    "p13": 0.01965,
+    "p12": 0.10025,
+    "p10": 0.54145,
     "cumple_R3": false,
     "incumple": [
      [
@@ -1081,11 +1077,6 @@
       9,
       1.0,
       0.95
-     ],
-     [
-      14,
-      1.0,
-      0.95
      ]
     ]
    },
@@ -1093,10 +1084,10 @@
     "formato": "Reducida 2 (7 dobles) + 8 sencillas optimizadas",
     "apuestas": 24,
     "coste": 18.0,
-    "p14": 0.001349,
-    "p13": 0.02105,
-    "p12": 0.11335,
-    "p10": 0.59365,
+    "p14": 0.001477,
+    "p13": 0.0231,
+    "p12": 0.1213,
+    "p10": 0.6147,
     "cumple_R3": true,
     "incumple": []
    },
@@ -1104,16 +1095,16 @@
     "formato": "Reducida 1 (4 triples) · 9 ap.",
     "apuestas": 9,
     "coste": 6.75,
-    "p14": 0.000718,
-    "p13": 0.01075,
-    "p12": 0.065,
-    "p10": 0.4519,
+    "p14": 0.000801,
+    "p13": 0.01165,
+    "p12": 0.0733,
+    "p10": 0.4705,
     "cumple_R3": false,
     "incumple": [
      [
       2,
       1.0,
-      0.75
+      0.85
      ],
      [
       3,
@@ -1144,11 +1135,6 @@
       11,
       1.0,
       0.75
-     ],
-     [
-      14,
-      1.0,
-      0.95
      ]
     ]
    },
@@ -1156,44 +1142,16 @@
     "formato": "Reducida 1 (4 triples) + 15 sencillas optimizadas",
     "apuestas": 24,
     "coste": 18.0,
-    "p14": 0.001296,
-    "p13": 0.0201,
-    "p12": 0.11015,
-    "p10": 0.61115,
-    "cumple_R3": false,
-    "incumple": [
-     [
-      9,
-      0.958,
-      0.95
-     ],
-     [
-      14,
-      0.958,
-      0.95
-     ]
-    ]
+    "p14": 0.001425,
+    "p13": 0.0221,
+    "p12": 0.1194,
+    "p10": 0.62985,
+    "cumple_R3": true,
+    "incumple": []
    }
   ],
-  "pleno_por_columna": {
-   "11112222111111": "M-1",
-   "11121212111X11": "M-2",
-   "11111122X11111": "M-1",
-   "11112212122111": "M-2",
-   "11221222121X11": "M-1",
-   "11XXX212111111": "M-2",
-   "11X1221211111X": "M-1",
-   "11211212X1111X": "M-2"
-  },
-  "pleno_nota": "Pleno con 2 marcadores (Carlos 5/12): M-1 en la reducida y en las sencillas C1, C3, C4, C7; M-2 en C2, C5, C6, C8 (orden de la página, por acierto esperado). Mesa M-1 10.9 % + M-2 9.3 % = 20.2 %. R12c (casas) pendiente del más/menos 2,5 de bet365.",
-  "repaso_0612": "dom 6/12 01:40: OddsPortal 01:32 (máx. 2 puntos de movimiento, R11 no salta). reglas_mesa + desempate_lae proponen otras 8 sencillas (P(≥13) 2,12 %); la vigente con las cuotas nuevas da 2,19 % (200.000 muestras, mismas tiradas): se mantiene la vigente. Pleno sin más/menos 2,5: mesa M-1/M-2.",
-  "p13_0612_mc": 0.0219,
-  "p12_0612_mc": 0.1122,
-  "p14_0612_mc": 0.00142,
-  "repaso_0712": "lun 7/12 01:20: OddsPortal 5 casas (cuotas_oddsportal_0712.json), máx. 3 puntos (Roma +3), R11 no salta. Vigente 2,26 % vs propuesta reglas_mesa+R13 2,30 % (200.000 muestras, mismas tiradas): empate dentro de ±2 errores típicos (0,096) → se mantiene el provisional.",
-  "p13_0712_mc": 0.02264,
-  "p12_0712_mc": 0.11845,
-  "p14_0712_mc": 0.00136,
-  "repaso_0712b": "lun 7/12 01:15 bet365 Chrome (15 1X2 + más/menos Pleno 1,25/4,00 → más de 2,5 76 %): vigente 2,26 % vs propuesta 2,30 % = empate → sin cambios. R12c casas M-1 11,4 %, M-2 10,2 % → Pleno M-1/M-2 se mantiene."
+  "pleno_por_columna": null,
+  "pleno_nota": "R15 (7/12): la Reducida 3 oficial va en un solo bloque, que lleva un único Pleno al 15: M-1 (casas R12c 11,4 %). El 2.º marcador (M-2, 10,2 %) no cabe sin sencillas aparte.",
+  "r15_0712": "lun 7/12 02:25: con R15 la Reducida 3 sola (dobles 2, 10, 11; triples 6, 7, 12) da P(≥13) 2,63 % (reglas_mesa) / 2,50 % (200.000 tiradas propias) frente a 2,31 / 2,26 % de Reducida 2 + 8 sencillas → cambia."
  }
 }

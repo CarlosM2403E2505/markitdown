@@ -244,25 +244,25 @@ footer{font-size:.85rem;color:var(--muted)}
 <!-- DATOS: lo único que se toca en cada repaso (procedimiento en quiniela/CLAUDE.md §4 «Oficina de la mesa») -->
 <script type="application/json" id="datos">
 {
- "actualizado": "lun 7/12/2026 · 01:20 (hora peninsular)",
+ "actualizado": "lun 7/12/2026 · 02:25 (hora peninsular)",
  "jornada": "J28",
- "resumen": "J27: 12 de 14 jugados. La reducida lleva 8 aciertos en su mejor columna (C2) y puede llegar a 10 si Burgos y Córdoba ganan el lunes; las 15 sencillas ya no llegan a 10. J28 repasada (15 × 8) con OddsPortal de 5 casas a las 01:20: máx. 3 puntos (Roma), R11 no salta; vigente 2,26 % frente a 2,30 % de la propuesta = empate, provisional sin cambios. Chrome sin conexión. Definitivo: mar 8/12 16:30.",
+ "resumen": "J28 con R15 (aprobada por Carlos): pasa a Reducida 3 oficial sola (dobles en Man Utd–Leipzig, Lens–Bodø y Arsenal–Madrid; triples en Betis–Como, Dortmund–Inter y Marsella–Celta), 24 apuestas, 18 €, P(≥13) 2,63 % frente a 2,31 %. Pleno M-1 (un solo Pleno en el bloque). bet365 leído en Chrome a la 01:15. Urgencia en Europa medida (R14): J28 sin cambios. J27: reducida C2 8 / máx. 10; lunes Burgos, Córdoba y Pleno.",
  "tablero": [
   {
-   "v": "Reducida 2 + 8 sencillas",
-   "t": "Provisional J28 · 24 apuestas · 18 €"
+   "v": "Reducida 3 sola",
+   "t": "Provisional J28 · 24 apuestas · 18 € (R15)"
   },
   {
-   "v": "M-1 / M-2",
-   "t": "Pleno J28 en 2 marcadores"
+   "v": "M-1",
+   "t": "Pleno J28 · casas 11,4 %"
   },
   {
-   "v": "2,3 %",
-   "t": "P(≥13) J28 con las casas (lun 01:20)"
+   "v": "2,6 %",
+   "t": "P(≥13) J28 con las casas (bet365 01:15)"
   },
   {
-   "v": "Chrome: sin conexión",
-   "t": "OddsPortal 5 casas por curl; bet365 pendiente"
+   "v": "Chrome: conectado",
+   "t": "bet365 leído a la 01:15"
   },
   {
    "v": "J27: 8 / máx. 10",
@@ -342,15 +342,15 @@ footer{font-size:.85rem;color:var(--muted)}
    "ini": "D",
    "rol": "Cruza los aportes y firma",
    "estado": "done",
-   "ahora": "Puesta al día firmada: J27 escrutada, J28 sin cambios.",
+   "ahora": "Provisional J28 cambiado por R15.",
    "ultimo": [
+    [
+     "lun 02:25",
+     "Reducida 3 oficial sola, 18 €, Pleno M-1. Pronósticos, app y Oficina al día."
+    ],
     [
      "lun 01:20",
      "J27 12 de 14: reducida C2 8 (máx. 10), sencillas muertas. J28 provisional se mantiene (empate 2,26 vs 2,30 %)."
-    ],
-    [
-     "dom 01:45",
-     "Revisión de los 15 × 8: sin cambio de signo ni de Pleno; se mantiene el provisional. M2 aplicada en reglas_mesa.py."
     ]
    ],
    "activa": "Repaso del lunes y definitivo del martes 16:30.",
@@ -426,15 +426,15 @@ footer{font-size:.85rem;color:var(--muted)}
    "ini": "CD",
    "rol": "Datos limpios y forma (Flashscore)",
    "estado": "done",
-   "ahora": "Control §5b J27.",
+   "ahora": "R14 urgencia medida.",
    "ultimo": [
+    [
+     "lun 02:25",
+     "770 partidos europeos: el que se juega algo contra un decidido gana 38,7 % con 46,0 % dado; entra solo en ese caso. J28: nadie decidido."
+    ],
     [
      "lun 01:20",
      "Favoritos esperados 6,09, acertados 5; X esperadas 2,92, reales 4. Dentro de 1 desviación típica (1,7): sin alarma."
-    ],
-    [
-     "dom 01:45",
-     "Mala forma con cuota: −0,9 ± 1,9 pts frente a las casas (2.610 favoritos 45-70 %, 2019-26), no se repite en las dos mitades → sale del tope R3 con cuota. En Mediciones."
     ]
    ],
    "activa": "Resultados J27 del domingo y lunes (Pleno Sevilla–Málaga) y UEFA J5 antes del definitivo J28.",
@@ -537,15 +537,15 @@ footer{font-size:.85rem;color:var(--muted)}
    "ini": "FI",
    "rol": "Robustez y Monte Carlo del boleto",
    "estado": "done",
-   "ahora": "Boleto comparado.",
+   "ahora": "Boleto con R15.",
    "ultimo": [
+    [
+     "lun 02:25",
+     "Reducida 3 sola 2,63 % (reglas_mesa) / 2,50 % (200.000 tiradas propias) frente a 2,31 / 2,26 % de Reducida 2 + 8 sencillas: cambia."
+    ],
     [
      "lun 01:20",
      "Vigente 2,26 % frente a reglas_mesa + R13 2,30 % (200.000 tiradas): empate a ±2 errores típicos (0,096) → se queda el provisional."
-    ],
-    [
-     "dom 01:45",
-     "reglas_mesa propone otras 8 sencillas (2,12 %); la vigente da 2,19 % con las cuotas nuevas (200.000 tiradas): se queda. R10 ✓ (≤3 X, ≤4 cambios). 36 € darían 3,69 % (68 % del rendimiento por euro); tope 18 €."
     ]
    ],
    "activa": "Cambio de una P ≥ 3 puntos.",
@@ -718,9 +718,14 @@ footer{font-size:.85rem;color:var(--muted)}
    "J27 domingo (7 resultados, ESPN): sencillas muertas; reducida C2 8/máx. 10. J28 repaso 15 × 8 con 5 casas: sin cambios."
   ],
   [
+   "past",
+   "lun 7/12 02:25",
+   "bet365 en Chrome; R14 urgencia medida; R15 cambia la J28 a Reducida 3 sola."
+  ],
+  [
    "now",
    "lun 7/12",
-   "Burgos–Cádiz 16:15, Córdoba–Las Palmas 18:30, Pleno Sevilla–Málaga 21:00; bet365 y más/menos del Pleno J28."
+   "Burgos–Cádiz 16:15, Córdoba–Las Palmas 18:30, Pleno Sevilla–Málaga 21:00."
   ],
   [
    "",
@@ -1030,7 +1035,7 @@ footer{font-size:.85rem;color:var(--muted)}
   [
    "R2",
    "Gana la mayor P(≥13)",
-   "J27 0,92 % · J28 2,26 %",
+   "J27 0,92 % · J28 2,63 %",
    "J27 se cierra el lunes",
    "pend"
   ],
@@ -1125,13 +1130,13 @@ footer{font-size:.85rem;color:var(--muted)}
   "marcadores": [
    [
     "M-1",
-    10.9,
+    11.4,
     1
    ],
    [
     "M-2",
     9.3,
-    1
+    0
    ],
    [
     "M-M",
@@ -1160,7 +1165,7 @@ footer{font-size:.85rem;color:var(--muted)}
    ]
   ],
   "publico": "Público Q15: M-1 22 %, M-2 19 %, 2-1 14 %",
-  "pendiente": "Falta el más/menos 2,5 de las casas para R12c (Chrome sin conexión).",
+  "pendiente": "R15: un solo Pleno en el bloque de la reducida → M-1 (11,4 %).",
   "anterior": "J27 · Sevilla–Málaga (lun 21:00): M-0 en la reducida y 8 sencillas, M-1 en 7. Casas: M-0 16,2 %, M-1 13,4 %."
  }
 }
