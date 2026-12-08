@@ -269,6 +269,27 @@
    "log_loss_mercado": null,
    "log_loss_publico": null,
    "premio": null
+  },
+  {
+   "jornada": 29,
+   "fechas": "12-13/12/2026",
+   "tipo": "Liga (7 Primera + 3 Segunda + 4 Liga F); Pleno Real Madrid–Osasuna",
+   "estado": "Provisional (martes 8/12)",
+   "boleto": "Reducida 3 (3 dobles + 3 triples) · 24 ap.",
+   "coste": 18.0,
+   "p14": 0.002229,
+   "p13": 0.03291,
+   "p10": 0.6506,
+   "mejor_columna": null,
+   "sueltas_aciertos": null,
+   "sueltas_total": null,
+   "sueltas_p_todas": 0.7866,
+   "pleno_jugado": "M-0",
+   "pleno_resultado": null,
+   "log_loss_modelo": null,
+   "log_loss_mercado": null,
+   "log_loss_publico": null,
+   "premio": null
   }
  ]
 }
