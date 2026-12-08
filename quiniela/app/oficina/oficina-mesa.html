@@ -244,29 +244,29 @@ footer{font-size:.85rem;color:var(--muted)}
 <!-- DATOS: lo único que se toca en cada repaso (procedimiento en quiniela/CLAUDE.md §4 «Oficina de la mesa») -->
 <script type="application/json" id="datos">
 {
- "actualizado": "mar 8/12/2026 · 01:50 (hora peninsular)",
+ "actualizado": "mar 8/12/2026 · 17:50 (hora peninsular)",
  "jornada": "J28",
- "resumen": "J28 a 18 € (Carlos vuelve al tope): las 24 sencillas más probables en 3 boletos de 8, con R10 y ninguna repetida. Pleno M-1 en los 3. P(14) 0,57 %, Pleno 1 entre 1.549, P(≥13) 4,2 %. La Reducida 3 sola da 0,24 % (1 entre 3.674). Auditor independiente: son exactamente las 24 columnas más probables.",
+ "resumen": "J28 a 18 €: las 24 sencillas más probables en 3 boletos de 8, Pleno M-1 en los 3. Con las cuotas de cierre (16:30, 5 casas): P(14) 0,55 %, Pleno 1 entre 1.594, P(≥13) 4,0 %. La revisión final no cambia nada (empate a 0,001 puntos). Pendientes cerrados: M3 sale, R9 rinde.",
  "tablero": [
   {
-   "v": "120 sencillas",
+   "v": "24 sencillas",
    "t": "Definitivo J28 · 3 boletos · 18 €"
   },
   {
    "v": "M-1",
-   "t": "Pleno en los 15 boletos · casas 11,4 %"
+   "t": "Pleno en los 3 boletos · casas 11,4 %"
   },
   {
-   "v": "1 entre 928",
-   "t": "Pleno J28 (P(14) 0,94 %)"
+   "v": "1 entre 1.594",
+   "t": "Pleno J28 (P(14) 0,55 %, cierre)"
   },
   {
-   "v": "6,2 %",
-   "t": "P(≥13) J28 con la media de 5 casas"
+   "v": "4,0 %",
+   "t": "P(≥13) J28 con el cierre de 5 casas"
   },
   {
-   "v": "Cierre 16:30",
-   "t": "Último repaso mar 14:30, sin cambios después"
+   "v": "Cerrado",
+   "t": "Revisión final 16:30: sin cambios"
   }
  ],
  "cadena": [
@@ -342,18 +342,18 @@ footer{font-size:.85rem;color:var(--muted)}
    "ini": "D",
    "rol": "Cruza los aportes y firma",
    "estado": "done",
-   "ahora": "J28 18 €: 24 sencillas.",
+   "ahora": "J28 cerrada: 24 sencillas, 18 €.",
    "ultimo": [
+    [
+     "mar 16:30",
+     "Revisión final con el cierre: sin cambios. 24 sencillas en 3 boletos, Pleno M-1."
+    ],
     [
      "lun 02:25",
      "Reducida 3 oficial sola, 18 €, Pleno M-1. Pronósticos, app y Oficina al día."
-    ],
-    [
-     "lun 01:20",
-     "J27 12 de 14: reducida C2 8 (máx. 10), sencillas muertas. J28 provisional se mantiene (empate 2,26 vs 2,30 %)."
     ]
    ],
-   "activa": "Repaso del lunes y definitivo del martes 16:30.",
+   "activa": "Escrutinio J28 tras el jueves 10/12.",
    "datos": [
     "j27.json",
     "mesa-0312.md",
@@ -370,18 +370,18 @@ footer{font-size:.85rem;color:var(--muted)}
    "ini": "IN",
    "rol": "Bajas, sanciones y calendario",
    "estado": "done",
-   "ahora": "Resultados del domingo leídos.",
+   "ahora": "Sin bajas nuevas A/B.",
    "ultimo": [
+    [
+     "mar 12:30",
+     "Chrome 11:27: bajas ya en la cuota; nada nuevo A/B."
+    ],
     [
      "lun 01:20",
      "ESPN API (B): Osasuna 2-0 Elche, Athletic 1-1 Madrid, Getafe 0-3 Valencia, Atlético 5-6 Betis (goles minuto a minuto), Castellón 2-0, Ceuta 0-0, Sporting 0-0. Bajas J28: nada A/B nuevo que no recoja la cuota."
-    ],
-    [
-     "dom 01:45",
-     "Barça: Yamal, De Jong, Christensen fuera; Bernal duda (Sports Mole, B). RS: Zubeldia, Herrera, Barrenetxea, Odriozola fuera, Jon Martín sancionado (previas B). Villarreal: Saliba operado. Ninguna rotación A/B: fichas sin cambio."
     ]
    ],
-   "activa": "Convocatorias oficiales (A) lun-mar.",
+   "activa": "Resultados J28 (ESPN, B).",
    "datos": [
     "bajas.json",
     "partes médicos (A)",
@@ -399,18 +399,18 @@ footer{font-size:.85rem;color:var(--muted)}
    "ini": "PD",
    "rol": "Contexto y autopsia de rojos (R8)",
    "estado": "done",
-   "ahora": "Autopsia de rojos J27.",
+   "ahora": "Diario del martes.",
    "ultimo": [
+    [
+     "mar 17:50",
+     "Portada con el boleto de 18 € y el cierre."
+    ],
     [
      "lun 01:20",
      "Portada con los resultados del domingo y el repaso J28 de las 01:20."
-    ],
-    [
-     "dom 01:55",
-     "Diario de la mesa: portada con los aportes reales del repaso de las 01:45 (J28) y los resultados del sábado (J27). Sin noticias nuevas propias."
     ]
    ],
-   "activa": "Rojos de la J27 (autopsia R8 tras el lunes).",
+   "activa": "Rojos de la J28 (R8) tras el jueves.",
    "datos": [
     "autopsias.json",
     "prompt de Google (R8)"
@@ -426,18 +426,18 @@ footer{font-size:.85rem;color:var(--muted)}
    "ini": "CD",
    "rol": "Datos limpios y forma (Flashscore)",
    "estado": "done",
-   "ahora": "Brujas medido: no entra.",
+   "ahora": "M3 medida: sale.",
    "ultimo": [
+    [
+     "mar 17:40",
+     "M3: 500 favoritos europeos que venían de perder (2019-26, cierre). 1.ª mitad ganan 151 de 137 esperados, 2.ª 130 de 138: el −4,5 no mejora en las dos mitades. Fuera del modelo y del prompt."
+    ],
     [
      "lun 02:25",
      "770 partidos europeos: el que se juega algo contra un decidido gana 38,7 % con 46,0 % dado; entra solo en ese caso. J28: nadie decidido."
-    ],
-    [
-     "lun 01:20",
-     "Favoritos esperados 6,09, acertados 5; X esperadas 2,92, reales 4. Dentro de 1 desviación típica (1,7): sin alarma."
     ]
    ],
-   "activa": "Resultados J27 del domingo y lunes (Pleno Sevilla–Málaga) y UEFA J5 antes del definitivo J28.",
+   "activa": "Resultados J28 y Champions tras la J6.",
    "datos": [
     "resultados_extra_0312.json",
     "euro_j24",
@@ -454,18 +454,18 @@ footer{font-size:.85rem;color:var(--muted)}
    "ini": "CO",
    "rol": "Cuotas sin margen (R5b, R9)",
    "estado": "done",
-   "ahora": "Cuotas J28 de 5 casas lun 23:10.",
+   "ahora": "Cierre de 5 casas 16:30.",
    "ultimo": [
+    [
+     "mar 16:30",
+     "OddsPortal cierre (casas 549, 851, 1133, 1149, 1205): máx. 1,2 puntos desde el definitivo. Al histórico (3.228 filas) y a la app."
+    ],
     [
      "lun 01:20",
      "OddsPortal 01:20 (casas 549, 851, 1133, 1149, 1205 por separado + media), 261 filas al histórico. Máx. 3 puntos (Roma 63 → 66 %)."
-    ],
-    [
-     "dom 01:45",
-     "OddsPortal 01:32 (media 4-5 casas, curl): máx. 2 puntos (Pleno Barça 48,5 → 50,9 %). bet365 no lista la Champions de madrugada; más/menos 2,5 del Pleno sin leer."
     ]
    ],
-   "activa": "bet365 + más/menos 2,5 y marcador correcto del Pleno (lun).",
+   "activa": "Resultados J28 para el histórico (jueves).",
    "datos": [
     "chrome_0312_2105.json",
     "cuotas_bet365_20261203.json",
@@ -482,18 +482,18 @@ footer{font-size:.85rem;color:var(--muted)}
    "ini": "TR",
    "rol": "Movimientos de cuota e integridad",
    "estado": "done",
-   "ahora": "R11 revisada: no salta (máx 1,3).",
+   "ahora": "R11 no salta al cierre.",
    "ultimo": [
+    [
+     "mar 16:30",
+     "Ningún favorito cae 4 puntos o más hasta el cierre: R11 no salta."
+    ],
     [
      "lun 01:20",
      "Apertura OddsPortal sáb 5/12. Ningún favorito cae ≥ 4 puntos: R11 no salta. El Barça del Pleno baja 2 puntos (50,9 → 47,9 %)."
-    ],
-    [
-     "dom 01:45",
-     "Apertura = OddsPortal sáb 5/12 (3 días antes). Ningún favorito cae ≥ 4 puntos: R11 no salta."
     ]
    ],
-   "activa": "Caída ≥ 4 puntos de un favorito antes del martes.",
+   "activa": "Escrutinio: movimiento de cierre frente a resultado.",
    "datos": [
     "historico.json (bet365)",
     "cuotas_bet365_20261203.json"
@@ -509,18 +509,18 @@ footer{font-size:.85rem;color:var(--muted)}
    "ini": "MA",
    "rol": "Precio del modelo y del Pleno",
    "estado": "done",
-   "ahora": "P(14) exacta por columnas.",
+   "ahora": "Pleno M-1 al cierre.",
    "ultimo": [
+    [
+     "mar 12:30",
+     "Chrome bet365 11:27: más/menos y marcador del Pleno leídos; R12c M-1 10,8 % (bet365) / 11,4 % (media). Sigue M-1."
+    ],
     [
      "dom 01:45",
      "j28_run con cuotas nuevas: ninguna P cambia ≥ 3 puntos. Pleno sin más/menos de casas: mesa M-1 10,9 %, M-2 9,3 %."
-    ],
-    [
-     "sáb 21:05",
-     "Modelo UEFA (T=1,05, X ×1,0) y Pleno de la mesa."
     ]
    ],
-   "activa": "Más/menos 2,5 de las casas para R12c.",
+   "activa": "Pleno Barça–City mar 21:00.",
    "datos": [
     "j27_run.py",
     "j27.json",
@@ -537,18 +537,18 @@ footer{font-size:.85rem;color:var(--muted)}
    "ini": "FI",
    "rol": "Robustez y Monte Carlo del boleto",
    "estado": "done",
-   "ahora": "120 sencillas con R10.",
+   "ahora": "Cierre: 0,5500 % frente a 0,5509 %.",
    "ultimo": [
+    [
+     "mar 16:30",
+     "Vigente P(14) 0,5500 % frente a la mejor posible 0,5509 % (1 columna distinta): empate, no se cambia. P(≥13) 4,0 %, P(≥12) 14,3 % (1.000.000 tiradas)."
+    ],
     [
      "lun 02:25",
      "Reducida 3 sola 2,63 % (reglas_mesa) / 2,50 % (200.000 tiradas propias) frente a 2,31 / 2,26 % de Reducida 2 + 8 sencillas: cambia."
-    ],
-    [
-     "lun 01:20",
-     "Vigente 2,26 % frente a reglas_mesa + R13 2,30 % (200.000 tiradas): empate a ±2 errores típicos (0,096) → se queda el provisional."
     ]
    ],
-   "activa": "Cambio de una P ≥ 3 puntos.",
+   "activa": "Escrutinio J28.",
    "datos": [
     "reglas_mesa.py",
     "j27.json"
@@ -564,18 +564,18 @@ footer{font-size:.85rem;color:var(--muted)}
    "ini": "AU",
    "rol": "Comprueba cada número (veto)",
    "estado": "done",
-   "ahora": "Recalculado aparte: 0,944 %.",
+   "ahora": "24 columnas comprobadas.",
    "ultimo": [
+    [
+     "mar 13:10",
+     "Código propio (audit.py, sin reglas_mesa): son exactamente las 24 columnas más probables, ninguna repetida, coste 18 €."
+    ],
     [
      "lun 01:20",
      "J28 sin cambio de columnas: coste 18 €, R10 ✓. Sueltas J27 sin cuota leída: no entran en el bank (regla 23/11)."
-    ],
-    [
-     "dom 01:45",
-     "Coste 18 €, Reducida 2 LAE válida, ninguna sencilla repite la reducida (mín. 2 signos), R10 ✓, 50 tests OK. Artefacto sin republicar (nada cambia)."
     ]
    ],
-   "activa": "Cada provisional y el definitivo.",
+   "activa": "Escrutinio J28 y control de reglas.",
    "datos": [
     "informe del Auditor",
     "autopsias.json"
@@ -590,14 +590,18 @@ footer{font-size:.85rem;color:var(--muted)}
    "ini": "RM",
    "rol": "Presupuesto, vetos y bank",
    "estado": "done",
-   "ahora": "18 € J28 (Carlos, tope).",
+   "ahora": "18 € (tope de Carlos).",
    "ultimo": [
+    [
+     "mar 12:05",
+     "15 sueltas J28 apostadas a cuota mínima (supuesta, Chrome sin conexión): 48,50 €. Bank 516 €."
+    ],
     [
      "sáb 21:05",
      "Tope 18 € comprobado; constante del código vuelta a 18 €."
     ]
    ],
-   "activa": "Sueltas bet365 con el definitivo.",
+   "activa": "Liquidar sueltas J28 tras el jueves.",
    "datos": [
     "tope 18 €",
     "bank.json",
@@ -613,14 +617,18 @@ footer{font-size:.85rem;color:var(--muted)}
    "ini": "AL",
    "rol": "Norma, calendario y botes (veto)",
    "estado": "done",
-   "ahora": "Lista J28 y cierre mar 8/12 18:45 (quiniela15).",
+   "ahora": "Lista J28 de quiniela15 (B).",
    "ultimo": [
+    [
+     "mar 17:40",
+     "Web oficial LAE bloquea la lectura automática (403): la lista A sigue sin leer; la de quiniela15 (B) no ha cambiado."
+    ],
     [
      "sáb 21:05",
      "Lista y horarios J28; falta confirmar en loteriasyapuestas.es (A)."
     ]
    ],
-   "activa": "Lista oficial A y aplazamientos.",
+   "activa": "Escrutinio y premios oficiales J28.",
    "datos": [
     "analista_lae.py",
     "lae-a-fondo.md"
@@ -635,18 +643,18 @@ footer{font-size:.85rem;color:var(--muted)}
    "ini": "AP",
    "rol": "% del público y premios esperados",
    "estado": "done",
-   "ahora": "R13 revisada.",
+   "ahora": "R13 no aplica a la J28.",
    "ultimo": [
+    [
+     "mar 13:10",
+     "24 sencillas más probables: sin empate de P(≥13) que desempatar con el % LAE."
+    ],
     [
      "dom 01:45",
      "desempate_lae: 4 colocaciones empatan, gana la actual (27,2 €)."
-    ],
-    [
-     "sáb 21:05",
-     "R13 con % LAE de quiniela15: sin cambio de colocación."
     ]
    ],
-   "activa": "% LAE nuevo antes del definitivo.",
+   "activa": "Premios oficiales J28.",
    "datos": [
     "chrome_0312_2105.json (publico_lae)",
     "premios.json"
@@ -750,38 +758,58 @@ footer{font-size:.85rem;color:var(--muted)}
   [
    "past",
    "mar 8/12 01:35",
-   "Sin reducida: 120 sencillas, Pleno 1/928. Mar: Carlos vuelve a 18 €: 24 sencillas top, Pleno 1/1.549."
+   "Sin reducida: 120 sencillas, Pleno 1/928."
   ],
   [
-   "now",
+   "past",
    "mar 8/12 01:50",
    "United, X, favoritos y Brujas medidos: sin cambios."
   ],
   [
-   "",
-   "mar 8/12 14:30",
-   "Último repaso: cuotas de cierre, encargo Chrome, auditor."
+   "past",
+   "mar 8/12 11:50",
+   "Definitivo adelantado (festivo): 120 sencillas, cuotas 11:45, R16 con empate."
   ],
   [
-   "",
+   "past",
+   "mar 8/12 13:10",
+   "Carlos vuelve a 18 €: 24 sencillas más probables, Pleno M-1. Auditor: mismas 24."
+  ],
+  [
+   "past",
    "mar 8/12 16:30",
-   "Quiniela definitiva J28."
+   "Revisión final con el cierre de 5 casas: sin cambios. Cerrado."
+  ],
+  [
+   "now",
+   "mar 8/12 17:50",
+   "Pendientes: M3 sale, R9 rinde, R14 y R16 en el prompt; app al día."
   ],
   [
    "",
    "mar 8/12 18:45",
    "Primer partido: Villarreal–Sabah."
+  ],
+  [
+   "",
+   "mar 8/12 21:00",
+   "Pleno: Barcelona – Man City."
+  ],
+  [
+   "",
+   "jue 10/12 noche",
+   "Escrutinio de las 24, sueltas y autopsia de rojos."
   ]
  ],
- "fuentes": "Fuentes: jornadas/j27/j27.json, jornadas/j28/j28.json, datos/control_reglas.json, app/mediciones.json, analisis/reglas-mesa.md y prompt v9 §3 (rama quiniela-prompt-v6); puesta al día lun 7/12 01:20. Nada inventado: un puesto sin tarea dice qué le activa.",
+ "fuentes": "Fuentes: jornadas/j28/j28.json (cierre 16:30), datos/control_reglas.json, datos/m3_fav_tras_derrota.json, app/mediciones.json y prompt v9 (rama quiniela-prompt-v6); puesta al día mar 8/12 17:50. Nada inventado: un puesto sin tarea dice qué le activa.",
  "citas": [
-  [
-   "Quiniela definitiva J28",
-   "2026-12-08T16:30:00+01:00"
-  ],
   [
    "Primer partido J28 · Villarreal–Sabah",
    "2026-12-08T18:45:00+01:00"
+  ],
+  [
+   "Pleno J28 · Barcelona–Man City",
+   "2026-12-08T21:00:00+01:00"
   ]
  ],
  "recorridos": [
@@ -964,6 +992,42 @@ footer{font-size:.85rem;color:var(--muted)}
      "Pronósticos, app y Oficina al día."
     ]
    ]
+  },
+  {
+   "titulo": "Cierre y pendientes",
+   "cuando": "mar 16:30-17:50",
+   "movs": [
+    [
+     "compilador",
+     "trader",
+     "Cierre 5 casas",
+     "Máx. 1,2 puntos; R11 no salta."
+    ],
+    [
+     "trader",
+     "fisico",
+     "Sin movimiento ≥ 4",
+     "Se re-mide el boleto con el cierre."
+    ],
+    [
+     "fisico",
+     "auditor",
+     "0,5500 vs 0,5509 %",
+     "Empate: las 24 se quedan."
+    ],
+    [
+     "cientifico",
+     "matematico",
+     "M3: sale",
+     "El −4,5 tras perder en Europa no mejora en las dos mitades (500 casos)."
+    ],
+    [
+     "director",
+     "salida",
+     "J28 cerrada",
+     "App, Mediciones y Oficina al día."
+    ]
+   ]
   }
  ],
  "parejas": [
@@ -992,28 +1056,28 @@ footer{font-size:.85rem;color:var(--muted)}
    "director"
   ]
  ],
- "parejas_acta": "Cada puesto revisa a su pareja con los datos de origen. El repaso del 7/12 23:10 no trae acta por parejas: no se da por hecha.",
+ "parejas_acta": "Cada puesto revisa a su pareja con los datos de origen. Hoy no hay acta por parejas escrita: no se da por hecha. Sí hubo auditor con código propio (13:10): mismas 24 columnas.",
  "diario": {
   "cabecera": "El Diario de la Mesa",
   "fecha": "Martes, 8 de diciembre de 2026",
-  "edicion": "Edición del martes, con el boleto de 18 €",
+  "edicion": "Edición del martes, con el cierre",
   "firma": "Redacción: Periodista deportivo (puesto 12), con los informes de la mesa",
   "portada": {
    "ante": "Jornada 28 · Champions",
-   "titular": "La mesa va a por el 15 con 120 columnas",
-   "entradilla": "Carlos vuelve a 18 €. La mesa juega las 24 columnas más probables de los 4,8 millones posibles: Pleno 1 entre 1.549, más del doble que la Reducida 3 sola. El auditor lo recalculó con código propio y salen las mismas 24."
+   "titular": "La mesa va a por el 15 con 24 columnas",
+   "entradilla": "Carlos vuelve a 18 €. La mesa juega las 24 columnas más probables: con el cierre de 5 casas, Pleno 1 entre 1.594, más del doble que la Reducida 3 sola. La revisión de las 16:30 no cambia nada."
   },
   "cifras": [
    [
-    "0,94 %",
+    "0,55 %",
     "probabilidad de 14 (J27: 0,05 %)"
    ],
    [
-    "1 / 928",
+    "1 / 1.594",
     "Pleno J28 con M-1"
    ],
    [
-    "120",
+    "24",
     "columnas distintas, ninguna repetida"
    ]
   ],
@@ -1025,18 +1089,18 @@ footer{font-size:.85rem;color:var(--muted)}
    },
    {
     "seccion": "Mercado",
-    "titular": "Cinco casas, sin sobresaltos",
-    "texto": "OddsPortal a las 01:20 con cada casa por separado: la Roma sube 3 puntos, el Barça del Pleno baja 2. R11 no salta y el boleto empata con la propuesta nueva."
+    "titular": "Cierre sin sobresaltos",
+    "texto": "Cinco casas a las 16:30: nada se mueve más de 1,2 puntos desde el definitivo. R11 no salta y el boleto empata con el mejor posible."
    },
    {
-    "seccion": "Bank",
-    "titular": "Sueltas del domingo, sin cuota",
-    "texto": "Chrome no se conectó: ninguna cuota de bet365 leída, así que las sueltas de la J27 no entran en el bank. Saldo 513 €."
+    "seccion": "Laboratorio",
+    "titular": "El −4,5 tras perder en Europa, fuera",
+    "texto": "500 favoritos europeos que venían de perder: en una mitad ganan más de lo esperado y en la otra menos. No mejora en las dos: sale. Bank: 15 sueltas de la J28 apostadas, saldo 516 €."
    }
   ],
   "breves": [
-   "Pendiente: más/menos 2,5 del Pleno Barça–City (R12c) y bet365 de los 15.",
-   "Pleno J27: Sevilla–Málaga, lunes 21:00; jugamos M-0 y M-1."
+   "Pleno J28: Barcelona – Man City, martes 21:00; jugamos M-1 en los 3 boletos.",
+   "R9 en la J27: la mesa con R9 acierta más que sin ella (1,0356 frente a 1,0482), pero las casas siguen mejor (0,9658)."
   ],
   "resultados_titulo": "J27 · resultados (ESPN, B)",
   "resultados": [
@@ -1139,7 +1203,7 @@ footer{font-size:.85rem;color:var(--muted)}
    "R2",
    "Gana la mayor P(≥13)",
    "Para el Pleno: P(14) exacta",
-   "J28 0,57 % · Pleno 1/1.549",
+   "J28 0,55 % · Pleno 1/1.594 (cierre)",
    "ok"
   ],
   [
@@ -1166,15 +1230,15 @@ footer{font-size:.85rem;color:var(--muted)}
   [
    "R6",
    "Comparar todos los formatos",
-   "J28: 5 formatos medidos",
-   "Gana Reducida 2 + 8 sencillas (la única que cumple R3)",
+   "J28 18 €: 5 formatos medidos",
+   "Ganan las 24 sencillas top (R3 sola 0,24 %)",
    "ok"
   ],
   [
    "R7",
    "Bloques de 8 por rendimiento",
    "2.º bloque ≥ mitad del 1.º",
-   "J28: 36 € rinden 68 %, pero manda el tope",
+   "J28: 18 € (tope de Carlos)",
    "ok"
   ],
   [
@@ -1188,8 +1252,8 @@ footer{font-size:.85rem;color:var(--muted)}
    "R9",
    "±8 puntos frente a las casas",
    "Casas ganan en España",
-   "J27 aplicada; se mide al cierre",
-   "pend"
+   "J27: log-loss 1,0356 con R9, 1,0482 sin; casas 0,9658",
+   "ok"
   ],
   [
    "R10",
@@ -1216,19 +1280,19 @@ footer{font-size:.85rem;color:var(--muted)}
    "R13",
    "% LAE solo para desempatar",
    "Desempate entre iguales",
-   "J28: gana la colocación actual",
+   "J28 no aplica (sin empate); sin medida en una jornada",
    "pend"
   ]
  ],
- "reglas_alarma": "Alarma §5b: ninguna (J27 cerrada: favoritos 7 de 7,13 y X 4 de 3,43). En prueba: M3 pendiente de medir.",
+ "reglas_alarma": "Alarma §5b: ninguna (J27 cerrada: favoritos 7 de 7,13 y X 4 de 3,43). M3 medida el 8/12: sale. Siguiente control: J28 tras el jueves.",
  "pizarra": {
   "jornada": "J28",
   "partido": "Barcelona – Man City",
   "hora": "mar 8/12 21:00",
   "casas": [
-   47.9,
-   21.3,
-   30.8
+   47.2,
+   22.3,
+   30.4
   ],
   "marcadores": [
    [
@@ -1268,7 +1332,7 @@ footer{font-size:.85rem;color:var(--muted)}
    ]
   ],
   "publico": "Público Q15: M-1 22 %, M-2 19 %, 2-1 14 %",
-  "pendiente": "M-1 (11,4 %) en los 15 boletos. Hoy a las 14:30 se re-mide con el resultado exacto de bet365.",
+  "pendiente": "M-1 (11,4 %) en los 3 boletos. Cerrado: no se toca más.",
   "anterior": "J27 · Sevilla 6-1 Málaga = M-1 (casas 13,4 %), jugado en 7 sencillas; ninguna con 14."
  }
 }
