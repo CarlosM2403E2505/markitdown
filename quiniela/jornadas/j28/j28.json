@@ -5,7 +5,7 @@
  "cierre": "martes 8/12 18:45 (quiniela15)",
  "primer_partido": "mar 8/12 18:45",
  "definitivo": "mar 8/12 16:30",
- "estado": "Provisional (sábado 5/12)",
+ "estado": "DEFINITIVO 18 € (mar 8/12): 24 sencillas en 3 boletos de 8, Pleno M-1; cuotas de cierre 16:30 pen.",
  "presupuesto": 18,
  "lista": "quiniela15.com/pronostico-quiniela, 5/12/2026 (B); falta confirmar con loteriasyapuestas.es (A)",
  "datos_modelo": {
@@ -159,15 +159,20 @@
     0.0696
    ],
    "mercado": [
-    0.8157,
-    0.1147,
-    0.0696
+    0.8055,
+    0.1185,
+    0.076
    ],
-   "mercado_fuente": "oddsportal.com media 4-5 casas mar 8/12 11:45 (B), definitivo",
+   "mercado_fuente": "oddsportal.com media 5 casas, cierre mar 8/12 16:30 pen. (B)",
    "publico": [
     78,
     13,
     8
+   ],
+   "mercado_1145": [
+    0.8157,
+    0.1147,
+    0.0696
    ]
   },
   {
@@ -212,15 +217,20 @@
     0.3036
    ],
    "mercado": [
-    0.4706,
-    0.2257,
-    0.3036
+    0.4708,
+    0.2274,
+    0.3018
    ],
-   "mercado_fuente": "oddsportal.com media 4-5 casas mar 8/12 11:45 (B), definitivo",
+   "mercado_fuente": "oddsportal.com media 5 casas, cierre mar 8/12 16:30 pen. (B)",
    "publico": [
     47,
     23,
     30
+   ],
+   "mercado_1145": [
+    0.4706,
+    0.2257,
+    0.3036
    ]
   },
   {
@@ -265,15 +275,20 @@
     0.1724
    ],
    "mercado": [
-    0.6267,
-    0.2009,
-    0.1724
+    0.6187,
+    0.204,
+    0.1773
    ],
-   "mercado_fuente": "oddsportal.com media 4-5 casas mar 8/12 11:45 (B), definitivo",
+   "mercado_fuente": "oddsportal.com media 5 casas, cierre mar 8/12 16:30 pen. (B)",
    "publico": [
     60,
     22,
     18
+   ],
+   "mercado_1145": [
+    0.6267,
+    0.2009,
+    0.1724
    ]
   },
   {
@@ -318,15 +333,20 @@
     0.4781
    ],
    "mercado": [
-    0.2803,
-    0.2415,
-    0.4781
+    0.2695,
+    0.2443,
+    0.4862
    ],
-   "mercado_fuente": "oddsportal.com media 4-5 casas mar 8/12 11:45 (B), definitivo",
+   "mercado_fuente": "oddsportal.com media 5 casas, cierre mar 8/12 16:30 pen. (B)",
    "publico": [
     26,
     24,
     49
+   ],
+   "mercado_1145": [
+    0.2803,
+    0.2415,
+    0.4781
    ]
   },
   {
@@ -371,15 +391,20 @@
     0.2547
    ],
    "mercado": [
-    0.5251,
-    0.2201,
-    0.2547
+    0.5214,
+    0.2208,
+    0.2578
    ],
-   "mercado_fuente": "oddsportal.com media 4-5 casas mar 8/12 11:45 (B), definitivo",
+   "mercado_fuente": "oddsportal.com media 5 casas, cierre mar 8/12 16:30 pen. (B)",
    "publico": [
     52,
     24,
     24
+   ],
+   "mercado_1145": [
+    0.5251,
+    0.2201,
+    0.2547
    ]
   },
   {
@@ -424,15 +449,20 @@
     0.3805
    ],
    "mercado": [
-    0.3715,
+    0.373,
     0.248,
-    0.3805
+    0.379
    ],
-   "mercado_fuente": "oddsportal.com media 4-5 casas mar 8/12 11:45 (B), definitivo",
+   "mercado_fuente": "oddsportal.com media 5 casas, cierre mar 8/12 16:30 pen. (B)",
    "publico": [
     35,
     26,
     39
+   ],
+   "mercado_1145": [
+    0.3715,
+    0.248,
+    0.3805
    ]
   },
   {
@@ -477,15 +507,20 @@
     0.3698
    ],
    "mercado": [
-    0.3865,
-    0.2437,
-    0.3698
+    0.3844,
+    0.2434,
+    0.3722
    ],
-   "mercado_fuente": "oddsportal.com media 4-5 casas mar 8/12 11:45 (B), definitivo",
+   "mercado_fuente": "oddsportal.com media 5 casas, cierre mar 8/12 16:30 pen. (B)",
    "publico": [
     37,
     26,
     37
+   ],
+   "mercado_1145": [
+    0.3865,
+    0.2437,
+    0.3698
    ]
   },
   {
@@ -530,15 +565,20 @@
     0.4869
    ],
    "mercado": [
-    0.2839,
-    0.2292,
-    0.4869
+    0.2827,
+    0.2296,
+    0.4877
    ],
-   "mercado_fuente": "oddsportal.com media 4-5 casas mar 8/12 11:45 (B), definitivo",
+   "mercado_fuente": "oddsportal.com media 5 casas, cierre mar 8/12 16:30 pen. (B)",
    "publico": [
     28,
     24,
     48
+   ],
+   "mercado_1145": [
+    0.2839,
+    0.2292,
+    0.4869
    ]
   },
   {
@@ -583,15 +623,20 @@
     0.1632
    ],
    "mercado": [
-    0.6354,
-    0.2014,
-    0.1632
+    0.6378,
+    0.2008,
+    0.1614
    ],
-   "mercado_fuente": "oddsportal.com media 4-5 casas mar 8/12 11:45 (B), definitivo",
+   "mercado_fuente": "oddsportal.com media 5 casas, cierre mar 8/12 16:30 pen. (B)",
    "publico": [
     62,
     20,
     18
+   ],
+   "mercado_1145": [
+    0.6354,
+    0.2014,
+    0.1632
    ]
   },
   {
@@ -640,11 +685,16 @@
     0.2355,
     0.3485
    ],
-   "mercado_fuente": "oddsportal.com media 4-5 casas mar 8/12 11:45 (B), definitivo",
+   "mercado_fuente": "oddsportal.com media 5 casas, cierre mar 8/12 16:30 pen. (B)",
    "publico": [
     42,
     25,
     32
+   ],
+   "mercado_1145": [
+    0.416,
+    0.2355,
+    0.3485
    ]
   },
   {
@@ -689,15 +739,20 @@
     0.3208
    ],
    "mercado": [
-    0.4386,
-    0.2406,
-    0.3208
+    0.4361,
+    0.242,
+    0.3219
    ],
-   "mercado_fuente": "oddsportal.com media 4-5 casas mar 8/12 11:45 (B), definitivo",
+   "mercado_fuente": "oddsportal.com media 5 casas, cierre mar 8/12 16:30 pen. (B)",
    "publico": [
     44,
     25,
     32
+   ],
+   "mercado_1145": [
+    0.4386,
+    0.2406,
+    0.3208
    ]
   },
   {
@@ -742,15 +797,20 @@
     0.3201
    ],
    "mercado": [
-    0.4053,
-    0.2745,
-    0.3201
+    0.4162,
+    0.2699,
+    0.3139
    ],
-   "mercado_fuente": "oddsportal.com media 4-5 casas mar 8/12 11:45 (B), definitivo",
+   "mercado_fuente": "oddsportal.com media 5 casas, cierre mar 8/12 16:30 pen. (B)",
    "publico": [
     40,
     29,
     32
+   ],
+   "mercado_1145": [
+    0.4053,
+    0.2745,
+    0.3201
    ]
   },
   {
@@ -795,15 +855,20 @@
     0.0746
    ],
    "mercado": [
-    0.793,
-    0.1324,
-    0.0746
+    0.7959,
+    0.1307,
+    0.0735
    ],
-   "mercado_fuente": "oddsportal.com media 4-5 casas mar 8/12 11:45 (B), definitivo",
+   "mercado_fuente": "oddsportal.com media 5 casas, cierre mar 8/12 16:30 pen. (B)",
    "publico": [
     76,
     16,
     8
+   ],
+   "mercado_1145": [
+    0.793,
+    0.1324,
+    0.0746
    ]
   },
   {
@@ -848,15 +913,20 @@
     0.069
    ],
    "mercado": [
-    0.7967,
-    0.1343,
-    0.069
+    0.7943,
+    0.135,
+    0.0706
    ],
-   "mercado_fuente": "oddsportal.com media 4-5 casas mar 8/12 11:45 (B), definitivo",
+   "mercado_fuente": "oddsportal.com media 5 casas, cierre mar 8/12 16:30 pen. (B)",
    "publico": [
     79,
     14,
     7
+   ],
+   "mercado_1145": [
+    0.7967,
+    0.1343,
+    0.069
    ]
   }
  ],
@@ -882,11 +952,11 @@
    "Visit marca": 0.8329
   },
   "mercado": [
-   0.4795,
-   0.2055,
-   0.315
+   0.4724,
+   0.2233,
+   0.3043
   ],
-  "mercado_fuente": "Claude in Chrome 7/12/2026 01:15 peninsular: bet365.es sin sesión (Champions, Europa y Conference League, resultado final; total de goles 2,5 del Pleno 1.25/4.00)",
+  "mercado_fuente": "oddsportal.com media 5 casas, cierre mar 8/12 16:30 pen. (B)",
   "mercado_oddsportal": [
    0.4861,
    0.2072,
@@ -966,7 +1036,12 @@
     "M-2": 10.0
    },
    "decision": "M-1 se mantiene (R12c, medido; el marcador correcto directo infla M-M por el margen en las cuotas largas)"
-  }
+  },
+  "mercado_1145": [
+   0.4795,
+   0.2055,
+   0.315
+  ]
  },
  "sueltas": [
   {
@@ -1032,9 +1107,9 @@
    "11121222111X11"
   ],
   "pleno": "M-1",
-  "p13": 0.0417,
-  "p12": 0.1494,
-  "p14": 0.00566,
+  "p13": 0.0401,
+  "p12": 0.143,
+  "p14": 0.0055,
   "pleno_nota": "Pleno M-1 en los 3 boletos. Carlos 7/12 15:17: un marcador por boleto, cualquier columna del boleto con 14 cobra el 15. Medido: poner M-2 en algún boleto siempre baja P(15) (dos columnas no hacen 14 a la vez; M-1 11,4 % > M-2 10,2 %).",
   "solo_reducidas_0712": "lun 7/12 15:25 (Carlos: «¿no hay una manera de hacerlo en reducidas?»). 400.000 tiradas iguales: 3 Reducidas 3 P(≥13) 5,32 %, P(≥12) 21,0 %, P(14) 0,484 %, P(15) 1/1.812, premio esperado 93,0 € frente a Reducida 2 + 56 sencillas 5,26 % / 21,9 % / 0,402 % / 1/2.181 / 87,0 €. Empate en P(≥13) (±0,10), gana por P(15) (+20 %) y premio esperado (+7 %). Medidos también R3+R2×3 (5,26 %, 1 columna repetida), R2×4 (48 €, 4,53 %), R3×2+R2 (4,74 %), R2×3+R1×2 (4,96 %), R3×2+R1×2 (4,84 %), R3+R2×2+R1 (4,99 %).",
   "anterior_r2_56": {
@@ -1813,7 +1888,12 @@
     "11111212111111",
     "11121222111X11"
    ]
-  ]
+  ],
+  "cifras_1305": {
+   "p14": 0.00566,
+   "p13": 0.0417,
+   "p12": 0.1494
+  }
  },
  "importe": 18,
  "bajas_0812": "Encargo Chrome 11:30 (flashscore B): Barça sin Yamal, Pedri, De Jong, Christensen, Bardghji; United sin Sesko, Rashford, Martínez, Ugarte, Yoro, Tielemans (Maguire y Mainoo dudas); Inter sin Bastoni, Calhanoglu, Augusto; Arsenal sin Saka y Zubimendi; Madrid sin Konaté, Asencio, Rodrygo; Liverpool sin Ekitike, Gakpo, Gravenberch, Bradley, Frimpong; Nápoles sin Lobotka, Buongiorno, Neres, Meret. bet365 11:27 coincide con la media de casas (máx 2 pts, Barça–City), así que las bajas ya están en la cuota."

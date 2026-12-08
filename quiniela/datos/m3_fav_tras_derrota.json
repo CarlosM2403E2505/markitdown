@@ -1,0 +1,37 @@
+{
+ "muestra_total": 1895,
+ "fav_tras_derrota": 500,
+ "periodo": [
+  "20191105",
+  "20251218"
+ ],
+ "mitades": [
+  {
+   "mitad": "1.ª mitad",
+   "n": 250,
+   "ganados": 151,
+   "esperados_casas": 136.8,
+   "esperados_r16": 147.6,
+   "ll_casas": 0.8904,
+   "ll_casas_menos45": 0.9067,
+   "ll_r16": 0.8838,
+   "ll_r16_menos45": 0.8922,
+   "mejora_sobre_r16": -0.0084,
+   "ee": 0.0057
+  },
+  {
+   "mitad": "2.ª mitad",
+   "n": 250,
+   "ganados": 130,
+   "esperados_casas": 137.8,
+   "esperados_r16": 148.6,
+   "ll_casas": 0.9367,
+   "ll_casas_menos45": 0.9367,
+   "ll_r16": 0.9467,
+   "ll_r16_menos45": 0.9391,
+   "mejora_sobre_r16": 0.0076,
+   "ee": 0.0057
+  }
+ ],
+ "entra": false
+}

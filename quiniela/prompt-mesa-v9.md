@@ -128,13 +128,15 @@ Después: volcado a la app (§7), commit y push a `quiniela-prompt-v6`.
 | R12a/b/c | Shin; X ×0,82 con favorito 65-75 % en Liga; Pleno al estilo casas |
 | R13 | % LAE solo desempata entre boletos con igual P(≥13) |
 | R15 | (Carlos 7/12, tarjeta) La Reducida 3 oficial sola (3 dobles + 3 triples, 24 ap.) compite aunque no cumpla R3; gana si da más P(≥13). 165 jornadas 2019-26: P(≥13) +16 %, P(14) +22 % en las dos mitades; a cambio, todas las columnas <10 en el 65 % de las jornadas (60 % antes). `reglas_mesa.R15`; R13 no se aplica a la Reducida 3. Estudio `analisis/caida-columnas.md` |
-| Modelo | Primera T=1,15, resto 1,05; X templada (fav. 45-60 % → ×1,20; ≥ 65 % → ×0,82); EURO_F 1,12; favorito en mala forma → tope de abajo; −4,5 al favorito que viene de perder; prórroga sí, penaltis no |
+| R14 | (7/12) Urgencia en Europa: si un equipo que se juega algo recibe a uno ya decidido (sin nada en juego), las casas lo sobrevaloran (gana 38,7 % con 46,0 % dado, 770 partidos UCL/UEL/UECL con cierre, betexplorer B; mejora en las dos mitades, débil). Solo ese caso; urgencia entre dos vivos no entra. `modelo/urgencia_uefa.py` |
+| R16 | (8/12) Favorito europeo: con cuota de cierre, el favorito en UCL/UEL/UECL gana más de lo que dan las casas (1.ª mitad 596 frente a 564 esperados, 2.ª 608 frente a 557; 1.967 partidos 2019-26 + 2026/27). Se aplica ×e^0,189 al favorito y se renormaliza; la X no se toca (irregular). `reglas_mesa.R16`, `modelo/favorito_europa.py` |
+| Modelo | Primera T=1,15, resto 1,05; X templada (fav. 45-60 % → ×1,20; ≥ 65 % → ×0,82); EURO_F 1,12; favorito en mala forma → tope de abajo; prórroga sí, penaltis no |
 | Seguro de favoritos | ≥ 4 favoritos al 55-75 %: X en 2 de ellos en 4 sencillas, si no baja P(≥13) |
 
 **Ajustes de forma, revisados el 5/12 (Carlos: nada de forma a ojo):**
 | Ajuste | Qué hay medido | Decisión |
 |---|---|---|
-| −4,5 al favorito que viene de perder en Europa | 88 partidos UEFA fuera de muestra: ganó 43 de 47,0 esperados. Muestra pequeña. Con cuota no actúa (R5b manda) | **M3:** volver a medirlo con más partidos UEFA; si no mejora, fuera |
+| −4,5 al favorito que viene de perder en Europa | **M3 medida 8/12** (`modelo/m3_fav_tras_derrota.py`): 500 favoritos con cuota de cierre que venían de perder en Europa (2019-26, betexplorer B). 1.ª mitad ganan 151 de 137 esperados (el −4,5 empeora, −0,008 ± 0,006); 2.ª mitad 130 de 138 (mejora +0,008 ± 0,006). No mejora en las dos mitades | **Fuera** (8/12). No se aplica ni con cuota ni sin ella |
 | Favorito en mala forma (≤ 5 de 15) → tope de R3 más bajo | Sin cuotas: señal débil (z −0,2 y −1,3, `favoritos-que-fallan.md`). Con cuotas no se repite (`sorpresas.md`, 7.912 + 15.773 partidos) | **M2:** medir en el backtest de boletos con y sin la regla; si no mejora, se quita de `reglas_mesa.py` |
 | Motivación, estilos, «racha» | Nada medido | No mueven ningún número |
 

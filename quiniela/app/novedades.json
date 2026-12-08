@@ -959,6 +959,14 @@
    "origen": "Hilo J28",
    "aporte": "Carlos vuelve al tope de 18 €: J28 = 24 sencillas más probables (3 boletos de 8), Pleno M-1. P(14) 0,57 % y Pleno 1/1.549 frente a 0,24 % de la Reducida 3 sola; auditor independiente ok.",
    "cambia": "Sí"
+  },
+  {
+   "id": "oficina-pendientes-0812",
+   "fecha": "2026-12-08 17:40",
+   "jornada": 28,
+   "origen": "Hilo Oficina (pendientes)",
+   "aporte": "App al día con la J28 definitiva de 18 € (24 sencillas, 3 boletos, Pleno M-1) y cuotas de cierre 16:30: P(14) 0,55 %, P(≥13) 4,0 %, Pleno 1/1.594. M3 medida (−4,5 al favorito tras perder en Europa: sale); R9 controlada en la J27 (rinde); R14 y R16 en el prompt v9; Oficina corregida a 18 €.",
+   "cambia": "No"
   }
  ]
 }
