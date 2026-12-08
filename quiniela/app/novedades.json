@@ -975,6 +975,14 @@
    "origen": "Carlos",
    "aporte": "Carlos juega la J28 con 36 € (solo esta jornada): boletos 1-3 iguales + boletos 4-6 con las 24 columnas siguientes más probables (cierre 16:30), Pleno M-1 en los 6. P(14) 0,94 %, Pleno 1/937, P(≥13) 5,9 %. Auditor: las 48 más probables, sin repetidas.",
    "cambia": "Sí"
+  },
+  {
+   "id": "j28-martes-0812",
+   "fecha": "2026-12-08 22:57",
+   "jornada": 28,
+   "origen": "Carlos",
+   "aporte": "Resultados del martes J28: Villarreal 1, Man Utd X, Roma X, Villa X, Nápoles 1; Pleno Barcelona 2-1 (jugado M-1: Pleno fallado). Corte nuevo de Carlos: se quitan las columnas que no pueden llegar a 13. Ninguna de las 48 puede (máx. 12 en B4·C7 y B5·C2, 11 en las demás): quitadas las 48.",
+   "cambia": "No"
   }
  ]
 }
