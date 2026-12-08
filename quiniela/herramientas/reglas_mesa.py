@@ -38,6 +38,7 @@ R7 CUÁNTO JUGAR  18 € es un tope, no un objetivo. Cada euro pierde de media 0
 
 Uso: python3 herramientas/reglas_mesa.py jornadas/j24/j24.json [--guardar]
 """
+import math
 import argparse, itertools, json, math, os, sys
 import numpy as np
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
@@ -269,6 +270,8 @@ def decidir(probs, presupuesto=PRESUPUESTO_MAX):
 
 
 R12 = True  # modelo/medir_como_casas.py (3/12/2026): X ×0,82 con favorito de las casas al 65-75 % en Liga
+R16 = True  # 8/12/2026 (modelo/favorito_europa.py): en Champions, Europa y Conference el favorito de las casas gana más de lo que da la cuota (1.967 partidos 2019-26 + 252 de 2026/27). Peso del favorito ×e^0,189; mejora el log-loss en las dos mitades y en 2026/27.
+R16_ALFA = 0.189
 R11 = True  # modelo/movimiento_cuotas.py: 5.878 partidos de Primera y Segunda, mejora fuera de muestra con w = 0,4
 
 
@@ -290,6 +293,8 @@ def probabilidades(partidos, casas=True):
             # Las casas dan X 19 % y sale 15 % (393 partidos 2019-26, igual en las dos mitades; 16.862 partidos 2005-26 en cuotas-historicas.md).
             if R12 and 0.65 <= max(m) < 0.75 and x.get("competicion") in ("Primera", "Segunda"):
                 m = [m[0], m[1] * 0.82, m[2]]; m = [v / sum(m) for v in m]
+            if R16 and x.get("competicion") in ("Champions", "Europa League", "Conference League"):
+                f = 0 if m[0] >= m[2] else 2; m = list(m); m[f] *= math.exp(R16_ALFA); m = [v / sum(m) for v in m]
             out.append(m)
         else:
             out.append(x["p"])

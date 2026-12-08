@@ -153,6 +153,15 @@
    "muestra": "48 partidos europeos del Brujas con cuota de cierre, 2019-2025 (betexplorer, B); 34 como no favorito (<40 %)",
    "resultado": "No favorito: gana 10 frente a 7,2 esperados, no pierde 19 frente a 14,9. 1.ª mitad 6 frente a 3,3; 2.ª mitad 4 frente a 3,9 (igual que la cuota). Sesgo de selección: el equipo se elige por esos resultados.",
    "entra": "No: no mejora en la mitad reciente. Nápoles–Brujas sin cambios."
+  },
+  {
+   "id": "r16-favorito-europa-0812",
+   "fecha": "2026-12-08 09:50",
+   "jornada": "28",
+   "medicion": "Calibración de cuotas en Europa: ¿el favorito y la X salen lo que dan las casas? (repaso Champions J1-J5 pedido por Carlos)",
+   "muestra": "1.967 partidos UCL/UEL/UECL 2019-26 con cuota de cierre (betexplorer, B) + 252 de 2026/27 (J1-J5)",
+   "resultado": "Favorito: 1.ª mitad 596 frente a 564 esperados, 2.ª 608 frente a 557; 2026/27 162 frente a 150. X: 2026/27 17 % frente a 21 % (Champions 12 % frente a 20 %), histórico irregular (1.ª mitad igual, 2.ª −3 desv.). Peso del favorito ×e^0,189: log-loss mejora +0,0049 y +0,0026 en las mitades cruzadas y +0,0055 en 2026/27. Ajuste de X: signo distinto en cada mitad.",
+   "entra": "Sí, R16 (solo el favorito, no la X). J28: las 120 vigentes empatan con las rehechas con R16 (Pleno +1,8 % con R16, −1,8 % sin ella; P(≥13) −0,2): no se cambian. Con R16 la probabilidad de 14 estimada pasa de 0,90 % a 1,85 %."
   }
  ]
 }
