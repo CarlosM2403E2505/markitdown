@@ -27,7 +27,7 @@
    "medicion": "Carlos: «¿las reducidas tienen más sentido?», «no llegan ni a 11». Formatos de 18 € (24 ap.): top-24 (actual) frente a Reducida 1 + 15, Reducida 2 + 8 y Reducida 3 sola (dobles/triples en los partidos más abiertos). Diferencia pareada en cada mitad.",
    "muestra": "football-data.co.uk (B), 11 ligas 2019/20-2026/27, 29.859 partidos con cuota de apertura y de cierre (Pinnacle o media, sin margen); bloques de 14 partidos reales en orden de fecha, mitades 1.066 + 1.066 (2.132 bloques)",
    "resultado": "Top-24: ≥10 36,1/41,6 %, ≥11 17,6/20,5 %, ≥13 2,06/1,78 %, P14 0,158 %. R1+15: ≥10 +3,2/+1,9 pts, ≥11 +0,9/+2,5, ≥12 +0,3/+0,6, ≥13 +0,1/−0,2 (igual), Pleno −8 %. R2+8: ≥10 +4,8/+5,5, ≥11 +2,5/+1,8, ≥13 0,0/−0,75, Pleno −30 %. R3 sola: ≥10 +5,6/+4,2, ≥11 +2,0/+3,9, ≥13 −0,4/+0,1, Pleno −51 %. Las reducidas suben llegar a 10-11 en las dos mitades; el 13 queda igual; el Pleno baja siempre. Con 48 col. (36 €) igual: R2+32 ≥11 +2,4/+2,4 pts, ≥13 −0,1/−0,6, Pleno −11 %; R1+39 ≥11 +0,7/+1,9, ≥13 +0,1/0,0, Pleno −2 %. J28: ningún formato pasaba de 11 (18 €) o 12 (36-90 €) tras el martes.",
-   "entra": "Choca con la regla del Pleno (prioridad máxima): decide Carlos (tarjeta). Recomendado R1 + 15.",
+   "entra": "Sí: R17 desde la J29 (Carlos 8/12 23:47 «lo que diga la mesa»). 18 € = Reducida 1 + 15 sencillas top; 36 € = Reducida 1 + 39.",
    "script": "modelo/autopsia_j28_formatos18.py, modelo/autopsia_j28_estructuras48.py, modelo/autopsia_j28_formatos_j28.py"
   },
   {
