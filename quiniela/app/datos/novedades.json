@@ -943,6 +943,14 @@
    "origen": "Pasada horaria (OddsPortal, 5 casas, B)",
    "aporte": "Cuotas 1X2 del martes por la mañana, cada casa por separado (+246 filas al histórico). Mayor movimiento desde el lunes 23:10: Villa–PSG 2 +1,8 y Roma 1 −1,7 puntos; ninguno llega a R11 (4). Getafe–Inter d'Escaldes sin listar. Chrome sin conexión.",
    "cambia": "No"
+  },
+  {
+   "id": "n-0812-1205-horaria",
+   "fecha": "2026-12-08 12:05",
+   "jornada": 28,
+   "origen": "Tarea horaria",
+   "aporte": "OddsPortal 5 casas 12:05 al histórico (2.148 filas): sin movimiento desde el definitivo (máx 0,3 pts). Las 15 sueltas J28 entran en el bank como Apostada a la cuota mínima (CUOTA SUPUESTA, Chrome sin conexión), 48,50 € de un saldo de 516 €.",
+   "cambia": "No"
   }
  ]
 }
