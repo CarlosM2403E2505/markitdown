@@ -399,6 +399,46 @@
    "partido": "Liverpool – Oporto",
    "p": 0.867,
    "resultado": null
+  },
+  {
+   "jornada": 29,
+   "n": 1,
+   "apuesta": "Marca el Barcelona F",
+   "partido": "Valencia F – Barcelona F",
+   "p": 0.98,
+   "resultado": null
+  },
+  {
+   "jornada": 29,
+   "n": 2,
+   "apuesta": "Marca el Barcelona",
+   "partido": "Málaga – Barcelona",
+   "p": 0.97,
+   "resultado": null
+  },
+  {
+   "jornada": 29,
+   "n": 3,
+   "apuesta": "Marca el Real Madrid",
+   "partido": "Real Madrid – Osasuna",
+   "p": 0.953,
+   "resultado": null
+  },
+  {
+   "jornada": 29,
+   "n": 4,
+   "apuesta": "Marca el Betis",
+   "partido": "Betis – Racing",
+   "p": 0.95,
+   "resultado": null
+  },
+  {
+   "jornada": 29,
+   "n": 5,
+   "apuesta": "Marca el Atlético",
+   "partido": "Atlético – Valencia",
+   "p": 0.914,
+   "resultado": null
   }
  ]
 }

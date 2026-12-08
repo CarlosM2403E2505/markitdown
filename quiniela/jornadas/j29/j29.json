@@ -1,0 +1,907 @@
+{
+ "jornada": 29,
+ "fechas": "12-13/12/2026",
+ "tipo": "Liga (7 Primera + 3 Segunda + 4 Liga F); Pleno Real Madrid–Osasuna",
+ "cierre": "sábado 12/12 14:00 (quiniela15)",
+ "primer_partido": "sáb 12/12 14:00",
+ "definitivo": "sáb 12/12 11:45 (hora peninsular; 10:45 de Carlos)",
+ "bote": null,
+ "estado": "Provisional (martes 8/12)",
+ "presupuesto": 18,
+ "lista": "quiniela15.com 8/12/2026 23:35 (B), cruzada con los listados de OddsPortal (B); falta la A de LAE",
+ "datos_modelo": {
+  "fichero": "euro_j24.json + 36 resultados (flashscore 3/12 + J27)",
+  "huecos": "Primera/Segunda de otros partidos del 5-7/12 sin cargar; Liga F hasta el 11/11 (ligaf.json)"
+ },
+ "partidos": [
+  {
+   "n": 1,
+   "partido": "Levante – Alavés",
+   "competicion": "Primera",
+   "hora": "sáb 12/12 14:00",
+   "p": [
+    0.435,
+    0.2854,
+    0.2796
+   ],
+   "xg": [
+    1.578,
+    1.219
+   ],
+   "ajuste": [
+    1.0,
+    1.0
+   ],
+   "bajas": "",
+   "notas": [],
+   "forma_favorito": 2,
+   "mk": {
+    "Mas 2.5": 0.5249,
+    "Ambos marcan": 0.5628,
+    "Menos 3.5": 0.6932,
+    "Local marca": 0.7929,
+    "Visit marca": 0.7054
+   },
+   "mercado_oddsportal": [
+    0.3596,
+    0.2809,
+    0.3596
+   ],
+   "mercado": [
+    0.3596,
+    0.2809,
+    0.3596
+   ],
+   "mercado_fuente": "oddsportal.com listados Liga 2026-12-08 23:40 (cada casa por",
+   "p_modelo": [
+    0.4436,
+    0.2885,
+    0.2679
+   ],
+   "mercado_apertura": [
+    0.3596,
+    0.2809,
+    0.3596
+   ]
+  },
+  {
+   "n": 2,
+   "partido": "Villarreal – Rayo",
+   "competicion": "Primera",
+   "hora": "sáb 12/12 16:15",
+   "p": [
+    0.6417,
+    0.1964,
+    0.1619
+   ],
+   "xg": [
+    2.129,
+    1.085
+   ],
+   "ajuste": [
+    1.0,
+    1.0
+   ],
+   "bajas": "",
+   "notas": [
+    "EURO_F local (villarreal)"
+   ],
+   "forma_favorito": 9,
+   "mk": {
+    "Mas 2.5": 0.6186,
+    "Ambos marcan": 0.5869,
+    "Menos 3.5": 0.6002,
+    "Local marca": 0.8798,
+    "Visit marca": 0.6644
+   },
+   "mercado_oddsportal": [
+    0.5919,
+    0.2208,
+    0.1872
+   ],
+   "mercado": [
+    0.5919,
+    0.2208,
+    0.1872
+   ],
+   "mercado_fuente": "oddsportal.com listados Liga 2026-12-08 23:40 (cada casa por",
+   "p_modelo": [
+    0.6417,
+    0.1964,
+    0.1619
+   ],
+   "mercado_apertura": [
+    0.5919,
+    0.2208,
+    0.1872
+   ]
+  },
+  {
+   "n": 3,
+   "partido": "Málaga – Barcelona",
+   "competicion": "Primera",
+   "hora": "sáb 12/12 18:30",
+   "p": [
+    0.0561,
+    0.0734,
+    0.8705
+   ],
+   "xg": [
+    1.097,
+    3.525
+   ],
+   "ajuste": [
+    1.0,
+    1.0
+   ],
+   "bajas": "",
+   "notas": [
+    "EURO_F visitante (barcelona)"
+   ],
+   "forma_favorito": 15,
+   "mk": {
+    "Mas 2.5": 0.837,
+    "Ambos marcan": 0.6485,
+    "Menos 3.5": 0.3236,
+    "Local marca": 0.668,
+    "Visit marca": 0.97
+   },
+   "mercado_oddsportal": [
+    0.0552,
+    0.0896,
+    0.8552
+   ],
+   "mercado": [
+    0.0552,
+    0.0896,
+    0.8552
+   ],
+   "mercado_fuente": "oddsportal.com listados Liga 2026-12-08 23:40 (cada casa por",
+   "p_modelo": [
+    0.0561,
+    0.0734,
+    0.8705
+   ],
+   "mercado_apertura": [
+    0.0552,
+    0.0896,
+    0.8552
+   ]
+  },
+  {
+   "n": 4,
+   "partido": "Betis – Racing",
+   "competicion": "Primera",
+   "hora": "sáb 12/12 21:00",
+   "p": [
+    0.7763,
+    0.1201,
+    0.1036
+   ],
+   "xg": [
+    3.018,
+    1.126
+   ],
+   "ajuste": [
+    1.0,
+    1.0
+   ],
+   "bajas": "",
+   "notas": [
+    "EURO_F local (betis)"
+   ],
+   "forma_favorito": 8,
+   "mk": {
+    "Mas 2.5": 0.7791,
+    "Ambos marcan": 0.6454,
+    "Menos 3.5": 0.407,
+    "Local marca": 0.9504,
+    "Visit marca": 0.6781
+   },
+   "mercado_oddsportal": [
+    0.6963,
+    0.1665,
+    0.1372
+   ],
+   "mercado": [
+    0.6963,
+    0.1665,
+    0.1372
+   ],
+   "mercado_fuente": "oddsportal.com listados Liga 2026-12-08 23:40 (cada casa por",
+   "p_modelo": [
+    0.8095,
+    0.1022,
+    0.0882
+   ],
+   "mercado_apertura": [
+    0.6963,
+    0.1665,
+    0.1372
+   ]
+  },
+  {
+   "n": 5,
+   "partido": "Atlético – Valencia",
+   "competicion": "Primera",
+   "hora": "dom 13/12 14:00",
+   "p": [
+    0.7944,
+    0.1228,
+    0.0828
+   ],
+   "xg": [
+    2.477,
+    0.818
+   ],
+   "ajuste": [
+    1.0,
+    1.0
+   ],
+   "bajas": "",
+   "notas": [
+    "EURO_F local (atletico)"
+   ],
+   "forma_favorito": 9,
+   "mk": {
+    "Mas 2.5": 0.6351,
+    "Ambos marcan": 0.5148,
+    "Menos 3.5": 0.5831,
+    "Local marca": 0.9141,
+    "Visit marca": 0.5611
+   },
+   "mercado_oddsportal": [
+    0.73,
+    0.1711,
+    0.0988
+   ],
+   "mercado": [
+    0.73,
+    0.1711,
+    0.0988
+   ],
+   "mercado_fuente": "oddsportal.com listados Liga 2026-12-08 23:40 (cada casa por",
+   "p_modelo": [
+    0.7943,
+    0.1228,
+    0.0828
+   ],
+   "mercado_apertura": [
+    0.73,
+    0.1711,
+    0.0988
+   ]
+  },
+  {
+   "n": 6,
+   "partido": "Deportivo – Athletic",
+   "competicion": "Primera",
+   "hora": "dom 13/12 16:15",
+   "p": [
+    0.3163,
+    0.2699,
+    0.4138
+   ],
+   "xg": [
+    1.207,
+    1.39
+   ],
+   "ajuste": [
+    1.0,
+    1.0
+   ],
+   "bajas": "",
+   "notas": [],
+   "forma_favorito": 10,
+   "mk": {
+    "Mas 2.5": 0.4759,
+    "Ambos marcan": 0.5303,
+    "Menos 3.5": 0.7371,
+    "Local marca": 0.7013,
+    "Visit marca": 0.7503
+   },
+   "mercado_oddsportal": [
+    0.2973,
+    0.2744,
+    0.4283
+   ],
+   "mercado": [
+    0.2973,
+    0.2744,
+    0.4283
+   ],
+   "mercado_fuente": "oddsportal.com listados Liga 2026-12-08 23:40 (cada casa por",
+   "p_modelo": [
+    0.3163,
+    0.2699,
+    0.4138
+   ],
+   "mercado_apertura": [
+    0.2973,
+    0.2744,
+    0.4283
+   ]
+  },
+  {
+   "n": 7,
+   "partido": "Real Sociedad – Getafe",
+   "competicion": "Primera",
+   "hora": "dom 13/12 18:30",
+   "p": [
+    0.5309,
+    0.2845,
+    0.1846
+   ],
+   "xg": [
+    1.606,
+    0.925
+   ],
+   "ajuste": [
+    1.0,
+    1.0
+   ],
+   "bajas": "",
+   "notas": [],
+   "forma_favorito": 3,
+   "mk": {
+    "Mas 2.5": 0.4589,
+    "Ambos marcan": 0.4861,
+    "Menos 3.5": 0.7519,
+    "Local marca": 0.797,
+    "Visit marca": 0.6048
+   },
+   "mercado_oddsportal": [
+    0.6109,
+    0.2228,
+    0.1663
+   ],
+   "mercado": [
+    0.6109,
+    0.2228,
+    0.1663
+   ],
+   "mercado_fuente": "oddsportal.com listados Liga 2026-12-08 23:40 (cada casa por",
+   "p_modelo": [
+    0.5255,
+    0.2878,
+    0.1867
+   ],
+   "mercado_apertura": [
+    0.6109,
+    0.2228,
+    0.1663
+   ]
+  },
+  {
+   "n": 8,
+   "partido": "Granada – Girona",
+   "competicion": "Segunda",
+   "hora": "dom 13/12 (hora por fijar)",
+   "p": [
+    0.3156,
+    0.2534,
+    0.431
+   ],
+   "xg": [
+    1.223,
+    1.46
+   ],
+   "ajuste": [
+    1.0,
+    1.0
+   ],
+   "bajas": "",
+   "notas": [],
+   "forma_favorito": 6,
+   "mk": {
+    "Mas 2.5": 0.5022,
+    "Ambos marcan": 0.5417,
+    "Menos 3.5": 0.7178,
+    "Local marca": 0.7056,
+    "Visit marca": 0.7678
+   },
+   "mercado_oddsportal": [
+    0.3234,
+    0.268,
+    0.4086
+   ],
+   "mercado": [
+    0.3234,
+    0.268,
+    0.4086
+   ],
+   "mercado_fuente": "oddsportal.com listados Liga 2026-12-08 23:40 (cada casa por",
+   "p_modelo": [
+    0.3156,
+    0.2534,
+    0.431
+   ],
+   "mercado_apertura": [
+    0.3234,
+    0.268,
+    0.4086
+   ]
+  },
+  {
+   "n": 9,
+   "partido": "Córdoba – Castellón",
+   "competicion": "Segunda",
+   "hora": "dom 13/12 (hora por fijar)",
+   "p": [
+    0.3424,
+    0.2299,
+    0.4277
+   ],
+   "xg": [
+    1.492,
+    1.681
+   ],
+   "ajuste": [
+    1.0,
+    1.0
+   ],
+   "bajas": "",
+   "notas": [],
+   "forma_favorito": 11,
+   "mk": {
+    "Mas 2.5": 0.6144,
+    "Ambos marcan": 0.6307,
+    "Menos 3.5": 0.6086,
+    "Local marca": 0.7751,
+    "Visit marca": 0.8138
+   },
+   "mercado_oddsportal": [
+    0.3388,
+    0.2399,
+    0.4213
+   ],
+   "mercado": [
+    0.3388,
+    0.2399,
+    0.4213
+   ],
+   "mercado_fuente": "oddsportal.com listados Liga 2026-12-08 23:40 (cada casa por",
+   "p_modelo": [
+    0.3424,
+    0.2299,
+    0.4277
+   ],
+   "mercado_apertura": [
+    0.3388,
+    0.2399,
+    0.4213
+   ]
+  },
+  {
+   "n": 10,
+   "partido": "Mallorca – Burgos",
+   "competicion": "Segunda",
+   "hora": "dom 13/12 (hora por fijar)",
+   "p": [
+    0.5336,
+    0.2699,
+    0.1965
+   ],
+   "xg": [
+    1.408,
+    0.76
+   ],
+   "ajuste": [
+    1.0,
+    1.0
+   ],
+   "bajas": "",
+   "notas": [],
+   "forma_favorito": 7,
+   "mk": {
+    "Mas 2.5": 0.3687,
+    "Ambos marcan": 0.4022,
+    "Menos 3.5": 0.8256,
+    "Local marca": 0.7553,
+    "Visit marca": 0.5324
+   },
+   "mercado_oddsportal": [
+    0.6034,
+    0.2391,
+    0.1576
+   ],
+   "mercado": [
+    0.6034,
+    0.2391,
+    0.1576
+   ],
+   "mercado_fuente": "oddsportal.com listados Liga 2026-12-08 23:40 (cada casa por",
+   "p_modelo": [
+    0.5336,
+    0.2699,
+    0.1965
+   ],
+   "mercado_apertura": [
+    0.6034,
+    0.2391,
+    0.1576
+   ]
+  },
+  {
+   "n": 11,
+   "partido": "Valencia F – Barcelona F",
+   "competicion": "Liga F",
+   "hora": "dom 13/12 (hora por fijar)",
+   "p": [
+    0.0457,
+    0.0956,
+    0.8587
+   ],
+   "xg": [
+    0.407,
+    3.818
+   ],
+   "ajuste": [
+    1.0,
+    1.0
+   ],
+   "bajas": "",
+   "notas": [
+    "Barça F: media propia (fuera del modelo)"
+   ],
+   "forma_favorito": null,
+   "mk": {
+    "Mas 2.5": 0.7968,
+    "Ambos marcan": 0.3243,
+    "Menos 3.5": 0.3887,
+    "Local marca": 0.3317,
+    "Visit marca": 0.98
+   }
+  },
+  {
+   "n": 12,
+   "partido": "Alavés F – Real Madrid F",
+   "competicion": "Liga F",
+   "hora": "dom 13/12 (hora por fijar)",
+   "p": [
+    0.1903,
+    0.2629,
+    0.5468
+   ],
+   "xg": [
+    0.57,
+    1.544
+   ],
+   "ajuste": [
+    1.0,
+    1.0
+   ],
+   "bajas": "",
+   "notas": [],
+   "forma_favorito": null,
+   "mk": {
+    "Mas 2.5": 0.3641,
+    "Ambos marcan": 0.3347,
+    "Menos 3.5": 0.8335,
+    "Local marca": 0.4312,
+    "Visit marca": 0.7968
+   }
+  },
+  {
+   "n": 13,
+   "partido": "Real Sociedad F – Atlético F",
+   "competicion": "Liga F",
+   "hora": "dom 13/12 (hora por fijar)",
+   "p": [
+    0.3582,
+    0.2367,
+    0.4051
+   ],
+   "xg": [
+    1.577,
+    1.738
+   ],
+   "ajuste": [
+    1.0,
+    1.0
+   ],
+   "bajas": "",
+   "notas": [],
+   "forma_favorito": null,
+   "mk": {
+    "Mas 2.5": 0.652,
+    "Ambos marcan": 0.6472,
+    "Menos 3.5": 0.5764,
+    "Local marca": 0.7917,
+    "Visit marca": 0.8235
+   }
+  },
+  {
+   "n": 14,
+   "partido": "Espanyol F – Sevilla F",
+   "competicion": "Liga F",
+   "hora": "dom 13/12 (hora por fijar)",
+   "p": [
+    0.3842,
+    0.278,
+    0.3378
+   ],
+   "xg": [
+    1.181,
+    1.051
+   ],
+   "ajuste": [
+    1.0,
+    1.0
+   ],
+   "bajas": "",
+   "notas": [],
+   "forma_favorito": null,
+   "mk": {
+    "Mas 2.5": 0.3958,
+    "Ambos marcan": 0.4428,
+    "Menos 3.5": 0.812,
+    "Local marca": 0.6961,
+    "Visit marca": 0.6513
+   }
+  }
+ ],
+ "pleno": {
+  "n": 15,
+  "partido": "Real Madrid – Osasuna",
+  "competicion": "Primera",
+  "hora": "dom 13/12 21:00",
+  "p": [
+   0.8694,
+   0.081,
+   0.0496
+  ],
+  "lambda_local": 3.091,
+  "lambda_visitante": 0.829,
+  "factor_x": 1.08,
+  "mezcla": 0.2,
+  "bajas": "",
+  "notas": [
+   "EURO_F local (real madrid)"
+  ],
+  "mercado": [
+   0.8471,
+   0.0985,
+   0.0545
+  ],
+  "mercado_fuente": "oddsportal.com listados Liga 2026-12-08 23:40 (cada casa por",
+  "p_modelo": [
+   0.8694,
+   0.081,
+   0.0496
+  ],
+  "mercado_oddsportal": [
+   0.8471,
+   0.0985,
+   0.0545
+  ],
+  "cats": {
+   "0-0": 0.031,
+   "0-1": 0.0285,
+   "0-2": 0.0155,
+   "0-M": 0.0103,
+   "1-0": 0.0682,
+   "1-1": 0.0661,
+   "1-2": 0.0309,
+   "1-M": 0.0142,
+   "2-0": 0.089,
+   "2-1": 0.0795,
+   "2-2": 0.0385,
+   "2-M": 0.0146,
+   "M-0": 0.2208,
+   "M-1": 0.1848,
+   "M-2": 0.0789,
+   "M-M": 0.0293
+  },
+  "mk": {
+   "Mas 2.5": 0.7464,
+   "Ambos marcan": 0.5404,
+   "Menos 3.5": 0.4511,
+   "Local marca": 0.9533,
+   "Visit marca": 0.5658
+  },
+  "marcador_mesa": "M-0",
+  "estudio": {
+   "marcador": null,
+   "p": null
+  },
+  "mercado_apertura": [
+   0.8471,
+   0.0985,
+   0.0545
+  ]
+ },
+ "sueltas": [
+  {
+   "partido": "Valencia F – Barcelona F",
+   "apuesta": "Marca el Barcelona F",
+   "p": 0.98
+  },
+  {
+   "partido": "Málaga – Barcelona",
+   "apuesta": "Marca el Barcelona",
+   "p": 0.97
+  },
+  {
+   "partido": "Real Madrid – Osasuna",
+   "apuesta": "Marca el Real Madrid",
+   "p": 0.953
+  },
+  {
+   "partido": "Betis – Racing",
+   "apuesta": "Marca el Betis",
+   "p": 0.95
+  },
+  {
+   "partido": "Atlético – Valencia",
+   "apuesta": "Marca el Atlético",
+   "p": 0.914
+  }
+ ],
+ "empates": {
+  "x_esperadas": 2.98,
+  "p_ninguna_x": 0.0331
+ },
+ "boleto_mesa": {
+  "reglas": "herramientas/reglas_mesa.py (R1-R7, 22/11/2026; R5b casas 24/11)",
+  "probabilidad": "casas en 10 partidos, mesa en el resto",
+  "formato": "Reducida 3 (3 dobles + 3 triples) · 24 ap.",
+  "apuestas": 24,
+  "coste": 18.0,
+  "columnas": [
+   "11211111112211",
+   "X1211X1111221X",
+   "21211211112212",
+   "11211X11112222",
+   "X1211211112221",
+   "2121111111222X",
+   "11211111212211",
+   "X1211X1121221X",
+   "21211211212212",
+   "1121121121222X",
+   "X1211111212222",
+   "21211X11212221",
+   "1121121211221X",
+   "X1211112112212",
+   "21211X12112211",
+   "11211112112221",
+   "X1211X1211222X",
+   "21211212112222",
+   "11211X12212212",
+   "X1211212212211",
+   "2121111221221X",
+   "11211X12212222",
+   "X1211212212221",
+   "2121111221222X"
+  ],
+  "pleno": "M-0",
+  "p14": 0.002232,
+  "p13": 0.031,
+  "p12": 0.1447,
+  "comparativa": [
+   {
+    "formato": "Reducida 3 (3 dobles + 3 triples) · 24 ap.",
+    "apuestas": 24,
+    "coste": 18.0,
+    "p14": 0.002232,
+    "p13": 0.031,
+    "p12": 0.14475,
+    "p10": 0.63715,
+    "cumple_R3": false,
+    "incumple": [
+     [
+      2,
+      1.0,
+      0.95
+     ],
+     [
+      7,
+      1.0,
+      0.85
+     ],
+     [
+      10,
+      1.0,
+      0.85
+     ],
+     [
+      12,
+      1.0,
+      0.85
+     ]
+    ]
+   },
+   {
+    "formato": "Reducida 2 (7 dobles) · 16 ap.",
+    "apuestas": 16,
+    "coste": 12.0,
+    "p14": 0.001403,
+    "p13": 0.022,
+    "p12": 0.1083,
+    "p10": 0.56675,
+    "cumple_R3": false,
+    "incumple": [
+     [
+      2,
+      1.0,
+      0.95
+     ],
+     [
+      7,
+      1.0,
+      0.85
+     ],
+     [
+      10,
+      1.0,
+      0.85
+     ]
+    ]
+   },
+   {
+    "formato": "Reducida 2 (7 dobles) + 8 sencillas optimizadas",
+    "apuestas": 24,
+    "coste": 18.0,
+    "p14": 0.001839,
+    "p13": 0.02645,
+    "p12": 0.1332,
+    "p10": 0.63615,
+    "cumple_R3": true,
+    "incumple": []
+   },
+   {
+    "formato": "Reducida 1 (4 triples) · 9 ap.",
+    "apuestas": 9,
+    "coste": 6.75,
+    "p14": 0.000949,
+    "p13": 0.0126,
+    "p12": 0.08115,
+    "p10": 0.5082,
+    "cumple_R3": false,
+    "incumple": [
+     [
+      2,
+      1.0,
+      0.95
+     ],
+     [
+      6,
+      1.0,
+      0.75
+     ],
+     [
+      7,
+      1.0,
+      0.85
+     ],
+     [
+      9,
+      1.0,
+      0.75
+     ],
+     [
+      10,
+      1.0,
+      0.85
+     ],
+     [
+      12,
+      1.0,
+      0.85
+     ]
+    ]
+   },
+   {
+    "formato": "Reducida 1 (4 triples) + 15 sencillas optimizadas",
+    "apuestas": 24,
+    "coste": 18.0,
+    "p14": 0.001977,
+    "p13": 0.02775,
+    "p12": 0.1412,
+    "p10": 0.6576,
+    "cumple_R3": true,
+    "incumple": []
+   }
+  ]
+ }
+}

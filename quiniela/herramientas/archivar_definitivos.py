@@ -57,8 +57,8 @@ def filas_jornada(d):
         titulo_s = f'Sencillas jugadas (sellado real) · {len(cols)} apuestas · {len(cols) * 0.75:.2f} €'.replace(".", ",")
     # Carlos 3/12: en el escrutinio se quitan solas las columnas que ya no pueden llegar al corte de aciertos
     # (aciertos + partidos sin resultado < CORTE, sobre los 14); las demás conservan su nombre (C1, C9...).
-    # Carlos 8/12 22:57: el corte pasa de 10 a 13.
-    CORTE = 13
+    # Carlos 8/12: probó 13 y a las 23:35 volvió a 10 («deja abiertas las que tengan posibilidad de 10, 11, 12»).
+    CORTE = 10
     res = {p["n"]: p.get("resultado") for p in d["partidos"]}
     pend = sum(1 for n in range(1, 15) if not res.get(n))
     vivas = [i for i, c in enumerate(cols)

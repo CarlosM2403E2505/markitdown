@@ -981,8 +981,16 @@
    "fecha": "2026-12-08 22:57",
    "jornada": 28,
    "origen": "Carlos",
-   "aporte": "Resultados del martes J28: Villarreal 1, Man Utd X, Roma X, Villa X, Nápoles 1; Pleno Barcelona 2-1 (jugado M-1: Pleno fallado). Corte nuevo de Carlos: se quitan las columnas que no pueden llegar a 13. Ninguna de las 48 puede (máx. 12 en B4·C7 y B5·C2, 11 en las demás): quitadas las 48.",
+   "aporte": "Resultados del martes J28: Villarreal 1, Man Utd X, Roma X, Villa X, Nápoles 1; Pleno Barcelona 2-1 (jugado M-1: Pleno fallado). Las 48 columnas siguen vivas para 10, 11 o 12 (máx. 12 en B4·C7 y B5·C2, 11 en las demás); ninguna puede llegar a 13.",
    "cambia": "No"
+  },
+  {
+   "id": "j29-provisional-0812",
+   "fecha": "2026-12-08 23:55",
+   "jornada": 29,
+   "origen": "Mesa (hilo J29)",
+   "aporte": "J29 abierta (quiniela15 B, cruzada con OddsPortal): 7 Primera + 3 Segunda + 4 Liga F, Pleno Real Madrid–Osasuna (dom 21:00); 1.er partido sáb 12/12 14:00, definitivo 11:45. Provisional con OddsPortal 5 casas (Liga F aún sin cuota → mesa): Reducida 3 oficial (R2/R15), 18 €, P(≥13) 3,1 %, P(≥12) 14,5 %, P(≥11) 37,7 %; Pleno M-0 (mesa 22 %; R12c pendiente del más/menos). 24 sencillas top: P(14) 0,37 % frente a 0,22 % pero P(≥13) 3,06 % y P(≥11) 30 %. Pendiente: regla de diversificación medida, bajas A/B, % LAE, Liga F con cuota.",
+   "cambia": "Sí"
   }
  ]
 }
