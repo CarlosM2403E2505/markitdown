@@ -951,6 +951,14 @@
    "origen": "Tarea horaria",
    "aporte": "OddsPortal 5 casas 12:05 al histórico (2.148 filas): sin movimiento desde el definitivo (máx 0,3 pts). Las 15 sueltas J28 entran en el bank como Apostada a la cuota mínima (CUOTA SUPUESTA, Chrome sin conexión), 48,50 € de un saldo de 516 €.",
    "cambia": "No"
+  },
+  {
+   "id": "j28-18eur-0812",
+   "fecha": "2026-12-08 13:30",
+   "jornada": 28,
+   "origen": "Hilo J28",
+   "aporte": "Carlos vuelve al tope de 18 €: J28 = 24 sencillas más probables (3 boletos de 8), Pleno M-1. P(14) 0,57 % y Pleno 1/1.549 frente a 0,24 % de la Reducida 3 sola; auditor independiente ok.",
+   "cambia": "Sí"
   }
  ]
 }
