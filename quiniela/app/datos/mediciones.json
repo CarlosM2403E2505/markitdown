@@ -222,6 +222,16 @@
    "resultado": "1.ª mitad: ganan 151 de 137 esperados (el −4,5 empeora −0,008 ± 0,006). 2.ª mitad: 130 de 138 (mejora +0,008 ± 0,006). No mejora en las dos mitades.",
    "entra": "No: el ajuste sale del modelo y del prompt.",
    "script": "modelo/m3_fav_tras_derrota.py"
+  },
+  {
+   "id": "importe-36-j28-0812",
+   "fecha": "2026-12-08 17:38",
+   "jornada": "28",
+   "medicion": "J28: ¿36 € en vez de 18 €? (pregunta de Carlos)",
+   "muestra": "J28, cierre OddsPortal 5 casas 16:30 + R16, 1.000.000 tiradas; 48 columnas más probables",
+   "resultado": "18 €: P(14) 0,55 %, Pleno 1/1.594, P(≥13) 4,0 %, P(≥12) 14,3 %. 36 €: 0,94 %, 1/937, 5,9 %, 18,7 %. R7: 2.º bloque rinde 46 % en P(≥13) y 70 % en P(14).",
+   "entra": "Carlos decide 36 € solo en la J28 (tope general 18 €).",
+   "script": "jornadas/j28/j28.json (boleto_mesa.decision_0812_36)"
   }
  ]
 }
