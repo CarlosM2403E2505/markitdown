@@ -981,7 +981,7 @@
    "fecha": "2026-12-08 22:57",
    "jornada": 28,
    "origen": "Carlos",
-   "aporte": "Resultados del martes J28: Villarreal 1, Man Utd X, Roma X, Villa X, Nápoles 1; Pleno Barcelona 2-1 (jugado M-1: Pleno fallado). Corte nuevo de Carlos: se quitan las columnas que no pueden llegar a 13. Ninguna de las 48 puede (máx. 12 en B4·C7 y B5·C2, 11 en las demás): quitadas las 48.",
+   "aporte": "Resultados del martes J28: Villarreal 1, Man Utd X, Roma X, Villa X, Nápoles 1; Pleno Barcelona 2-1 (jugado M-1: Pleno fallado). Las 48 columnas siguen vivas para 10, 11 o 12 (máx. 12 en B4·C7 y B5·C2, 11 en las demás); ninguna puede llegar a 13.",
    "cambia": "No"
   }
  ]
