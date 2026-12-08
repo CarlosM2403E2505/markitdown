@@ -244,29 +244,29 @@ footer{font-size:.85rem;color:var(--muted)}
 <!-- DATOS: lo único que se toca en cada repaso (procedimiento en quiniela/CLAUDE.md §4 «Oficina de la mesa») -->
 <script type="application/json" id="datos">
 {
- "actualizado": "mar 8/12/2026 · 17:50 (hora peninsular)",
+ "actualizado": "mar 8/12/2026 · 17:45 (hora peninsular)",
  "jornada": "J28",
- "resumen": "J28 a 18 €: las 24 sencillas más probables en 3 boletos de 8, Pleno M-1 en los 3. Con las cuotas de cierre (16:30, 5 casas): P(14) 0,55 %, Pleno 1 entre 1.594, P(≥13) 4,0 %. La revisión final no cambia nada (empate a 0,001 puntos). Pendientes cerrados: M3 sale, R9 rinde.",
+ "resumen": "J28 a 36 € (Carlos, solo esta jornada): las 48 sencillas más probables en 6 boletos de 8, Pleno M-1 en los 6. Cierre de 5 casas: P(14) 0,94 %, Pleno 1 entre 937, P(≥13) 5,9 %. Los segundos 18 € rinden 46 % en P(≥13) y 70 % en P(14). Pendientes cerrados: M3 sale, R9 rinde.",
  "tablero": [
   {
-   "v": "24 sencillas",
-   "t": "Definitivo J28 · 3 boletos · 18 €"
+   "v": "48 sencillas",
+   "t": "Definitivo J28 · 6 boletos · 36 €"
   },
   {
    "v": "M-1",
-   "t": "Pleno en los 3 boletos · casas 11,4 %"
+   "t": "Pleno en los 6 boletos · casas 11,4 %"
   },
   {
-   "v": "1 entre 1.594",
-   "t": "Pleno J28 (P(14) 0,55 %, cierre)"
+   "v": "1 entre 937",
+   "t": "Pleno J28 (P(14) 0,94 %, cierre)"
   },
   {
-   "v": "4,0 %",
+   "v": "5,9 %",
    "t": "P(≥13) J28 con el cierre de 5 casas"
   },
   {
    "v": "Cerrado",
-   "t": "Revisión final 16:30: sin cambios"
+   "t": "Carlos sube a 36 € a las 17:40"
   }
  ],
  "cadena": [
@@ -342,15 +342,15 @@ footer{font-size:.85rem;color:var(--muted)}
    "ini": "D",
    "rol": "Cruza los aportes y firma",
    "estado": "done",
-   "ahora": "J28 cerrada: 24 sencillas, 18 €.",
+   "ahora": "J28 cerrada: 48 sencillas, 36 €.",
    "ultimo": [
+    [
+     "mar 17:40",
+     "Carlos juega 36 €: boletos 4-6 con las 24 columnas siguientes. Pronósticos y app al día."
+    ],
     [
      "mar 16:30",
      "Revisión final con el cierre: sin cambios. 24 sencillas en 3 boletos, Pleno M-1."
-    ],
-    [
-     "lun 02:25",
-     "Reducida 3 oficial sola, 18 €, Pleno M-1. Pronósticos, app y Oficina al día."
     ]
    ],
    "activa": "Escrutinio J28 tras el jueves 10/12.",
@@ -540,12 +540,12 @@ footer{font-size:.85rem;color:var(--muted)}
    "ahora": "Cierre: 0,5500 % frente a 0,5509 %.",
    "ultimo": [
     [
-     "mar 16:30",
-     "Vigente P(14) 0,5500 % frente a la mejor posible 0,5509 % (1 columna distinta): empate, no se cambia. P(≥13) 4,0 %, P(≥12) 14,3 % (1.000.000 tiradas)."
+     "mar 17:38",
+     "36 € frente a 18 €: P(14) 0,94 frente a 0,55 %, P(≥13) 5,9 frente a 4,0 %. R7: 46 % en P(≥13), 70 % en P(14)."
     ],
     [
-     "lun 02:25",
-     "Reducida 3 sola 2,63 % (reglas_mesa) / 2,50 % (200.000 tiradas propias) frente a 2,31 / 2,26 % de Reducida 2 + 8 sencillas: cambia."
+     "mar 16:30",
+     "Vigente P(14) 0,5500 % frente a la mejor posible 0,5509 % (1 columna distinta): empate, no se cambia. P(≥13) 4,0 %, P(≥12) 14,3 % (1.000.000 tiradas)."
     ]
    ],
    "activa": "Escrutinio J28.",
@@ -564,15 +564,15 @@ footer{font-size:.85rem;color:var(--muted)}
    "ini": "AU",
    "rol": "Comprueba cada número (veto)",
    "estado": "done",
-   "ahora": "24 columnas comprobadas.",
+   "ahora": "48 columnas comprobadas.",
    "ultimo": [
+    [
+     "mar 17:40",
+     "Las 48 son exactamente las 48 más probables con el cierre (sin R10 salen las mismas), ninguna repetida, coste 36 €."
+    ],
     [
      "mar 13:10",
      "Código propio (audit.py, sin reglas_mesa): son exactamente las 24 columnas más probables, ninguna repetida, coste 18 €."
-    ],
-    [
-     "lun 01:20",
-     "J28 sin cambio de columnas: coste 18 €, R10 ✓. Sueltas J27 sin cuota leída: no entran en el bank (regla 23/11)."
     ]
    ],
    "activa": "Escrutinio J28 y control de reglas.",
@@ -590,7 +590,7 @@ footer{font-size:.85rem;color:var(--muted)}
    "ini": "RM",
    "rol": "Presupuesto, vetos y bank",
    "estado": "done",
-   "ahora": "18 € (tope de Carlos).",
+   "ahora": "36 € J28 (Carlos, solo esta jornada).",
    "ultimo": [
     [
      "mar 12:05",
@@ -781,9 +781,14 @@ footer{font-size:.85rem;color:var(--muted)}
    "Revisión final con el cierre de 5 casas: sin cambios. Cerrado."
   ],
   [
-   "now",
-   "mar 8/12 17:50",
+   "past",
+   "mar 8/12 17:30",
    "Pendientes: M3 sale, R9 rinde, R14 y R16 en el prompt; app al día."
+  ],
+  [
+   "now",
+   "mar 8/12 17:40",
+   "Carlos juega 36 €: 6 boletos, Pleno 1/937."
   ],
   [
    "",
@@ -1024,8 +1029,8 @@ footer{font-size:.85rem;color:var(--muted)}
     [
      "director",
      "salida",
-     "J28 cerrada",
-     "App, Mediciones y Oficina al día."
+     "J28 a 36 €",
+     "Boletos 4-6 añadidos; app, Pronósticos y Oficina al día."
     ]
    ]
   }
@@ -1064,20 +1069,20 @@ footer{font-size:.85rem;color:var(--muted)}
   "firma": "Redacción: Periodista deportivo (puesto 12), con los informes de la mesa",
   "portada": {
    "ante": "Jornada 28 · Champions",
-   "titular": "La mesa va a por el 15 con 24 columnas",
-   "entradilla": "Carlos vuelve a 18 €. La mesa juega las 24 columnas más probables: con el cierre de 5 casas, Pleno 1 entre 1.594, más del doble que la Reducida 3 sola. La revisión de las 16:30 no cambia nada."
+   "titular": "La mesa va a por el 15 con 48 columnas",
+   "entradilla": "Carlos sube a 36 € solo en esta jornada. La mesa juega las 48 columnas más probables con el cierre de 5 casas: Pleno 1 entre 937 (con 18 € era 1 entre 1.594)."
   },
   "cifras": [
    [
-    "0,55 %",
+    "0,94 %",
     "probabilidad de 14 (J27: 0,05 %)"
    ],
    [
-    "1 / 1.594",
+    "1 / 937",
     "Pleno J28 con M-1"
    ],
    [
-    "24",
+    "48",
     "columnas distintas, ninguna repetida"
    ]
   ],
@@ -1099,7 +1104,7 @@ footer{font-size:.85rem;color:var(--muted)}
    }
   ],
   "breves": [
-   "Pleno J28: Barcelona – Man City, martes 21:00; jugamos M-1 en los 3 boletos.",
+   "Pleno J28: Barcelona – Man City, martes 21:00; jugamos M-1 en los 6 boletos.",
    "R9 en la J27: la mesa con R9 acierta más que sin ella (1,0356 frente a 1,0482), pero las casas siguen mejor (0,9658)."
   ],
   "resultados_titulo": "J27 · resultados (ESPN, B)",
@@ -1195,15 +1200,15 @@ footer{font-size:.85rem;color:var(--muted)}
   [
    "R1",
    "Tope 18 € por jornada",
-   "18 € (J28 también)",
-   "J28 18 €",
+   "18 € (J28: 36 €, Carlos)",
+   "J28 36 €",
    "ok"
   ],
   [
    "R2",
    "Gana la mayor P(≥13)",
    "Para el Pleno: P(14) exacta",
-   "J28 0,55 % · Pleno 1/1.594 (cierre)",
+   "J28 0,94 % · Pleno 1/937 (cierre)",
    "ok"
   ],
   [
@@ -1238,7 +1243,7 @@ footer{font-size:.85rem;color:var(--muted)}
    "R7",
    "Bloques de 8 por rendimiento",
    "2.º bloque ≥ mitad del 1.º",
-   "J28: 18 € (tope de Carlos)",
+   "J28 36 €: 2.º bloque 46 % en P(≥13), 70 % en P(14)",
    "ok"
   ],
   [
@@ -1332,7 +1337,7 @@ footer{font-size:.85rem;color:var(--muted)}
    ]
   ],
   "publico": "Público Q15: M-1 22 %, M-2 19 %, 2-1 14 %",
-  "pendiente": "M-1 (11,4 %) en los 3 boletos. Cerrado: no se toca más.",
+  "pendiente": "M-1 (11,4 %) en los 6 boletos. Cerrado: no se toca más.",
   "anterior": "J27 · Sevilla 6-1 Málaga = M-1 (casas 13,4 %), jugado en 7 sencillas; ninguna con 14."
  }
 }
