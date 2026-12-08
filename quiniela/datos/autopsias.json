@@ -248,6 +248,42 @@
    ],
    "etiqueta": "varianza",
    "nota": "Partido de 11 goles; 2 al 18 %. Sin regla."
+  },
+  {
+   "jornada": 28,
+   "clasificacion": "varianza",
+   "etiqueta": "cobertura_boleto",
+   "n": 2,
+   "partido": "Man United – Leipzig",
+   "real": "X",
+   "p_casas": 0.227,
+   "columnas": "1/48",
+   "regla_nueva": "no (medido: modelo/autopsia_j28_martes.py)",
+   "nota": "Carlos dudaba del United; medido 8/12 (P14 −2,6 % al cubrir el 2). Bajas del United (Šeško, Martínez, Yoro, Tielemans, Ugarte, Mainoo) en la cuota: 47,6→47,1 %."
+  },
+  {
+   "jornada": 28,
+   "clasificacion": "varianza",
+   "etiqueta": "cobertura_boleto",
+   "n": 3,
+   "partido": "Roma – Sporting CP",
+   "real": "X",
+   "p_casas": 0.204,
+   "columnas": "0/48",
+   "regla_nueva": "no (medido: modelo/autopsia_j28_martes.py)",
+   "nota": "Roma 63→62 % de apertura a cierre. Sin regla."
+  },
+  {
+   "jornada": 28,
+   "clasificacion": "varianza",
+   "etiqueta": "dato_entrada",
+   "n": 4,
+   "partido": "Aston Villa – PSG",
+   "real": "X",
+   "p_casas": 0.244,
+   "columnas": "1/48",
+   "regla_nueva": "no (medido: modelo/autopsia_j28_martes.py)",
+   "nota": "PSG sin Kvaratskhelia, Doué, Fabián Ruiz (duda) y Longoni; mercado 52,0→48,6 %. El encargo de bajas no traía al PSG: fallo de proceso, no de precio."
   }
  ]
 }
