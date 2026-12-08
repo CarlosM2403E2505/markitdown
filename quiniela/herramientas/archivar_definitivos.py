@@ -78,7 +78,8 @@ def filas_jornada(d):
         filas.append({**comun, "id": f"j{j}-{n:02d}", "n": n, "partido": p["partido"],
                       "casas": " · ".join(str(round(v * 100)) for v in m) if m else "sin dato",
                       "mesa": " · ".join(str(round(v * 100)) for v in p["p"]),
-                      "signos_boleto": boleto["signos"][str(n)].replace(" ", ""),
+                      # Carlos 8/12: con solo sencillas (J28) no se muestra la unión de signos, que parece una reducida no jugada.
+                      "signos_boleto": "" if d.get("boleto_mesa", {}).get("app_sin_signos") else boleto["signos"][str(n)].replace(" ", ""),
                       "sencillas": " ".join(c[n - 1] for c in cols),
                       "resultado": p.get("resultado")})
     pl = d["pleno"]

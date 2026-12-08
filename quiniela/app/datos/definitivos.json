@@ -319,7 +319,7 @@
    "partido": "Villarreal – Sabah",
    "casas": "81 · 12 · 8",
    "mesa": "81 · 12 · 7",
-   "signos_boleto": "1",
+   "signos_boleto": "",
    "sencillas": "1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
    "resultado": "1"
   },
@@ -338,7 +338,7 @@
    "partido": "Man United – Leipzig",
    "casas": "47 · 23 · 30",
    "mesa": "57 · 19 · 23",
-   "signos_boleto": "1X2",
+   "signos_boleto": "",
    "sencillas": "1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 2 1 1 1 1 1 1 1 1 1 1 1 1 1 2 1 2 1 1 1 1 1 1 X 1 1 1 1 1 1 1 1 2",
    "resultado": "X"
   },
@@ -357,7 +357,7 @@
    "partido": "Roma – Sporting CP",
    "casas": "62 · 20 · 18",
    "mesa": "48 · 23 · 30",
-   "signos_boleto": "1",
+   "signos_boleto": "",
    "sencillas": "1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
    "resultado": "X"
   },
@@ -376,7 +376,7 @@
    "partido": "Aston Villa – PSG",
    "casas": "27 · 24 · 49",
    "mesa": "37 · 22 · 41",
-   "signos_boleto": "1X2",
+   "signos_boleto": "",
    "sencillas": "2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 1 2 2 2 2 2 2 2 2 2 X 2 2 2 2 2 2 2 2 2 2 2 2 1 1 2 2 2 2 2 2",
    "resultado": "X"
   },
@@ -395,7 +395,7 @@
    "partido": "Nápoles – Brujas",
    "casas": "52 · 22 · 26",
    "mesa": "46 · 23 · 31",
-   "signos_boleto": "12",
+   "signos_boleto": "",
    "sencillas": "1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 2 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
    "resultado": "1"
   },
@@ -414,7 +414,7 @@
    "partido": "Betis – Como",
    "casas": "37 · 25 · 38",
    "mesa": "34 · 24 · 41",
-   "signos_boleto": "1X2",
+   "signos_boleto": "",
    "sencillas": "2 2 1 1 2 2 2 2 2 2 X 1 2 1 1 2 2 2 2 2 2 2 1 2 2 X 1 2 1 2 2 1 2 1 2 1 1 1 2 2 2 1 2 2 X 1 2 2",
    "resultado": null
   },
@@ -433,7 +433,7 @@
    "partido": "Dortmund – Inter",
    "casas": "38 · 24 · 37",
    "mesa": "38 · 22 · 39",
-   "signos_boleto": "1X2",
+   "signos_boleto": "",
    "sencillas": "2 1 2 1 1 1 1 1 2 X 1 1 2 1 1 1 1 1 1 2 2 1 1 1 1 2 2 1 X 2 1 1 2 1 1 2 1 2 1 1 2 1 2 2 1 1 1 1",
    "resultado": null
   },
@@ -452,7 +452,7 @@
    "partido": "PSV – Atlético",
    "casas": "28 · 23 · 49",
    "mesa": "38 · 21 · 41",
-   "signos_boleto": "1X2",
+   "signos_boleto": "",
    "sencillas": "2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 1 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 1 1 X 2 2 2 2 2 2 2 2 2 2 2 2 2",
    "resultado": null
   },
@@ -471,7 +471,7 @@
    "partido": "Liverpool – Oporto",
    "casas": "64 · 20 · 16",
    "mesa": "60 · 21 · 19",
-   "signos_boleto": "1",
+   "signos_boleto": "",
    "sencillas": "1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
    "resultado": null
   },
@@ -490,7 +490,7 @@
    "partido": "Lens – Bodø/Glimt",
    "casas": "42 · 24 · 35",
    "mesa": "45 · 22 · 33",
-   "signos_boleto": "1X2",
+   "signos_boleto": "",
    "sencillas": "1 1 1 1 2 1 1 1 2 1 1 2 1 1 1 1 1 1 X 1 1 1 1 2 1 1 2 1 1 1 2 1 1 1 1 1 X 1 1 1 1 1 X 1 2 1 2 2",
    "resultado": null
   },
@@ -509,7 +509,7 @@
    "partido": "Arsenal – Real Madrid",
    "casas": "44 · 24 · 32",
    "mesa": "51 · 24 · 25",
-   "signos_boleto": "1X2",
+   "signos_boleto": "",
    "sencillas": "1 1 1 1 1 1 2 1 1 1 1 1 1 1 2 1 1 1 1 2 1 X 1 1 1 1 1 1 1 1 2 1 1 1 1 1 1 2 1 2 1 1 1 X 1 X 1 1",
    "resultado": null
   },
@@ -528,7 +528,7 @@
    "partido": "Marsella – Celta",
    "casas": "42 · 27 · 31",
    "mesa": "50 · 23 · 27",
-   "signos_boleto": "1X2",
+   "signos_boleto": "",
    "sencillas": "1 1 1 1 1 2 1 X 1 1 1 1 2 2 1 1 1 1 1 1 X 1 X 2 1 1 1 1 1 1 1 1 1 1 1 2 1 1 1 2 1 1 1 1 1 1 X 1",
    "resultado": null
   },
@@ -547,7 +547,7 @@
    "partido": "Real Sociedad – Torreense",
    "casas": "80 · 13 · 7",
    "mesa": "77 · 14 · 10",
-   "signos_boleto": "1",
+   "signos_boleto": "",
    "sencillas": "1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
    "resultado": null
   },
@@ -566,7 +566,7 @@
    "partido": "Getafe – Inter d'Escaldes",
    "casas": "79 · 14 · 7",
    "mesa": "67 · 20 · 13",
-   "signos_boleto": "1",
+   "signos_boleto": "",
    "sencillas": "1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
    "resultado": null
   },
