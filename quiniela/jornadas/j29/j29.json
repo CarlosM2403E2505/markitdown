@@ -42,6 +42,11 @@
     "Local marca": 0.7929,
     "Visit marca": 0.7054
    },
+   "mercado_apertura": [
+    0.3596,
+    0.2809,
+    0.3596
+   ],
    "mercado_oddsportal": [
     0.3596,
     0.2809,
@@ -57,11 +62,6 @@
     0.4436,
     0.2885,
     0.2679
-   ],
-   "mercado_apertura": [
-    0.3596,
-    0.2809,
-    0.3596
    ]
   },
   {
@@ -94,6 +94,11 @@
     "Local marca": 0.8798,
     "Visit marca": 0.6644
    },
+   "mercado_apertura": [
+    0.5919,
+    0.2208,
+    0.1872
+   ],
    "mercado_oddsportal": [
     0.5919,
     0.2208,
@@ -109,11 +114,6 @@
     0.6417,
     0.1964,
     0.1619
-   ],
-   "mercado_apertura": [
-    0.5919,
-    0.2208,
-    0.1872
    ]
   },
   {
@@ -146,6 +146,11 @@
     "Local marca": 0.668,
     "Visit marca": 0.97
    },
+   "mercado_apertura": [
+    0.0552,
+    0.0896,
+    0.8552
+   ],
    "mercado_oddsportal": [
     0.0552,
     0.0896,
@@ -161,11 +166,6 @@
     0.0561,
     0.0734,
     0.8705
-   ],
-   "mercado_apertura": [
-    0.0552,
-    0.0896,
-    0.8552
    ]
   },
   {
@@ -198,6 +198,11 @@
     "Local marca": 0.9504,
     "Visit marca": 0.6781
    },
+   "mercado_apertura": [
+    0.6963,
+    0.1665,
+    0.1372
+   ],
    "mercado_oddsportal": [
     0.6963,
     0.1665,
@@ -213,11 +218,6 @@
     0.8095,
     0.1022,
     0.0882
-   ],
-   "mercado_apertura": [
-    0.6963,
-    0.1665,
-    0.1372
    ]
   },
   {
@@ -250,6 +250,11 @@
     "Local marca": 0.9141,
     "Visit marca": 0.5611
    },
+   "mercado_apertura": [
+    0.73,
+    0.1711,
+    0.0988
+   ],
    "mercado_oddsportal": [
     0.73,
     0.1711,
@@ -265,11 +270,6 @@
     0.7943,
     0.1228,
     0.0828
-   ],
-   "mercado_apertura": [
-    0.73,
-    0.1711,
-    0.0988
    ]
   },
   {
@@ -300,6 +300,11 @@
     "Local marca": 0.7013,
     "Visit marca": 0.7503
    },
+   "mercado_apertura": [
+    0.2973,
+    0.2744,
+    0.4283
+   ],
    "mercado_oddsportal": [
     0.2973,
     0.2744,
@@ -315,11 +320,6 @@
     0.3163,
     0.2699,
     0.4138
-   ],
-   "mercado_apertura": [
-    0.2973,
-    0.2744,
-    0.4283
    ]
   },
   {
@@ -350,6 +350,11 @@
     "Local marca": 0.797,
     "Visit marca": 0.6048
    },
+   "mercado_apertura": [
+    0.6109,
+    0.2228,
+    0.1663
+   ],
    "mercado_oddsportal": [
     0.6109,
     0.2228,
@@ -365,11 +370,6 @@
     0.5255,
     0.2878,
     0.1867
-   ],
-   "mercado_apertura": [
-    0.6109,
-    0.2228,
-    0.1663
    ]
   },
   {
@@ -400,6 +400,11 @@
     "Local marca": 0.7056,
     "Visit marca": 0.7678
    },
+   "mercado_apertura": [
+    0.3234,
+    0.268,
+    0.4086
+   ],
    "mercado_oddsportal": [
     0.3234,
     0.268,
@@ -415,11 +420,6 @@
     0.3156,
     0.2534,
     0.431
-   ],
-   "mercado_apertura": [
-    0.3234,
-    0.268,
-    0.4086
    ]
   },
   {
@@ -450,6 +450,11 @@
     "Local marca": 0.7751,
     "Visit marca": 0.8138
    },
+   "mercado_apertura": [
+    0.3388,
+    0.2399,
+    0.4213
+   ],
    "mercado_oddsportal": [
     0.3388,
     0.2399,
@@ -465,11 +470,6 @@
     0.3424,
     0.2299,
     0.4277
-   ],
-   "mercado_apertura": [
-    0.3388,
-    0.2399,
-    0.4213
    ]
   },
   {
@@ -500,6 +500,11 @@
     "Local marca": 0.7553,
     "Visit marca": 0.5324
    },
+   "mercado_apertura": [
+    0.6034,
+    0.2391,
+    0.1576
+   ],
    "mercado_oddsportal": [
     0.6034,
     0.2391,
@@ -515,11 +520,6 @@
     0.5336,
     0.2699,
     0.1965
-   ],
-   "mercado_apertura": [
-    0.6034,
-    0.2391,
-    0.1576
    ]
   },
   {
@@ -559,13 +559,13 @@
    "competicion": "Liga F",
    "hora": "dom 13/12 (hora por fijar)",
    "p": [
-    0.1903,
-    0.2629,
-    0.5468
+    0.1652,
+    0.235,
+    0.5998
    ],
    "xg": [
-    0.57,
-    1.544
+    0.577,
+    1.855
    ],
    "ajuste": [
     1.0,
@@ -575,11 +575,11 @@
    "notas": [],
    "forma_favorito": null,
    "mk": {
-    "Mas 2.5": 0.3641,
-    "Ambos marcan": 0.3347,
-    "Menos 3.5": 0.8335,
-    "Local marca": 0.4312,
-    "Visit marca": 0.7968
+    "Mas 2.5": 0.4486,
+    "Ambos marcan": 0.363,
+    "Menos 3.5": 0.7689,
+    "Local marca": 0.4339,
+    "Visit marca": 0.852
    }
   },
   {
@@ -589,12 +589,12 @@
    "hora": "dom 13/12 (hora por fijar)",
    "p": [
     0.3582,
-    0.2367,
-    0.4051
+    0.2381,
+    0.4037
    ],
    "xg": [
-    1.577,
-    1.738
+    1.554,
+    1.709
    ],
    "ajuste": [
     1.0,
@@ -604,11 +604,11 @@
    "notas": [],
    "forma_favorito": null,
    "mk": {
-    "Mas 2.5": 0.652,
-    "Ambos marcan": 0.6472,
-    "Menos 3.5": 0.5764,
-    "Local marca": 0.7917,
-    "Visit marca": 0.8235
+    "Mas 2.5": 0.6418,
+    "Ambos marcan": 0.6392,
+    "Menos 3.5": 0.5877,
+    "Local marca": 0.787,
+    "Visit marca": 0.8185
    }
   },
   {
@@ -617,13 +617,13 @@
    "competicion": "Liga F",
    "hora": "dom 13/12 (hora por fijar)",
    "p": [
-    0.3842,
-    0.278,
-    0.3378
+    0.3874,
+    0.2811,
+    0.3315
    ],
    "xg": [
-    1.181,
-    1.051
+    1.164,
+    1.008
    ],
    "ajuste": [
     1.0,
@@ -633,11 +633,11 @@
    "notas": [],
    "forma_favorito": null,
    "mk": {
-    "Mas 2.5": 0.3958,
-    "Ambos marcan": 0.4428,
-    "Menos 3.5": 0.812,
-    "Local marca": 0.6961,
-    "Visit marca": 0.6513
+    "Mas 2.5": 0.3797,
+    "Ambos marcan": 0.4288,
+    "Menos 3.5": 0.8238,
+    "Local marca": 0.6912,
+    "Visit marca": 0.6363
    }
   }
  ],
@@ -702,8 +702,12 @@
   },
   "marcador_mesa": "M-0",
   "estudio": {
-   "marcador": null,
-   "p": null
+   "marcador": "M-0",
+   "p": [
+    0.8694,
+    0.081,
+    0.0496
+   ]
   },
   "mercado_apertura": [
    0.8471,
@@ -739,8 +743,8 @@
   }
  ],
  "empates": {
-  "x_esperadas": 2.98,
-  "p_ninguna_x": 0.0331
+  "x_esperadas": 2.96,
+  "p_ninguna_x": 0.0341
  },
  "boleto_mesa": {
   "reglas": "herramientas/reglas_mesa.py (R1-R7, 22/11/2026; R5b casas 24/11)",
@@ -775,18 +779,18 @@
    "2121111221222X"
   ],
   "pleno": "M-0",
-  "p14": 0.002232,
-  "p13": 0.031,
-  "p12": 0.1447,
+  "p14": 0.002444,
+  "p13": 0.0344,
+  "p12": 0.154,
   "comparativa": [
    {
     "formato": "Reducida 3 (3 dobles + 3 triples) · 24 ap.",
     "apuestas": 24,
     "coste": 18.0,
-    "p14": 0.002232,
-    "p13": 0.031,
-    "p12": 0.14475,
-    "p10": 0.63715,
+    "p14": 0.002444,
+    "p13": 0.0344,
+    "p12": 0.15405,
+    "p10": 0.64975,
     "cumple_R3": false,
     "incumple": [
      [
@@ -807,7 +811,7 @@
      [
       12,
       1.0,
-      0.85
+      0.95
      ]
     ]
    },
@@ -815,10 +819,10 @@
     "formato": "Reducida 2 (7 dobles) · 16 ap.",
     "apuestas": 16,
     "coste": 12.0,
-    "p14": 0.001403,
-    "p13": 0.022,
-    "p12": 0.1083,
-    "p10": 0.56675,
+    "p14": 0.001441,
+    "p13": 0.02275,
+    "p12": 0.1103,
+    "p10": 0.5662,
     "cumple_R3": false,
     "incumple": [
      [
@@ -832,9 +836,9 @@
       0.85
      ],
      [
-      10,
+      12,
       1.0,
-      0.85
+      0.95
      ]
     ]
    },
@@ -842,10 +846,10 @@
     "formato": "Reducida 2 (7 dobles) + 8 sencillas optimizadas",
     "apuestas": 24,
     "coste": 18.0,
-    "p14": 0.001839,
-    "p13": 0.02645,
-    "p12": 0.1332,
-    "p10": 0.63615,
+    "p14": 0.00208,
+    "p13": 0.02885,
+    "p12": 0.1397,
+    "p10": 0.6398,
     "cumple_R3": true,
     "incumple": []
    },
@@ -853,10 +857,10 @@
     "formato": "Reducida 1 (4 triples) · 9 ap.",
     "apuestas": 9,
     "coste": 6.75,
-    "p14": 0.000949,
-    "p13": 0.0126,
-    "p12": 0.08115,
-    "p10": 0.5082,
+    "p14": 0.00104,
+    "p13": 0.01415,
+    "p12": 0.0865,
+    "p10": 0.52315,
     "cumple_R3": false,
     "incumple": [
      [
@@ -887,7 +891,7 @@
      [
       12,
       1.0,
-      0.85
+      0.95
      ]
     ]
    },
@@ -895,10 +899,10 @@
     "formato": "Reducida 1 (4 triples) + 15 sencillas optimizadas",
     "apuestas": 24,
     "coste": 18.0,
-    "p14": 0.001977,
-    "p13": 0.02775,
-    "p12": 0.1412,
-    "p10": 0.6576,
+    "p14": 0.002186,
+    "p13": 0.031,
+    "p12": 0.1481,
+    "p10": 0.66545,
     "cumple_R3": true,
     "incumple": []
    }

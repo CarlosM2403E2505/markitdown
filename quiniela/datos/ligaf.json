@@ -1,5 +1,5 @@
 {
- "fuente": "Wikipedia (en), páginas 2025–26 Liga F y 2026–27 Liga F, tabla de resultados; descargado el 2026-11-11. Los 75 partidos de 2026-27 que la mesa tenía a mano coinciden.",
+ "fuente": "Wikipedia (en), páginas 2025–26 Liga F y 2026–27 Liga F, tabla de resultados; descargado el 2026-11-11. Los 75 partidos de 2026-27 que la mesa tenía a mano coinciden. · 8/12/2026: +8 partidos de 2026-27 (Wikipedia, tabla actualizada al 24/11; B)",
  "partidos": [
   {
    "temporada": "2025-26",
@@ -2289,6 +2289,62 @@
    "visitante": "Barcelona",
    "goles_local": 1,
    "goles_visitante": 1
+  },
+  {
+   "temporada": "2026-27",
+   "local": "Barcelona",
+   "visitante": "Athletic",
+   "goles_local": 6,
+   "goles_visitante": 0
+  },
+  {
+   "temporada": "2026-27",
+   "local": "Eibar",
+   "visitante": "Atletico",
+   "goles_local": 1,
+   "goles_visitante": 3
+  },
+  {
+   "temporada": "2026-27",
+   "local": "Espanyol",
+   "visitante": "Valencia",
+   "goles_local": 2,
+   "goles_visitante": 0
+  },
+  {
+   "temporada": "2026-27",
+   "local": "Granada",
+   "visitante": "Real Madrid",
+   "goles_local": 1,
+   "goles_visitante": 5
+  },
+  {
+   "temporada": "2026-27",
+   "local": "Badalona",
+   "visitante": "Deportivo",
+   "goles_local": 2,
+   "goles_visitante": 1
+  },
+  {
+   "temporada": "2026-27",
+   "local": "Logrono",
+   "visitante": "Alaves",
+   "goles_local": 3,
+   "goles_visitante": 1
+  },
+  {
+   "temporada": "2026-27",
+   "local": "Real Sociedad",
+   "visitante": "Sevilla",
+   "goles_local": 1,
+   "goles_visitante": 0
+  },
+  {
+   "temporada": "2026-27",
+   "local": "Tenerife",
+   "visitante": "Madrid CFF",
+   "goles_local": 0,
+   "goles_visitante": 3
   }
  ]
 }

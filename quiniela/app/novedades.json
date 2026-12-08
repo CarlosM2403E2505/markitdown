@@ -991,6 +991,14 @@
    "origen": "Mesa (hilo J29)",
    "aporte": "J29 abierta (quiniela15 B, cruzada con OddsPortal): 7 Primera + 3 Segunda + 4 Liga F, Pleno Real Madrid–Osasuna (dom 21:00); 1.er partido sáb 12/12 14:00, definitivo 11:45. Provisional con OddsPortal 5 casas (Liga F aún sin cuota → mesa): Reducida 3 oficial (R2/R15), 18 €, P(≥13) 3,1 %, P(≥12) 14,5 %, P(≥11) 37,7 %; Pleno M-0 (mesa 22 %; R12c pendiente del más/menos). 24 sencillas top: P(14) 0,37 % frente a 0,22 % pero P(≥13) 3,06 % y P(≥11) 30 %. Pendiente: regla de diversificación medida, bajas A/B, % LAE, Liga F con cuota.",
    "cambia": "Sí"
+  },
+  {
+   "id": "j29-bajas-ligaf-0812",
+   "fecha": "2026-12-09 00:05",
+   "jornada": 29,
+   "origen": "Mesa (hilo J29)",
+   "aporte": "Bajas equipo por equipo de los 30 (regla de Carlos): 22 de Primera/Segunda con lesionados y sancionados (futbolfantasy, B; 103 filas, sanciones: Tchouaméni, Zubeldia, Terrats, Boselli, Pablo Ramón, Oier Luengo, Pyshchur); los 8 de Liga F «sin dato» (jugaron la J13 el mar 8/12; convocatorias en la tarea del sábado). Liga F: +8 resultados (Wikipedia) y medición walk-forward de 67 partidos: X dada 8,7/8,2 frente a 7/7 reales y favoritas 14,6/18,5 frente a 15/20 en las dos mitades → el modelo vigente (X ×0,85, T 0,70) está calibrado, no se toca. Alavés F–Real Madrid F pasa de 55 a 60 % (mesa). Boleto igual.",
+   "cambia": "No"
   }
  ]
 }
