@@ -999,6 +999,14 @@
    "origen": "Mesa (hilo J29)",
    "aporte": "Bajas equipo por equipo de los 30 (regla de Carlos): 22 de Primera/Segunda con lesionados y sancionados (futbolfantasy, B; 103 filas, sanciones: Tchouaméni, Zubeldia, Terrats, Boselli, Pablo Ramón, Oier Luengo, Pyshchur); los 8 de Liga F «sin dato» (jugaron la J13 el mar 8/12; convocatorias en la tarea del sábado). Liga F: +8 resultados (Wikipedia) y medición walk-forward de 67 partidos: X dada 8,7/8,2 frente a 7/7 reales y favoritas 14,6/18,5 frente a 15/20 en las dos mitades → el modelo vigente (X ×0,85, T 0,70) está calibrado, no se toca. Alavés F–Real Madrid F pasa de 55 a 60 % (mesa). Boleto igual.",
    "cambia": "No"
+  },
+  {
+   "id": "j29-f1-0812",
+   "fecha": "2026-12-09 00:15",
+   "jornada": 29,
+   "origen": "Carlos + mesa",
+   "aporte": "Carlos («lo que diga la mesa»): desde la J29, Reducida 1 oficial (triples en los 4 más abiertos: Levante–Alavés, Granada–Girona, R. Sociedad F–Atlético F, Espanyol F–Sevilla F) + 15 sencillas más probables, 18 €. 400.000 tiradas: P(14) 0,37 %, P(≥13) 3,3 %, P(≥12) 13,6 %, P(≥11) 33,9 %, P(≥10) 59,7 %. Pleno M-0 una vez por boleto.",
+   "cambia": "Sí"
   }
  ]
 }
