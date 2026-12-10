@@ -2361,7 +2361,7 @@
    "posicion": "Sin comprobar",
    "tipo": "Operado de la tibia (desde 30/09 (69 días); titularidad 0%)",
    "clase": "B",
-   "estado": "Duda para la jornada 16",
+   "estado": "Duda para la jornada 16 (futbolfantasy) · Baja según Flashscore 11/12 00:50 pen.",
    "fuente": "https://www.futbolfantasy.com/laliga/lesionados",
    "fecha": "2026-12-08",
    "consultado": "2026-12-08"
@@ -2515,7 +2515,7 @@
    "posicion": "Sin comprobar",
    "tipo": "Molestias en el tendón de Aquiles (desde 09/12; 50%)",
    "clase": "B",
-   "estado": "Duda",
+   "estado": "Duda (futbolfantasy) · Baja según Flashscore 11/12 00:50 pen.",
    "fuente": "https://www.futbolfantasy.com/laliga/lesionados",
    "fecha": "2026-12-10",
    "consultado": "2026-12-10 11:50 UTC"
@@ -2659,6 +2659,20 @@
    "fuente": "flashscore.es plantilla (Chrome de Carlos 10/12 12:50 pen.)",
    "fecha": "2026-12-10",
    "consultado": "2026-12-10"
+  },
+  {
+   "id": "j29-realmadrid-mendy-fs",
+   "jornada": 29,
+   "partido": "Real Madrid – Osasuna",
+   "equipo": "Real Madrid",
+   "jugador": "Ferland Mendy",
+   "posicion": "Sin comprobar",
+   "tipo": "Fuera de la plantilla",
+   "clase": "B",
+   "estado": "Baja",
+   "fuente": "https://www.flashscore.es/equipo/real-madrid/W8mj7MDD/plantilla/ (Chrome Carlos 11/12 00:50 pen.)",
+   "fecha": "2026-12-11",
+   "consultado": "2026-12-11"
   }
  ]
 }
