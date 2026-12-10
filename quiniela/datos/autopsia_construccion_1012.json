@@ -1,0 +1,993 @@
+{
+ "fecha": "2026-12-10",
+ "backtest_24": {
+  "partidos": 32722,
+  "bloques": 2337,
+  "desde": "2019-07-26",
+  "hasta": "2026-12-09",
+  "N": 24,
+  "formatos": {
+   "A top-N": {
+    "todas": {
+     "real_%>=11": 16.26,
+     "real_%>=12": 5.82,
+     "real_%>=13": 1.5,
+     "real_14": 5,
+     "modelo_P14_%": 0.1188,
+     "modelo_P>=13_%": 1.111,
+     "modelo_P>=12_%": 5.06,
+     "modelo_P>=11_%": 14.92,
+     "coincidencia_%": 83.7,
+     "media_columnas>=10": 2.2,
+     "real_%_3+columnas>=10": 21.05,
+     "media_columnas>=11": 0.732,
+     "real_%_ninguna>=10": 66.58
+    },
+    "1.ª mitad": {
+     "real_%>=11": 15.33,
+     "real_%>=12": 5.57,
+     "real_%>=13": 1.37,
+     "real_14": 4,
+     "modelo_P14_%": 0.1104,
+     "modelo_P>=13_%": 1.048,
+     "modelo_P>=12_%": 4.83,
+     "modelo_P>=11_%": 14.39,
+     "coincidencia_%": 83.7,
+     "media_columnas>=10": 2.01,
+     "real_%_3+columnas>=10": 18.15,
+     "media_columnas>=11": 0.701,
+     "real_%_ninguna>=10": 69.52
+    },
+    "2.ª mitad": {
+     "real_%>=11": 17.19,
+     "real_%>=12": 6.07,
+     "real_%>=13": 1.63,
+     "real_14": 1,
+     "modelo_P14_%": 0.1273,
+     "modelo_P>=13_%": 1.173,
+     "modelo_P>=12_%": 5.29,
+     "modelo_P>=11_%": 15.45,
+     "coincidencia_%": 83.7,
+     "media_columnas>=10": 2.4,
+     "real_%_3+columnas>=10": 23.95,
+     "media_columnas>=11": 0.763,
+     "real_%_ninguna>=10": 63.64
+    }
+   },
+   "B R17 Red1+top": {
+    "todas": {
+     "real_%>=11": 17.72,
+     "real_%>=12": 5.91,
+     "real_%>=13": 1.16,
+     "real_14": 5,
+     "modelo_P14_%": 0.1096,
+     "modelo_P>=13_%": 1.109,
+     "modelo_P>=12_%": 5.32,
+     "modelo_P>=11_%": 16.15,
+     "coincidencia_%": 81.7,
+     "media_columnas>=10": 2.11,
+     "real_%_3+columnas>=10": 20.33,
+     "media_columnas>=11": 0.707,
+     "real_%_ninguna>=10": 63.59
+    },
+    "1.ª mitad": {
+     "real_%>=11": 16.1,
+     "real_%>=12": 5.39,
+     "real_%>=13": 1.03,
+     "real_14": 3,
+     "modelo_P14_%": 0.1021,
+     "modelo_P>=13_%": 1.047,
+     "modelo_P>=12_%": 5.08,
+     "modelo_P>=11_%": 15.58,
+     "coincidencia_%": 81.7,
+     "media_columnas>=10": 1.91,
+     "real_%_3+columnas>=10": 17.72,
+     "media_columnas>=11": 0.664,
+     "real_%_ninguna>=10": 66.44
+    },
+    "2.ª mitad": {
+     "real_%>=11": 19.33,
+     "real_%>=12": 6.42,
+     "real_%>=13": 1.28,
+     "real_14": 2,
+     "modelo_P14_%": 0.1171,
+     "modelo_P>=13_%": 1.171,
+     "modelo_P>=12_%": 5.57,
+     "modelo_P>=11_%": 16.72,
+     "coincidencia_%": 81.6,
+     "media_columnas>=10": 2.31,
+     "real_%_3+columnas>=10": 22.93,
+     "media_columnas>=11": 0.751,
+     "real_%_ninguna>=10": 60.74
+    }
+   },
+   "F Reducida 3 (R15)": {
+    "todas": {
+     "real_%>=11": 18.06,
+     "real_%>=12": 6.2,
+     "real_%>=13": 1.28,
+     "real_14": 2,
+     "modelo_P14_%": 0.061,
+     "modelo_P>=13_%": 0.995,
+     "modelo_P>=12_%": 5.61,
+     "modelo_P>=11_%": 17.86,
+     "coincidencia_%": 73.9,
+     "media_columnas>=10": 1.63,
+     "real_%_3+columnas>=10": 16.43,
+     "media_columnas>=11": 0.496,
+     "real_%_ninguna>=10": 59.95
+    },
+    "1.ª mitad": {
+     "real_%>=11": 15.84,
+     "real_%>=12": 5.57,
+     "real_%>=13": 1.11,
+     "real_14": 1,
+     "modelo_P14_%": 0.0579,
+     "modelo_P>=13_%": 0.951,
+     "modelo_P>=12_%": 5.4,
+     "modelo_P>=11_%": 17.34,
+     "coincidencia_%": 73.9,
+     "media_columnas>=10": 1.49,
+     "real_%_3+columnas>=10": 14.47,
+     "media_columnas>=11": 0.453,
+     "real_%_ninguna>=10": 62.24
+    },
+    "2.ª mitad": {
+     "real_%>=11": 20.27,
+     "real_%>=12": 6.84,
+     "real_%>=13": 1.45,
+     "real_14": 1,
+     "modelo_P14_%": 0.0641,
+     "modelo_P>=13_%": 1.039,
+     "modelo_P>=12_%": 5.82,
+     "modelo_P>=11_%": 18.38,
+     "coincidencia_%": 73.9,
+     "media_columnas>=10": 1.78,
+     "real_%_3+columnas>=10": 18.39,
+     "media_columnas>=11": 0.538,
+     "real_%_ninguna>=10": 57.66
+    }
+   },
+   "I Reducida 2 + top": {
+    "todas": {
+     "real_%>=11": 18.06,
+     "real_%>=12": 6.29,
+     "real_%>=13": 1.54,
+     "real_14": 6,
+     "modelo_P14_%": 0.0847,
+     "modelo_P>=13_%": 1.037,
+     "modelo_P>=12_%": 5.4,
+     "modelo_P>=11_%": 16.83,
+     "coincidencia_%": 75.1,
+     "media_columnas>=10": 1.87,
+     "real_%_3+columnas>=10": 20.62,
+     "media_columnas>=11": 0.579,
+     "real_%_ninguna>=10": 61.79
+    },
+    "1.ª mitad": {
+     "real_%>=11": 16.52,
+     "real_%>=12": 5.57,
+     "real_%>=13": 1.46,
+     "real_14": 3,
+     "modelo_P14_%": 0.0789,
+     "modelo_P>=13_%": 0.982,
+     "modelo_P>=12_%": 5.16,
+     "modelo_P>=11_%": 16.27,
+     "coincidencia_%": 75.0,
+     "media_columnas>=10": 1.72,
+     "real_%_3+columnas>=10": 18.75,
+     "media_columnas>=11": 0.533,
+     "real_%_ninguna>=10": 64.3
+    },
+    "2.ª mitad": {
+     "real_%>=11": 19.59,
+     "real_%>=12": 7.01,
+     "real_%>=13": 1.63,
+     "real_14": 3,
+     "modelo_P14_%": 0.0904,
+     "modelo_P>=13_%": 1.093,
+     "modelo_P>=12_%": 5.63,
+     "modelo_P>=11_%": 17.39,
+     "coincidencia_%": 75.1,
+     "media_columnas>=10": 2.02,
+     "real_%_3+columnas>=10": 22.5,
+     "media_columnas>=11": 0.624,
+     "real_%_ninguna>=10": 59.28
+    }
+   },
+   "C muestreo proporcional": {
+    "todas": {
+     "real_%>=11": 9.16,
+     "real_%>=12": 1.33,
+     "real_%>=13": 0.04,
+     "real_14": 0,
+     "modelo_P14_%": 0.0068,
+     "modelo_P>=13_%": 0.148,
+     "modelo_P>=12_%": 1.46,
+     "modelo_P>=11_%": 8.48,
+     "coincidencia_%": 39.9,
+     "media_columnas>=10": 0.46,
+     "real_%_3+columnas>=10": 3.0,
+     "media_columnas>=11": 0.101,
+     "real_%_ninguna>=10": 67.99
+    },
+    "1.ª mitad": {
+     "real_%>=11": 8.39,
+     "real_%>=12": 1.03,
+     "real_%>=13": 0.0,
+     "real_14": 0,
+     "modelo_P14_%": 0.0063,
+     "modelo_P>=13_%": 0.139,
+     "modelo_P>=12_%": 1.39,
+     "modelo_P>=11_%": 8.2,
+     "coincidencia_%": 39.8,
+     "media_columnas>=10": 0.44,
+     "real_%_3+columnas>=10": 2.74,
+     "media_columnas>=11": 0.094,
+     "real_%_ninguna>=10": 68.66
+    },
+    "2.ª mitad": {
+     "real_%>=11": 9.92,
+     "real_%>=12": 1.63,
+     "real_%>=13": 0.09,
+     "real_14": 0,
+     "modelo_P14_%": 0.0074,
+     "modelo_P>=13_%": 0.156,
+     "modelo_P>=12_%": 1.53,
+     "modelo_P>=11_%": 8.75,
+     "coincidencia_%": 40.1,
+     "media_columnas>=10": 0.48,
+     "real_%_3+columnas>=10": 3.25,
+     "media_columnas>=11": 0.109,
+     "real_%_ninguna>=10": 67.32
+    }
+   },
+   "D muestreo templado (p²)": {
+    "todas": {
+     "real_%>=11": 17.24,
+     "real_%>=12": 4.15,
+     "real_%>=13": 0.68,
+     "real_14": 1,
+     "modelo_P14_%": 0.03,
+     "modelo_P>=13_%": 0.502,
+     "modelo_P>=12_%": 3.7,
+     "modelo_P>=11_%": 15.45,
+     "coincidencia_%": 51.8,
+     "media_columnas>=10": 0.99,
+     "real_%_3+columnas>=10": 12.54,
+     "media_columnas>=11": 0.291,
+     "real_%_ninguna>=10": 58.79
+    },
+    "1.ª mitad": {
+     "real_%>=11": 16.18,
+     "real_%>=12": 3.17,
+     "real_%>=13": 0.68,
+     "real_14": 1,
+     "modelo_P14_%": 0.0276,
+     "modelo_P>=13_%": 0.469,
+     "modelo_P>=12_%": 3.52,
+     "modelo_P>=11_%": 14.92,
+     "coincidencia_%": 51.3,
+     "media_columnas>=10": 0.92,
+     "real_%_3+columnas>=10": 11.56,
+     "media_columnas>=11": 0.274,
+     "real_%_ninguna>=10": 60.19
+    },
+    "2.ª mitad": {
+     "real_%>=11": 18.31,
+     "real_%>=12": 5.13,
+     "real_%>=13": 0.68,
+     "real_14": 0,
+     "modelo_P14_%": 0.0323,
+     "modelo_P>=13_%": 0.535,
+     "modelo_P>=12_%": 3.89,
+     "modelo_P>=11_%": 15.97,
+     "coincidencia_%": 52.2,
+     "media_columnas>=10": 1.06,
+     "real_%_3+columnas>=10": 13.52,
+     "media_columnas>=11": 0.307,
+     "real_%_ninguna>=10": 57.4
+    }
+   },
+   "E top con distancia≥2": {
+    "todas": {
+     "real_%>=11": 17.67,
+     "real_%>=12": 5.99,
+     "real_%>=13": 1.5,
+     "real_14": 3,
+     "modelo_P14_%": 0.0957,
+     "modelo_P>=13_%": 1.096,
+     "modelo_P>=12_%": 5.39,
+     "modelo_P>=11_%": 16.25,
+     "coincidencia_%": 78.5,
+     "media_columnas>=10": 2.04,
+     "real_%_3+columnas>=10": 22.04,
+     "media_columnas>=11": 0.638,
+     "real_%_ninguna>=10": 62.52
+    },
+    "1.ª mitad": {
+     "real_%>=11": 16.35,
+     "real_%>=12": 5.31,
+     "real_%>=13": 1.46,
+     "real_14": 0,
+     "modelo_P14_%": 0.0893,
+     "modelo_P>=13_%": 1.034,
+     "modelo_P>=12_%": 5.14,
+     "modelo_P>=11_%": 15.68,
+     "coincidencia_%": 78.4,
+     "media_columnas>=10": 1.86,
+     "real_%_3+columnas>=10": 19.69,
+     "media_columnas>=11": 0.62,
+     "real_%_ninguna>=10": 64.9
+    },
+    "2.ª mitad": {
+     "real_%>=11": 18.99,
+     "real_%>=12": 6.67,
+     "real_%>=13": 1.54,
+     "real_14": 3,
+     "modelo_P14_%": 0.1021,
+     "modelo_P>=13_%": 1.158,
+     "modelo_P>=12_%": 5.64,
+     "modelo_P>=11_%": 16.82,
+     "coincidencia_%": 78.5,
+     "media_columnas>=10": 2.21,
+     "real_%_3+columnas>=10": 24.38,
+     "media_columnas>=11": 0.655,
+     "real_%_ninguna>=10": 60.14
+    }
+   },
+   "E top con distancia≥3": {
+    "todas": {
+     "real_%>=11": 21.44,
+     "real_%>=12": 6.8,
+     "real_%>=13": 1.41,
+     "real_14": 2,
+     "modelo_P14_%": 0.0616,
+     "modelo_P>=13_%": 1.08,
+     "modelo_P>=12_%": 6.27,
+     "modelo_P>=11_%": 19.94,
+     "coincidencia_%": 70.1,
+     "media_columnas>=10": 1.71,
+     "real_%_3+columnas>=10": 21.22,
+     "media_columnas>=11": 0.507,
+     "real_%_ninguna>=10": 54.99
+    },
+    "1.ª mitad": {
+     "real_%>=11": 18.75,
+     "real_%>=12": 6.51,
+     "real_%>=13": 1.71,
+     "real_14": 2,
+     "modelo_P14_%": 0.0582,
+     "modelo_P>=13_%": 1.029,
+     "modelo_P>=12_%": 6.02,
+     "modelo_P>=11_%": 19.33,
+     "coincidencia_%": 70.1,
+     "media_columnas>=10": 1.59,
+     "real_%_3+columnas>=10": 19.43,
+     "media_columnas>=11": 0.466,
+     "real_%_ninguna>=10": 57.36
+    },
+    "2.ª mitad": {
+     "real_%>=11": 24.12,
+     "real_%>=12": 7.1,
+     "real_%>=13": 1.11,
+     "real_14": 0,
+     "modelo_P14_%": 0.065,
+     "modelo_P>=13_%": 1.132,
+     "modelo_P>=12_%": 6.52,
+     "modelo_P>=11_%": 20.56,
+     "coincidencia_%": 70.1,
+     "media_columnas>=10": 1.83,
+     "real_%_3+columnas>=10": 23.01,
+     "media_columnas>=11": 0.549,
+     "real_%_ninguna>=10": 52.61
+    }
+   },
+   "G cobertura P(≥13)": {
+    "todas": {
+     "real_%>=11": 19.77,
+     "real_%>=12": 7.15,
+     "real_%>=13": 1.28,
+     "real_14": 3,
+     "modelo_P14_%": 0.0679,
+     "modelo_P>=13_%": 0.991,
+     "modelo_P>=12_%": 5.68,
+     "modelo_P>=11_%": 18.39,
+     "coincidencia_%": 70.7,
+     "media_columnas>=10": 1.75,
+     "real_%_3+columnas>=10": 20.75,
+     "media_columnas>=11": 0.546,
+     "real_%_ninguna>=10": 58.37
+    },
+    "1.ª mitad": {
+     "real_%>=11": 18.07,
+     "real_%>=12": 7.28,
+     "real_%>=13": 1.63,
+     "real_14": 3,
+     "modelo_P14_%": 0.0637,
+     "modelo_P>=13_%": 0.941,
+     "modelo_P>=12_%": 5.45,
+     "modelo_P>=11_%": 17.83,
+     "coincidencia_%": 70.6,
+     "media_columnas>=10": 1.65,
+     "real_%_3+columnas>=10": 18.75,
+     "media_columnas>=11": 0.521,
+     "real_%_ninguna>=10": 60.27
+    },
+    "2.ª mitad": {
+     "real_%>=11": 21.47,
+     "real_%>=12": 7.01,
+     "real_%>=13": 0.94,
+     "real_14": 0,
+     "modelo_P14_%": 0.0721,
+     "modelo_P>=13_%": 1.04,
+     "modelo_P>=12_%": 5.92,
+     "modelo_P>=11_%": 18.95,
+     "coincidencia_%": 70.8,
+     "media_columnas>=10": 1.86,
+     "real_%_3+columnas>=10": 22.75,
+     "media_columnas>=11": 0.571,
+     "real_%_ninguna>=10": 56.46
+    }
+   },
+   "H cobertura P(≥12)": {
+    "todas": {
+     "real_%>=11": 21.01,
+     "real_%>=12": 7.06,
+     "real_%>=13": 1.37,
+     "real_14": 1,
+     "modelo_P14_%": 0.061,
+     "modelo_P>=13_%": 0.98,
+     "modelo_P>=12_%": 5.86,
+     "modelo_P>=11_%": 19.21,
+     "coincidencia_%": 68.7,
+     "media_columnas>=10": 1.66,
+     "real_%_3+columnas>=10": 20.33,
+     "media_columnas>=11": 0.509,
+     "real_%_ninguna>=10": 55.88
+    },
+    "1.ª mitad": {
+     "real_%>=11": 19.69,
+     "real_%>=12": 6.59,
+     "real_%>=13": 1.71,
+     "real_14": 1,
+     "modelo_P14_%": 0.0573,
+     "modelo_P>=13_%": 0.93,
+     "modelo_P>=12_%": 5.62,
+     "modelo_P>=11_%": 18.65,
+     "coincidencia_%": 68.5,
+     "media_columnas>=10": 1.55,
+     "real_%_3+columnas>=10": 17.81,
+     "media_columnas>=11": 0.491,
+     "real_%_ninguna>=10": 57.19
+    },
+    "2.ª mitad": {
+     "real_%>=11": 22.33,
+     "real_%>=12": 7.53,
+     "real_%>=13": 1.03,
+     "real_14": 0,
+     "modelo_P14_%": 0.0647,
+     "modelo_P>=13_%": 1.031,
+     "modelo_P>=12_%": 6.1,
+     "modelo_P>=11_%": 19.78,
+     "coincidencia_%": 68.8,
+     "media_columnas>=10": 1.77,
+     "real_%_3+columnas>=10": 22.84,
+     "media_columnas>=11": 0.527,
+     "real_%_ninguna>=10": 54.58
+    }
+   }
+  }
+ },
+ "mezclas_top_cobertura": {
+  "R17": {
+   "1.ª": {
+    "P14_%": 0.1021,
+    "P>=13_%": 1.047,
+    "P>=12_%": 5.08,
+    "real>=12_%": 5.39,
+    "real>=13_%": 1.03
+   },
+   "2.ª": {
+    "P14_%": 0.1171,
+    "P>=13_%": 1.171,
+    "P>=12_%": 5.57,
+    "real>=12_%": 6.42,
+    "real>=13_%": 1.28
+   }
+  },
+  "top16+8 cobertura≥12": {
+   "1.ª": {
+    "P14_%": 0.0935,
+    "P>=13_%": 1.03,
+    "P>=12_%": 5.21,
+    "real>=12_%": 5.82,
+    "real>=13_%": 1.03
+   },
+   "2.ª": {
+    "P14_%": 0.1075,
+    "P>=13_%": 1.146,
+    "P>=12_%": 5.69,
+    "real>=12_%": 6.76,
+    "real>=13_%": 1.11
+   }
+  },
+  "top18+6 cobertura≥12": {
+   "1.ª": {
+    "P14_%": 0.0978,
+    "P>=13_%": 1.037,
+    "P>=12_%": 5.13,
+    "real>=12_%": 5.65,
+    "real>=13_%": 1.11
+   },
+   "2.ª": {
+    "P14_%": 0.1127,
+    "P>=13_%": 1.156,
+    "P>=12_%": 5.61,
+    "real>=12_%": 6.67,
+    "real>=13_%": 1.28
+   }
+  },
+  "top20+4 cobertura≥12": {
+   "1.ª": {
+    "P14_%": 0.1021,
+    "P>=13_%": 1.043,
+    "P>=12_%": 5.04,
+    "real>=12_%": 5.82,
+    "real>=13_%": 1.37
+   },
+   "2.ª": {
+    "P14_%": 0.1176,
+    "P>=13_%": 1.164,
+    "P>=12_%": 5.52,
+    "real>=12_%": 6.59,
+    "real>=13_%": 1.54
+   }
+  },
+  "top22+2 cobertura≥12": {
+   "1.ª": {
+    "P14_%": 0.1063,
+    "P>=13_%": 1.047,
+    "P>=12_%": 4.95,
+    "real>=12_%": 5.74,
+    "real>=13_%": 1.46
+   },
+   "2.ª": {
+    "P14_%": 0.1225,
+    "P>=13_%": 1.17,
+    "P>=12_%": 5.42,
+    "real>=12_%": 6.42,
+    "real>=13_%": 1.54
+   }
+  }
+ },
+ "calibracion_casas": {
+  "partidos": 32722,
+  "1.ª mitad": [
+   {
+    "favorito": "0-40 %",
+    "n": 3953,
+    "fav_casas_%": 37.2,
+    "fav_real_%": 36.7,
+    "X_casas_%": 30.9,
+    "X_real_%": 31.7
+   },
+   {
+    "favorito": "40-50 %",
+    "n": 5887,
+    "fav_casas_%": 44.6,
+    "fav_real_%": 44.9,
+    "X_casas_%": 28.9,
+    "X_real_%": 29.1
+   },
+   {
+    "favorito": "50-60 %",
+    "n": 3377,
+    "fav_casas_%": 54.6,
+    "fav_real_%": 54.0,
+    "X_casas_%": 25.8,
+    "X_real_%": 26.0
+   },
+   {
+    "favorito": "60-70 %",
+    "n": 1789,
+    "fav_casas_%": 64.5,
+    "fav_real_%": 68.3,
+    "X_casas_%": 21.4,
+    "X_real_%": 19.1
+   },
+   {
+    "favorito": "70-80 %",
+    "n": 955,
+    "fav_casas_%": 74.3,
+    "fav_real_%": 75.3,
+    "X_casas_%": 16.4,
+    "X_real_%": 15.9
+   },
+   {
+    "favorito": "80-100 %",
+    "n": 400,
+    "fav_casas_%": 84.2,
+    "fav_real_%": 84.5,
+    "X_casas_%": 10.7,
+    "X_real_%": 9.0
+   }
+  ],
+  "2.ª mitad": [
+   {
+    "favorito": "0-40 %",
+    "n": 3377,
+    "fav_casas_%": 37.4,
+    "fav_real_%": 37.5,
+    "X_casas_%": 30.1,
+    "X_real_%": 31.1
+   },
+   {
+    "favorito": "40-50 %",
+    "n": 5971,
+    "fav_casas_%": 44.6,
+    "fav_real_%": 46.5,
+    "X_casas_%": 28.3,
+    "X_real_%": 28.8
+   },
+   {
+    "favorito": "50-60 %",
+    "n": 3721,
+    "fav_casas_%": 54.6,
+    "fav_real_%": 54.7,
+    "X_casas_%": 25.3,
+    "X_real_%": 25.7
+   },
+   {
+    "favorito": "60-70 %",
+    "n": 1859,
+    "fav_casas_%": 64.4,
+    "fav_real_%": 65.6,
+    "X_casas_%": 21.1,
+    "X_real_%": 21.1
+   },
+   {
+    "favorito": "70-80 %",
+    "n": 1040,
+    "fav_casas_%": 74.5,
+    "fav_real_%": 78.0,
+    "X_casas_%": 16.0,
+    "X_real_%": 15.2
+   },
+   {
+    "favorito": "80-100 %",
+    "n": 393,
+    "fav_casas_%": 84.1,
+    "fav_real_%": 87.5,
+    "X_casas_%": 10.5,
+    "X_real_%": 9.9
+   }
+  ],
+  "1.ª mitad R12b España": {
+   "n": 3085,
+   "logloss_casas": 1.01637,
+   "logloss_con_R12b": 1.01587
+  },
+  "2.ª mitad R12b España": {
+   "n": 3148,
+   "logloss_casas": 0.9927,
+   "logloss_con_R12b": 0.99231
+  }
+ },
+ "jornadas_reales_formatos": {
+  "21": {
+   "Sencillas top-24 (antiguo, J21-23, J28)": [
+    9,
+    0,
+    0,
+    0,
+    24
+   ],
+   "R17 Reducida 1 + 15 (J29)": [
+    9,
+    0,
+    0,
+    0,
+    24
+   ],
+   "Reducida 3 sola (R15)": [
+    10,
+    1,
+    0,
+    0,
+    24
+   ],
+   "Reducida 2 + 8": [
+    9,
+    0,
+    0,
+    0,
+    24
+   ],
+   "JUGADO": [
+    9,
+    0,
+    0,
+    0,
+    24
+   ]
+  },
+  "22": {
+   "Sencillas top-24 (antiguo, J21-23, J28)": [
+    12,
+    22,
+    9,
+    3,
+    24
+   ],
+   "R17 Reducida 1 + 15 (J29)": [
+    12,
+    22,
+    10,
+    4,
+    24
+   ],
+   "Reducida 3 sola (R15)": [
+    12,
+    12,
+    5,
+    1,
+    24
+   ],
+   "Reducida 2 + 8": [
+    12,
+    12,
+    3,
+    1,
+    24
+   ],
+   "JUGADO": [
+    12,
+    20,
+    10,
+    2,
+    24
+   ]
+  },
+  "23": {
+   "Sencillas top-24 (antiguo, J21-23, J28)": [
+    11,
+    7,
+    2,
+    0,
+    24
+   ],
+   "R17 Reducida 1 + 15 (J29)": [
+    11,
+    7,
+    1,
+    0,
+    24
+   ],
+   "Reducida 3 sola (R15)": [
+    12,
+    12,
+    3,
+    1,
+    24
+   ],
+   "Reducida 2 + 8": [
+    11,
+    11,
+    4,
+    0,
+    24
+   ],
+   "JUGADO": [
+    11,
+    6,
+    1,
+    0,
+    24
+   ]
+  },
+  "24": {
+   "Sencillas top-24 (antiguo, J21-23, J28)": [
+    11,
+    4,
+    1,
+    0,
+    24
+   ],
+   "R17 Reducida 1 + 15 (J29)": [
+    11,
+    5,
+    1,
+    0,
+    24
+   ],
+   "Reducida 3 sola (R15)": [
+    10,
+    1,
+    0,
+    0,
+    24
+   ],
+   "Reducida 2 + 8": [
+    11,
+    4,
+    1,
+    0,
+    24
+   ],
+   "JUGADO": [
+    11,
+    6,
+    2,
+    0,
+    48
+   ]
+  },
+  "25": {
+   "Sencillas top-24 (antiguo, J21-23, J28)": [
+    10,
+    4,
+    0,
+    0,
+    24
+   ],
+   "R17 Reducida 1 + 15 (J29)": [
+    11,
+    4,
+    1,
+    0,
+    24
+   ],
+   "Reducida 3 sola (R15)": [
+    11,
+    5,
+    1,
+    0,
+    24
+   ],
+   "Reducida 2 + 8": [
+    11,
+    4,
+    1,
+    0,
+    24
+   ],
+   "JUGADO": [
+    10,
+    2,
+    0,
+    0,
+    24
+   ]
+  },
+  "26": {
+   "Sencillas top-24 (antiguo, J21-23, J28)": [
+    11,
+    11,
+    3,
+    0,
+    24
+   ],
+   "R17 Reducida 1 + 15 (J29)": [
+    11,
+    12,
+    2,
+    0,
+    24
+   ],
+   "Reducida 3 sola (R15)": [
+    12,
+    9,
+    3,
+    2,
+    24
+   ],
+   "Reducida 2 + 8": [
+    11,
+    12,
+    4,
+    0,
+    24
+   ],
+   "JUGADO": [
+    11,
+    7,
+    2,
+    0,
+    24
+   ]
+  },
+  "27": {
+   "Sencillas top-24 (antiguo, J21-23, J28)": [
+    9,
+    0,
+    0,
+    0,
+    24
+   ],
+   "R17 Reducida 1 + 15 (J29)": [
+    10,
+    1,
+    0,
+    0,
+    24
+   ],
+   "Reducida 3 sola (R15)": [
+    10,
+    2,
+    0,
+    0,
+    24
+   ],
+   "Reducida 2 + 8": [
+    8,
+    0,
+    0,
+    0,
+    24
+   ],
+   "JUGADO": [
+    10,
+    1,
+    0,
+    0,
+    24
+   ]
+  },
+  "28": {
+   "Sencillas top-24 (antiguo, J21-23, J28)": [
+    5,
+    0,
+    0,
+    0,
+    24
+   ],
+   "R17 Reducida 1 + 15 (J29)": [
+    5,
+    0,
+    0,
+    0,
+    24
+   ],
+   "Reducida 3 sola (R15)": [
+    5,
+    0,
+    0,
+    0,
+    24
+   ],
+   "Reducida 2 + 8": [
+    5,
+    0,
+    0,
+    0,
+    24
+   ],
+   "JUGADO": [
+    5,
+    0,
+    0,
+    0,
+    48
+   ]
+  }
+ },
+ "mesa_vs_casas_logloss": {
+  "J23-J25": {
+   "n": 41,
+   "mesa": 0.933,
+   "casas": 0.888
+  },
+  "J26-J28": {
+   "n": 39,
+   "mesa": 1.02,
+   "casas": 0.946
+  }
+ },
+ "favoritos_j28": {
+  "acertados": 3,
+  "de": 11,
+  "esperados": 5.5,
+  "P_igual_o_peor_%": 10.5
+ }
+}

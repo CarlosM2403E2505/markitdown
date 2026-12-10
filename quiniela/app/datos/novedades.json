@@ -1039,14 +1039,6 @@
    "origen": "Mesa (diagnóstico)",
    "aporte": "J28 cerrada: 1 X X X 1 X 1 X 2 1 2 X 1 1, Pleno 2-1. Seis X con 2,95 esperadas (5 %): varianza, no método. Columnas con X obligatorias bajan P(≥13) y Pleno en las dos mitades. La J29 sigue con R17.",
    "cambia": "No"
-  },
-  {
-   "id": "control-j28-1012-2355",
-   "fecha": "2026-12-11 00:55",
-   "jornada": 28,
-   "origen": "Mesa cada 12 horas",
-   "aporte": "Control esperado vs real J28: favoritos 6 de 7,65, X 6 de 2,95 (P≥6 5,4 %), mejor columna 7, 0 premios. R16 peor en la J28 (log-loss 1,081 vs 1,055) pero con la J28 sumada a 2026/27 sigue mejorando (−0,004 ± 0,005): se mantiene y se vigila. Autopsia R8 de 5 rojos (Betis, PSV, Liverpool, Arsenal, Marsella): varianza. RS–Torreense 2.ª parte +1,5 ganada (descanso 0-1): bank 521,48 €.",
-   "cambia": "No"
   }
  ]
 }
