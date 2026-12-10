@@ -169,6 +169,36 @@
    "importe": -3.5,
    "saldo": 519.01,
    "drawdown": 0.0209
+  },
+  {
+   "n": 17,
+   "fecha": "2026-12-10",
+   "jornada": 28,
+   "concepto": "Marsella – Celta · Más de 2,5 @ 1.84",
+   "stake": 3.0,
+   "importe": -3.0,
+   "saldo": 516.01,
+   "drawdown": 0.0266
+  },
+  {
+   "n": 18,
+   "fecha": "2026-12-10",
+   "jornada": 28,
+   "concepto": "Getafe – Inter d'Escaldes · Local más de 1,5 @ 1.89",
+   "stake": 3.0,
+   "importe": 2.67,
+   "saldo": 518.68,
+   "drawdown": 0.0216
+  },
+  {
+   "n": 19,
+   "fecha": "2026-12-10",
+   "jornada": 28,
+   "concepto": "Real Sociedad – Torreense · 2.ª parte más de 1,5 @ 1.8",
+   "stake": 3.5,
+   "importe": 2.8,
+   "saldo": 521.48,
+   "drawdown": 0.0163
   }
  ]
 }

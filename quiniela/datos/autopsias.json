@@ -284,6 +284,66 @@
    "columnas": "1/48",
    "regla_nueva": "no (medido: modelo/autopsia_j28_martes.py)",
    "nota": "PSG sin Kvaratskhelia, Doué, Fabián Ruiz (duda) y Longoni; mercado 52,0→48,6 %. El encargo de bajas no traía al PSG: fallo de proceso, no de precio."
+  },
+  {
+   "jornada": 28,
+   "clasificacion": "varianza",
+   "etiqueta": "cobertura_boleto",
+   "n": 6,
+   "partido": "Betis – Como",
+   "real": "X",
+   "p_casas": 0.248,
+   "columnas": "3/48",
+   "regla_nueva": "no (una jornada; la X europea medida 8/12 no está infravalorada)",
+   "nota": "Autopsia R8 10/12 23:55 UTC con cuota de cierre y ESPN; signo al 25 % de las casas. Bajas no re-revisadas en esta pasada."
+  },
+  {
+   "jornada": 28,
+   "clasificacion": "varianza",
+   "etiqueta": "cobertura_boleto",
+   "n": 8,
+   "partido": "PSV – Atlético",
+   "real": "X",
+   "p_casas": 0.2296,
+   "columnas": "1/48",
+   "regla_nueva": "no (una jornada; la X europea medida 8/12 no está infravalorada)",
+   "nota": "Autopsia R8 10/12 23:55 UTC con cuota de cierre y ESPN; signo al 23 % de las casas. Bajas no re-revisadas en esta pasada."
+  },
+  {
+   "jornada": 28,
+   "clasificacion": "varianza",
+   "etiqueta": "cobertura_boleto",
+   "n": 9,
+   "partido": "Liverpool – Oporto",
+   "real": "2",
+   "p_casas": 0.1614,
+   "columnas": "0/48",
+   "regla_nueva": "no (una jornada; la X europea medida 8/12 no está infravalorada)",
+   "nota": "Autopsia R8 10/12 23:55 UTC con cuota de cierre y ESPN; signo al 16 % de las casas. Bajas no re-revisadas en esta pasada."
+  },
+  {
+   "jornada": 28,
+   "clasificacion": "varianza",
+   "etiqueta": "cobertura_boleto",
+   "n": 11,
+   "partido": "Arsenal – Real Madrid",
+   "real": "2",
+   "p_casas": 0.3219,
+   "columnas": "6/48",
+   "regla_nueva": "no (una jornada; la X europea medida 8/12 no está infravalorada)",
+   "nota": "Autopsia R8 10/12 23:55 UTC con cuota de cierre y ESPN; signo al 32 % de las casas. Bajas no re-revisadas en esta pasada."
+  },
+  {
+   "jornada": 28,
+   "clasificacion": "varianza",
+   "etiqueta": "cobertura_boleto",
+   "n": 12,
+   "partido": "Marsella – Celta",
+   "real": "X",
+   "p_casas": 0.2699,
+   "columnas": "4/48",
+   "regla_nueva": "no (una jornada; la X europea medida 8/12 no está infravalorada)",
+   "nota": "Autopsia R8 10/12 23:55 UTC con cuota de cierre y ESPN; signo al 27 % de las casas. Bajas no re-revisadas en esta pasada."
   }
  ]
 }

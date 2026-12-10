@@ -68,6 +68,49 @@
     "favoritos": "7 de 7,13 esperados: dentro de lo normal.",
     "rojos": "3 (Racing, Athletic, Atlético): 2 varianza y 1 cobertura (fijo al 42 %). Ninguna regla nueva; la cobertura ya la trata R15."
    }
+  },
+  {
+   "jornada": 28,
+   "estado": "cerrada jue 10/12 23:50 UTC (14 de 14 + Pleno)",
+   "fuente": "ESPN API (A): mar 8 (Carlos), mié 9 y jue 10/12",
+   "signos": {
+    "favoritos_esperados": 7.65,
+    "favoritos_acertados": 6,
+    "desviacion_tipica": 1.78,
+    "resultado": "1XXX1X1X212X11",
+    "log_loss_casas": 1.0552
+   },
+   "x": {
+    "x_esperadas": 2.95,
+    "x_reales": 6,
+    "p_6_o_mas": 0.0538,
+    "nota": "+1,9 desviaciones; la medición del 8/12 (11 ligas + Europa) dice que la X no está infravalorada: una jornada no cambia regla"
+   },
+   "boleto": {
+    "jugado": "36 €: 48 sencillas top (cierre 16:30 pen.), 6 boletos de 8",
+    "esperado": "P14 0,935 %, P13 5,86 %, P12 18,7 %",
+    "real": "mejor columna 7 aciertos (C7, C8, C11, C16, C22, C31, C34, C37, C40); 0 premios",
+    "reparto": {
+     "7": 9,
+     "6": 19,
+     "5": 17,
+     "4": 3
+    }
+   },
+   "pleno": {
+    "jugado": "M-1 en los 6 boletos",
+    "real": "2-1",
+    "casas_M1": 0.1141,
+    "casas_real": 0.0802,
+    "nota": "solo cobra con 14; sin efecto"
+   },
+   "reglas": {
+    "R16": "Peor en la J28: log-loss 1,0814 con R16 frente a 1,0552 sin ella (14 partidos). Con la J28 sumada a 2026/27 (266 partidos) sigue mejorando −0,0038 ± 0,0054 (débil). Se mantiene y se vigila: si al final de la fase de liga no mejora, sale.",
+    "R10": "6 X reales frente a 2,95: las columnas con ≤ X esperadas no podían cubrirlas; ninguna de las 48 tenía más de 2 X en esos partidos.",
+    "R12c": "Pleno M-1 (11,4 %) frente a real 2-1 (8,0 %): sin efecto.",
+    "R14": "Nadie decidido: no aplicó."
+   },
+   "alarma": "Jornada de varianza alta: 6 X (P≥6 = 5,4 %) y favoritos 6 de 7,65 (−0,9 desv.). R16 rinde por debajo en esta jornada: aviso dado; re-medida con la J28 sigue positiva, sin sustituta."
   }
  ]
 }
