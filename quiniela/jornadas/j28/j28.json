@@ -174,7 +174,9 @@
     0.1147,
     0.0696
    ],
-   "resultado": "1"
+   "resultado": "1",
+   "marcador": "4-2",
+   "descanso": "2-1"
   },
   {
    "n": 2,
@@ -233,7 +235,9 @@
     0.2257,
     0.3036
    ],
-   "resultado": "X"
+   "resultado": "X",
+   "marcador": "1-1",
+   "descanso": "1-0"
   },
   {
    "n": 3,
@@ -292,7 +296,8 @@
     0.2009,
     0.1724
    ],
-   "resultado": "X"
+   "resultado": "X",
+   "marcador": "0-0"
   },
   {
    "n": 4,
@@ -351,7 +356,8 @@
     0.2415,
     0.4781
    ],
-   "resultado": "X"
+   "resultado": "X",
+   "marcador": "1-1"
   },
   {
    "n": 5,
@@ -410,7 +416,8 @@
     0.2201,
     0.2547
    ],
-   "resultado": "1"
+   "resultado": "1",
+   "marcador": "2-1"
   },
   {
    "n": 6,
@@ -590,7 +597,8 @@
     0.4869
    ],
    "resultado": "X",
-   "marcador": "1-1"
+   "marcador": "1-1",
+   "descanso": "0-1"
   },
   {
    "n": 9,

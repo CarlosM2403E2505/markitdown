@@ -49,6 +49,126 @@
    "importe": 4.0,
    "saldo": 516.0,
    "drawdown": 0.0
+  },
+  {
+   "n": 5,
+   "fecha": "2026-12-10",
+   "jornada": 28,
+   "concepto": "Roma – Sporting CP · Menos de 3,5 @ 1.8",
+   "stake": 3.5,
+   "importe": 2.8,
+   "saldo": 518.8,
+   "drawdown": 0.0
+  },
+  {
+   "n": 6,
+   "fecha": "2026-12-10",
+   "jornada": 28,
+   "concepto": "Aston Villa – PSG · Menos de 3,5 @ 1.93",
+   "stake": 3.0,
+   "importe": 2.79,
+   "saldo": 521.59,
+   "drawdown": 0.0
+  },
+  {
+   "n": 7,
+   "fecha": "2026-12-10",
+   "jornada": 28,
+   "concepto": "Nápoles – Brujas · Menos de 3,5 @ 1.8",
+   "stake": 3.5,
+   "importe": 2.8,
+   "saldo": 524.39,
+   "drawdown": 0.0
+  },
+  {
+   "n": 8,
+   "fecha": "2026-12-10",
+   "jornada": 28,
+   "concepto": "Betis – Como · Local menos de 1,5 @ 1.82",
+   "stake": 3.5,
+   "importe": 2.87,
+   "saldo": 527.26,
+   "drawdown": 0.0
+  },
+  {
+   "n": 9,
+   "fecha": "2026-12-10",
+   "jornada": 28,
+   "concepto": "Dortmund – Inter · Menos de 3,5 @ 1.95",
+   "stake": 3.0,
+   "importe": 2.85,
+   "saldo": 530.11,
+   "drawdown": 0.0
+  },
+  {
+   "n": 10,
+   "fecha": "2026-12-10",
+   "jornada": 28,
+   "concepto": "Liverpool – Oporto · Local más de 1,5 @ 1.81",
+   "stake": 3.5,
+   "importe": -3.5,
+   "saldo": 526.61,
+   "drawdown": 0.0066
+  },
+  {
+   "n": 11,
+   "fecha": "2026-12-10",
+   "jornada": 28,
+   "concepto": "Lens – Bodø/Glimt · Menos de 3,5 @ 1.94",
+   "stake": 3.0,
+   "importe": -3.0,
+   "saldo": 523.61,
+   "drawdown": 0.0123
+  },
+  {
+   "n": 12,
+   "fecha": "2026-12-10",
+   "jornada": 28,
+   "concepto": "Arsenal – Real Madrid · Más de 2,5 @ 2.04",
+   "stake": 2.5,
+   "importe": 2.6,
+   "saldo": 526.21,
+   "drawdown": 0.0074
+  },
+  {
+   "n": 13,
+   "fecha": "2026-12-10",
+   "jornada": 28,
+   "concepto": "Barcelona – Man City · Más de 3,5 @ 1.9",
+   "stake": 3.0,
+   "importe": -3.0,
+   "saldo": 523.21,
+   "drawdown": 0.013
+  },
+  {
+   "n": 14,
+   "fecha": "2026-12-10",
+   "jornada": 28,
+   "concepto": "Villarreal – Sabah · Descanso 1 @ 1.8",
+   "stake": 3.5,
+   "importe": 2.8,
+   "saldo": 526.01,
+   "drawdown": 0.0077
+  },
+  {
+   "n": 15,
+   "fecha": "2026-12-10",
+   "jornada": 28,
+   "concepto": "Man United – Leipzig · 2.ª parte más de 1,5 @ 1.83",
+   "stake": 3.5,
+   "importe": -3.5,
+   "saldo": 522.51,
+   "drawdown": 0.0143
+  },
+  {
+   "n": 16,
+   "fecha": "2026-12-10",
+   "jornada": 28,
+   "concepto": "PSV – Atlético · 2.ª parte más de 1,5 @ 1.8",
+   "stake": 3.5,
+   "importe": -3.5,
+   "saldo": 519.01,
+   "drawdown": 0.0209
   }
  ]
 }

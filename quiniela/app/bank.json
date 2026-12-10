@@ -33,6 +33,102 @@
    "concepto": "Sevilla – Málaga · Más de 2,5 @ 1.8",
    "stake": 5.0,
    "importe": 4.0
+  },
+  {
+   "id": "J28-D03",
+   "fecha": "2026-12-10",
+   "jornada": 28,
+   "concepto": "Roma – Sporting CP · Menos de 3,5 @ 1.8",
+   "stake": 3.5,
+   "importe": 2.8
+  },
+  {
+   "id": "J28-D04",
+   "fecha": "2026-12-10",
+   "jornada": 28,
+   "concepto": "Aston Villa – PSG · Menos de 3,5 @ 1.93",
+   "stake": 3.0,
+   "importe": 2.79
+  },
+  {
+   "id": "J28-D05",
+   "fecha": "2026-12-10",
+   "jornada": 28,
+   "concepto": "Nápoles – Brujas · Menos de 3,5 @ 1.8",
+   "stake": 3.5,
+   "importe": 2.8
+  },
+  {
+   "id": "J28-D06",
+   "fecha": "2026-12-10",
+   "jornada": 28,
+   "concepto": "Betis – Como · Local menos de 1,5 @ 1.82",
+   "stake": 3.5,
+   "importe": 2.87
+  },
+  {
+   "id": "J28-D07",
+   "fecha": "2026-12-10",
+   "jornada": 28,
+   "concepto": "Dortmund – Inter · Menos de 3,5 @ 1.95",
+   "stake": 3.0,
+   "importe": 2.85
+  },
+  {
+   "id": "J28-D09",
+   "fecha": "2026-12-10",
+   "jornada": 28,
+   "concepto": "Liverpool – Oporto · Local más de 1,5 @ 1.81",
+   "stake": 3.5,
+   "importe": -3.5
+  },
+  {
+   "id": "J28-D10",
+   "fecha": "2026-12-10",
+   "jornada": 28,
+   "concepto": "Lens – Bodø/Glimt · Menos de 3,5 @ 1.94",
+   "stake": 3.0,
+   "importe": -3.0
+  },
+  {
+   "id": "J28-D11",
+   "fecha": "2026-12-10",
+   "jornada": 28,
+   "concepto": "Arsenal – Real Madrid · Más de 2,5 @ 2.04",
+   "stake": 2.5,
+   "importe": 2.6
+  },
+  {
+   "id": "J28-D15",
+   "fecha": "2026-12-10",
+   "jornada": 28,
+   "concepto": "Barcelona – Man City · Más de 3,5 @ 1.9",
+   "stake": 3.0,
+   "importe": -3.0
+  },
+  {
+   "id": "J28-D01",
+   "fecha": "2026-12-10",
+   "jornada": 28,
+   "concepto": "Villarreal – Sabah · Descanso 1 @ 1.8",
+   "stake": 3.5,
+   "importe": 2.8
+  },
+  {
+   "id": "J28-D02",
+   "fecha": "2026-12-10",
+   "jornada": 28,
+   "concepto": "Man United – Leipzig · 2.ª parte más de 1,5 @ 1.83",
+   "stake": 3.5,
+   "importe": -3.5
+  },
+  {
+   "id": "J28-D08",
+   "fecha": "2026-12-10",
+   "jornada": 28,
+   "concepto": "PSV – Atlético · 2.ª parte más de 1,5 @ 1.8",
+   "stake": 3.5,
+   "importe": -3.5
   }
  ]
 }
