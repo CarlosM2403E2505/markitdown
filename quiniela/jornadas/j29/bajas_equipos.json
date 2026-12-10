@@ -1,6 +1,6 @@
 {
  "jornada": 29,
- "leido": "2026-12-08 23:50 pen. · añadido 2026-12-10 11:50 UTC (repaso 12 h, 11 filas nuevas)",
+ "leido": "2026-12-08 23:50 pen. · añadido 2026-12-10 11:50 UTC (repaso 12 h, 11 filas nuevas) · +4 flashscore (Chrome Carlos 10/12 12:50 pen.) · +5 flashscore (Chrome Carlos 10/12 12:50 pen.)",
  "equipos": 30,
  "filas": [
   {
@@ -1598,6 +1598,76 @@
    "fuente": "https://www.futbolfantasy.com/laliga2/lesionados",
    "fecha": "2026-12-10",
    "consultado": "2026-12-10 11:50 UTC"
+  },
+  {
+   "id": "j29-malaga-rafita-fs",
+   "jornada": 29,
+   "partido": "Málaga – Barcelona",
+   "equipo": "Málaga",
+   "jugador": "Rafita",
+   "posicion": "Sin comprobar",
+   "tipo": "Rafita",
+   "clase": "B",
+   "estado": "Baja",
+   "fuente": "flashscore.es plantilla (Chrome de Carlos 10/12 12:50 pen.)",
+   "fecha": "2026-12-10",
+   "consultado": "2026-12-10"
+  },
+  {
+   "id": "j29-atletico-srloth-fs",
+   "jornada": 29,
+   "partido": "Atlético – Valencia",
+   "equipo": "Atlético",
+   "jugador": "Sørloth",
+   "posicion": "Sin comprobar",
+   "tipo": "Sørloth",
+   "clase": "B",
+   "estado": "Baja",
+   "fuente": "flashscore.es plantilla (Chrome de Carlos 10/12 12:50 pen.)",
+   "fecha": "2026-12-10",
+   "consultado": "2026-12-10"
+  },
+  {
+   "id": "j29-getafe-mangala-fs",
+   "jornada": 29,
+   "partido": "Real Sociedad – Getafe",
+   "equipo": "Getafe",
+   "jugador": "Mangala",
+   "posicion": "Sin comprobar",
+   "tipo": "Mangala (roja)",
+   "clase": "B",
+   "estado": "Sancionado",
+   "fuente": "flashscore.es plantilla (Chrome de Carlos 10/12 12:50 pen.)",
+   "fecha": "2026-12-10",
+   "consultado": "2026-12-10"
+  },
+  {
+   "id": "j29-granada-emekao-fs",
+   "jornada": 29,
+   "partido": "Granada – Girona",
+   "equipo": "Granada",
+   "jugador": "Emeka O.",
+   "posicion": "Sin comprobar",
+   "tipo": "Emeka O. (selección)",
+   "clase": "B",
+   "estado": "Duda",
+   "fuente": "flashscore.es plantilla (Chrome de Carlos 10/12 12:50 pen.)",
+   "fecha": "2026-12-10",
+   "consultado": "2026-12-10"
+  },
+  {
+   "id": "j29-mallorca-antoniosanchez-fs",
+   "jornada": 29,
+   "partido": "Mallorca – Burgos",
+   "equipo": "Mallorca",
+   "jugador": "Antonio Sánchez",
+   "posicion": "Sin comprobar",
+   "tipo": "Antonio Sánchez",
+   "clase": "B",
+   "estado": "Baja",
+   "fuente": "flashscore.es plantilla (Chrome de Carlos 10/12 12:50 pen.)",
+   "fecha": "2026-12-10",
+   "consultado": "2026-12-10"
   }
  ]
 }
