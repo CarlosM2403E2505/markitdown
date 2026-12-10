@@ -468,7 +468,9 @@
     0.3715,
     0.248,
     0.3805
-   ]
+   ],
+   "resultado": "X",
+   "marcador": "0-0"
   },
   {
    "n": 7,
@@ -526,7 +528,9 @@
     0.3865,
     0.2437,
     0.3698
-   ]
+   ],
+   "resultado": "1",
+   "marcador": "2-1"
   },
   {
    "n": 8,
@@ -584,7 +588,9 @@
     0.2839,
     0.2292,
     0.4869
-   ]
+   ],
+   "resultado": "X",
+   "marcador": "1-1"
   },
   {
    "n": 9,
@@ -642,7 +648,9 @@
     0.6354,
     0.2014,
     0.1632
-   ]
+   ],
+   "resultado": "2",
+   "marcador": "1-2"
   },
   {
    "n": 10,
@@ -700,7 +708,9 @@
     0.416,
     0.2355,
     0.3485
-   ]
+   ],
+   "resultado": "1",
+   "marcador": "4-0"
   },
   {
    "n": 11,
@@ -758,7 +768,9 @@
     0.4386,
     0.2406,
     0.3208
-   ]
+   ],
+   "resultado": "2",
+   "marcador": "2-4"
   },
   {
    "n": 12,
@@ -1994,5 +2006,5 @@
  },
  "importe": 18,
  "bajas_0812": "Encargo Chrome 11:30 (flashscore B): Barça sin Yamal, Pedri, De Jong, Christensen, Bardghji; United sin Sesko, Rashford, Martínez, Ugarte, Yoro, Tielemans (Maguire y Mainoo dudas); Inter sin Bastoni, Calhanoglu, Augusto; Arsenal sin Saka y Zubimendi; Madrid sin Konaté, Asencio, Rodrygo; Liverpool sin Ekitike, Gakpo, Gravenberch, Bradley, Frimpong; Nápoles sin Lobotka, Buongiorno, Neres, Meret. bet365 11:27 coincide con la media de casas (máx 2 pts, Barça–City), así que las bajas ya están en la cuota.",
- "resultados_fuente": "Carlos (mar 8/12 22:57 pen.): Villarreal 1, Man Utd X, Roma X, Villa X, Nápoles 1; Pleno Barcelona 2-1"
+ "resultados_fuente": "Carlos (mar 8/12 22:57 pen.): Villarreal 1, Man Utd X, Roma X, Villa X, Nápoles 1; Pleno Barcelona 2-1; mié 9/12 ESPN API (A) jue 10/12 09:05 pen.: Betis 0-0 Como, Dortmund 2-1 Inter, PSV 1-1 Atlético, Liverpool 1-2 Oporto, Lens 4-0 Bodø, Arsenal 2-4 Madrid"
 }
