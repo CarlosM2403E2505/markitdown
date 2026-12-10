@@ -1045,7 +1045,7 @@
    "posicion": "Sin comprobar",
    "tipo": "Rotura de lig. cruzado anterior (desde 08/09 (91 días); titularidad 0%)",
    "clase": "B",
-   "estado": "Baja hasta abril",
+   "estado": "Baja (cruzado) · Flashscore 11/12 00:50 pen. (antes: Baja hasta abril)",
    "fuente": "https://www.futbolfantasy.com/laliga/lesionados",
    "fecha": "2026-12-08",
    "consultado": "2026-12-08"
@@ -1171,7 +1171,7 @@
    "posicion": "Sin comprobar",
    "tipo": "Molestias musculares (desde 08/12  (1 día); titularidad 50%)",
    "clase": "B",
-   "estado": "Duda para la jornada 16",
+   "estado": "Duda · Flashscore 11/12 00:50 pen. (antes: Duda para la jornada 16)",
    "fuente": "https://www.futbolfantasy.com/laliga/lesionados",
    "fecha": "2026-12-08",
    "consultado": "2026-12-08"
@@ -1283,7 +1283,7 @@
    "posicion": "Sin comprobar",
    "tipo": "Molestias en los isquiotibiales (desde 06/12 (2 días); titularidad 0%)",
    "clase": "B",
-   "estado": "Baja confirmada para la jornada 16",
+   "estado": "Baja · Flashscore 11/12 00:50 pen. (antes: Baja confirmada para la jornada 16)",
    "fuente": "https://www.futbolfantasy.com/laliga/lesionados",
    "fecha": "2026-12-08",
    "consultado": "2026-12-08"
@@ -1367,7 +1367,7 @@
    "posicion": "Sin comprobar",
    "tipo": "Molestias musculares (desde 02/12 (6 días); titularidad 30%)",
    "clase": "B",
-   "estado": "Duda para la jornada 16",
+   "estado": "Baja · Flashscore 11/12 00:50 pen. (antes: Duda para la jornada 16)",
    "fuente": "https://www.futbolfantasy.com/laliga/lesionados",
    "fecha": "2026-12-08",
    "consultado": "2026-12-08"
@@ -1381,7 +1381,7 @@
    "posicion": "Sin comprobar",
    "tipo": "Lesión de rodilla (desde 22/11 (16 días); titularidad 0%)",
    "clase": "B",
-   "estado": "Baja hasta enero",
+   "estado": "Baja · Flashscore 11/12 00:50 pen. (antes: Baja hasta enero)",
    "fuente": "https://www.futbolfantasy.com/laliga/lesionados",
    "fecha": "2026-12-08",
    "consultado": "2026-12-08"
@@ -1395,7 +1395,7 @@
    "posicion": "Sin comprobar",
    "tipo": "Contusión (desde 06/12 (2 días); titularidad 70%)",
    "clase": "B",
-   "estado": "Disponible para la jornada 16",
+   "estado": "Baja · Flashscore 11/12 00:50 pen. (antes: Disponible para la jornada 16)",
    "fuente": "https://www.futbolfantasy.com/laliga/lesionados",
    "fecha": "2026-12-08",
    "consultado": "2026-12-08"
@@ -1423,7 +1423,7 @@
    "posicion": "Sin comprobar",
    "tipo": "Lesión en los isquiotibiales (desde 05/12 (3 días); titularidad 0%)",
    "clase": "B",
-   "estado": "Baja confirmada para la jornada 16",
+   "estado": "Sancionado (amarillas) · Flashscore 11/12 00:50 pen. (antes: Baja confirmada para la jornada 16)",
    "fuente": "https://www.futbolfantasy.com/laliga/lesionados",
    "fecha": "2026-12-08",
    "consultado": "2026-12-08"
@@ -1479,7 +1479,7 @@
    "posicion": "Sin comprobar",
    "tipo": "Sanción: Acumulación de tarjetas",
    "clase": "B",
-   "estado": "Sancionado",
+   "estado": "Sancionado (amarillas) · Flashscore 11/12 00:50 pen. (antes: Sancionado)",
    "fuente": "https://www.futbolfantasy.com/laliga/sancionados",
    "fecha": "2026-12-08",
    "consultado": "2026-12-08"
@@ -2445,7 +2445,7 @@
    "posicion": "Sin comprobar",
    "tipo": "Molestias en el aductor (desde 09/12; titularidad 50%)",
    "clase": "B",
-   "estado": "Duda",
+   "estado": "Baja (ingle, ante el PSV) · Flashscore 11/12 00:50 pen. (antes: Duda)",
    "fuente": "https://www.futbolfantasy.com/laliga/lesionados",
    "fecha": "2026-12-10",
    "consultado": "2026-12-10 11:50 UTC"
@@ -2459,7 +2459,7 @@
    "posicion": "Sin comprobar",
    "tipo": "Molestias en los isquiotibiales (desde 09/12; 50%)",
    "clase": "B",
-   "estado": "Duda",
+   "estado": "Baja · Flashscore 11/12 00:50 pen. (antes: Duda)",
    "fuente": "https://www.futbolfantasy.com/laliga/lesionados",
    "fecha": "2026-12-10",
    "consultado": "2026-12-10 11:50 UTC"
@@ -2473,7 +2473,7 @@
    "posicion": "Sin comprobar",
    "tipo": "Molestias sin determinar (desde 09/12; 50%)",
    "clase": "B",
-   "estado": "Duda",
+   "estado": "Baja · Flashscore 11/12 00:50 pen. (antes: Duda)",
    "fuente": "https://www.futbolfantasy.com/laliga/lesionados",
    "fecha": "2026-12-10",
    "consultado": "2026-12-10 11:50 UTC"
@@ -2487,7 +2487,7 @@
    "posicion": "Sin comprobar",
    "tipo": "Molestias sin determinar (desde 09/12; 10%)",
    "clase": "B",
-   "estado": "Duda",
+   "estado": "Baja · Flashscore 11/12 00:50 pen. (antes: Duda)",
    "fuente": "https://www.futbolfantasy.com/laliga/lesionados",
    "fecha": "2026-12-10",
    "consultado": "2026-12-10 11:50 UTC"
@@ -2501,7 +2501,7 @@
    "posicion": "Sin comprobar",
    "tipo": "Molestias sin determinar (desde 09/12; 80%)",
    "clase": "B",
-   "estado": "Disponible",
+   "estado": "Baja · Flashscore 11/12 00:50 pen. (antes: Disponible)",
    "fuente": "https://www.futbolfantasy.com/laliga/lesionados",
    "fecha": "2026-12-10",
    "consultado": "2026-12-10 11:50 UTC"
@@ -2671,6 +2671,20 @@
    "clase": "B",
    "estado": "Baja",
    "fuente": "https://www.flashscore.es/equipo/real-madrid/W8mj7MDD/plantilla/ (Chrome Carlos 11/12 00:50 pen.)",
+   "fecha": "2026-12-11",
+   "consultado": "2026-12-11"
+  },
+  {
+   "id": "j29-betis-losada-fs2",
+   "jornada": 29,
+   "partido": "Betis – Racing",
+   "equipo": "Betis",
+   "jugador": "Losada",
+   "posicion": "Sin comprobar",
+   "tipo": "Baja (decisión técnica)",
+   "clase": "B",
+   "estado": "Baja (decisión técnica)",
+   "fuente": "flashscore.es alineaciones/plantilla (Chrome Carlos 11/12 00:50 pen.)",
    "fecha": "2026-12-11",
    "consultado": "2026-12-11"
   }
