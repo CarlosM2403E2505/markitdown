@@ -272,6 +272,16 @@
    "resultado": "18 €: P(14) 0,55 %, Pleno 1/1.594, P(≥13) 4,0 %, P(≥12) 14,3 %. 36 €: 0,94 %, 1/937, 5,9 %, 18,7 %. R7: 2.º bloque rinde 46 % en P(≥13) y 70 % en P(14).",
    "entra": "Carlos decide 36 € solo en la J28 (tope general 18 €).",
    "script": "jornadas/j28/j28.json (boleto_mesa.decision_0812_36)"
+  },
+  {
+   "id": "construccion-columnas-1012",
+   "fecha": "2026-12-10 12:50",
+   "jornada": "28",
+   "medicion": "Carlos: «demasiadas columnas a un mismo signo, no se hacen con las probabilidades reales; ¿el sistema antiguo o la reducida rendían más?». 10 formas de construir 24 columnas (18 €): top sencillas (antiguo), R17 Reducida 1 + 15, Reducida 3, Reducida 2 + 8, muestreo proporcional a la P, muestreo templado, top con distancia mínima, cobertura de P(≥12)/P(≥13), y mezclas top + cobertura. Calibración de casas y de la mesa.",
+   "muestra": "32.722 partidos de 12 ligas 2019-26 (football-data, cierre Pinnacle sin margen), 2.337 jornadas de 14, dos mitades por fecha; jornadas reales J21-J28",
+   "resultado": "Repartir los signos según la probabilidad (muestreo) hunde todo: Pleno ÷17, P(≥13) 1,05→0,14 %. Diversificar (distancia ≥3, cobertura) sube P(≥12) ~1 punto pero baja el Pleno un 45 %. R17 frente a top-24: Pleno −7 %, P(≥13) igual, P(≥12) +0,3/+0,3. J21-J27 reales: R17 habría dado 51 columnas de 10, 15 de 11 y 4 de 12 (top-24 48/15/3, Reducida 3 sola 42/12/4, lo jugado 42/15/2). J28: favoritos 3 de 11 (pasa 1 de cada 10 jornadas); los 5 formatos se quedan en 5/11. Casas calibradas (±3 pts por tramo); los % propios de la mesa, peor que las casas (log-loss 0,93/1,02 frente a 0,89/0,95, 80 partidos J23-J28).",
+   "entra": "No: ninguna construcción mejora P(≥13), P(≥12) y Pleno a la vez en las dos mitades frente a R17. Se mantiene R17 (ya en la J29). Con cuota, la tabla «mesa %» debe salir de las casas.",
+   "script": "modelo/autopsia_construccion/bt.py, hyb.py, jreal.py, calib.py"
   }
  ]
 }
