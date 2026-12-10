@@ -5,7 +5,7 @@
  "cierre": "martes 8/12 18:45 (quiniela15)",
  "primer_partido": "mar 8/12 18:45",
  "definitivo": "mar 8/12 16:30",
- "estado": "DEFINITIVO 36 € (mar 8/12, Carlos 17:40): 48 sencillas en 6 boletos de 8, Pleno M-1; cuotas de cierre 16:30 pen.",
+ "estado": "DEFINITIVO 36 € (mar 8/12, Carlos 17:40): 48 sencillas en 6 boletos de 8, Pleno M-1; cuotas de cierre 16:30 pen. · CERRADA jue 10/12: 1 X X X 1 X 1 X 2 1 2 X 1 1, Pleno 2-1",
  "presupuesto": 36,
  "lista": "quiniela15.com/pronostico-quiniela, 5/12/2026 (B); falta confirmar con loteriasyapuestas.es (A)",
  "datos_modelo": {
@@ -836,7 +836,9 @@
     0.4053,
     0.2745,
     0.3201
-   ]
+   ],
+   "marcador": "1-1",
+   "resultado": "X"
   },
   {
    "n": 13,
@@ -894,7 +896,9 @@
     0.793,
     0.1324,
     0.0746
-   ]
+   ],
+   "marcador": "3-2",
+   "resultado": "1"
   },
   {
    "n": 14,
@@ -952,7 +956,9 @@
     0.7967,
     0.1343,
     0.069
-   ]
+   ],
+   "marcador": "4-1",
+   "resultado": "1"
   }
  ],
  "pleno": {
@@ -2014,5 +2020,5 @@
  },
  "importe": 18,
  "bajas_0812": "Encargo Chrome 11:30 (flashscore B): Barça sin Yamal, Pedri, De Jong, Christensen, Bardghji; United sin Sesko, Rashford, Martínez, Ugarte, Yoro, Tielemans (Maguire y Mainoo dudas); Inter sin Bastoni, Calhanoglu, Augusto; Arsenal sin Saka y Zubimendi; Madrid sin Konaté, Asencio, Rodrygo; Liverpool sin Ekitike, Gakpo, Gravenberch, Bradley, Frimpong; Nápoles sin Lobotka, Buongiorno, Neres, Meret. bet365 11:27 coincide con la media de casas (máx 2 pts, Barça–City), así que las bajas ya están en la cuota.",
- "resultados_fuente": "Carlos (mar 8/12 22:57 pen.): Villarreal 1, Man Utd X, Roma X, Villa X, Nápoles 1; Pleno Barcelona 2-1; mié 9/12 ESPN API (A) jue 10/12 09:05 pen.: Betis 0-0 Como, Dortmund 2-1 Inter, PSV 1-1 Atlético, Liverpool 1-2 Oporto, Lens 4-0 Bodø, Arsenal 2-4 Madrid"
+ "resultados_fuente": "Carlos (mar 8/12 22:57 pen.): Villarreal 1, Man Utd X, Roma X, Villa X, Nápoles 1; Pleno Barcelona 2-1; mié 9/12 ESPN API (A) jue 10/12 09:05 pen.: Betis 0-0 Como, Dortmund 2-1 Inter, PSV 1-1 Atlético, Liverpool 1-2 Oporto, Lens 4-0 Bodø, Arsenal 2-4 Madrid · jue 10/12 ESPN API (A) 23:40 UTC: Marsella 1-1 Celta, Real Sociedad 3-2 Torreense, Getafe 4-1 Inter d'Escaldes. J28 CERRADA."
 }

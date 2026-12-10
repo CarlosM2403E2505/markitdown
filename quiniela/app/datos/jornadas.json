@@ -253,7 +253,7 @@
    "jornada": 28,
    "fechas": "8-10/12/2026",
    "tipo": "Europea (Champions mar-mié, Europa League y Conference jue); Pleno Barcelona–Man City",
-   "estado": "DEFINITIVO 36 € (mar 8/12, Carlos 17:40): 48 sencillas en 6 boletos de 8, Pleno M-1; cuotas de cierre 16:30 pen.",
+   "estado": "Cerrada",
    "boleto": "48 sencillas (6 boletos de 8)",
    "coste": 36.0,
    "p14": 0.002587,
@@ -265,7 +265,7 @@
    "sueltas_p_todas": 0.6189,
    "pleno_jugado": "M-1",
    "pleno_resultado": null,
-   "log_loss_modelo": null,
+   "log_loss_modelo": 1.1094,
    "log_loss_mercado": null,
    "log_loss_publico": null,
    "premio": null
