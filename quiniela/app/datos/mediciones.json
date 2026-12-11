@@ -302,6 +302,16 @@
    "resultado": "Vigente (R1 + 39 top): ≥10 47,1 % · ≥11 26,0 · ≥12 9,89 · ≥13 3,14 (3,10/3,19) · 14 reales 9. Diversificada por cobertura de 12: ≥10 53,3 · ≥11 30,1 · ≥12 11,2 · ≥13 2,77 (2,72/2,81) · 14 reales 3 (P14 −33 %). Por cobertura de 13: ≥13 3,00 (3,28/2,72, no estable), 14 reales 6. Mixta 20 top + 19 cobertura: ≥13 2,63, 14 reales 8. Tope de confianza 55-70 % en la J29: P14 −6 a −8 %, P13 −2 a −4 %.",
    "entra": "No. Diversificar sube 10-12 aciertos en las dos mitades pero baja 13 y 14 en las dos mitades; con el Pleno como prioridad se mantienen las 39 más probables (rehechas con la Liga F de 8-10 casas: 8 cambian).",
    "script": "modelo/autopsia_j29_diversificar.py"
+  },
+  {
+   "id": "publico-quinielalab-1212",
+   "fecha": "2026-12-12 00:05",
+   "jornada": "29",
+   "medicion": "¿Jugar contra el público rinde? Signos infrajugados por el público (% LAE ≥9 puntos por debajo de la probabilidad de las casas) frente a lo que salió. Archivo de Quiniela Lab (pronosticosfiablesquiniela.es).",
+   "muestra": "Archivo J1-J28 2026/27: solo J18-J28 traen el % del público por signo (140 partidos, 420 signos); mitades J18-22 y J23-28",
+   "resultado": "Infrajugados: 13 aciertos con 19,4 esperados (−1,7σ; mitades 6/8,1 y 7/11,3). Sobrejugados: 42 con 37,3 (+1,1σ). Los infrajugados salen MENOS que su probabilidad en las dos mitades, al revés de lo que dice la web («tiene valor»). Muestra pequeña: no significativo. Sin datos de premios por partido no se mide el premio por euro.",
+   "entra": "No. Ni P(≥13) ni Pleno mejoran; el % del público sigue solo como desempate R13. Su acierto publicado está inflado (cuenta triples). Re-medir si aparece un archivo más largo con % del público.",
+   "script": "herramientas/quinielalab_archivo.py"
   }
  ]
 }
