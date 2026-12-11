@@ -292,6 +292,16 @@
    "resultado": "J27 normal: mejor 10 (esperada 9,2, percentil 81), favoritos 7/14 (esperados 7,1). J28 fuera de lo normal: 6 X con 2,95 esperadas (pasa un 5,4 %), mejor columna 7 (P de 7 o menos: 12 %), ninguna de 10 aunque eso pasa un 49 % incluso con 48 columnas. X obligatorias en cada columna: X≥1 P(14) 0,100/0,113 frente a 0,102/0,117 de R17 y P(≥13) 1,03/1,15 frente a 1,05/1,17; X≥2 y X≥E[X]−1 bajan más (P(14) −21 a −33 %).",
    "entra": "No. Es varianza: las casas están calibradas y ninguna construcción (X obligatorias, diversificar, muestreo) mejora P(≥13) y Pleno. R17 se mantiene en la J29.",
    "script": "modelo/autopsia_construccion/diag.py, xq.py"
+  },
+  {
+   "id": "diversificar-j29-1112",
+   "fecha": "2026-12-11 23:15",
+   "jornada": "29",
+   "medicion": "Carlos: «columnas sueltas con demasiados signos iguales». ¿Diversificar las 39 sencillas (más signos distintos, tope de confianza o selección por cobertura de 12-13) rinde más que las 39 más probables?",
+   "muestra": "2.133 bloques de 14 partidos, 11 ligas 2019/20-2026/27 (football-data, cuotas de cierre), dos mitades; J29 con 300.000 tiradas",
+   "resultado": "Vigente (R1 + 39 top): ≥10 47,1 % · ≥11 26,0 · ≥12 9,89 · ≥13 3,14 (3,10/3,19) · 14 reales 9. Diversificada por cobertura de 12: ≥10 53,3 · ≥11 30,1 · ≥12 11,2 · ≥13 2,77 (2,72/2,81) · 14 reales 3 (P14 −33 %). Por cobertura de 13: ≥13 3,00 (3,28/2,72, no estable), 14 reales 6. Mixta 20 top + 19 cobertura: ≥13 2,63, 14 reales 8. Tope de confianza 55-70 % en la J29: P14 −6 a −8 %, P13 −2 a −4 %.",
+   "entra": "No. Diversificar sube 10-12 aciertos en las dos mitades pero baja 13 y 14 en las dos mitades; con el Pleno como prioridad se mantienen las 39 más probables (rehechas con la Liga F de 8-10 casas: 8 cambian).",
+   "script": "modelo/autopsia_j29_diversificar.py"
   }
  ]
 }

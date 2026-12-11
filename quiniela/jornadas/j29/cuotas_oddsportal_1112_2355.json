@@ -1,0 +1,94 @@
+{
+ "fuente": "oddsportal.com listados Liga 2026-12-11 14:50 (cada casa por separado, clase B; curl) + Liga F: mediana de 8-10 casas vía Flashscore (Chrome Carlos 11/12 23:55 pen., B)",
+ "leido_el": "2026-12-11 23:55",
+ "cuotas": {
+  "1": [
+   2.66,
+   3.36,
+   2.64
+  ],
+  "2": [
+   1.65,
+   4.16,
+   4.93
+  ],
+  "3": [
+   16.6,
+   10.9,
+   1.11
+  ],
+  "4": [
+   1.44,
+   5.15,
+   5.95
+  ],
+  "5": [
+   1.32,
+   5.37,
+   9.15
+  ],
+  "6": [
+   3.32,
+   3.39,
+   2.18
+  ],
+  "7": [
+   1.55,
+   4.22,
+   5.85
+  ],
+  "8": [
+   2.81,
+   3.17,
+   2.45
+  ],
+  "9": [
+   2.58,
+   3.62,
+   2.39
+  ],
+  "10": [
+   1.71,
+   3.45,
+   5.0
+  ],
+  "15": [
+   1.12,
+   9.6,
+   16.0
+  ],
+  "11": [
+   55.5,
+   14.5,
+   1.01
+  ],
+  "12": [
+   11.0,
+   6.525,
+   1.165
+  ],
+  "13": [
+   2.85,
+   3.3,
+   2.2
+  ],
+  "14": [
+   2.5,
+   3.08,
+   2.6100000000000003
+  ]
+ },
+ "nombres": {
+  "1": "Levante - Alaves",
+  "2": "Villarreal - Rayo Vallecano",
+  "3": "Malaga - Barcelona",
+  "4": "Betis - Racing Santander",
+  "5": "Atl. Madrid - Valencia",
+  "6": "Dep. A Coruna - Ath Bilbao",
+  "7": "Real Sociedad - Getafe",
+  "8": "Granada CF - Girona",
+  "9": "Cordoba - Castellon",
+  "10": "Mallorca - Burgos CF",
+  "15": "Real Madrid - Osasuna"
+ }
+}

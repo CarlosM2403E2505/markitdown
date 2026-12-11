@@ -1,0 +1,227 @@
+{
+ "fuente": "flashscore.es (Chrome Carlos)",
+ "leido_el": "2026-12-11 23:55 (hora de España)",
+ "cuotas_ligaF": {
+  "11": {
+   "Sportium.es": [
+    31.0,
+    13.0,
+    1.01
+   ],
+   "1xBet.es": [
+    71.0,
+    20.0,
+    1.01
+   ],
+   "Versus.es": [
+    61.0,
+    10.25,
+    1.02
+   ],
+   "Betway": [
+    67.0,
+    26.0,
+    1.01
+   ],
+   "Retabet": [
+    31.0,
+    11.1,
+    1.01
+   ],
+   "Interwetten": [
+    50.0,
+    16.0,
+    1.01
+   ],
+   "Codere": [
+    25.0,
+    10.0,
+    1.02
+   ],
+   "888sport": [
+    101.0,
+    17.0,
+    1.02
+   ]
+  },
+  "12": {
+   "Sportium.es": [
+    11.0,
+    6.5,
+    1.16
+   ],
+   "Winamax.es": [
+    9.5,
+    7.0,
+    1.16
+   ],
+   "1xBet.es": [
+    12.5,
+    6.9,
+    1.11
+   ],
+   "Versus.es": [
+    14.0,
+    6.0,
+    1.17
+   ],
+   "Betway": [
+    10.0,
+    7.0,
+    1.18
+   ],
+   "Retabet": [
+    11.1,
+    6.55,
+    1.18
+   ],
+   "Interwetten": [
+    11.0,
+    6.75,
+    1.2
+   ],
+   "Codere": [
+    10.0,
+    6.25,
+    1.16
+   ],
+   "888sport": [
+    15.0,
+    6.0,
+    1.14
+   ],
+   "Speedybet.es": [
+    9.0,
+    5.3,
+    1.21
+   ]
+  },
+  "13": {
+   "Winamax.es": [
+    2.85,
+    3.4,
+    2.15
+   ],
+   "1xBet.es": [
+    2.86,
+    3.38,
+    2.16
+   ],
+   "Versus.es": [
+    2.9,
+    3.3,
+    2.2
+   ],
+   "Betway": [
+    2.8,
+    3.3,
+    2.25
+   ],
+   "Retabet": [
+    2.87,
+    3.33,
+    2.22
+   ],
+   "Interwetten": [
+    2.9,
+    3.25,
+    2.25
+   ],
+   "Codere": [
+    2.8,
+    3.2,
+    2.2
+   ],
+   "888sport": [
+    2.8,
+    3.0,
+    2.25
+   ],
+   "Speedybet.es": [
+    2.85,
+    3.35,
+    2.08
+   ]
+  },
+  "14": {
+   "Sportium.es": [
+    2.5,
+    3.1,
+    2.6
+   ],
+   "Winamax.es": [
+    2.45,
+    3.2,
+    2.55
+   ],
+   "1xBet.es": [
+    2.52,
+    3.06,
+    2.51
+   ],
+   "Versus.es": [
+    2.5,
+    3.1,
+    2.65
+   ],
+   "Betway": [
+    2.5,
+    3.1,
+    2.63
+   ],
+   "Retabet": [
+    2.52,
+    3.13,
+    2.62
+   ],
+   "Interwetten": [
+    2.55,
+    3.05,
+    2.65
+   ],
+   "Codere": [
+    2.5,
+    3.0,
+    2.6
+   ],
+   "888sport": [
+    2.5,
+    2.8,
+    2.63
+   ],
+   "Speedybet.es": [
+    2.55,
+    3.0,
+    2.5
+   ]
+  }
+ },
+ "real_madrid": {
+  "bajas": [
+   "Raúl Asencio",
+   "Rodrygo"
+  ],
+  "sancionados": [
+   "Tchouaméni"
+  ],
+  "once_probable": [
+   "Courtois",
+   "Valverde",
+   "Konaté",
+   "Huijsen",
+   "Cucurella",
+   "Bernardo Silva",
+   "Camavinga",
+   "Güler",
+   "Bellingham",
+   "Vinicius Junior",
+   "Mbappé"
+  ]
+ },
+ "osasuna_bajas": [
+  "Bretones",
+  "Aitor Fernández",
+  "Moi Gómez",
+  "Yeboah"
+ ]
+}

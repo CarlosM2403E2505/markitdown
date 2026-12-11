@@ -984,7 +984,7 @@
    "defensa": null,
    "proximo": "Valencia F – Barcelona F",
    "proximo_n": 11,
-   "p_ganar_proximo": 0.8587,
+   "p_ganar_proximo": 0.8725,
    "bajas": null,
    "dudas": null,
    "elo": null
@@ -1007,7 +1007,7 @@
    "defensa": 57,
    "proximo": "Alavés F – Real Madrid F",
    "proximo_n": 12,
-   "p_ganar_proximo": 0.5998,
+   "p_ganar_proximo": 0.7322,
    "bajas": null,
    "dudas": null,
    "elo": null
@@ -1283,7 +1283,7 @@
    "defensa": 88,
    "proximo": "Alavés F – Real Madrid F",
    "proximo_n": 12,
-   "p_ganar_proximo": 0.1652,
+   "p_ganar_proximo": 0.1111,
    "bajas": null,
    "dudas": null,
    "elo": null
@@ -1329,7 +1329,7 @@
    "defensa": 119,
    "proximo": "Valencia F – Barcelona F",
    "proximo_n": 11,
-   "p_ganar_proximo": 0.0457,
+   "p_ganar_proximo": 0.0412,
    "bajas": null,
    "dudas": null,
    "elo": null

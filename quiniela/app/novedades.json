@@ -1071,6 +1071,14 @@
    "origen": "Mesa (diagnóstico)",
    "aporte": "J28 cerrada: 1 X X X 1 X 1 X 2 1 2 X 1 1, Pleno 2-1. Seis X con 2,95 esperadas (5 %): varianza, no método. Columnas con X obligatorias bajan P(≥13) y Pleno en las dos mitades. La J29 sigue con R17.",
    "cambia": "No"
+  },
+  {
+   "id": "j29-ligaf-bet365-1112",
+   "fecha": "2026-12-11 23:15",
+   "jornada": 29,
+   "origen": "Chrome de Carlos (Flashscore 8-10 casas Liga F, bet365 23:54) + mesa",
+   "aporte": "Liga F con 8-10 casas (B): Barça F 95 %, RM F 81 %, RS–Atlético 32/27/42, Espanyol–Sevilla 36/29/35. bet365 23:54: ningún movimiento de 4 puntos (máx. Betis −2,7), R11 no salta. Boleto: triples 1-6-8-14 iguales, 8 de las 39 sencillas cambian. P14 0,94 %, P13 6,9 %, P11 48 %. Pleno M-0 (31-33 %, M-1 20 %). Diversificar medido en 2.133 jornadas: no entra.",
+   "cambia": "Sí (8 sencillas)"
   }
  ]
 }
