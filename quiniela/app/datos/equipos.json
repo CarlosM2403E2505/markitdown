@@ -87,7 +87,7 @@
    "defensa": 93,
    "proximo": "Betis – Racing",
    "proximo_n": 4,
-   "p_ganar_proximo": 0.7871,
+   "p_ganar_proximo": 0.7508,
    "bajas": 1,
    "dudas": 1,
    "elo": null
@@ -110,7 +110,7 @@
    "defensa": 106,
    "proximo": "Real Sociedad – Getafe",
    "proximo_n": 7,
-   "p_ganar_proximo": 0.5418,
+   "p_ganar_proximo": 0.5437,
    "bajas": null,
    "dudas": null,
    "elo": null
@@ -225,7 +225,7 @@
    "defensa": 149,
    "proximo": "Betis – Racing",
    "proximo_n": 4,
-   "p_ganar_proximo": 0.0986,
+   "p_ganar_proximo": 0.1154,
    "bajas": 1,
    "dudas": null,
    "elo": null
@@ -271,7 +271,7 @@
    "defensa": 101,
    "proximo": "Levante – Alavés",
    "proximo_n": 1,
-   "p_ganar_proximo": 0.2787,
+   "p_ganar_proximo": 0.281,
    "bajas": null,
    "dudas": null,
    "elo": null
@@ -317,7 +317,7 @@
    "defensa": 87,
    "proximo": "Real Sociedad – Getafe",
    "proximo_n": 7,
-   "p_ganar_proximo": 0.1803,
+   "p_ganar_proximo": 0.1795,
    "bajas": 1,
    "dudas": null,
    "elo": null
@@ -386,7 +386,7 @@
    "defensa": 108,
    "proximo": "Levante – Alavés",
    "proximo_n": 1,
-   "p_ganar_proximo": 0.4351,
+   "p_ganar_proximo": 0.4336,
    "bajas": null,
    "dudas": null,
    "elo": null
