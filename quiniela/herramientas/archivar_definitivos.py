@@ -61,11 +61,17 @@ def filas_jornada(d):
     CORTE = 10
     res = {p["n"]: p.get("resultado") for p in d["partidos"]}
     pend = sum(1 for n in range(1, 15) if not res.get(n))
+    # Carlos 11/12: al día siguiente del último partido se vuelven a poner TODAS (registro con sus aciertos).
+    import datetime as _dt
+    _ult = d.get("ultimo_partido")
+    terminada = pend == 0 and _ult and _dt.date.today() > _dt.date.fromisoformat(_ult)
     vivas = [i for i, c in enumerate(cols)
-             if sum(1 for n in range(1, 15) if res.get(n) and res[n] in c[n - 1]) + pend >= CORTE]
+             if terminada or sum(1 for n in range(1, 15) if res.get(n) and res[n] in c[n - 1]) + pend >= CORTE]
     quitadas = [etiquetas[i] for i in range(len(cols)) if i not in vivas]
     cols, etiquetas = [cols[i] for i in vivas], [etiquetas[i] for i in vivas]
     nota_q = (f"Quitadas por no poder llegar a {CORTE} aciertos: {' '.join(quitadas)}" if quitadas else None)
+    if terminada:
+        nota_q = "Jornada terminada: todas las columnas, con sus aciertos (registro)"
     comun = {"jornada": j, "fechas": d.get("fechas"),
              "boleto": f'{boleto["tipo"]} · {boleto["apuestas"]} apuestas · ' + f'{boleto["coste"]:.2f}'.replace(".", ",").replace(",00", "") + ' €' + (" · sellado real" if real else ""),
              "coste_total": (real or {}).get("coste") or d.get("coste_total_previsto") or d.get("coste_jugado"), "n_sencillas": len(cols),
