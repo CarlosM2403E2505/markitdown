@@ -595,7 +595,7 @@
    "proximo_n": 10,
    "p_ganar_proximo": 0.1965,
    "bajas": null,
-   "dudas": null,
+   "dudas": 1,
    "elo": null
   },
   {
