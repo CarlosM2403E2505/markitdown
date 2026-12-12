@@ -1119,6 +1119,14 @@
    "origen": "LAE (loteriasyapuestas.es) vía Chrome de Carlos",
    "aporte": "% del público J29 (igual que Quiniela Lab). R13 sin empates: no cambia nada. Pleno: Madrid M 70 %, Osasuna 0 46 % → M-0 jugado ~32 % (prob. 31-33 %), M-1 ~32 % (prob. 20 %): M-0 sigue.",
    "cambia": "No"
+  },
+  {
+   "id": "j29-definitivo-1212",
+   "fecha": "2026-12-12 09:45",
+   "jornada": 29,
+   "origen": "Mesa (cierre) + Flashscore Liga F 10:40 pen.",
+   "aporte": "DEFINITIVO sin cambios: Liga F 9-11 casas, máx 3,6 pts (R11 no). P14 0,87 %, P13 6,4 %, P12 21,8 %, P11 46 %. Rehacer las 39 con la P nueva da 0,873 frente a 0,869 (empate). Pleno M-0. Madrid: Asencio y Mendy baja, Tchouaméni sancionado (ya contado).",
+   "cambia": "No"
   }
  ]
 }

@@ -6,7 +6,7 @@
  "primer_partido": "sáb 12/12 14:00",
  "definitivo": "sáb 12/12 11:45 (hora peninsular; 10:45 de Carlos)",
  "bote": null,
- "estado": "Provisional (martes 8/12)",
+ "estado": "definitivo",
  "presupuesto": 36,
  "lista": "quiniela15.com 8/12/2026 23:35 (B), cruzada con los listados de OddsPortal (B); falta la A de LAE",
  "datos_modelo": {
@@ -663,11 +663,11 @@
     0.9525
    ],
    "mercado": [
-    0.0045,
-    0.043,
-    0.9525
+    0.019,
+    0.059,
+    0.922
    ],
-   "mercado_fuente": "oddsportal.com listados Liga 2026-12-11 14:50 (cada casa por",
+   "mercado_fuente": "flashscore.es mediana 9-11 casas 2026-12-12 10:40 pen. (Chrome de Carlos)",
    "p_modelo": [
     0.0457,
     0.0956,
@@ -677,6 +677,11 @@
     10,
     9,
     81
+   ],
+   "mercado_ligaf_1112_2355": [
+    0.0045,
+    0.043,
+    0.9525
    ]
   },
   {
@@ -718,11 +723,11 @@
     0.8122
    ],
    "mercado": [
-    0.0643,
-    0.1235,
-    0.8122
+    0.085,
+    0.139,
+    0.776
    ],
-   "mercado_fuente": "oddsportal.com listados Liga 2026-12-11 14:50 (cada casa por",
+   "mercado_fuente": "flashscore.es mediana 9-11 casas 2026-12-12 10:40 pen. (Chrome de Carlos)",
    "p_modelo": [
     0.1652,
     0.235,
@@ -732,6 +737,11 @@
     11,
     11,
     78
+   ],
+   "mercado_ligaf_1112_2355": [
+    0.0643,
+    0.1235,
+    0.8122
    ]
   },
   {
@@ -773,11 +783,11 @@
     0.4162
    ],
    "mercado": [
-    0.3152,
-    0.2686,
-    0.4162
+    0.316,
+    0.269,
+    0.415
    ],
-   "mercado_fuente": "oddsportal.com listados Liga 2026-12-11 14:50 (cada casa por",
+   "mercado_fuente": "flashscore.es mediana 9-11 casas 2026-12-12 10:40 pen. (Chrome de Carlos)",
    "p_modelo": [
     0.3582,
     0.2381,
@@ -787,6 +797,11 @@
     21,
     25,
     54
+   ],
+   "mercado_ligaf_1112_2355": [
+    0.3152,
+    0.2686,
+    0.4162
    ]
   },
   {
@@ -828,11 +843,11 @@
     0.3468
    ],
    "mercado": [
-    0.3633,
-    0.2899,
-    0.3468
+    0.344,
+    0.285,
+    0.371
    ],
-   "mercado_fuente": "oddsportal.com listados Liga 2026-12-11 14:50 (cada casa por",
+   "mercado_fuente": "flashscore.es mediana 9-11 casas 2026-12-12 10:40 pen. (Chrome de Carlos)",
    "p_modelo": [
     0.3874,
     0.2811,
@@ -842,6 +857,11 @@
     57,
     26,
     17
+   ],
+   "mercado_ligaf_1112_2355": [
+    0.3633,
+    0.2899,
+    0.3468
    ]
   }
  ],
@@ -1654,7 +1674,8 @@
     57.533,
     81.757
    ]
-  }
+  },
+  "decision_1212_definitivo": "DEFINITIVO 12/12 09:45 UTC: Liga F 9-11 casas (Flashscore 10:40 pen.), máx 3,6 pts, R11 no. Con P nueva: vigente P14 0,869 P13 6,39 P12 21,8 P11 46,4; rehecho 0,873/6,40 (empate) → sin cambios. Pleno M-0."
  },
  "ultimo_partido": "2026-12-13",
  "coste_total_previsto": 36.0
