@@ -2901,9 +2901,9 @@
    "signo_boleto": "2",
    "riesgo": "Bajo",
    "veto": false,
-   "m1": 0.0466,
-   "mx": 0.0772,
-   "m2": 0.8762,
+   "m1": 0.079,
+   "mx": 0.118,
+   "m2": 0.803,
    "resultado": null,
    "acierto_boleto": null
   },
