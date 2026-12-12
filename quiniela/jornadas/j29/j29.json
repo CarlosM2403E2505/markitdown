@@ -44,8 +44,8 @@
    },
    "publico": [
     31,
-    33,
-    36
+    34,
+    35
    ],
    "mercado_apertura": [
     0.3596,
@@ -105,9 +105,9 @@
     "Visit marca": 0.6644
    },
    "publico": [
-    76,
-    16,
-    8
+    78,
+    15,
+    7
    ],
    "mercado_apertura": [
     0.5919,
@@ -167,9 +167,9 @@
     "Visit marca": 0.97
    },
    "publico": [
-    6,
-    6,
-    88
+    5,
+    4,
+    91
    ],
    "mercado_apertura": [
     0.0552,
@@ -229,9 +229,9 @@
     "Visit marca": 0.6781
    },
    "publico": [
-    76,
-    16,
-    8
+    79,
+    14,
+    7
    ],
    "mercado_apertura": [
     0.6963,
@@ -291,9 +291,9 @@
     "Visit marca": 0.5611
    },
    "publico": [
-    79,
-    13,
-    8
+    82,
+    12,
+    6
    ],
    "mercado_apertura": [
     0.73,
@@ -351,9 +351,9 @@
     "Visit marca": 0.7503
    },
    "publico": [
-    26,
+    25,
     34,
-    40
+    41
    ],
    "mercado_apertura": [
     0.2973,
@@ -411,9 +411,9 @@
     "Visit marca": 0.6048
    },
    "publico": [
-    72,
-    18,
-    10
+    75,
+    17,
+    8
    ],
    "mercado_apertura": [
     0.6109,
@@ -471,8 +471,8 @@
     "Visit marca": 0.7678
    },
    "publico": [
-    40,
-    33,
+    39,
+    34,
     27
    ],
    "mercado_apertura": [
@@ -531,9 +531,9 @@
     "Visit marca": 0.8138
    },
    "publico": [
-    28,
+    27,
     30,
-    42
+    43
    ],
    "mercado_apertura": [
     0.3388,
@@ -591,9 +591,9 @@
     "Visit marca": 0.5324
    },
    "publico": [
-    58,
+    60,
     27,
-    15
+    13
    ],
    "mercado_apertura": [
     0.6034,
@@ -653,9 +653,9 @@
     "Visit marca": 0.98
    },
    "publico": [
-    7,
-    6,
-    87
+    5,
+    4,
+    91
    ],
    "mercado_oddsportal": [
     0.0045,
@@ -713,9 +713,9 @@
     "Visit marca": 0.852
    },
    "publico": [
+    5,
     8,
-    9,
-    83
+    87
    ],
    "mercado_oddsportal": [
     0.0643,
@@ -773,9 +773,9 @@
     "Visit marca": 0.8185
    },
    "publico": [
-    19,
-    26,
-    55
+    17,
+    25,
+    58
    ],
    "mercado_oddsportal": [
     0.3152,
@@ -980,17 +980,17 @@
   "publico": {
    "local": {
     "0": 2,
-    "1": 7,
-    "2": 21,
-    "M": 70
+    "1": 5,
+    "2": 19,
+    "M": 74
    },
    "visitante": {
     "0": 46,
-    "1": 45,
-    "2": 7,
+    "1": 46,
+    "2": 6,
     "M": 2
    },
-   "leido": "LAE vía Chrome de Carlos, 12/12 ~01:20 pen."
+   "leido": "LAE vía Chrome de Carlos, 12/12 ~10:40 pen."
   }
  },
  "sueltas": [
