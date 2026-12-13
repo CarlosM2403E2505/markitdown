@@ -312,6 +312,16 @@
    "resultado": "Infrajugados: 13 aciertos con 19,4 esperados (−1,7σ; mitades 6/8,1 y 7/11,3). Sobrejugados: 42 con 37,3 (+1,1σ). Los infrajugados salen MENOS que su probabilidad en las dos mitades, al revés de lo que dice la web («tiene valor»). Muestra pequeña: no significativo. Sin datos de premios por partido no se mide el premio por euro.",
    "entra": "No. Ni P(≥13) ni Pleno mejoran; el % del público sigue solo como desempate R13. Su acierto publicado está inflado (cuenta triples). Re-medir si aparece un archivo más largo con % del público.",
    "script": "herramientas/quinielalab_archivo.py"
+  },
+  {
+   "id": "primer-gol-remontada-1312",
+   "fecha": "2026-12-13 03:00",
+   "jornada": "29",
+   "medicion": "Carlos: quién tiene más probabilidad de marcar primero y de remontar. ¿La tasa de cada equipo (ir ganando al descanso; no perder yendo perdiendo al descanso), con sus partidos anteriores de la temporada, mejora el 1X2 de las casas de cierre?",
+   "muestra": "22.934 partidos, 11 ligas 2019/20-2026/27 (football-data, cuotas de cierre), equipos con 8+ partidos previos; ajuste en una mitad, prueba en la otra",
+   "resultado": "Primer gol: log-loss mejora 0,00026 y 0,00002 (prácticamente cero). Remontada: 0,00000 y −0,00011 (empeora). Las casas ya lo tienen en el precio. Primer gol J29 (desde xG de las casas): Atlético 72-24, RS 58-34, Mallorca 58-31, Madrid 77-21; Depor-Athletic 43-50, Granada-Girona 42-51, Córdoba-Castellón 45-51, RS F-Atlético F 46-50, Espanyol F-Sevilla F 47-41.",
+   "entra": "No. Remontada empeora en una mitad; primer gol no se distingue de cero.",
+   "script": "modelo/primer_gol_remontada.py"
   }
  ]
 }
