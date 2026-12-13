@@ -537,8 +537,21 @@
   "Cuotas de los 11 de Copa (bet365 aún no las publica salvo Zaragoza–Barça en OddsPortal): al llegar, tramo de Copa por cuota y R5b",
   "Lista oficial A de LAE (hoy quiniela15, B)",
   "% LAE (Chrome)",
-  "Bajas de 8 modestos y 6 de Conference sin dato; convocatorias de Copa (rotaciones)",
-  "R19 en los de Conference (último partido de cada uno con su cuota)",
-  "R14 urgencia en Conference (última jornada de la fase de liga)"
- ]
+  "Bajas de 8 modestos y 6 de Conference sin dato; convocatorias de Copa (rotaciones)"
+ ],
+ "r14_r19_1312": {
+  "leido": "SofaScore 13/12 21:10 UTC (B): clasificación Conference tras J5 y último partido de cada equipo",
+  "clasificacion": {
+   "Brighton": "5.º 11 pts",
+   "Atalanta": "6.º 10",
+   "Brann": "9.º 10",
+   "Ajax": "10.º 9",
+   "Panathinaikos": "11.º 9",
+   "Gent": "18.º 8",
+   "Mjällby": "20.º 7",
+   "Getafe": "25.º 4 (fuera del top 24)"
+  },
+  "R14": "No aplica: los 8 equipos siguen vivos (top 8, 9-24 o eliminación); entre dos vivos la urgencia no se toca (medido, 770 partidos)",
+  "R19": "No aplica: últimos partidos Pana ganó en PAOK como favorito (2,45 = 39 %), Brighton 2-1 Everton, Atalanta 6-1 Riga, Ajax 2-1 Cambuur (favoritos); Mjällby, Brann y Getafe perdieron, Gent empató"
+ }
 }
