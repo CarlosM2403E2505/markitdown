@@ -441,7 +441,7 @@
  "boleto_mesa": {
   "reglas": "herramientas/boleto_r17.py (R17 + R10 + R18; R5b/R11/R12/R16/R19 en reglas_mesa.probabilidades)",
   "probabilidad": "casas en 4 partidos, mesa en el resto",
-  "formato": "Reducida 1 (4 triples: 9, 10, 12, 14) + 15 sencillas top",
+  "formato": "Reducida 1 (4 triples: 9, 10, 12, 14) + 15 sencillas top (3 con sorpresa del modesto en Copa)",
   "apuestas": 24,
   "coste": 18.0,
   "columnas": [
@@ -466,9 +466,9 @@
    "2221222212221X",
    "2221222222221X",
    "22212222112212",
-   "22212222112X12",
-   "22212222112X1X",
-   "22212222212X12"
+   "12212222122211",
+   "22112222122211",
+   "22212122122211"
   ],
   "pleno": "M-0",
   "triples": [
@@ -504,16 +504,16 @@
     "2221222212221X",
     "2221222222221X",
     "22212222112212",
-    "22212222112X12",
-    "22212222112X1X",
-    "22212222212X12"
+    "12212222122211",
+    "22112222122211",
+    "22212122122211"
    ]
   ],
-  "p14": 0.040428,
-  "p13": 0.196,
-  "p12": 0.4643,
-  "p11": 0.7294,
-  "p10": 0.8998,
+  "p14": 0.043568,
+  "p13": 0.2038,
+  "p12": 0.4723,
+  "p11": 0.7345,
+  "p10": 0.9013,
   "r18": {
    "abiertos": [
     9,
@@ -531,7 +531,38 @@
    "p12": 0.4529,
    "p11": 0.6966,
    "p10": 0.8672
-  }
+  },
+  "anterior_sin_sorpresa_1312": {
+   "columnas": [
+    "22212222112111",
+    "222122221X2X1X",
+    "22212222122212",
+    "22212222X12X12",
+    "22212222XX2211",
+    "22212222X2211X",
+    "2221222221221X",
+    "222122222X2112",
+    "22212222222X11",
+    "22212222122211",
+    "22212222222211",
+    "22212222112211",
+    "22212222212211",
+    "22212222122X11",
+    "22222222122211",
+    "22212222122111",
+    "22222222222211",
+    "22212222222111",
+    "2221222212221X",
+    "2221222222221X",
+    "22212222112212",
+    "22212222112X12",
+    "22212222112X1X",
+    "22212222212X12"
+   ],
+   "p14": 0.040428,
+   "p13": 0.196
+  },
+  "decision_1312_sorpresa": "Carlos 13/12 21:10 UTC «en los de copa trata de mantener 1 que otra sorpresa». Medido (300k, jornadas/j30/sorpresa_copa_1312.py): las 3 últimas sencillas pasan a llevar el 1 del modesto en Antequera, Cartagena y R. Majadahonda (tramo 65-80 %, 17,7 % cada uno; empatan, cuando haya cuotas van los 3 modestos con más opciones). P14 4,04→4,36 %, P13 19,60→20,38 %, P12 46,4→47,2 %. Con 5 sorpresas ya baja P13 (20,16). R10 y R18 se cumplen."
  },
  "pendientes": [
   "Cuotas de los 11 de Copa (bet365 aún no las publica salvo Zaragoza–Barça en OddsPortal): al llegar, tramo de Copa por cuota y R5b",

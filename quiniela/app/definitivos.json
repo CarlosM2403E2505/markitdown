@@ -8,7 +8,7 @@
    "n_sencillas": 15,
    "etiquetas": "C1 C2 C3 C4 C5 C6 C7 C8 C9 C10 C11 C12 C13 C14 C15",
    "titulo_sencillas": null,
-   "nota": "PROVISIONAL dom 13/12 22:10 pen. · Copa sin cuotas aún (histórico de Copa a 120'); definitivo mar 15/12 18:45 pen.",
+   "nota": "PROVISIONAL dom 13/12 22:25 pen. · Copa sin cuotas aún (histórico de Copa a 120'); 3 sencillas con sorpresa del modesto; definitivo mar 15/12 18:45 pen.",
    "quitadas": "",
    "id": "j30-01",
    "n": 1,
@@ -16,7 +16,7 @@
    "casas": "sin dato",
    "mesa": "18 · 13 · 70",
    "signos_boleto": "2",
-   "sencillas": "2 2 2 2 2 2 2 2 2 2 2 2 2 2 2",
+   "sencillas": "2 2 2 2 2 2 2 2 2 2 2 2 1 2 2",
    "resultado": null
   },
   {
@@ -54,7 +54,7 @@
    "casas": "sin dato",
    "mesa": "18 · 13 · 70",
    "signos_boleto": "2",
-   "sencillas": "2 2 2 2 2 2 2 2 2 2 2 2 2 2 2",
+   "sencillas": "2 2 2 2 2 2 2 2 2 2 2 2 2 1 2",
    "resultado": null
   },
   {
@@ -111,7 +111,7 @@
    "casas": "sin dato",
    "mesa": "18 · 13 · 70",
    "signos_boleto": "2",
-   "sencillas": "2 2 2 2 2 2 2 2 2 2 2 2 2 2 2",
+   "sencillas": "2 2 2 2 2 2 2 2 2 2 2 2 2 2 1",
    "resultado": null
   },
   {
@@ -168,7 +168,7 @@
    "casas": "sin dato",
    "mesa": "44 · 14 · 42",
    "signos_boleto": "1X2",
-   "sencillas": "1 2 1 1 2 2 1 2 1 1 1 2 1 2 1",
+   "sencillas": "1 2 1 1 2 2 1 2 1 1 1 2 1 1 1",
    "resultado": null
   },
   {
@@ -187,7 +187,7 @@
    "casas": "sin dato",
    "mesa": "30 · 13 · 57",
    "signos_boleto": "1X2",
-   "sencillas": "2 2 2 1 2 1 2 2 2 1 2 2 1 1 1",
+   "sencillas": "2 2 2 1 2 1 2 2 2 1 2 2 2 2 2",
    "resultado": null
   },
   {
@@ -225,7 +225,7 @@
    "casas": "23 · 25 · 51",
    "mesa": "17 · 21 · 63",
    "signos_boleto": "1X2",
-   "sencillas": "2 2 2 2 2 2 2 2 X 2 1 1 X X X",
+   "sencillas": "2 2 2 2 2 2 2 2 X 2 1 1 2 2 2",
    "resultado": null
   },
   {
@@ -263,7 +263,7 @@
    "casas": "56 · 22 · 22",
    "mesa": "48 · 23 · 30",
    "signos_boleto": "1X2",
-   "sencillas": "1 1 X 1 X 1 1 1 1 2 1 1 2 2 X",
+   "sencillas": "1 1 X 1 X 1 1 1 1 2 1 1 1 1 1",
    "resultado": null
   },
   {
@@ -299,9 +299,9 @@
    "n": 16,
    "partido": "Acierto esperado por la mesa (%)",
    "casas": "",
-   "mesa": "media 62,1 · mejor 64,9",
+   "mesa": "media 62,6 · mejor 64,9",
    "signos_boleto": "77",
-   "sencillas": "65 65 63 63 63 63 62 62 62 62 62 62 59 59 59",
+   "sencillas": "65 65 63 63 63 63 62 62 62 62 62 62 61 61 61",
    "resultado": null
   },
   {
