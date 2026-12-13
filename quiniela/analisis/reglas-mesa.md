@@ -87,5 +87,5 @@ En las sencillas que acompañan a la reducida, en cada partido abierto (máximo 
 ## R19 · Tras ganar una sorpresa (13/12/2026, estudio X de la J29)
 Si un equipo ganó su último partido con menos de un 30 % según las casas, en el siguiente partido su victoria se multiplica por 0,96 y la diferencia pasa a la X. Medido en 15.675 partidos de Primera y Segunda 2005-2026, dos mitades: gana 2,5 y 2,3 puntos menos que su precio, X +2,1 y +1,4; log-loss +0,0007 y +0,0007 (±0,0011), k = 0,04 en las dos. Efecto pequeño: se vigila en control_reglas. Entra desde la J30: codificada en `reglas_mesa.r19` (campo `r19` = '1'/'2' en el partido). `analisis/x-sorpresas-j29.md`, `modelo/x_sorpresas_j29/`.
 
-## R20 · X en partidos igualados con pocos goles (13/12/2026, desde la J30)
+## R20 · X en partidos igualados con pocos goles (13/12/2026, desde la J30) — codificada en reglas_mesa.r20 (campo `menos25`)
 Con cuota: si |P(1) − P(2)| < 0,10 y P(menos de 2,5) ≥ 0,55, la X se multiplica por 1,08 (se resta del 1 y del 2 en proporción). 15.205 partidos de Liga: X real 32,3/35,0 % frente a 30,4/32,0 % dada; mismo corte elegido en las dos mitades, +0,0018/+0,0007; en columnas, ≥13 y ≥12 suben en las dos mitades. `analisis/x-colocacion-1312.md`.

@@ -295,13 +295,20 @@ def probabilidades(partidos, casas=True):
                 m = [m[0], m[1] * 0.82, m[2]]; m = [v / sum(m) for v in m]
             if R16 and x.get("competicion") in ("Champions", "Europa League", "Conference League"):
                 f = 0 if m[0] >= m[2] else 2; m = list(m); m[f] *= math.exp(R16_ALFA); m = [v / sum(m) for v in m]
-            out.append(r19(x, m))
+            out.append(r19(x, r20(x, m)))
         else:
             out.append(r19(x, x["p"]))
     return out
 
 
 R19 = True  # 13/12/2026 (analisis/x-sorpresas-j29.md): 15.675 partidos, dos mitades, k = 0,04 en las dos
+R20 = True  # 13/12/2026 (analisis/x-colocacion-1312.md): 15.205 partidos de Liga, mismo corte en las dos mitades
+def r20(x, m):
+    """R20: con cuota, |P1 − P2| < 0,10 y P(menos de 2,5) ≥ 0,55 (campo 'menos25', casas sin margen) → X ×1,08, restada del 1 y del 2 en proporción. Sin el dato no se aplica."""
+    u = x.get("menos25")
+    if not R20 or u is None or abs(m[0] - m[2]) >= 0.10 or u < 0.55: return m
+    x2 = min(m[1] * 1.08, 0.99); r = (1 - x2) / (m[0] + m[2]); return [m[0] * r, x2, m[2] * r]
+
 def r19(x, p):
     """R19: equipo que ganó su último partido con < 30 % de las casas → su victoria ×0,96 y la diferencia pasa a la X (campo 'r19': '1' o '2')."""
     s = x.get("r19")
