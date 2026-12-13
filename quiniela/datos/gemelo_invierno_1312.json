@@ -1,0 +1,163 @@
+{
+ "logit": {
+  "gemelo (rendimiento futuro de los 10 más parecidos frente a la cuota)": [
+   {
+    "prueba": "2017→2026",
+    "n": 5675,
+    "mejora": -0.00019,
+    "ee": 0.00019
+   },
+   {
+    "prueba": "2007→2017",
+    "n": 5674,
+    "mejora": -0.00068,
+    "ee": 0.00044
+   }
+  ],
+  "gemelo, diferencia local−visitante": [
+   {
+    "prueba": "2017→2026",
+    "n": 5675,
+    "mejora": -0.0002,
+    "ee": 0.00018
+   },
+   {
+    "prueba": "2007→2017",
+    "n": 5674,
+    "mejora": -0.00016,
+    "ee": 0.00011
+   }
+  ],
+  "rendimiento propio frente a la cuota hasta hoy (control)": [
+   {
+    "prueba": "2017→2026",
+    "n": 5675,
+    "mejora": -0.00154,
+    "ee": 0.00074
+   },
+   {
+    "prueba": "2007→2017",
+    "n": 5674,
+    "mejora": -7e-05,
+    "ee": 5e-05
+   }
+  ]
+ },
+ "tramos_gemelo": {
+  "gemelo rinde ≥+0,25 pts/partido": [
+   {
+    "mitad": "2007→2017",
+    "n": 235,
+    "pts_sobre_cuota": -0.03,
+    "ee": 0.078
+   },
+   {
+    "mitad": "2017→2026",
+    "n": 212,
+    "pts_sobre_cuota": -0.092,
+    "ee": 0.08
+   }
+  ],
+  "gemelo rinde ≤−0,25 pts/partido": [
+   {
+    "mitad": "2007→2017",
+    "n": 174,
+    "pts_sobre_cuota": -0.075,
+    "ee": 0.092
+   },
+   {
+    "mitad": "2017→2026",
+    "n": 170,
+    "pts_sobre_cuota": 0.009,
+    "ee": 0.097
+   }
+  ]
+ },
+ "invierno": {
+  "abajo (<1,1) · invierno (dic-feb)": [
+   {
+    "mitad": "2007→2017",
+    "n": 1384,
+    "pts_sobre_cuota": 0.026,
+    "ee": 0.032
+   },
+   {
+    "mitad": "2017→2026",
+    "n": 1235,
+    "pts_sobre_cuota": -0.021,
+    "ee": 0.033
+   }
+  ],
+  "abajo (<1,1) · resto": [
+   {
+    "mitad": "2007→2017",
+    "n": 1655,
+    "pts_sobre_cuota": 0.058,
+    "ee": 0.029
+   },
+   {
+    "mitad": "2017→2026",
+    "n": 1889,
+    "pts_sobre_cuota": -0.013,
+    "ee": 0.027
+   }
+  ],
+  "arriba (≥1,7 pts/partido) · invierno (dic-feb)": [
+   {
+    "mitad": "2007→2017",
+    "n": 917,
+    "pts_sobre_cuota": 0.068,
+    "ee": 0.039
+   },
+   {
+    "mitad": "2017→2026",
+    "n": 879,
+    "pts_sobre_cuota": -0.016,
+    "ee": 0.04
+   }
+  ],
+  "arriba (≥1,7 pts/partido) · resto": [
+   {
+    "mitad": "2007→2017",
+    "n": 1173,
+    "pts_sobre_cuota": -0.007,
+    "ee": 0.035
+   },
+   {
+    "mitad": "2017→2026",
+    "n": 1369,
+    "pts_sobre_cuota": 0.057,
+    "ee": 0.031
+   }
+  ],
+  "medio · invierno (dic-feb)": [
+   {
+    "mitad": "2007→2017",
+    "n": 2585,
+    "pts_sobre_cuota": -0.036,
+    "ee": 0.024
+   },
+   {
+    "mitad": "2017→2026",
+    "n": 2332,
+    "pts_sobre_cuota": 0.004,
+    "ee": 0.024
+   }
+  ],
+  "medio · resto": [
+   {
+    "mitad": "2007→2017",
+    "n": 3634,
+    "pts_sobre_cuota": -0.018,
+    "ee": 0.02
+   },
+   {
+    "mitad": "2017→2026",
+    "n": 3646,
+    "pts_sobre_cuota": -0.014,
+    "ee": 0.02
+   }
+  ]
+ },
+ "partidos": 11349
+}

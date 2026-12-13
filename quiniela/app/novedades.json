@@ -1175,6 +1175,14 @@
    "origen": "Petición de Carlos (sorpresas en Copa)",
    "aporte": "3 sencillas llevan el 1 del modesto (Antequera, Cartagena, R. Majadahonda). Medido: P14 4,04→4,36 %, P13 19,6→20,4 %. Con 5 ya baja. R10 y R18 se cumplen. Encargo J30 añadido a Encargos.",
    "cambia": "Sí"
+  },
+  {
+   "id": "gemelo-invierno-1312",
+   "fecha": "2026-12-13 22:45",
+   "jornada": 29,
+   "origen": "Medición idea de Carlos",
+   "aporte": "Equipo gemelo de temporadas anteriores y bajón de invierno medidos en 11.349 partidos: ninguno mejora la cuota de cierre en las dos mitades. No entra.",
+   "cambia": "No"
   }
  ]
 }

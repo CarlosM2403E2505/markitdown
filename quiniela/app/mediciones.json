@@ -352,6 +352,16 @@
    "resultado": "J22-J29: 26 X reales / 24,9 esperadas; nuestras columnas J28-J29 0,4-0,6 X frente a ~3. Público: sobrejuega al favorito (59 vs 54), la X casi igual (Liga) o más (Europa 22,2 vs 21,1). Premio 14 por X: Liga ×1,67/×1,61, Europa ×2,33/×1,97. Con 5-6 X en Liga hubo 14 en el 58-67 % de las jornadas. Más X (×1,3): premio esperado 0,116→0,099 y 0,114→0,092 por €, P14 −19 %, ≥13 0,31/0,93 vs 1,56/0,78.",
    "entra": "NO: más X baja premio y P(14) en las dos mitades. Europa sin muestra de % público para medir premio (pendiente). Siguen R18 y R19 desde la J30.",
    "script": "modelo/x_liga_europa_1312/"
+  },
+  {
+   "id": "gemelo-invierno-1312",
+   "fecha": "2026-12-13 22:45",
+   "jornada": "29",
+   "medicion": "Idea de Carlos 13/12: «equipo gemelo» (el Racing como el Espanyol del año pasado, el Betis como el Getafe): los 10 equipos más parecidos de temporadas anteriores (goles, tiros a puerta, puntos y rendimiento sobre la cuota, misma jornada) y cómo siguieron. Y bajón de invierno (dic-feb) por tipo de equipo.",
+   "muestra": "11.349 partidos de Primera y Segunda 2007-2026 (football-data, cuota de cierre), dos mitades",
+   "resultado": "Gemelo −0,0007/−0,0002 de log-loss (empeora); gemelo muy bueno −0,03/−0,09 pts sobre la cuota. Betis hoy = Getafe 12-13, pero sus gemelos siguieron −0,16/+0,81/+0,28. Invierno: arriba +0,07/−0,02, medio −0,04/0,00, abajo +0,03/−0,02 (cambia de signo, dentro del error).",
+   "entra": "NO. Ni el gemelo ni el invierno anticipan nada sobre la cuota de cierre.",
+   "script": "modelo/gemelo_1312/"
   }
  ]
 }
