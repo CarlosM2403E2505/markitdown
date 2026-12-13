@@ -342,6 +342,16 @@
    "resultado": "Jornada anterior +0,0002/+0,0002 (ruido). Tras ganar con <30 %: gana 2,5/2,3 pts menos que su precio, X +2,1/+1,4; ajuste ×0,96 a la X, +0,0007/+0,0007 ± 0,0011 (k=0,04 igual en las dos). Estilo goles −0,0007/0,0000; tiros a puerta −0,0008/+0,0002; empatadores 0/0; bestia negra 0/0 (el favorito gana MÁS que su precio: 52,0 vs 48,4). Simeone–Valencia en Liga desde 2012: 18-8-3, 62 pts frente a 53,8 esperados. J29: P(≥6 X) era 4,6 %.",
    "entra": "Solo R19 (tras ganar una sorpresa, victoria ×0,96 hacia la X; mejora en las dos mitades, efecto pequeño, a controlar), desde la J30. El resto NO.",
    "script": "modelo/x_sorpresas_j29/"
+  },
+  {
+   "id": "x-liga-europa-1312",
+   "fecha": "2026-12-13 22:30",
+   "jornada": "29",
+   "medicion": "Carlos 13/12: «el público y nosotros infravaloramos la X; con más de 4 X nadie gana el Pleno». X reales frente a esperadas y frente a las de nuestras columnas (J24-J29), % público frente a casas, premio LAE por cada X, y premio esperado por euro de columnas con más X, por separado en Liga y Europa.",
+   "muestra": "609 jornadas LAE oficiales 2018-2026; 48 partidos de Liga y 14 europeos con cuota y % LAE; 1.285 bloques de 14 partidos de Liga 2005-2027 con cuota de cierre, 24 columnas, dos mitades",
+   "resultado": "J22-J29: 26 X reales / 24,9 esperadas; nuestras columnas J28-J29 0,4-0,6 X frente a ~3. Público: sobrejuega al favorito (59 vs 54), la X casi igual (Liga) o más (Europa 22,2 vs 21,1). Premio 14 por X: Liga ×1,67/×1,61, Europa ×2,33/×1,97. Con 5-6 X en Liga hubo 14 en el 58-67 % de las jornadas. Más X (×1,3): premio esperado 0,116→0,099 y 0,114→0,092 por €, P14 −19 %, ≥13 0,31/0,93 vs 1,56/0,78.",
+   "entra": "NO: más X baja premio y P(14) en las dos mitades. Europa sin muestra de % público para medir premio (pendiente). Siguen R18 y R19 desde la J30.",
+   "script": "modelo/x_liga_europa_1312/"
   }
  ]
 }
