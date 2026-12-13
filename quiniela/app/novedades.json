@@ -1151,6 +1151,14 @@
    "origen": "Estudio X J29",
    "aporte": "Por qué salieron las X de la J29, partido a partido (ESPN) y 6 hipótesis medidas en 15.675 partidos. Solo entra R19 (tras ganar una sorpresa, victoria ×0,96 hacia la X) desde la J30.",
    "cambia": "No"
+  },
+  {
+   "id": "j30-provisional-1312",
+   "fecha": "2026-12-13 22:10",
+   "jornada": 30,
+   "origen": "Mesa J30 (apertura)",
+   "aporte": "J30 abierta: 11 de Copa (cuenta la prórroga) + 3 de Conference, Pleno Ajax–Getafe. Provisional 18 €: Reducida 1 (triples 9, 10, 12, 14) + 15 sencillas (R17, R10, R18). P(≥13) 19,6 %, P(14) 4,0 %, Pleno M-0 (casas 12,2 %). Copa sin cuotas aún. R18 y R19 codificadas.",
+   "cambia": "Sí"
   }
  ]
 }
