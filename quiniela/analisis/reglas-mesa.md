@@ -83,3 +83,6 @@ Las columnas de la 9 a la 16 rinden el 57 % de lo que rinden las 8 primeras. Las
 
 ## R18 · Tope del 60 % por signo en los partidos abiertos (Carlos, 13/12/2026, desde la J30)
 En las sencillas que acompañan a la reducida, en cada partido abierto (máximo < 62 %) ningún signo puede ir en más del 60 % de esas sencillas. Se rellenan en orden de probabilidad conjunta saltando las que superan el tope (función `tope_signo` en `modelo/autopsia_j30_muestreo.py`, frac=0,60). Medido en 2.133 bloques: P(≥13) 3,19 % frente a 3,14 % (3,10/3,28 frente a 3,10/3,19), 14 reales iguales (9), P14 −0,4 %. Neutro: entra por decisión de Carlos (diversificar en los abiertos). Muestreo aleatorio de columnas medido y descartado (P13 1,36 %).
+
+## R19 · Tras ganar una sorpresa (13/12/2026, estudio X de la J29)
+Si un equipo ganó su último partido con menos de un 30 % según las casas, en el siguiente partido su victoria se multiplica por 0,96 y la diferencia pasa a la X. Medido en 15.675 partidos de Primera y Segunda 2005-2026, dos mitades: gana 2,5 y 2,3 puntos menos que su precio, X +2,1 y +1,4; log-loss +0,0007 y +0,0007 (±0,0011), k = 0,04 en las dos. Efecto pequeño: se vigila en control_reglas. Entra desde la J30 (falta codificarlo en reglas_mesa.probabilidades). `analisis/x-sorpresas-j29.md`, `modelo/x_sorpresas_j29/`.

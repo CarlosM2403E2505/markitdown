@@ -1,0 +1,491 @@
+{
+ "fuente": "football-data.co.uk SP1+SP2 2005-2026 (B) + ESPN API (J29)",
+ "muestra": 15675,
+ "mitades": [
+  "2005/06-2015/16",
+  "2016/17-2026/27"
+ ],
+ "logit_mejora_logloss": {
+  "H_ultimo_resultado": [
+   {
+    "n_ajuste": 8106,
+    "n_prueba": 7569,
+    "ll_casas": 0.99903,
+    "ll_recal": 0.99755,
+    "ll_factor": 0.99735,
+    "mejora": 0.00019,
+    "ee": 0.00029
+   },
+   {
+    "n_ajuste": 7569,
+    "n_prueba": 8106,
+    "ll_casas": 1.00144,
+    "ll_recal": 1.00091,
+    "ll_factor": 1.00071,
+    "mejora": 0.0002,
+    "ee": 0.00028
+   }
+  ],
+  "H_estilo_goles": [
+   {
+    "n_ajuste": 8106,
+    "n_prueba": 7569,
+    "ll_casas": 0.99903,
+    "ll_recal": 0.99755,
+    "ll_factor": 0.9982,
+    "mejora": -0.00065,
+    "ee": 0.00058
+   },
+   {
+    "n_ajuste": 7569,
+    "n_prueba": 8106,
+    "ll_casas": 1.00144,
+    "ll_recal": 1.00091,
+    "ll_factor": 1.00092,
+    "mejora": -1e-05,
+    "ee": 0.00035
+   }
+  ],
+  "H_estilo_tiros_puerta": [
+   {
+    "n_ajuste": 3629,
+    "n_prueba": 7162,
+    "ll_casas": 0.99654,
+    "ll_recal": 0.99636,
+    "ll_factor": 0.9971,
+    "mejora": -0.00075,
+    "ee": 0.001
+   },
+   {
+    "n_ajuste": 7162,
+    "n_prueba": 3629,
+    "ll_casas": 0.95895,
+    "ll_recal": 0.95906,
+    "ll_factor": 0.95891,
+    "mejora": 0.00015,
+    "ee": 0.00088
+   }
+  ],
+  "H_tendencia_empate": [
+   {
+    "n_ajuste": 8106,
+    "n_prueba": 7569,
+    "ll_casas": 0.99903,
+    "ll_recal": 0.99755,
+    "ll_factor": 0.99756,
+    "mejora": -2e-05,
+    "ee": 0.0001
+   },
+   {
+    "n_ajuste": 7569,
+    "n_prueba": 8106,
+    "ll_casas": 1.00144,
+    "ll_recal": 1.00091,
+    "ll_factor": 1.00094,
+    "mejora": -3e-05,
+    "ee": 0.00011
+   }
+  ],
+  "H_bestia_negra_h2h_vs_cuota": [
+   {
+    "n_ajuste": 8106,
+    "n_prueba": 7569,
+    "ll_casas": 0.99903,
+    "ll_recal": 0.99755,
+    "ll_factor": 0.99757,
+    "mejora": -3e-05,
+    "ee": 0.00019
+   },
+   {
+    "n_ajuste": 7569,
+    "n_prueba": 8106,
+    "ll_casas": 1.00144,
+    "ll_recal": 1.00091,
+    "ll_factor": 1.00091,
+    "mejora": -0.0,
+    "ee": 0.00016
+   }
+  ],
+  "H_sorpresa_previa": [
+   {
+    "n_ajuste": 8106,
+    "n_prueba": 7569,
+    "ll_casas": 0.99903,
+    "ll_recal": 0.99755,
+    "ll_factor": 0.99785,
+    "mejora": -0.0003,
+    "ee": 0.00043
+   },
+   {
+    "n_ajuste": 7569,
+    "n_prueba": 8106,
+    "ll_casas": 1.00144,
+    "ll_recal": 1.00091,
+    "ll_factor": 1.00063,
+    "mejora": 0.00028,
+    "ee": 0.0002
+   }
+  ],
+  "H_todo": [
+   {
+    "n_ajuste": 8106,
+    "n_prueba": 7569,
+    "ll_casas": 0.99903,
+    "ll_recal": 0.99755,
+    "ll_factor": 0.99817,
+    "mejora": -0.00062,
+    "ee": 0.00071
+   },
+   {
+    "n_ajuste": 7569,
+    "n_prueba": 8106,
+    "ll_casas": 1.00144,
+    "ll_recal": 1.00091,
+    "ll_factor": 1.00075,
+    "mejora": 0.00015,
+    "ee": 0.0005
+   }
+  ]
+ },
+ "tramos": {
+  "favorito ganó la jornada anterior": [
+   {
+    "mitad": "2005-16",
+    "n": 2878,
+    "gana_fav_cuota": 51.6,
+    "gana_fav_real": 52.3,
+    "x_cuota": 26.2,
+    "x_real": 26.3,
+    "ee_pts": 0.9
+   },
+   {
+    "mitad": "2016-27",
+    "n": 2792,
+    "gana_fav_cuota": 50.4,
+    "gana_fav_real": 51.8,
+    "x_cuota": 27.0,
+    "x_real": 27.0,
+    "ee_pts": 0.9
+   }
+  ],
+  "rival empató la anterior": [
+   {
+    "mitad": "2005-16",
+    "n": 2221,
+    "gana_fav_cuota": 48.8,
+    "gana_fav_real": 50.5,
+    "x_cuota": 27.5,
+    "x_real": 26.4,
+    "ee_pts": 1.1
+   },
+   {
+    "mitad": "2016-27",
+    "n": 2192,
+    "gana_fav_cuota": 48.2,
+    "gana_fav_real": 50.3,
+    "x_cuota": 28.2,
+    "x_real": 28.4,
+    "ee_pts": 1.1
+   }
+  ],
+  "rival encaja ≥0,3 goles/partido menos que la media": [
+   {
+    "mitad": "2005-16",
+    "n": 814,
+    "gana_fav_cuota": 46.4,
+    "gana_fav_real": 49.9,
+    "x_cuota": 27.8,
+    "x_real": 24.9,
+    "ee_pts": 1.8
+   },
+   {
+    "mitad": "2016-27",
+    "n": 845,
+    "gana_fav_cuota": 46.5,
+    "gana_fav_real": 49.3,
+    "x_cuota": 28.7,
+    "x_real": 27.0,
+    "ee_pts": 1.7
+   }
+  ],
+  "rival (no favorito) ganó la anterior": [
+   {
+    "mitad": "2005-16",
+    "n": 3058,
+    "gana_fav_cuota": 48.3,
+    "gana_fav_real": 50.1,
+    "x_cuota": 27.6,
+    "x_real": 27.2,
+    "ee_pts": 0.9
+   },
+   {
+    "mitad": "2016-27",
+    "n": 2677,
+    "gana_fav_cuota": 48.6,
+    "gana_fav_real": 50.8,
+    "x_cuota": 27.8,
+    "x_real": 28.7,
+    "ee_pts": 1.0
+   }
+  ],
+  "favorito empató la anterior": [
+   {
+    "mitad": "2005-16",
+    "n": 2117,
+    "gana_fav_cuota": 48.0,
+    "gana_fav_real": 48.5,
+    "x_cuota": 27.9,
+    "x_real": 28.1,
+    "ee_pts": 1.1
+   },
+   {
+    "mitad": "2016-27",
+    "n": 2041,
+    "gana_fav_cuota": 47.9,
+    "gana_fav_real": 50.0,
+    "x_cuota": 28.5,
+    "x_real": 28.8,
+    "ee_pts": 1.1
+   }
+  ],
+  "rival perdió la anterior": [
+   {
+    "mitad": "2005-16",
+    "n": 2827,
+    "gana_fav_cuota": 49.5,
+    "gana_fav_real": 50.3,
+    "x_cuota": 27.1,
+    "x_real": 26.4,
+    "ee_pts": 0.9
+   },
+   {
+    "mitad": "2016-27",
+    "n": 2700,
+    "gana_fav_cuota": 48.9,
+    "gana_fav_real": 50.2,
+    "x_cuota": 27.8,
+    "x_real": 27.4,
+    "ee_pts": 1.0
+   }
+  ],
+  "favorito perdió la anterior": [
+   {
+    "mitad": "2005-16",
+    "n": 3111,
+    "gana_fav_cuota": 46.9,
+    "gana_fav_real": 49.7,
+    "x_cuota": 28.1,
+    "x_real": 26.2,
+    "ee_pts": 0.9
+   },
+   {
+    "mitad": "2016-27",
+    "n": 2736,
+    "gana_fav_cuota": 47.2,
+    "gana_fav_real": 49.4,
+    "x_cuota": 28.5,
+    "x_real": 28.8,
+    "ee_pts": 1.0
+   }
+  ],
+  "favorito marca ≥0,2 goles/partido menos que la media": [
+   {
+    "mitad": "2005-16",
+    "n": 2051,
+    "gana_fav_cuota": 44.2,
+    "gana_fav_real": 47.5,
+    "x_cuota": 28.8,
+    "x_real": 28.3,
+    "ee_pts": 1.1
+   },
+   {
+    "mitad": "2016-27",
+    "n": 1720,
+    "gana_fav_cuota": 43.9,
+    "gana_fav_real": 44.6,
+    "x_cuota": 29.9,
+    "x_real": 31.3,
+    "ee_pts": 1.2
+   }
+  ],
+  "rival ganó la anterior y el favorito ≥50 %": [
+   {
+    "mitad": "2005-16",
+    "n": 984,
+    "gana_fav_cuota": 61.0,
+    "gana_fav_real": 64.6,
+    "x_cuota": 23.5,
+    "x_real": 20.9,
+    "ee_pts": 1.6
+   },
+   {
+    "mitad": "2016-27",
+    "n": 964,
+    "gana_fav_cuota": 60.6,
+    "gana_fav_real": 64.9,
+    "x_cuota": 23.4,
+    "x_real": 21.6,
+    "ee_pts": 1.6
+   }
+  ],
+  "rival muy sólido y favorito poco goleador": [
+   {
+    "mitad": "2005-16",
+    "n": 154,
+    "gana_fav_cuota": 41.4,
+    "gana_fav_real": 50.0,
+    "x_cuota": 29.3,
+    "x_real": 29.9,
+    "ee_pts": 4.0
+   },
+   {
+    "mitad": "2016-27",
+    "n": 144,
+    "gana_fav_cuota": 41.0,
+    "gana_fav_real": 45.8,
+    "x_cuota": 31.3,
+    "x_real": 25.0,
+    "ee_pts": 4.2
+   }
+  ],
+  "los dos empatan ≥12 pts más que la media": [
+   {
+    "mitad": "2005-16",
+    "n": 127,
+    "gana_fav_cuota": 46.5,
+    "gana_fav_real": 48.8,
+    "x_cuota": 28.3,
+    "x_real": 30.7,
+    "ee_pts": 4.4
+   },
+   {
+    "mitad": "2016-27",
+    "n": 123,
+    "gana_fav_cuota": 46.5,
+    "gana_fav_real": 46.3,
+    "x_cuota": 29.2,
+    "x_real": 30.9,
+    "ee_pts": 4.5
+   }
+  ],
+  "≥50 % de X en los últimos duelos": [
+   {
+    "mitad": "2005-16",
+    "n": 870,
+    "gana_fav_cuota": 48.0,
+    "gana_fav_real": 46.4,
+    "x_cuota": 27.7,
+    "x_real": 26.6,
+    "ee_pts": 1.7
+   },
+   {
+    "mitad": "2016-27",
+    "n": 1256,
+    "gana_fav_cuota": 46.8,
+    "gana_fav_real": 48.8,
+    "x_cuota": 28.9,
+    "x_real": 28.5,
+    "ee_pts": 1.4
+   }
+  ],
+  "bestia negra: el favorito sacó ≥0,6 pts/partido menos de lo que daban las cuotas en los últimos duelos": [
+   {
+    "mitad": "2005-16",
+    "n": 637,
+    "gana_fav_cuota": 48.4,
+    "gana_fav_real": 52.0,
+    "x_cuota": 27.4,
+    "x_real": 26.4,
+    "ee_pts": 2.0
+   },
+   {
+    "mitad": "2016-27",
+    "n": 691,
+    "gana_fav_cuota": 47.8,
+    "gana_fav_real": 50.2,
+    "x_cuota": 28.2,
+    "x_real": 28.5,
+    "ee_pts": 1.9
+   }
+  ]
+ },
+ "tras_sorpresa": {
+  "sorpresa (ganó con <30 %) en el partido anterior": [
+   {
+    "mitad": "2005-16",
+    "n": 1304,
+    "gana_cuota": 38.6,
+    "gana_real": 36.8,
+    "x_cuota": 28.0,
+    "x_real": 29.4,
+    "pierde_cuota": 33.4,
+    "pierde_real": 33.7,
+    "ee_pts": 1.4
+   },
+   {
+    "mitad": "2016-27",
+    "n": 1128,
+    "gana_cuota": 36.0,
+    "gana_real": 33.9,
+    "x_cuota": 28.6,
+    "x_real": 30.3,
+    "pierde_cuota": 35.4,
+    "pierde_real": 35.8,
+    "ee_pts": 1.5
+   }
+  ],
+  "sorpresa en alguno de los 2 anteriores": [
+   {
+    "mitad": "2005-16",
+    "n": 2557,
+    "gana_cuota": 34.1,
+    "gana_real": 31.8,
+    "x_cuota": 28.0,
+    "x_real": 28.7,
+    "pierde_cuota": 37.9,
+    "pierde_real": 39.4,
+    "ee_pts": 1.0
+   },
+   {
+    "mitad": "2016-27",
+    "n": 2187,
+    "gana_cuota": 32.8,
+    "gana_real": 31.5,
+    "x_cuota": 28.5,
+    "x_real": 29.9,
+    "pierde_cuota": 38.7,
+    "pierde_real": 38.6,
+    "ee_pts": 1.1
+   }
+  ]
+ },
+ "ajuste_r19": [
+  {
+   "ajuste": "2005-16",
+   "prueba": "2016-27",
+   "k": 0.04,
+   "n": 1076,
+   "ll_cuota": 1.01909,
+   "ll_ajuste": 1.01835,
+   "mejora": 0.00074,
+   "ee": 0.00112
+  },
+  {
+   "ajuste": "2016-27",
+   "prueba": "2005-16",
+   "k": 0.04,
+   "n": 1262,
+   "ll_cuota": 1.03247,
+   "ll_ajuste": 1.03177,
+   "mejora": 0.0007,
+   "ee": 0.00109
+  }
+ ],
+ "simeone_valencia": {
+  "liga_desde_2012": "18 G 8 E 3 P",
+  "puntos": 62,
+  "esperados_cuotas": 53.8
+ },
+ "p_6x_j29": 0.046,
+ "x_esperadas_j29": 2.87
+}

@@ -332,6 +332,16 @@
    "resultado": "Vigente: ≥10 47,1 · ≥12 9,89 · ≥13 3,14 (3,10/3,19) · 14 reales 9 · P14 0,270. Muestreo: ≥10 57,1 · ≥12 6,99 · ≥13 1,36 (1,22/1,50) · 14 reales 1 · P14 0,055 (−80 %). Tope 75 %: igual que el vigente. Tope 60 %: ≥13 3,19 (3,10/3,28) · 14 reales 9 · P14 0,269 (−0,4 %).",
    "entra": "Muestreo NO (13 y 14 se hunden en las dos mitades). Tope 60 % por signo en partidos abiertos: neutro (empata en la 1.ª mitad, +0,09 en la 2.ª, P14 −0,4 %); no cumple «mejora en las dos mitades», se consulta a Carlos.",
    "script": "modelo/autopsia_j30_muestreo.py"
+  },
+  {
+   "id": "x-sorpresas-j29-1312",
+   "fecha": "2026-12-13 21:40",
+   "jornada": "29",
+   "medicion": "Carlos 13/12 tras la J29 (6 X): por qué sale la X. Jornada anterior (ganó, empató o perdió), ganar una sorpresa en el partido anterior (Alavés en el Bernabéu, Betis en el Metropolitano), estilo (goles y tiros a puerta a favor y en contra), equipos que empatan mucho, «bestia negra» (enfrentamientos directos frente a lo que daban las cuotas; Simeone y el Valencia).",
+   "muestra": "15.675 partidos de Primera y Segunda 2005-2026 (football-data, cuotas de cierre), dos mitades 2005-16 / 2016-27; J29 con ESPN",
+   "resultado": "Jornada anterior +0,0002/+0,0002 (ruido). Tras ganar con <30 %: gana 2,5/2,3 pts menos que su precio, X +2,1/+1,4; ajuste ×0,96 a la X, +0,0007/+0,0007 ± 0,0011 (k=0,04 igual en las dos). Estilo goles −0,0007/0,0000; tiros a puerta −0,0008/+0,0002; empatadores 0/0; bestia negra 0/0 (el favorito gana MÁS que su precio: 52,0 vs 48,4). Simeone–Valencia en Liga desde 2012: 18-8-3, 62 pts frente a 53,8 esperados. J29: P(≥6 X) era 4,6 %.",
+   "entra": "Solo R19 (tras ganar una sorpresa, victoria ×0,96 hacia la X; mejora en las dos mitades, efecto pequeño, a controlar), desde la J30. El resto NO.",
+   "script": "modelo/x_sorpresas_j29/"
   }
  ]
 }
