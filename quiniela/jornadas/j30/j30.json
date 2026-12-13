@@ -1,4 +1,172 @@
 {
+ "boleto_mesa": {
+  "reglas": "herramientas/boleto_r17.py (R17 + R10 + R18; R5b/R11/R12/R16/R19 en reglas_mesa.probabilidades)",
+  "probabilidad": "casas en 4 partidos, mesa en el resto",
+  "formato": "Reducida 1 (4 triples: 9, 10, 12, 14) + 15 sencillas top (3 con sorpresa del modesto en Copa)",
+  "apuestas": 24,
+  "coste": 18.0,
+  "columnas": [
+   "22212222112111",
+   "222122221X2X1X",
+   "22212222122212",
+   "22212222X12X12",
+   "22212222XX2211",
+   "22212222X2211X",
+   "2221222221221X",
+   "222122222X2112",
+   "22212222222X11",
+   "22212222122211",
+   "22212222222211",
+   "22212222112211",
+   "22212222212211",
+   "22212222122X11",
+   "22222222122211",
+   "22212222122111",
+   "22222222222211",
+   "22212222222111",
+   "22212222X22211",
+   "2221222212221X",
+   "222122221X2211",
+   "12212222122211",
+   "22112222122211",
+   "22212122122211"
+  ],
+  "pleno": "M-0",
+  "triples": [
+   9,
+   10,
+   12,
+   14
+  ],
+  "boletos": [
+   [
+    "22212222112111",
+    "222122221X2X1X",
+    "22212222122212",
+    "22212222X12X12",
+    "22212222XX2211",
+    "22212222X2211X",
+    "2221222221221X",
+    "222122222X2112",
+    "22212222222X11"
+   ],
+   [
+    "22212222122211",
+    "22212222222211",
+    "22212222112211",
+    "22212222212211",
+    "22212222122X11",
+    "22222222122211",
+    "22212222122111",
+    "22222222222211"
+   ],
+   [
+    "22212222222111",
+    "22212222X22211",
+    "2221222212221X",
+    "222122221X2211",
+    "12212222122211",
+    "22112222122211",
+    "22212122122211"
+   ]
+  ],
+  "p14": 0.045378,
+  "p13": 0.2059,
+  "p12": 0.4728,
+  "p11": 0.7337,
+  "p10": 0.9006,
+  "r18": {
+   "abiertos": [
+    9,
+    10,
+    12,
+    14
+   ],
+   "tope": 9,
+   "pool_r10": 18320,
+   "aviso": null
+  },
+  "comparativa_24_top": {
+   "p14": 0.051302,
+   "p13": 0.2085,
+   "p12": 0.4529,
+   "p11": 0.6966,
+   "p10": 0.8672
+  },
+  "anterior_sin_sorpresa_1312": {
+   "columnas": [
+    "22212222112111",
+    "222122221X2X1X",
+    "22212222122212",
+    "22212222X12X12",
+    "22212222XX2211",
+    "22212222X2211X",
+    "2221222221221X",
+    "222122222X2112",
+    "22212222222X11",
+    "22212222122211",
+    "22212222222211",
+    "22212222112211",
+    "22212222212211",
+    "22212222122X11",
+    "22222222122211",
+    "22212222122111",
+    "22222222222211",
+    "22212222222111",
+    "2221222212221X",
+    "2221222222221X",
+    "22212222112212",
+    "22212222112X12",
+    "22212222112X1X",
+    "22212222212X12"
+   ],
+   "p14": 0.040428,
+   "p13": 0.196
+  },
+  "decision_1312_sorpresa": "Carlos 13/12 21:10 UTC «en los de copa trata de mantener 1 que otra sorpresa». Medido (300k, jornadas/j30/sorpresa_copa_1312.py): las 3 últimas sencillas pasan a llevar el 1 del modesto en Antequera, Cartagena y R. Majadahonda (tramo 65-80 %, 17,7 % cada uno; empatan, cuando haya cuotas van los 3 modestos con más opciones). P14 4,04→4,36 %, P13 19,60→20,38 %, P12 46,4→47,2 %. Con 5 sorpresas ya baja P13 (20,16). R10 y R18 se cumplen.",
+  "anterior_1312_2100": {
+   "columnas": [
+    "22212222112111",
+    "222122221X2X1X",
+    "22212222122212",
+    "22212222X12X12",
+    "22212222XX2211",
+    "22212222X2211X",
+    "2221222221221X",
+    "222122222X2112",
+    "22212222222X11",
+    "22212222122211",
+    "22212222222211",
+    "22212222112211",
+    "22212222212211",
+    "22212222122X11",
+    "22222222122211",
+    "22212222122111",
+    "22222222222211",
+    "22212222222111",
+    "2221222212221X",
+    "2221222222221X",
+    "22212222112212",
+    "12212222122211",
+    "22112222122211",
+    "22212122122211"
+   ],
+   "p_con_cuotas_2250": {
+    "p14": 0.044708,
+    "p13": 0.2073,
+    "p12": 0.4767,
+    "p11": 0.738,
+    "p10": 0.9031
+   }
+  },
+  "decision_1312_2250": "bet365 Chrome 22:50 pen.: Gent 1,70→1,61 (casas 55,9→58,8). Reconstruida con R17+R10+R18 y 3 sorpresas: 2 sencillas cambian. P14 4,47→4,54, P13 20,73→20,59 (300k; empate en P13, sube P14 → Pleno). R14/R19/R20 no aplican. Pleno M-0 (CS bet365 12,7 % M-0, M-1 12,4)."
+ },
+ "pendientes": [
+  "Cuotas de los 11 de Copa (bet365 aún no las publica salvo Zaragoza–Barça en OddsPortal): al llegar, tramo de Copa por cuota y R5b",
+  "Lista oficial A de LAE (hoy quiniela15, B)",
+  "% LAE (Chrome)",
+  "Bajas de 8 modestos y 6 de Conference sin dato; convocatorias de Copa (rotaciones)"
+ ],
  "jornada": 30,
  "fechas": "15-17/12/2026",
  "tipo": "Copa del Rey dieciseisavos (11, cuenta la prórroga) + Conference League (3); Pleno Ajax–Getafe",
@@ -57,7 +225,7 @@
     0.0903,
     0.858
    ],
-   "mercado_fuente": "OddsPortal 2026-12-13 21:00 UTC",
+   "mercado_fuente": "OddsPortal 2026-12-13 21:50 UTC",
    "p": [
     0.0615,
     0.0242,
@@ -294,7 +462,7 @@
     0.2543,
     0.5123
    ],
-   "mercado_fuente": "bet365 (SofaScore) 2026-12-13 21:00 UTC",
+   "mercado_fuente": "bet365 (Chrome de Carlos) 2026-12-13 21:50 UTC",
    "mk": {
     "Mas 2.5": 0.5562,
     "Ambos marcan": 0.5253,
@@ -319,11 +487,11 @@
    ],
    "fuente_p": "euro_model (UEFA, X ×1,00)",
    "mercado": [
-    0.8114,
-    0.1314,
-    0.0572
+    0.8122,
+    0.131,
+    0.0568
    ],
-   "mercado_fuente": "bet365 (SofaScore) 2026-12-13 21:00 UTC",
+   "mercado_fuente": "bet365 (Chrome de Carlos) 2026-12-13 21:50 UTC",
    "mk": {
     "Mas 2.5": 0.6246,
     "Ambos marcan": 0.5339,
@@ -348,11 +516,11 @@
    ],
    "fuente_p": "euro_model (UEFA, X ×1,00)",
    "mercado": [
-    0.5587,
-    0.2207,
-    0.2207
+    0.5883,
+    0.2059,
+    0.2059
    ],
-   "mercado_fuente": "bet365 (SofaScore) 2026-12-13 21:00 UTC",
+   "mercado_fuente": "bet365 (Chrome de Carlos) 2026-12-13 21:50 UTC",
    "mk": {
     "Mas 2.5": 0.6164,
     "Ambos marcan": 0.6259,
@@ -380,7 +548,7 @@
    0.2127,
    0.1755
   ],
-  "mercado_fuente": "bet365 (SofaScore) 2026-12-13 21:00 UTC",
+  "mercado_fuente": "bet365 (Chrome de Carlos) 2026-12-13 21:50 UTC",
   "cats": {
    "0-0": 0.0881,
    "0-1": 0.0877,
@@ -438,138 +606,6 @@
   "x_esperadas": 1.71,
   "p_ninguna_x": 0.1569
  },
- "boleto_mesa": {
-  "reglas": "herramientas/boleto_r17.py (R17 + R10 + R18; R5b/R11/R12/R16/R19 en reglas_mesa.probabilidades)",
-  "probabilidad": "casas en 4 partidos, mesa en el resto",
-  "formato": "Reducida 1 (4 triples: 9, 10, 12, 14) + 15 sencillas top (3 con sorpresa del modesto en Copa)",
-  "apuestas": 24,
-  "coste": 18.0,
-  "columnas": [
-   "22212222112111",
-   "222122221X2X1X",
-   "22212222122212",
-   "22212222X12X12",
-   "22212222XX2211",
-   "22212222X2211X",
-   "2221222221221X",
-   "222122222X2112",
-   "22212222222X11",
-   "22212222122211",
-   "22212222222211",
-   "22212222112211",
-   "22212222212211",
-   "22212222122X11",
-   "22222222122211",
-   "22212222122111",
-   "22222222222211",
-   "22212222222111",
-   "2221222212221X",
-   "2221222222221X",
-   "22212222112212",
-   "12212222122211",
-   "22112222122211",
-   "22212122122211"
-  ],
-  "pleno": "M-0",
-  "triples": [
-   9,
-   10,
-   12,
-   14
-  ],
-  "boletos": [
-   [
-    "22212222112111",
-    "222122221X2X1X",
-    "22212222122212",
-    "22212222X12X12",
-    "22212222XX2211",
-    "22212222X2211X",
-    "2221222221221X",
-    "222122222X2112",
-    "22212222222X11"
-   ],
-   [
-    "22212222122211",
-    "22212222222211",
-    "22212222112211",
-    "22212222212211",
-    "22212222122X11",
-    "22222222122211",
-    "22212222122111",
-    "22222222222211"
-   ],
-   [
-    "22212222222111",
-    "2221222212221X",
-    "2221222222221X",
-    "22212222112212",
-    "12212222122211",
-    "22112222122211",
-    "22212122122211"
-   ]
-  ],
-  "p14": 0.043568,
-  "p13": 0.2038,
-  "p12": 0.4723,
-  "p11": 0.7345,
-  "p10": 0.9013,
-  "r18": {
-   "abiertos": [
-    9,
-    10,
-    12,
-    14
-   ],
-   "tope": 9,
-   "pool_r10": 18320,
-   "aviso": null
-  },
-  "comparativa_24_top": {
-   "p14": 0.051302,
-   "p13": 0.2085,
-   "p12": 0.4529,
-   "p11": 0.6966,
-   "p10": 0.8672
-  },
-  "anterior_sin_sorpresa_1312": {
-   "columnas": [
-    "22212222112111",
-    "222122221X2X1X",
-    "22212222122212",
-    "22212222X12X12",
-    "22212222XX2211",
-    "22212222X2211X",
-    "2221222221221X",
-    "222122222X2112",
-    "22212222222X11",
-    "22212222122211",
-    "22212222222211",
-    "22212222112211",
-    "22212222212211",
-    "22212222122X11",
-    "22222222122211",
-    "22212222122111",
-    "22222222222211",
-    "22212222222111",
-    "2221222212221X",
-    "2221222222221X",
-    "22212222112212",
-    "22212222112X12",
-    "22212222112X1X",
-    "22212222212X12"
-   ],
-   "p14": 0.040428,
-   "p13": 0.196
-  },
-  "decision_1312_sorpresa": "Carlos 13/12 21:10 UTC «en los de copa trata de mantener 1 que otra sorpresa». Medido (300k, jornadas/j30/sorpresa_copa_1312.py): las 3 últimas sencillas pasan a llevar el 1 del modesto en Antequera, Cartagena y R. Majadahonda (tramo 65-80 %, 17,7 % cada uno; empatan, cuando haya cuotas van los 3 modestos con más opciones). P14 4,04→4,36 %, P13 19,60→20,38 %, P12 46,4→47,2 %. Con 5 sorpresas ya baja P13 (20,16). R10 y R18 se cumplen."
- },
- "pendientes": [
-  "Cuotas de los 11 de Copa (bet365 aún no las publica salvo Zaragoza–Barça en OddsPortal): al llegar, tramo de Copa por cuota y R5b",
-  "Lista oficial A de LAE (hoy quiniela15, B)",
-  "% LAE (Chrome)",
-  "Bajas de 8 modestos y 6 de Conference sin dato; convocatorias de Copa (rotaciones)"
- ],
  "r14_r19_1312": {
   "leido": "SofaScore 13/12 21:10 UTC (B): clasificación Conference tras J5 y último partido de cada equipo",
   "clasificacion": {
@@ -583,6 +619,7 @@
    "Getafe": "25.º 4 (fuera del top 24)"
   },
   "R14": "No aplica: los 8 equipos siguen vivos (top 8, 9-24 o eliminación); entre dos vivos la urgencia no se toca (medido, 770 partidos)",
-  "R19": "No aplica: últimos partidos Pana ganó en PAOK como favorito (2,45 = 39 %), Brighton 2-1 Everton, Atalanta 6-1 Riga, Ajax 2-1 Cambuur (favoritos); Mjällby, Brann y Getafe perdieron, Gent empató"
+  "R19": "No aplica: últimos partidos Pana ganó en PAOK como favorito (2,45 = 39 %), Brighton 2-1 Everton, Atalanta 6-1 Riga, Ajax 2-1 Cambuur (favoritos); Mjällby, Brann y Getafe perdieron, Gent empató",
+  "chrome_1312_2250": "Flashscore 22:50 pen.: misma tabla; Getafe 25.º (4) con opciones de top 24 → los dos se juegan algo, R14 no. R19 no. R20: ningún partido con cuota igualado."
  }
 }

@@ -74,10 +74,10 @@ def a_120(p90):
     v = least_squares(res, [0.0, 0.7, 0.1]).x
     return [round(float(x), 4) for x in pz.uno_x_dos_120(math.exp(v[0]), math.exp(v[1]), math.exp(v[2]))]
 
-CU = json.load(open(os.path.join(J, "cuotas_1312_2100.json"), encoding="utf-8"))
+CU = json.load(open(os.path.join(J, "cuotas_1312_2250.json"), encoding="utf-8"))
 def mercado(n):
     k = str(n)
-    if k in CU["bet365"]: return sin_margen(CU["bet365"][k]), "bet365 (SofaScore) " + CU["leido_el"]
+    if k in CU["bet365"]: return sin_margen(CU["bet365"][k]), "bet365 (Chrome de Carlos) " + CU["leido_el"]
     if k in CU["oddsportal"]: return sin_margen(CU["oddsportal"][k]), "OddsPortal " + CU["leido_el"]
     return None, None
 

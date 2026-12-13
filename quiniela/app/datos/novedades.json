@@ -1191,6 +1191,14 @@
    "origen": "Medición colocación de la X",
    "aporte": "Entra R20 desde la J30: en partidos igualados (|1−2|<10 pts) con menos de 2,5 goles ≥55 %, X ×1,08 (X real 32-35 % frente a 30-32 % dada, mejora en las dos mitades). Forzar X en los partidos de más P(X) baja el 13: no entra.",
    "cambia": "No"
+  },
+  {
+   "id": "j30-bet365-1312-2250",
+   "fecha": "2026-12-13 23:10",
+   "jornada": 30,
+   "origen": "Encargo Chrome J30 (bet365 + Loterías + Flashscore)",
+   "aporte": "bet365 22:50 pen.: Gent–Brann 1,61 (antes 1,70), resto igual; Pleno más 2,5 1,66 y marcador exacto (M-0 12,7 %, M-1 12,4 %). Copa aún sin 1X2 en bet365; % LAE sin publicar; lista oficial OK. +24 bajas Flashscore (Conference y Copa). R14, R19 y R20 no aplican. Rehecho con R17+R10+R18 y 3 sorpresas: 2 sencillas cambian, P14 4,47→4,54 %, P13 20,7→20,6 %.",
+   "cambia": "Sí (2 sencillas)"
   }
  ]
 }
