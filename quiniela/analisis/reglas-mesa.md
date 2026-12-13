@@ -80,3 +80,6 @@ Las columnas de la 9 a la 16 rinden el 57 % de lo que rinden las 8 primeras. Las
 - Concentrar demasiado (3 cambios y favoritos en casi todas) es peor con resultados reales (≥10: 43 frente a 57), aunque el modelo diga lo contrario: hay que seguir repartiendo en los abiertos. Por eso los topes suaves de R10 se mantienen (en un partido con favorito < 45 % el favorito no pasa del 75 % de las columnas).
 - Honestidad: el 13 sale en 1-2 de cada 133 bloques con 24 columnas. R10 sube la probabilidad, pero ningún reparto lo garantiza.
 - Datos: `datos/backtest_r10.json`.
+
+## R18 · Tope del 60 % por signo en los partidos abiertos (Carlos, 13/12/2026, desde la J30)
+En las sencillas que acompañan a la reducida, en cada partido abierto (máximo < 62 %) ningún signo puede ir en más del 60 % de esas sencillas. Se rellenan en orden de probabilidad conjunta saltando las que superan el tope (función `tope_signo` en `modelo/autopsia_j30_muestreo.py`, frac=0,60). Medido en 2.133 bloques: P(≥13) 3,19 % frente a 3,14 % (3,10/3,28 frente a 3,10/3,19), 14 reales iguales (9), P14 −0,4 %. Neutro: entra por decisión de Carlos (diversificar en los abiertos). Muestreo aleatorio de columnas medido y descartado (P13 1,36 %).
