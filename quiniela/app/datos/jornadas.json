@@ -290,6 +290,27 @@
    "log_loss_mercado": null,
    "log_loss_publico": null,
    "premio": null
+  },
+  {
+   "jornada": 30,
+   "fechas": "15-17/12/2026",
+   "tipo": "Copa del Rey dieciseisavos (11, cuenta la prórroga) + Conference League (3); Pleno Ajax–Getafe",
+   "estado": "Provisional (domingo 13/12)",
+   "boleto": "Reducida 1 (4 triples: 9, 10, 12, 14) + 15 sencillas top",
+   "coste": 18.0,
+   "p14": 0.032257,
+   "p13": 0.16764,
+   "p10": 0.8768,
+   "mejor_columna": null,
+   "sueltas_aciertos": null,
+   "sueltas_total": null,
+   "sueltas_p_todas": null,
+   "pleno_jugado": "M-0",
+   "pleno_resultado": null,
+   "log_loss_modelo": null,
+   "log_loss_mercado": null,
+   "log_loss_publico": null,
+   "premio": null
   }
  ]
 }

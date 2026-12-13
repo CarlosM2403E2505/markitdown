@@ -1,0 +1,544 @@
+{
+ "jornada": 30,
+ "fechas": "15-17/12/2026",
+ "tipo": "Copa del Rey dieciseisavos (11, cuenta la prórroga) + Conference League (3); Pleno Ajax–Getafe",
+ "cierre": "martes 15/12 21:00 pen. (quiniela15)",
+ "primer_partido": "mar 15/12 21:00 pen. (20:00 de Carlos)",
+ "definitivo": "mar 15/12 18:45 pen. (17:45 de Carlos)",
+ "ultimo_partido": "2026-12-17",
+ "bote": null,
+ "estado": "Provisional (domingo 13/12)",
+ "presupuesto": 18,
+ "lista": "quiniela15.com 13/12/2026 21:00 UTC (B), horarios SofaScore (B); falta la A de LAE",
+ "datos_modelo": {
+  "fichero": "euro_j24.json + 36 resultados",
+  "huecos": "8 modestos de Copa sin datos (histórico de Copa por tramos)"
+ },
+ "partidos": [
+  {
+   "n": 1,
+   "partido": "Antequera – Villarreal",
+   "hora": "mar 15/12 21:00",
+   "notas": [
+    "sin cuota todavía: tramo típico de las casas",
+    "120' (prórroga cuenta)"
+   ],
+   "competicion": "Copa",
+   "p90": [
+    0.1325,
+    0.2925,
+    0.575
+   ],
+   "tramo_copa": "medio",
+   "fuente_p": "Copa histórico 24-26, tramo medio (peso histórico 0.75)",
+   "p": [
+    0.1766,
+    0.1272,
+    0.6961
+   ]
+  },
+  {
+   "n": 2,
+   "partido": "Zaragoza – Barcelona",
+   "hora": "mar 15/12 21:00",
+   "notas": [
+    "120' (prórroga cuenta)"
+   ],
+   "competicion": "Copa",
+   "p90": [
+    0.0516,
+    0.0903,
+    0.858
+   ],
+   "tramo_copa": "grande",
+   "fuente_p": "Copa histórico 24-26, tramo grande (peso histórico 0.0)",
+   "mercado_90": [
+    0.0516,
+    0.0903,
+    0.858
+   ],
+   "mercado_fuente": "OddsPortal 2026-12-13 21:00 UTC",
+   "p": [
+    0.0615,
+    0.0242,
+    0.9143
+   ],
+   "mercado": [
+    0.0615,
+    0.0242,
+    0.9143
+   ]
+  },
+  {
+   "n": 3,
+   "partido": "Cartagena – Sevilla",
+   "hora": "mar 15/12 21:00",
+   "notas": [
+    "sin cuota todavía: tramo típico de las casas",
+    "120' (prórroga cuenta)"
+   ],
+   "competicion": "Copa",
+   "p90": [
+    0.1325,
+    0.2925,
+    0.575
+   ],
+   "tramo_copa": "medio",
+   "fuente_p": "Copa histórico 24-26, tramo medio (peso histórico 0.75)",
+   "p": [
+    0.1766,
+    0.1272,
+    0.6961
+   ]
+  },
+  {
+   "n": 4,
+   "partido": "Castellón – Albacete",
+   "hora": "mié 16/12 19:00",
+   "notas": [
+    "120' (prórroga cuenta)"
+   ],
+   "competicion": "Copa",
+   "p90": [
+    0.5739,
+    0.2192,
+    0.207
+   ],
+   "xg": [
+    1.87,
+    1.063
+   ],
+   "fuente_p": "euro_model (Segunda) + prórroga",
+   "p": [
+    0.6383,
+    0.1107,
+    0.251
+   ]
+  },
+  {
+   "n": 5,
+   "partido": "Arosa – Atlético",
+   "hora": "mié 16/12 21:00",
+   "notas": [
+    "sin cuota todavía: tramo típico de las casas",
+    "120' (prórroga cuenta)"
+   ],
+   "competicion": "Copa",
+   "p90": [
+    0.05,
+    0.09,
+    0.86
+   ],
+   "tramo_copa": "grande",
+   "fuente_p": "Copa histórico 24-26, tramo grande (peso histórico 0.0)",
+   "p": [
+    0.057,
+    0.0346,
+    0.9084
+   ]
+  },
+  {
+   "n": 6,
+   "partido": "Rayo Majadahonda – Osasuna",
+   "hora": "mié 16/12 21:00",
+   "notas": [
+    "sin cuota todavía: tramo típico de las casas",
+    "120' (prórroga cuenta)"
+   ],
+   "competicion": "Copa",
+   "p90": [
+    0.1325,
+    0.2925,
+    0.575
+   ],
+   "tramo_copa": "medio",
+   "fuente_p": "Copa histórico 24-26, tramo medio (peso histórico 0.75)",
+   "p": [
+    0.1766,
+    0.1272,
+    0.6961
+   ]
+  },
+  {
+   "n": 7,
+   "partido": "Sant Andreu – Valencia",
+   "hora": "mié 16/12 21:00",
+   "notas": [
+    "sin cuota todavía: tramo típico de las casas",
+    "120' (prórroga cuenta)"
+   ],
+   "competicion": "Copa",
+   "p90": [
+    0.1325,
+    0.2925,
+    0.575
+   ],
+   "tramo_copa": "medio",
+   "fuente_p": "Copa histórico 24-26, tramo medio (peso histórico 0.75)",
+   "p": [
+    0.1766,
+    0.1272,
+    0.6961
+   ]
+  },
+  {
+   "n": 8,
+   "partido": "Mirandés – Deportivo",
+   "hora": "mié 16/12 21:00",
+   "notas": [
+    "sin cuota todavía: tramo típico de las casas",
+    "120' (prórroga cuenta)"
+   ],
+   "competicion": "Copa",
+   "p90": [
+    0.1325,
+    0.2925,
+    0.575
+   ],
+   "tramo_copa": "medio",
+   "fuente_p": "Copa histórico 24-26, tramo medio (peso histórico 0.75)",
+   "p": [
+    0.1766,
+    0.1272,
+    0.6961
+   ]
+  },
+  {
+   "n": 9,
+   "partido": "Cádiz – Sporting",
+   "hora": "jue 17/12 19:00",
+   "notas": [
+    "120' (prórroga cuenta)"
+   ],
+   "competicion": "Copa",
+   "p90": [
+    0.3828,
+    0.2597,
+    0.3575
+   ],
+   "xg": [
+    1.333,
+    1.281
+   ],
+   "fuente_p": "euro_model (Segunda) + prórroga",
+   "p": [
+    0.4438,
+    0.1392,
+    0.4169
+   ]
+  },
+  {
+   "n": 10,
+   "partido": "Granada – Athletic",
+   "hora": "jue 17/12 21:00",
+   "notas": [
+    "120' (prórroga cuenta)"
+   ],
+   "competicion": "Copa",
+   "p90": [
+    0.2504,
+    0.2426,
+    0.5069
+   ],
+   "xg": [
+    1.087,
+    1.623
+   ],
+   "fuente_p": "euro_model (Segunda) + prórroga",
+   "p": [
+    0.3001,
+    0.1277,
+    0.5722
+   ]
+  },
+  {
+   "n": 11,
+   "partido": "Real Ávila – Real Madrid",
+   "hora": "jue 17/12 21:00",
+   "notas": [
+    "sin cuota todavía: tramo típico de las casas",
+    "120' (prórroga cuenta)"
+   ],
+   "competicion": "Copa",
+   "p90": [
+    0.05,
+    0.09,
+    0.86
+   ],
+   "tramo_copa": "grande",
+   "fuente_p": "Copa histórico 24-26, tramo grande (peso histórico 0.0)",
+   "p": [
+    0.057,
+    0.0346,
+    0.9084
+   ]
+  },
+  {
+   "n": 12,
+   "partido": "Panathinaikos – Brighton",
+   "hora": "jue 17/12 21:00",
+   "notas": [],
+   "competicion": "Conference League",
+   "p": [
+    0.1677,
+    0.2069,
+    0.6253
+   ],
+   "xg": [
+    0.944,
+    1.966
+   ],
+   "fuente_p": "euro_model (UEFA, X ×1,00)",
+   "mercado": [
+    0.2334,
+    0.2543,
+    0.5123
+   ],
+   "mercado_fuente": "bet365 (SofaScore) 2026-12-13 21:00 UTC",
+   "mk": {
+    "Mas 2.5": 0.5562,
+    "Ambos marcan": 0.5253,
+    "Local marca": 0.6109,
+    "Visit marca": 0.8599
+   }
+  },
+  {
+   "n": 13,
+   "partido": "Atalanta – Mjällby",
+   "hora": "jue 17/12 21:00",
+   "notas": [],
+   "competicion": "Conference League",
+   "p": [
+    0.7094,
+    0.1697,
+    0.1208
+   ],
+   "xg": [
+    2.326,
+    0.896
+   ],
+   "fuente_p": "euro_model (UEFA, X ×1,00)",
+   "mercado": [
+    0.8114,
+    0.1314,
+    0.0572
+   ],
+   "mercado_fuente": "bet365 (SofaScore) 2026-12-13 21:00 UTC",
+   "mk": {
+    "Mas 2.5": 0.6246,
+    "Ambos marcan": 0.5339,
+    "Local marca": 0.9023,
+    "Visit marca": 0.5917
+   }
+  },
+  {
+   "n": 14,
+   "partido": "Gent – Brann",
+   "hora": "jue 17/12 21:00",
+   "notas": [],
+   "competicion": "Conference League",
+   "p": [
+    0.477,
+    0.2254,
+    0.2975
+   ],
+   "xg": [
+    1.791,
+    1.391
+   ],
+   "fuente_p": "euro_model (UEFA, X ×1,00)",
+   "mercado": [
+    0.5587,
+    0.2207,
+    0.2207
+   ],
+   "mercado_fuente": "bet365 (SofaScore) 2026-12-13 21:00 UTC",
+   "mk": {
+    "Mas 2.5": 0.6164,
+    "Ambos marcan": 0.6259,
+    "Local marca": 0.8332,
+    "Visit marca": 0.7513
+   }
+  }
+ ],
+ "pleno": {
+  "n": 15,
+  "partido": "Ajax – Getafe",
+  "competicion": "Conference League",
+  "hora": "jue 17/12 21:00",
+  "p": [
+   0.4755,
+   0.2667,
+   0.2578
+  ],
+  "lambda_local": 1.404,
+  "lambda_visitante": 0.975,
+  "factor_x": 1.0,
+  "notas": [],
+  "mercado": [
+   0.6117,
+   0.2127,
+   0.1755
+  ],
+  "mercado_fuente": "bet365 (SofaScore) 2026-12-13 21:00 UTC",
+  "cats": {
+   "0-0": 0.0881,
+   "0-1": 0.0877,
+   "0-2": 0.0453,
+   "0-M": 0.0234,
+   "1-0": 0.1236,
+   "1-1": 0.124,
+   "1-2": 0.0636,
+   "1-M": 0.0293,
+   "2-0": 0.0868,
+   "2-1": 0.0884,
+   "2-2": 0.0453,
+   "2-M": 0.0204,
+   "M-0": 0.0648,
+   "M-1": 0.0629,
+   "M-2": 0.032,
+   "M-M": 0.0143
+  },
+  "mk": {
+   "Mas 2.5": 0.4247,
+   "Ambos marcan": 0.4698,
+   "Local marca": 0.7543,
+   "Visit marca": 0.6228
+  },
+  "mercado_over25": 0.5633,
+  "marcador_mesa": "1-1",
+  "cats_casas": {
+   "0-0": 0.0529,
+   "0-1": 0.0506,
+   "0-2": 0.0243,
+   "0-M": 0.01,
+   "1-0": 0.1048,
+   "1-1": 0.1004,
+   "1-2": 0.0481,
+   "1-M": 0.0199,
+   "2-0": 0.1038,
+   "2-1": 0.0995,
+   "2-2": 0.0477,
+   "2-M": 0.0197,
+   "M-0": 0.1222,
+   "M-1": 0.1171,
+   "M-2": 0.0561,
+   "M-M": 0.0232
+  },
+  "lambdas_casas": [
+   1.982,
+   0.958
+  ],
+  "over25_casas": 0.5633,
+  "marcador_casas": "M-0",
+  "mercado_pleno": 0.1222,
+  "mercado_pleno_fuente": "R12c: bet365 1X2 + más/menos 2,5 (SofaScore 13/12 21:00 UTC)"
+ },
+ "empates": {
+  "x_esperadas": 1.71,
+  "p_ninguna_x": 0.1569
+ },
+ "boleto_mesa": {
+  "reglas": "herramientas/boleto_r17.py (R17 + R10 + R18; R5b/R11/R12/R16/R19 en reglas_mesa.probabilidades)",
+  "probabilidad": "casas en 4 partidos, mesa en el resto",
+  "formato": "Reducida 1 (4 triples: 9, 10, 12, 14) + 15 sencillas top",
+  "apuestas": 24,
+  "coste": 18.0,
+  "columnas": [
+   "22212222112111",
+   "222122221X2X1X",
+   "22212222122212",
+   "22212222X12X12",
+   "22212222XX2211",
+   "22212222X2211X",
+   "2221222221221X",
+   "222122222X2112",
+   "22212222222X11",
+   "22212222122211",
+   "22212222222211",
+   "22212222112211",
+   "22212222212211",
+   "22212222122X11",
+   "22222222122211",
+   "22212222122111",
+   "22222222222211",
+   "22212222222111",
+   "2221222212221X",
+   "2221222222221X",
+   "22212222112212",
+   "22212222112X12",
+   "22212222112X1X",
+   "22212222212X12"
+  ],
+  "pleno": "M-0",
+  "triples": [
+   9,
+   10,
+   12,
+   14
+  ],
+  "boletos": [
+   [
+    "22212222112111",
+    "222122221X2X1X",
+    "22212222122212",
+    "22212222X12X12",
+    "22212222XX2211",
+    "22212222X2211X",
+    "2221222221221X",
+    "222122222X2112",
+    "22212222222X11"
+   ],
+   [
+    "22212222122211",
+    "22212222222211",
+    "22212222112211",
+    "22212222212211",
+    "22212222122X11",
+    "22222222122211",
+    "22212222122111",
+    "22222222222211"
+   ],
+   [
+    "22212222222111",
+    "2221222212221X",
+    "2221222222221X",
+    "22212222112212",
+    "22212222112X12",
+    "22212222112X1X",
+    "22212222212X12"
+   ]
+  ],
+  "p14": 0.040428,
+  "p13": 0.196,
+  "p12": 0.4643,
+  "p11": 0.7294,
+  "p10": 0.8998,
+  "r18": {
+   "abiertos": [
+    9,
+    10,
+    12,
+    14
+   ],
+   "tope": 9,
+   "pool_r10": 18320,
+   "aviso": null
+  },
+  "comparativa_24_top": {
+   "p14": 0.051302,
+   "p13": 0.2085,
+   "p12": 0.4529,
+   "p11": 0.6966,
+   "p10": 0.8672
+  }
+ },
+ "pendientes": [
+  "Cuotas de los 11 de Copa (bet365 aún no las publica salvo Zaragoza–Barça en OddsPortal): al llegar, tramo de Copa por cuota y R5b",
+  "Lista oficial A de LAE (hoy quiniela15, B)",
+  "% LAE (Chrome)",
+  "Bajas de 8 modestos y 6 de Conference sin dato; convocatorias de Copa (rotaciones)",
+  "R19 en los de Conference (último partido de cada uno con su cuota)",
+  "R14 urgencia en Conference (última jornada de la fase de liga)"
+ ]
+}

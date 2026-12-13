@@ -1,0 +1,7 @@
+{"fuente": "bet365 vía SofaScore (Firecrawl, clase B), leído 13/12/2026 21:00 UTC; Copa del Rey sin cuotas de bet365 todavía. Zaragoza–Barça: OddsPortal (2 casas, B).",
+ "leido_el": "2026-12-13 21:00 UTC",
+ "bet365": {"12": [3.9, 3.6, 1.85], "13": [1.182, 6.5, 13], "14": [1.7, 4.1, 4.1], "15": [1.55, 4.2, 5.0]},
+ "bet365_apertura": {"12": [3.6, 3.4, 2.0], "13": [1.167, 6.5, 15], "14": [1.667, 4.0, 4.333], "15": [1.667, 4.0, 4.333]},
+ "oddsportal": {"2": [15.0, 9.38, 1.13], "12": [4.0, 3.6, 1.84], "13": [1.17, 6.75, 13.5], "14": [1.66, 4.1, 4.55], "15": [1.55, 4.25, 5.25]},
+ "pleno_mas_menos_25": {"mas": 1.667, "menos": 2.15, "fuente": "bet365 vía SofaScore 13/12 21:00 UTC"},
+ "pleno_ambos_marcan": {"si": 1.727, "no": 2.0}}
