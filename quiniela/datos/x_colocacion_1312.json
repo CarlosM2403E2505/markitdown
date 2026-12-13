@@ -1,0 +1,291 @@
+{
+ "detector": {
+  "logit": {
+   "línea de goles (P menos de 2,5)": [
+    {
+     "prueba": "2.ª mitad",
+     "n": 7603,
+     "mejora": -0.00051,
+     "ee": 0.00049
+    },
+    {
+     "prueba": "1.ª mitad",
+     "n": 7602,
+     "mejora": 0.00018,
+     "ee": 7e-05
+    }
+   ],
+   "partido igualado (|1−2|)": [
+    {
+     "prueba": "2.ª mitad",
+     "n": 7603,
+     "mejora": 4e-05,
+     "ee": 0.00013
+    },
+    {
+     "prueba": "1.ª mitad",
+     "n": 7602,
+     "mejora": 3e-05,
+     "ee": 0.00014
+    }
+   ],
+   "los dos empatan mucho esta temporada": [
+    {
+     "prueba": "2.ª mitad",
+     "n": 7603,
+     "mejora": -1e-05,
+     "ee": 5e-05
+    },
+    {
+     "prueba": "1.ª mitad",
+     "n": 7602,
+     "mejora": -4e-05,
+     "ee": 5e-05
+    }
+   ],
+   "los tres juntos": [
+    {
+     "prueba": "2.ª mitad",
+     "n": 7603,
+     "mejora": -0.00018,
+     "ee": 0.00046
+    },
+    {
+     "prueba": "1.ª mitad",
+     "n": 7602,
+     "mejora": 0.00044,
+     "ee": 0.0003
+    }
+   ]
+  },
+  "tramos": {
+   "menos de 2,5 ≥55 %": [
+    {
+     "n": 3829,
+     "X_dada": 29.5,
+     "X_real": 30.7,
+     "ee": 0.7
+    },
+    {
+     "n": 4489,
+     "X_dada": 30.4,
+     "X_real": 31.7,
+     "ee": 0.7
+    }
+   ],
+   "igualado (|1−2| < 10 pts)": [
+    {
+     "n": 1667,
+     "X_dada": 29.9,
+     "X_real": 30.4,
+     "ee": 1.1
+    },
+    {
+     "n": 1778,
+     "X_dada": 31.1,
+     "X_real": 33.7,
+     "ee": 1.1
+    }
+   ],
+   "igualado y menos de 2,5 ≥55 %": [
+    {
+     "n": 1045,
+     "X_dada": 30.4,
+     "X_real": 32.3,
+     "ee": 1.4
+    },
+    {
+     "n": 1330,
+     "X_dada": 32.0,
+     "X_real": 35.0,
+     "ee": 1.2
+    }
+   ],
+   "casas dan X ≥30 %": [
+    {
+     "n": 1798,
+     "X_dada": 31.1,
+     "X_real": 31.5,
+     "ee": 1.1
+    },
+    {
+     "n": 2823,
+     "X_dada": 31.8,
+     "X_real": 32.9,
+     "ee": 0.8
+    }
+   ],
+   "los dos ≥35 % de X esta temporada": [
+    {
+     "n": 1195,
+     "X_dada": 28.9,
+     "X_real": 29.0,
+     "ee": 1.3
+    },
+    {
+     "n": 1737,
+     "X_dada": 29.3,
+     "X_real": 29.8,
+     "ee": 1.1
+    }
+   ]
+  },
+  "partidos": 15205
+ },
+ "ajuste_r20": [
+  {
+   "ajuste": "1.ª",
+   "prueba": "2.ª",
+   "igualado_menor": 0.1,
+   "menos25_min": 0.55,
+   "k": 1.06,
+   "n": 1330,
+   "mejora_por_partido_afectado": 0.00179,
+   "ee": 0.00114
+  },
+  {
+   "ajuste": "2.ª",
+   "prueba": "1.ª",
+   "igualado_menor": 0.1,
+   "menos25_min": 0.55,
+   "k": 1.1,
+   "n": 1045,
+   "mejora_por_partido_afectado": 0.00066,
+   "ee": 0.00203
+  }
+ ],
+ "columnas": {
+  "A vigente (24 más probables)": {
+   "1.ª mitad": {
+    "bloques": 543,
+    "P14_pct": 0.078,
+    "ge13": 1.84,
+    "ge12": 5.34,
+    "ge11": 16.57,
+    "EV_por_euro": 0.1156,
+    "premio_real_por_euro": 0.2121,
+    "X_por_columna": 0.64
+   },
+   "2.ª mitad": {
+    "bloques": 543,
+    "P14_pct": 0.0743,
+    "ge13": 0.55,
+    "ge12": 5.34,
+    "ge11": 14.73,
+    "EV_por_euro": 0.114,
+    "premio_real_por_euro": 0.0212,
+    "X_por_columna": 0.87
+   }
+  },
+  "R20 (X ×1,08 en igualados con pocos goles)": {
+   "1.ª mitad": {
+    "bloques": 543,
+    "P14_pct": 0.0774,
+    "ge13": 2.03,
+    "ge12": 5.52,
+    "ge11": 16.02,
+    "EV_por_euro": 0.113,
+    "premio_real_por_euro": 0.2311,
+    "X_por_columna": 0.86
+   },
+   "2.ª mitad": {
+    "bloques": 543,
+    "P14_pct": 0.0731,
+    "ge13": 0.74,
+    "ge12": 5.52,
+    "ge11": 16.02,
+    "EV_por_euro": 0.1081,
+    "premio_real_por_euro": 0.1018,
+    "X_por_columna": 1.36
+   }
+  },
+  "F1 X en el partido de más P(X), 8 columnas": {
+   "1.ª mitad": {
+    "bloques": 543,
+    "P14_pct": 0.0768,
+    "ge13": 1.66,
+    "ge12": 5.71,
+    "ge11": 16.21,
+    "EV_por_euro": 0.1142,
+    "premio_real_por_euro": 0.191,
+    "X_por_columna": 0.79
+   },
+   "2.ª mitad": {
+    "bloques": 543,
+    "P14_pct": 0.0737,
+    "ge13": 0.37,
+    "ge12": 5.89,
+    "ge11": 15.84,
+    "EV_por_euro": 0.1132,
+    "premio_real_por_euro": 0.0109,
+    "X_por_columna": 0.95
+   }
+  },
+  "F2 X en los 2 de más P(X), 6 columnas cada uno": {
+   "1.ª mitad": {
+    "bloques": 543,
+    "P14_pct": 0.0765,
+    "ge13": 1.1,
+    "ge12": 6.45,
+    "ge11": 16.02,
+    "EV_por_euro": 0.1139,
+    "premio_real_por_euro": 0.095,
+    "X_por_columna": 0.82
+   },
+   "2.ª mitad": {
+    "bloques": 543,
+    "P14_pct": 0.0735,
+    "ge13": 0.18,
+    "ge12": 5.89,
+    "ge11": 15.47,
+    "EV_por_euro": 0.1129,
+    "premio_real_por_euro": 0.0052,
+    "X_por_columna": 0.98
+   }
+  },
+  "F3 X en los 3 de más P(X), 4 columnas cada uno": {
+   "1.ª mitad": {
+    "bloques": 543,
+    "P14_pct": 0.0771,
+    "ge13": 1.84,
+    "ge12": 5.89,
+    "ge11": 16.02,
+    "EV_por_euro": 0.1144,
+    "premio_real_por_euro": 0.2355,
+    "X_por_columna": 0.77
+   },
+   "2.ª mitad": {
+    "bloques": 543,
+    "P14_pct": 0.0737,
+    "ge13": 0.37,
+    "ge12": 5.34,
+    "ge11": 15.47,
+    "EV_por_euro": 0.113,
+    "premio_real_por_euro": 0.0097,
+    "X_por_columna": 0.96
+   }
+  },
+  "G X en los 2 de más valor P(X)−% público, 6 columnas": {
+   "1.ª mitad": {
+    "bloques": 543,
+    "P14_pct": 0.0768,
+    "ge13": 1.84,
+    "ge12": 5.52,
+    "ge11": 16.21,
+    "EV_por_euro": 0.1162,
+    "premio_real_por_euro": 0.2121,
+    "X_por_columna": 0.66
+   },
+   "2.ª mitad": {
+    "bloques": 543,
+    "P14_pct": 0.0732,
+    "ge13": 0.55,
+    "ge12": 5.34,
+    "ge11": 14.55,
+    "EV_por_euro": 0.1144,
+    "premio_real_por_euro": 0.0212,
+    "X_por_columna": 0.88
+   }
+  }
+ }
+}

@@ -1183,6 +1183,14 @@
    "origen": "Medición idea de Carlos",
    "aporte": "Equipo gemelo de temporadas anteriores y bajón de invierno medidos en 11.349 partidos: ninguno mejora la cuota de cierre en las dos mitades. No entra.",
    "cambia": "No"
+  },
+  {
+   "id": "x-colocacion-1312",
+   "fecha": "2026-12-13 23:20",
+   "jornada": 29,
+   "origen": "Medición colocación de la X",
+   "aporte": "Entra R20 desde la J30: en partidos igualados (|1−2|<10 pts) con menos de 2,5 goles ≥55 %, X ×1,08 (X real 32-35 % frente a 30-32 % dada, mejora en las dos mitades). Forzar X en los partidos de más P(X) baja el 13: no entra.",
+   "cambia": "No"
   }
  ]
 }
