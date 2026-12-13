@@ -372,6 +372,16 @@
    "resultado": "Igualado (<10 pts) y menos de 2,5 ≥55 %: X real 32,3/35,0 frente a 30,4/32,0 dada; ajuste X ×1,06/×1,10 con el mismo corte en las dos mitades, +0,0018/+0,0007. Columnas: R20 ≥13 2,03/0,74 frente a 1,84/0,55, ≥12 5,52/5,52 frente a 5,34/5,34. Forzar X en los 2 de más P(X): ≥13 1,10/0,18 (peor). Valor frente al público: igual que el vigente.",
    "entra": "SÍ R20 desde la J30: igualado (|1−2|<10 pts) y menos de 2,5 ≥55 % → X ×1,08. Forzar X por partido NO. Europa pendiente (sin histórico de cuotas).",
    "script": "modelo/x_colocacion_1312/"
+  },
+  {
+   "id": "r21-x4-carlos-1312",
+   "fecha": "2026-12-13 23:35",
+   "jornada": "30",
+   "medicion": "R21, regla de Carlos («4 X en cada jornada por lo menos en la mitad de las columnas, con las más probables»): 12 de las 24 columnas con 4 X en los partidos de X más probable.",
+   "muestra": "J30, 300.000 jornadas simuladas con la P del boleto (casas en 12-14, histórico de Copa a 120')",
+   "resultado": "P14 4,54→2,05 %, P13 20,59→13,97 %, P12 47,3→39,5 %, P11 73,4→68,3 %, P10 90,1→88,1 %; Pleno (∝ P14) −55 %.",
+   "entra": "SÍ por orden de Carlos (no por medición). Se compara esperado frente a real tras cada jornada.",
+   "script": "herramientas/boleto_r17.py regla_x4"
   }
  ]
 }

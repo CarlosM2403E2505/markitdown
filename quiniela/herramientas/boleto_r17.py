@@ -53,6 +53,26 @@ def boleto(P, n=15, triples=None, frac=0.60, abierto=0.62):
                 pool_r10=len(pool), aviso=aviso)
 
 
+def regla_x4(P, b, sencillas, nx=4, frac=0.5):
+    """R21 (orden de Carlos 13/12/2026 23:30 pen.): al menos la mitad de las columnas del boleto llevan nx X, puestas en los
+    partidos de X más probable (las columnas con ≥ nx X de más probabilidad conjunta, ≤ 4 cambios frente a la base y el tope de R18).
+    Sustituye por el final las sencillas que no llevan nx X; devuelve las nuevas sencillas (mismo número)."""
+    P = np.asarray(P); red = b["reducida"]; tot = len(red) + len(sencillas)
+    nX = lambda c: c.count("X")  # noqa: E731
+    need = max(0, math.ceil(frac * tot) - sum(nX(c) >= nx for c in red) - sum(nX(c) >= nx for c in sencillas))
+    if not need: return list(sencillas)
+    ordn = columnas_ordenadas(P); base = np.array([S.index(x) for x in b["base"]], dtype=np.int8)
+    pool = [''.join(S[v] for v in r) for r in ordn[((ordn == 1).sum(1) >= nx) & ((ordn != base).sum(1) <= 4)]]
+    deb = [i - 1 for i in b["abiertos"]]; lim = b["tope"]; usado = set(red) | set(sencillas); cnt = {}; xs = []
+    for c in pool:
+        if len(xs) >= need: break
+        if c in usado or not all(cnt.get((i, c[i]), 0) < lim for i in deb): continue
+        xs.append(c); usado.add(c)
+        for i in deb: cnt[(i, c[i])] = cnt.get((i, c[i]), 0) + 1
+    quedan = [c for c in sencillas if nX(c) >= nx] + [c for c in sencillas if nX(c) < nx][:len(sencillas) - need]
+    return xs + quedan
+
+
 def metricas(P, cols, n=300000, semilla=30):
     Y = np.array(rm.muestras(np.asarray(P).tolist(), n, semilla=semilla), dtype=np.int8)
     C = np.array([[S.index(x) for x in c] for c in dict.fromkeys(cols)], dtype=np.int8)

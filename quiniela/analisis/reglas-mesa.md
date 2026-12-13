@@ -89,3 +89,6 @@ Si un equipo ganó su último partido con menos de un 30 % según las casas, en 
 
 ## R20 · X en partidos igualados con pocos goles (13/12/2026, desde la J30) — codificada en reglas_mesa.r20 (campo `menos25`)
 Con cuota: si |P(1) − P(2)| < 0,10 y P(menos de 2,5) ≥ 0,55, la X se multiplica por 1,08 (se resta del 1 y del 2 en proporción). 15.205 partidos de Liga: X real 32,3/35,0 % frente a 30,4/32,0 % dada; mismo corte elegido en las dos mitades, +0,0018/+0,0007; en columnas, ≥13 y ≥12 suben en las dos mitades. `analisis/x-colocacion-1312.md`.
+
+## R21 · 4 X en la mitad de las columnas (regla de Carlos, 13/12/2026 23:30 pen., desde la J30)
+Orden de Carlos: «quiero que añadan 4 X en cada jornada por lo menos en la mitad de las columnas. Con las más probables». Al menos la mitad de las columnas del boleto (reducida + sencillas) llevan 4 X, en los partidos de X más probable (en Copa, X tras prórroga): las columnas con ≥ 4 X de mayor probabilidad conjunta, ≤ 4 cambios frente a la base y tope R18. Manda sobre el límite de X de R10 en esas columnas. Código: `herramientas/boleto_r17.py` → `regla_x4`. Medido en la J30 (300k): P14 4,54→2,05 %, P13 20,6→14,0 %, P12 47,3→39,5 %; Pleno −55 %. Es regla de Carlos: se aplica aunque baje lo medido; se compara esperado frente a real tras cada jornada.

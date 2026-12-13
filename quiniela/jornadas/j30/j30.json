@@ -1,8 +1,8 @@
 {
  "boleto_mesa": {
-  "reglas": "herramientas/boleto_r17.py (R17 + R10 + R18; R5b/R11/R12/R16/R19 en reglas_mesa.probabilidades)",
+  "reglas": "herramientas/boleto_r17.py (R17 + R10 + R18; R5b/R11/R12/R16/R19 en reglas_mesa.probabilidades) + R21 regla_x4 (Carlos 13/12: ≥ la mitad de las columnas con 4 X en los partidos de X más probable)",
   "probabilidad": "casas en 4 partidos, mesa en el resto",
-  "formato": "Reducida 1 (4 triples: 9, 10, 12, 14) + 15 sencillas top (3 con sorpresa del modesto en Copa)",
+  "formato": "Reducida 1 (4 triples: 9, 10, 12, 14) + 15 sencillas: 2 top, 12 con 4 X (R21, orden de Carlos) y 1 sorpresa (Antequera 1)",
   "apuestas": 24,
   "coste": 18.0,
   "columnas": [
@@ -17,19 +17,19 @@
    "22212222222X11",
    "22212222122211",
    "22212222222211",
-   "22212222112211",
-   "22212222212211",
-   "22212222122X11",
-   "22222222122211",
-   "22212222122111",
-   "22222222222211",
-   "22212222222111",
-   "22212222X22211",
-   "2221222212221X",
-   "222122221X2211",
-   "12212222122211",
-   "22112222122211",
-   "22212122122211"
+   "22212222XX2X1X",
+   "22212X22X22X1X",
+   "X2212222X22X1X",
+   "222122X2X22X1X",
+   "22X12222X22X1X",
+   "2221222XX22X1X",
+   "222X2222X22X1X",
+   "22212X22XX2X11",
+   "222122X2XX2X11",
+   "X221222X1X221X",
+   "22212X2X1X221X",
+   "X2212X221X221X",
+   "12212222122211"
   ],
   "pleno": "M-0",
   "triples": [
@@ -53,28 +53,28 @@
    [
     "22212222122211",
     "22212222222211",
-    "22212222112211",
-    "22212222212211",
-    "22212222122X11",
-    "22222222122211",
-    "22212222122111",
-    "22222222222211"
+    "22212222XX2X1X",
+    "22212X22X22X1X",
+    "X2212222X22X1X",
+    "222122X2X22X1X",
+    "22X12222X22X1X",
+    "2221222XX22X1X"
    ],
    [
-    "22212222222111",
-    "22212222X22211",
-    "2221222212221X",
-    "222122221X2211",
-    "12212222122211",
-    "22112222122211",
-    "22212122122211"
+    "222X2222X22X1X",
+    "22212X22XX2X11",
+    "222122X2XX2X11",
+    "X221222X1X221X",
+    "22212X2X1X221X",
+    "X2212X221X221X",
+    "12212222122211"
    ]
   ],
-  "p14": 0.045378,
-  "p13": 0.2059,
-  "p12": 0.4728,
-  "p11": 0.7337,
-  "p10": 0.9006,
+  "p14": 0.020486,
+  "p13": 0.1397,
+  "p12": 0.3948,
+  "p11": 0.6832,
+  "p10": 0.8805,
   "r18": {
    "abiertos": [
     9,
@@ -159,7 +159,43 @@
     "p10": 0.9031
    }
   },
-  "decision_1312_2250": "bet365 Chrome 22:50 pen.: Gent 1,70→1,61 (casas 55,9→58,8). Reconstruida con R17+R10+R18 y 3 sorpresas: 2 sencillas cambian. P14 4,47→4,54, P13 20,73→20,59 (300k; empate en P13, sube P14 → Pleno). R14/R19/R20 no aplican. Pleno M-0 (CS bet365 12,7 % M-0, M-1 12,4)."
+  "decision_1312_2250": "bet365 Chrome 22:50 pen.: Gent 1,70→1,61 (casas 55,9→58,8). Reconstruida con R17+R10+R18 y 3 sorpresas: 2 sencillas cambian. P14 4,47→4,54, P13 20,73→20,59 (300k; empate en P13, sube P14 → Pleno). R14/R19/R20 no aplican. Pleno M-0 (CS bet365 12,7 % M-0, M-1 12,4).",
+  "anterior_sin_x4_1312": {
+   "columnas": [
+    "22212222112111",
+    "222122221X2X1X",
+    "22212222122212",
+    "22212222X12X12",
+    "22212222XX2211",
+    "22212222X2211X",
+    "2221222221221X",
+    "222122222X2112",
+    "22212222222X11",
+    "22212222122211",
+    "22212222222211",
+    "22212222112211",
+    "22212222212211",
+    "22212222122X11",
+    "22222222122211",
+    "22212222122111",
+    "22222222222211",
+    "22212222222111",
+    "22212222X22211",
+    "2221222212221X",
+    "222122221X2211",
+    "12212222122211",
+    "22112222122211",
+    "22212122122211"
+   ],
+   "metricas": {
+    "p14": 0.045378,
+    "p13": 0.2059,
+    "p12": 0.4728,
+    "p11": 0.7337,
+    "p10": 0.9006
+   }
+  },
+  "decision_1312_x4": "Carlos 13/12 22:30 UTC «quiero que añadan 4 X en cada jornada por lo menos en la mitad de las columnas. Con las más probables». Reducida 1 sin columnas de 4 X → 12 de las 15 sencillas con 4 X (más probables con ≤4 cambios y tope R18). Se quedan 2 top y 1 sorpresa (Antequera). 300k: P14 4,54→2,05, P13 20,59→13,97, P12 47,3→39,5, P11 73,4→68,3, P10 90,1→88,1; Pleno (∝P14) −55 %. Alternativa con 3 sorpresas: P14 1,20 / P13 12,84."
  },
  "pendientes": [
   "Cuotas de los 11 de Copa (bet365 aún no las publica salvo Zaragoza–Barça en OddsPortal): al llegar, tramo de Copa por cuota y R5b",
