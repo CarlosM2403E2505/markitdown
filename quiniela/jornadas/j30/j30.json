@@ -1,90 +1,92 @@
 {
  "boleto_mesa": {
   "reglas": "herramientas/boleto_r17.py (R17 + R10 + R18; R5b/R11/R12/R16/R19 en reglas_mesa.probabilidades) + R21 regla_x4 (Carlos 13/12: ≥ la mitad de las columnas con 4 X en los partidos de X más probable)",
-  "probabilidad": "casas en 4 partidos, mesa en el resto",
-  "formato": "Reducida 1 (4 triples: 9, 10, 12, 14) + 15 sencillas: 2 top, 12 con 4 X (R21, orden de Carlos) y 1 sorpresa (Antequera 1)",
+  "probabilidad": "casas (bet365 15/12 13:30) en 1-8 y 12-14 (Copa medio/flojo: histórico al 75 % a ≤8 pts de las casas, a 120'); mesa en 9-11",
+  "formato": "Reducida 1 (4 triples: 6, 7, 8, 9) + 15 sencillas: 2 top, 12 con 4 X (R21) y 1 sorpresa (Mirandés 1)",
   "apuestas": 24,
   "coste": 18.0,
   "columnas": [
-   "22212222112111",
-   "222122221X2X1X",
-   "22212222122212",
-   "22212222X12X12",
-   "22212222XX2211",
-   "22212222X2211X",
-   "2221222221221X",
-   "222122222X2112",
-   "22212222222X11",
+   "22212111122211",
+   "222121XXX22211",
+   "22212122222211",
+   "22212X1X222211",
+   "22212XX2122211",
+   "22212X21X22211",
+   "22212212X22211",
+   "222122X1222211",
+   "2221222X122211",
    "22212222122211",
-   "22212222222211",
-   "22212222XX2X1X",
-   "22212X22X22X1X",
-   "X2212222X22X1X",
-   "222122X2X22X1X",
-   "22X12222X22X1X",
-   "2221222XX22X1X",
-   "222X2222X22X1X",
+   "22X12222212211",
+   "22212XXX122X11",
+   "22X12XXX122211",
+   "22X122XX122X11",
+   "22212XXXX22211",
+   "222122XXX22X11",
+   "22X12X2X122X11",
+   "22212XXX12221X",
+   "222122XX122X1X",
+   "22212XXX1X2211",
+   "22212XX21X2X11",
    "22212X22XX2X11",
-   "222122X2XX2X11",
-   "X221222X1X221X",
-   "22212X2X1X221X",
-   "X2212X221X221X",
-   "12212222122211"
+   "22X12X22XX2211",
+   "22X12221212211"
   ],
   "pleno": "M-0",
   "triples": [
-   9,
-   10,
-   12,
-   14
+   6,
+   7,
+   8,
+   9
   ],
   "boletos": [
    [
-    "22212222112111",
-    "222122221X2X1X",
-    "22212222122212",
-    "22212222X12X12",
-    "22212222XX2211",
-    "22212222X2211X",
-    "2221222221221X",
-    "222122222X2112",
-    "22212222222X11"
+    "22212111122211",
+    "222121XXX22211",
+    "22212122222211",
+    "22212X1X222211",
+    "22212XX2122211",
+    "22212X21X22211",
+    "22212212X22211",
+    "222122X1222211",
+    "2221222X122211"
    ],
    [
     "22212222122211",
-    "22212222222211",
-    "22212222XX2X1X",
-    "22212X22X22X1X",
-    "X2212222X22X1X",
-    "222122X2X22X1X",
-    "22X12222X22X1X",
-    "2221222XX22X1X"
+    "22X12222212211",
+    "22212XXX122X11",
+    "22X12XXX122211",
+    "22X122XX122X11",
+    "22212XXXX22211",
+    "222122XXX22X11",
+    "22X12X2X122X11"
    ],
    [
-    "222X2222X22X1X",
+    "22212XXX12221X",
+    "222122XX122X1X",
+    "22212XXX1X2211",
+    "22212XX21X2X11",
     "22212X22XX2X11",
-    "222122X2XX2X11",
-    "X221222X1X221X",
-    "22212X2X1X221X",
-    "X2212X221X221X",
-    "12212222122211"
+    "22X12X22XX2211",
+    "22X12221212211"
    ]
   ],
-  "p14": 0.020486,
-  "p13": 0.1397,
-  "p12": 0.3948,
-  "p11": 0.6832,
-  "p10": 0.8805,
+  "p14": 0.008573,
+  "p13": 0.0879,
+  "p12": 0.3132,
+  "p11": 0.6187,
+  "p10": 0.8522,
   "r18": {
    "abiertos": [
+    3,
+    6,
+    7,
+    8,
     9,
     10,
-    12,
-    14
+    12
    ],
    "tope": 9,
-   "pool_r10": 18320,
-   "aviso": null
+   "aviso": "con 7 abiertos, R10+R18 no llegan a 15: tope contado sobre las 15 con las 12 de R21"
   },
   "comparativa_24_top": {
    "p14": 0.051302,
@@ -195,7 +197,49 @@
     "p10": 0.9006
    }
   },
-  "decision_1312_x4": "Carlos 13/12 22:30 UTC «quiero que añadan 4 X en cada jornada por lo menos en la mitad de las columnas. Con las más probables». Reducida 1 sin columnas de 4 X → 12 de las 15 sencillas con 4 X (más probables con ≤4 cambios y tope R18). Se quedan 2 top y 1 sorpresa (Antequera). 300k: P14 4,54→2,05, P13 20,59→13,97, P12 47,3→39,5, P11 73,4→68,3, P10 90,1→88,1; Pleno (∝P14) −55 %. Alternativa con 3 sorpresas: P14 1,20 / P13 12,84."
+  "decision_1312_x4": "Carlos 13/12 22:30 UTC «quiero que añadan 4 X en cada jornada por lo menos en la mitad de las columnas. Con las más probables». Reducida 1 sin columnas de 4 X → 12 de las 15 sencillas con 4 X (más probables con ≤4 cambios y tope R18). Se quedan 2 top y 1 sorpresa (Antequera). 300k: P14 4,54→2,05, P13 20,59→13,97, P12 47,3→39,5, P11 73,4→68,3, P10 90,1→88,1; Pleno (∝P14) −55 %. Alternativa con 3 sorpresas: P14 1,20 / P13 12,84.",
+  "anterior_1312_2235": {
+   "columnas": [
+    "22212222112111",
+    "222122221X2X1X",
+    "22212222122212",
+    "22212222X12X12",
+    "22212222XX2211",
+    "22212222X2211X",
+    "2221222221221X",
+    "222122222X2112",
+    "22212222222X11",
+    "22212222122211",
+    "22212222222211",
+    "22212222XX2X1X",
+    "22212X22X22X1X",
+    "X2212222X22X1X",
+    "222122X2X22X1X",
+    "22X12222X22X1X",
+    "2221222XX22X1X",
+    "222X2222X22X1X",
+    "22212X22XX2X11",
+    "222122X2XX2X11",
+    "X221222X1X221X",
+    "22212X2X1X221X",
+    "X2212X221X221X",
+    "12212222122211"
+   ],
+   "triples": [
+    9,
+    10,
+    12,
+    14
+   ],
+   "metricas_P_1512": {
+    "p14": 0.009703,
+    "p13": 0.0806,
+    "p12": 0.275,
+    "p11": 0.5592,
+    "p10": 0.805
+   }
+  },
+  "decision_1512": "Repaso 15/12 con bet365 (Chrome 13:30 pen.) en 1-8: triples pasan a 6,7,8,9 (4 más abiertos); R21 12 sencillas 4 X; sorpresa en el modesto con más P(1) (Mirandés). P14 0,86 P13 8,79 P12 31,3 (boleto anterior con la P nueva 0,97/8,06/27,5). Pleno M-0 (R12c 17,2 %, CS 17,3 %). R14/R19/R20 no."
  },
  "pendientes": [
   "Cuotas de los 11 de Copa (bet365 aún no las publica salvo Zaragoza–Barça en OddsPortal): al llegar, tramo de Copa por cuota y R5b",
@@ -211,7 +255,7 @@
  "definitivo": "mar 15/12 18:45 pen. (17:45 de Carlos)",
  "ultimo_partido": "2026-12-17",
  "bote": null,
- "estado": "Provisional (domingo 13/12)",
+ "estado": "Provisional (repaso mar 15/12 13:30 pen.)",
  "presupuesto": 18,
  "lista": "quiniela15.com 13/12/2026 21:00 UTC (B), horarios SofaScore (B); falta la A de LAE",
  "datos_modelo": {
@@ -224,21 +268,41 @@
    "partido": "Antequera – Villarreal",
    "hora": "mar 15/12 21:00",
    "notas": [
-    "sin cuota todavía: tramo típico de las casas",
     "120' (prórroga cuenta)"
    ],
    "competicion": "Copa",
    "p90": [
-    0.1325,
-    0.2925,
-    0.575
+    0.1303,
+    0.2907,
+    0.579
    ],
    "tramo_copa": "medio",
    "fuente_p": "Copa histórico 24-26, tramo medio (peso histórico 0.75)",
+   "mercado_90": [
+    0.1012,
+    0.1727,
+    0.7261
+   ],
+   "mercado_fuente": "bet365 (Chrome de Carlos) 2026-12-15 12:30 UTC",
    "p": [
-    0.1766,
-    0.1272,
-    0.6961
+    0.1606,
+    0.1369,
+    0.7025
+   ],
+   "mercado": [
+    0.1192,
+    0.0813,
+    0.7994
+   ],
+   "p_boleto": [
+    0.1579,
+    0.1346,
+    0.7074
+   ],
+   "publico": [
+    14,
+    10,
+    76
    ]
   },
   {
@@ -250,27 +314,32 @@
    ],
    "competicion": "Copa",
    "p90": [
-    0.0516,
-    0.0903,
-    0.858
+    0.0438,
+    0.0747,
+    0.8816
    ],
    "tramo_copa": "grande",
    "fuente_p": "Copa histórico 24-26, tramo grande (peso histórico 0.0)",
    "mercado_90": [
-    0.0516,
-    0.0903,
-    0.858
+    0.0438,
+    0.0747,
+    0.8816
    ],
-   "mercado_fuente": "OddsPortal 2026-12-13 21:50 UTC",
+   "mercado_fuente": "bet365 (Chrome de Carlos) 2026-12-15 12:30 UTC",
    "p": [
-    0.0615,
-    0.0242,
-    0.9143
+    0.0503,
+    0.0235,
+    0.9263
    ],
    "mercado": [
-    0.0615,
-    0.0242,
-    0.9143
+    0.0503,
+    0.0235,
+    0.9263
+   ],
+   "publico": [
+    13,
+    10,
+    77
    ]
   },
   {
@@ -278,21 +347,41 @@
    "partido": "Cartagena – Sevilla",
    "hora": "mar 15/12 21:00",
    "notas": [
-    "sin cuota todavía: tramo típico de las casas",
     "120' (prórroga cuenta)"
    ],
    "competicion": "Copa",
    "p90": [
-    0.1325,
-    0.2925,
-    0.575
+    0.1216,
+    0.4778,
+    0.4006
    ],
-   "tramo_copa": "medio",
-   "fuente_p": "Copa histórico 24-26, tramo medio (peso histórico 0.75)",
+   "tramo_copa": "flojo",
+   "fuente_p": "Copa histórico 24-26, tramo flojo (peso histórico 0.75)",
+   "mercado_90": [
+    0.1564,
+    0.2312,
+    0.6125
+   ],
+   "mercado_fuente": "bet365 (Chrome de Carlos) 2026-12-15 12:30 UTC",
    "p": [
-    0.1766,
-    0.1272,
-    0.6961
+    0.1818,
+    0.2534,
+    0.5648
+   ],
+   "mercado": [
+    0.1855,
+    0.1226,
+    0.692
+   ],
+   "p_boleto": [
+    0.1825,
+    0.2033,
+    0.6142
+   ],
+   "publico": [
+    14,
+    15,
+    71
    ]
   },
   {
@@ -317,6 +406,22 @@
     0.6383,
     0.1107,
     0.251
+   ],
+   "mercado_90": [
+    0.6302,
+    0.2048,
+    0.165
+   ],
+   "mercado": [
+    0.7069,
+    0.0984,
+    0.1947
+   ],
+   "mercado_fuente": "bet365 (Chrome de Carlos) 2026-12-15 12:30 UTC",
+   "publico": [
+    65,
+    19,
+    16
    ]
   },
   {
@@ -324,21 +429,36 @@
    "partido": "Arosa – Atlético",
    "hora": "mié 16/12 21:00",
    "notas": [
-    "sin cuota todavía: tramo típico de las casas",
     "120' (prórroga cuenta)"
    ],
    "competicion": "Copa",
    "p90": [
     0.05,
-    0.09,
-    0.86
+    0.0872,
+    0.8629
    ],
    "tramo_copa": "grande",
    "fuente_p": "Copa histórico 24-26, tramo grande (peso histórico 0.0)",
+   "mercado_90": [
+    0.05,
+    0.0872,
+    0.8629
+   ],
+   "mercado_fuente": "bet365 (Chrome de Carlos) 2026-12-15 12:30 UTC",
    "p": [
-    0.057,
-    0.0346,
-    0.9084
+    0.0577,
+    0.0297,
+    0.9127
+   ],
+   "mercado": [
+    0.0577,
+    0.0297,
+    0.9127
+   ],
+   "publico": [
+    13,
+    9,
+    78
    ]
   },
   {
@@ -346,21 +466,41 @@
    "partido": "Rayo Majadahonda – Osasuna",
    "hora": "mié 16/12 21:00",
    "notas": [
-    "sin cuota todavía: tramo típico de las casas",
     "120' (prórroga cuenta)"
    ],
    "competicion": "Copa",
    "p90": [
-    0.1325,
-    0.2925,
-    0.575
+    0.142,
+    0.4811,
+    0.377
    ],
-   "tramo_copa": "medio",
-   "fuente_p": "Copa histórico 24-26, tramo medio (peso histórico 0.75)",
+   "tramo_copa": "flojo",
+   "fuente_p": "Copa histórico 24-26, tramo flojo (peso histórico 0.75)",
+   "mercado_90": [
+    0.2378,
+    0.2444,
+    0.5178
+   ],
+   "mercado_fuente": "bet365 (Chrome de Carlos) 2026-12-15 12:30 UTC",
    "p": [
-    0.1766,
-    0.1272,
-    0.6961
+    0.2263,
+    0.2488,
+    0.525
+   ],
+   "mercado": [
+    0.2806,
+    0.1264,
+    0.593
+   ],
+   "p_boleto": [
+    0.2363,
+    0.2155,
+    0.5482
+   ],
+   "publico": [
+    17,
+    18,
+    65
    ]
   },
   {
@@ -368,21 +508,41 @@
    "partido": "Sant Andreu – Valencia",
    "hora": "mié 16/12 21:00",
    "notas": [
-    "sin cuota todavía: tramo típico de las casas",
     "120' (prórroga cuenta)"
    ],
    "competicion": "Copa",
    "p90": [
-    0.1325,
-    0.2925,
-    0.575
+    0.1431,
+    0.4842,
+    0.3728
    ],
-   "tramo_copa": "medio",
-   "fuente_p": "Copa histórico 24-26, tramo medio (peso histórico 0.75)",
+   "tramo_copa": "flojo",
+   "fuente_p": "Copa histórico 24-26, tramo flojo (peso histórico 0.75)",
+   "mercado_90": [
+    0.2423,
+    0.2566,
+    0.5011
+   ],
+   "mercado_fuente": "bet365 (Chrome de Carlos) 2026-12-15 12:30 UTC",
    "p": [
-    0.1766,
-    0.1272,
-    0.6961
+    0.2263,
+    0.2594,
+    0.5144
+   ],
+   "mercado": [
+    0.2864,
+    0.1375,
+    0.5761
+   ],
+   "p_boleto": [
+    0.2362,
+    0.227,
+    0.5368
+   ],
+   "publico": [
+    17,
+    17,
+    66
    ]
   },
   {
@@ -390,21 +550,41 @@
    "partido": "Mirandés – Deportivo",
    "hora": "mié 16/12 21:00",
    "notas": [
-    "sin cuota todavía: tramo típico de las casas",
     "120' (prórroga cuenta)"
    ],
    "competicion": "Copa",
    "p90": [
-    0.1325,
-    0.2925,
-    0.575
+    0.1489,
+    0.4845,
+    0.3667
    ],
-   "tramo_copa": "medio",
-   "fuente_p": "Copa histórico 24-26, tramo medio (peso histórico 0.75)",
+   "tramo_copa": "flojo",
+   "fuente_p": "Copa histórico 24-26, tramo flojo (peso histórico 0.75)",
+   "mercado_90": [
+    0.2656,
+    0.2578,
+    0.4766
+   ],
+   "mercado_fuente": "bet365 (Chrome de Carlos) 2026-12-15 12:30 UTC",
    "p": [
-    0.1766,
-    0.1272,
-    0.6961
+    0.2385,
+    0.2577,
+    0.5039
+   ],
+   "mercado": [
+    0.3133,
+    0.1371,
+    0.5496
+   ],
+   "p_boleto": [
+    0.2486,
+    0.2263,
+    0.5252
+   ],
+   "publico": [
+    24,
+    23,
+    53
    ]
   },
   {
@@ -429,6 +609,11 @@
     0.4438,
     0.1392,
     0.4169
+   ],
+   "publico": [
+    39,
+    28,
+    33
    ]
   },
   {
@@ -453,6 +638,11 @@
     0.3001,
     0.1277,
     0.5722
+   ],
+   "publico": [
+    20,
+    19,
+    61
    ]
   },
   {
@@ -472,9 +662,14 @@
    "tramo_copa": "grande",
    "fuente_p": "Copa histórico 24-26, tramo grande (peso histórico 0.0)",
    "p": [
-    0.057,
-    0.0346,
-    0.9084
+    0.0578,
+    0.0315,
+    0.9107
+   ],
+   "publico": [
+    10,
+    9,
+    81
    ]
   },
   {
@@ -494,17 +689,22 @@
    ],
    "fuente_p": "euro_model (UEFA, X ×1,00)",
    "mercado": [
-    0.2334,
-    0.2543,
-    0.5123
+    0.2275,
+    0.2465,
+    0.5261
    ],
-   "mercado_fuente": "bet365 (Chrome de Carlos) 2026-12-13 21:50 UTC",
+   "mercado_fuente": "bet365 (Chrome de Carlos) 2026-12-15 12:30 UTC",
    "mk": {
     "Mas 2.5": 0.5562,
     "Ambos marcan": 0.5253,
     "Local marca": 0.6109,
     "Visit marca": 0.8599
-   }
+   },
+   "publico": [
+    29,
+    30,
+    41
+   ]
   },
   {
    "n": 13,
@@ -523,17 +723,22 @@
    ],
    "fuente_p": "euro_model (UEFA, X ×1,00)",
    "mercado": [
-    0.8122,
-    0.131,
-    0.0568
+    0.8171,
+    0.1235,
+    0.0595
    ],
-   "mercado_fuente": "bet365 (Chrome de Carlos) 2026-12-13 21:50 UTC",
+   "mercado_fuente": "bet365 (Chrome de Carlos) 2026-12-15 12:30 UTC",
    "mk": {
     "Mas 2.5": 0.6246,
     "Ambos marcan": 0.5339,
     "Local marca": 0.9023,
     "Visit marca": 0.5917
-   }
+   },
+   "publico": [
+    77,
+    14,
+    9
+   ]
   },
   {
    "n": 14,
@@ -552,17 +757,22 @@
    ],
    "fuente_p": "euro_model (UEFA, X ×1,00)",
    "mercado": [
-    0.5883,
-    0.2059,
-    0.2059
+    0.5827,
+    0.213,
+    0.2044
    ],
-   "mercado_fuente": "bet365 (Chrome de Carlos) 2026-12-13 21:50 UTC",
+   "mercado_fuente": "bet365 (Chrome de Carlos) 2026-12-15 12:30 UTC",
    "mk": {
     "Mas 2.5": 0.6164,
     "Ambos marcan": 0.6259,
     "Local marca": 0.8332,
     "Visit marca": 0.7513
-   }
+   },
+   "publico": [
+    52,
+    27,
+    21
+   ]
   }
  ],
  "pleno": {
@@ -580,11 +790,11 @@
   "factor_x": 1.0,
   "notas": [],
   "mercado": [
-   0.6117,
-   0.2127,
-   0.1755
+   0.7001,
+   0.1734,
+   0.1266
   ],
-  "mercado_fuente": "bet365 (Chrome de Carlos) 2026-12-13 21:50 UTC",
+  "mercado_fuente": "bet365 (Chrome de Carlos) 2026-12-15 12:30 UTC",
   "cats": {
    "0-0": 0.0881,
    "0-1": 0.0877,
@@ -609,38 +819,53 @@
    "Local marca": 0.7543,
    "Visit marca": 0.6228
   },
-  "mercado_over25": 0.5633,
+  "mercado_over25": 0.5995,
   "marcador_mesa": "1-1",
+  "publico": {
+   "local": {
+    "0": 5,
+    "1": 17,
+    "2": 39,
+    "M": 39
+   },
+   "visitante": {
+    "0": 39,
+    "1": 44,
+    "2": 12,
+    "M": 5
+   },
+   "leido": "LAE vía Chrome de Carlos, 15/12 13:31 pen."
+  },
   "cats_casas": {
-   "0-0": 0.0529,
-   "0-1": 0.0506,
-   "0-2": 0.0243,
-   "0-M": 0.01,
-   "1-0": 0.1048,
-   "1-1": 0.1004,
-   "1-2": 0.0481,
-   "1-M": 0.0199,
-   "2-0": 0.1038,
-   "2-1": 0.0995,
-   "2-2": 0.0477,
-   "2-M": 0.0197,
-   "M-0": 0.1222,
-   "M-1": 0.1171,
-   "M-2": 0.0561,
-   "M-M": 0.0232
+   "0-0": 0.0449,
+   "0-1": 0.0375,
+   "0-2": 0.0156,
+   "0-M": 0.0054,
+   "1-0": 0.1018,
+   "1-1": 0.085,
+   "1-2": 0.0355,
+   "1-M": 0.0123,
+   "2-0": 0.1155,
+   "2-1": 0.0964,
+   "2-2": 0.0403,
+   "2-M": 0.014,
+   "M-0": 0.1717,
+   "M-1": 0.1434,
+   "M-2": 0.0599,
+   "M-M": 0.0208
   },
   "lambdas_casas": [
-   1.982,
-   0.958
+   2.269,
+   0.835
   ],
-  "over25_casas": 0.5633,
+  "over25_casas": 0.5995,
   "marcador_casas": "M-0",
-  "mercado_pleno": 0.1222,
-  "mercado_pleno_fuente": "R12c: bet365 1X2 + más/menos 2,5 (SofaScore 13/12 21:00 UTC)"
+  "mercado_pleno": 0.1717,
+  "mercado_pleno_fuente": "R12c: bet365 1X2 + más/menos 2,5 (Chrome 15/12 13:30 pen.)"
  },
  "empates": {
-  "x_esperadas": 1.71,
-  "p_ninguna_x": 0.1569
+  "x_esperadas": 2.22,
+  "p_ninguna_x": 0.0832
  },
  "r14_r19_1312": {
   "leido": "SofaScore 13/12 21:10 UTC (B): clasificación Conference tras J5 y último partido de cada equipo",
@@ -657,5 +882,6 @@
   "R14": "No aplica: los 8 equipos siguen vivos (top 8, 9-24 o eliminación); entre dos vivos la urgencia no se toca (medido, 770 partidos)",
   "R19": "No aplica: últimos partidos Pana ganó en PAOK como favorito (2,45 = 39 %), Brighton 2-1 Everton, Atalanta 6-1 Riga, Ajax 2-1 Cambuur (favoritos); Mjällby, Brann y Getafe perdieron, Gent empató",
   "chrome_1312_2250": "Flashscore 22:50 pen.: misma tabla; Getafe 25.º (4) con opciones de top 24 → los dos se juegan algo, R14 no. R19 no. R20: ningún partido con cuota igualado."
- }
+ },
+ "publico_leido": "LAE vía Chrome de Carlos 15/12 13:31 pen."
 }

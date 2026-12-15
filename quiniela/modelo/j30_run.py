@@ -74,7 +74,18 @@ def a_120(p90):
     v = least_squares(res, [0.0, 0.7, 0.1]).x
     return [round(float(x), 4) for x in pz.uno_x_dos_120(math.exp(v[0]), math.exp(v[1]), math.exp(v[2]))]
 
-CU = json.load(open(os.path.join(J, "cuotas_1312_2250.json"), encoding="utf-8"))
+def a_120_ref(p90, ref):
+    """Prórroga con el ritmo de goles de la referencia (las casas a 90', o el tramo típico): se ajustan λ, μ a ref y la X a 90' de p90 se
+    reparte con el reparto de la prórroga de ref. Evita que una X a 90' alta (histórico de Copa) se lea como partido sin goles."""
+    def res(v):
+        l, m = math.exp(v[0]), math.exp(v[1]); M = pz._matriz(l, m, 1.0); i, j = np.indices(M.shape)
+        return [M[i > j].sum() - ref[0], M[i < j].sum() - ref[2]]
+    v = least_squares(res, [0.0, 0.7]).x; l, m = math.exp(v[0]), math.exp(v[1])
+    E = pz._matriz(l * 0.9 / 3, m * 0.9 / 3); i, j = np.indices(E.shape)
+    e1, ex, e2 = E[i > j].sum(), E[i == j].sum(), E[i < j].sum()
+    return [round(float(x), 4) for x in (p90[0] + p90[1] * e1, p90[1] * ex, p90[2] + p90[1] * e2)]
+
+CU = json.load(open(os.path.join(J, "cuotas_1512_1330.json"), encoding="utf-8"))
 def mercado(n):
     k = str(n)
     if k in CU["bet365"]: return sin_margen(CU["bet365"][k]), "bet365 (Chrome de Carlos) " + CU["leido_el"]
@@ -94,17 +105,20 @@ def precio(n, lab, h, a, tipo):
         w = TRAMO[tr]["peso_hist"]
         p90 = [round((1 - w) * b + w * h_, 4) for b, h_ in zip(base, TRAMO[tr]["real"])]
         r.update(competicion="Copa", p90=p90, tramo_copa=tr, fuente_p=f"Copa histórico 24-26, tramo {tr} (peso histórico {w})")
-        p = a_120(p90); notas.append("120' (prórroga cuenta)")
+        p = a_120_ref(p90, base); notas.append("120' (prórroga cuenta)")
         if m: r["mercado_90"] = m; r["mercado_fuente"] = mf
         r["p"] = p
-        if m: r["mercado"] = a_120(m)  # casas pasadas a 120' para R5b
+        if m: r["mercado"] = a_120_ref(m, m)  # casas pasadas a 120' para R5b
+        if m and w > 0:  # J26 (Carlos 1/12): histórico de Copa en el boleto; R9: a ≤ 8 puntos de las casas por signo (15/12, tramo flojo n=9)
+            c = r["mercado"]; q = [min(max(a, b - 0.08), b + 0.08) for a, b in zip(p, c)]; r["p_boleto"] = [round(v / sum(q), 4) for v in q]
+        if False: r["p_boleto"] = p  # J26 (Carlos 1/12): con histórico de Copa al 75 %, el boleto va con la mezcla, no con las casas solas
         return r, None, None, None
     lam, mu = mod.rates(h, a)
     if tipo.startswith("copa"):
         p, cats, mk = j16.finish(lam, mu, mod.emp, 1.00); p = af.afinar_comp(p, "es.2")
         r.update(competicion="Copa", p90=[round(v, 4) for v in p], xg=[round(lam, 3), round(mu, 3)], fuente_p="euro_model (Segunda) + prórroga")
         r["p"] = [round(v, 4) for v in pz.uno_x_dos_120(lam, mu, 1.00)]; notas.append("120' (prórroga cuenta)")
-        if m: r["mercado_90"] = m; r["mercado"] = a_120(m); r["mercado_fuente"] = mf
+        if m: r["mercado_90"] = m; r["mercado"] = a_120_ref(m, m); r["mercado_fuente"] = mf
     else:
         p, cats, mk = j16.finish(lam, mu, mod.emp, 1.00); p = af.afinar_comp(p, "uefa")
         r.update(competicion="Conference League", p=[round(v, 4) for v in p], xg=[round(lam, 3), round(mu, 3)], fuente_p="euro_model (UEFA, X ×1,00)")
