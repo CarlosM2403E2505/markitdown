@@ -195,7 +195,7 @@ def main():
         grupos = "".join(f'<th{grp if k else ""} colspan="{min(8, len(cols) - 8 * k)}">Boleto {k + 1}</th>' for k in range((len(cols) + 7) // 8))
         head += f'<tr><th></th><th class="p"></th><th></th><th></th>{grupos}</tr>'
     head += '<tr><th>Nº</th><th class="p">Partido</th><th>Casas % 1·X·2</th><th>Mesa % 1·X·2</th>' + "".join(
-        f'<th{" class=\"c9\"" if (i and i % 8 == 0) else ""}>C{i + 1}</th>' for i in range(len(cols))) + "</tr></thead><tbody>"
+        f'<th{" class=\"c9\"" if (i and i % 8 == 0) else ""}>C{i % 8 + 1}</th>' for i in range(len(cols))) + "</tr></thead><tbody>"
     out.append(head)
     for n in range(1, 15):
         cells = "".join(f'<td class="sg{" c9" if (i and i % 8 == 0) else ""}">{c[n - 1]}</td>' for i, c in enumerate(cols))
@@ -220,7 +220,23 @@ def main():
     out.append(f'<tr class="acierto"><td class="n"></td><td class="p" colspan="3">{"Todo lo jugado (reducida + sencillas, " if boleto.get("total_apuestas") else "Boleto entero ("}mejor columna en cada caso): '
                f'<b>{100 * mejor.mean() / 14:.0f} %</b> · {mejor.mean():.1f} de 14 · ≥12: {100 * (mejor >= 12).mean():.0f} % · ≥13: {100 * (mejor >= 13).mean():.1f} %</td>'.replace('.', ',') +
                f'<td colspan="{len(cols)}"></td></tr>')
-    out.append("</tbody></table></div></section></div>")
+    out.append("</tbody></table></div></section>")
+    # Carlos 15/12 (J30): su propio boleto, tal cual, aparte
+    bc = d.get("boleto_carlos")
+    if bc:
+        sg = [bc["signos"][str(n)] for n in range(1, 15)]
+        ap = 1
+        for x in sg: ap *= len(x)
+        out.append(f'<section><h2>Boleto de Carlos · {ap} apuestas · {ap * 0.75:.2f} €'.replace(".", ",") + '</h2><div class="scroll"><table>')
+        out.append('<thead><tr><th>Nº</th><th class="p">Partido</th><th>Casas % 1·X·2</th><th>Mesa % 1·X·2</th><th>1</th><th>X</th><th>2</th></tr></thead><tbody>')
+        for n in range(1, 15):
+            sx = list(sg[n - 1])
+            cells = "".join(f'<td><span class="box{" on" if x in sx else ""}">{x}</span></td>' for x in "1X2")
+            out.append(f'<tr><td class="n">{n}</td><td class="p">{e(partidos[n])}</td>{td_casas(n)}{td_pr(n, sx)}{cells}</tr>')
+        out.append(f'<tr class="pleno"><td class="n">P15</td><td class="p">{e(pleno["partido"])}</td>{td_pleno_casas}{td_pleno}<td colspan="3"><span class="score">{e(bc["pleno"])}</span></td></tr>')
+        out.append(tr_acierto(f'<td colspan="3"><b>{acierto([list(x) for x in sg]):.0f} %</b></td>'))
+        out.append("</tbody></table></div></section>")
+    out.append("</div>")
 
     open(a.salida, "w", encoding="utf-8").write("\n".join(out))
 
