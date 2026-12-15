@@ -239,7 +239,8 @@
     "p10": 0.805
    }
   },
-  "decision_1512": "Repaso 15/12 con bet365 (Chrome 13:30 pen.) en 1-8: triples pasan a 6,7,8,9 (4 más abiertos); R21 12 sencillas 4 X; sorpresa en el modesto con más P(1) (Mirandés). P14 0,86 P13 8,79 P12 31,3 (boleto anterior con la P nueva 0,97/8,06/27,5). Pleno M-0 (R12c 17,2 %, CS 17,3 %). R14/R19/R20 no."
+  "decision_1512": "Repaso 15/12 con bet365 (Chrome 13:30 pen.) en 1-8: triples pasan a 6,7,8,9 (4 más abiertos); R21 12 sencillas 4 X; sorpresa en el modesto con más P(1) (Mirandés). P14 0,86 P13 8,79 P12 31,3 (boleto anterior con la P nueva 0,97/8,06/27,5). Pleno M-0 (R12c 17,2 %, CS 17,3 %). R14/R19/R20 no.",
+  "definitivo_1512": "Cerrado 17:15 UTC sin datos nuevos desde el repaso de 13:30 pen. (9-11 siguen sin cuota de bet365: histórico de Copa)."
  },
  "pendientes": [
   "Cuotas de los 11 de Copa (bet365 aún no las publica salvo Zaragoza–Barça en OddsPortal): al llegar, tramo de Copa por cuota y R5b",
@@ -255,7 +256,7 @@
  "definitivo": "mar 15/12 18:45 pen. (17:45 de Carlos)",
  "ultimo_partido": "2026-12-17",
  "bote": null,
- "estado": "Provisional (repaso mar 15/12 13:30 pen.)",
+ "estado": "Definitivo (mar 15/12 18:45 pen. = 17:45 de Carlos)",
  "presupuesto": 18,
  "lista": "quiniela15.com 13/12/2026 21:00 UTC (B), horarios SofaScore (B); falta la A de LAE",
  "datos_modelo": {
