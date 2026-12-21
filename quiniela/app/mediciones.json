@@ -382,6 +382,16 @@
    "resultado": "P14 4,54→2,05 %, P13 20,59→13,97 %, P12 47,3→39,5 %, P11 73,4→68,3 %, P10 90,1→88,1 %; Pleno (∝ P14) −55 %.",
    "entra": "SÍ por orden de Carlos (no por medición). Se compara esperado frente a real tras cada jornada.",
    "script": "herramientas/boleto_r17.py regla_x4"
+  },
+  {
+   "id": "r22-solo-sencillas-2112",
+   "fecha": "2026-12-22 00:50",
+   "jornada": "32",
+   "medicion": "R22, orden de Carlos: solo 24 sencillas, sin reducidas, y fijos repartidos (cada fijo de 62 % o más falta en al menos 1 columna).",
+   "muestra": "294 bloques de 14 partidos (de 32.928 partidos de 12 ligas, 2019-26, cuota de cierre), 1.500 resultados simulados por bloque, dos mitades",
+   "resultado": "Reducida 1 + 15 frente a 24 más probables: P14 0,107→0,116 %, P13 1,12→1,13 %, P10 34,6→31,6 %. Con R18 + R21: fijos en todas P14 0,062 %, P13 0,80 %, P10 35,5 %; falta en 1 columna 0,066 / 0,80 / 34,9; en 3 columnas 0,060 / 0,72 / 33,9; en 5 columnas 0,052 / 0,65 / 33,1.",
+   "entra": "SÍ desde la J32: sin reducidas (orden de Carlos) y cada fijo falta en 1 columna. Faltar en 3 o 5: NO.",
+   "script": "modelo/fijos_2112/bt.py"
   }
  ]
 }
