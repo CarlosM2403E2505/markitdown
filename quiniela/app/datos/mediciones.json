@@ -1,6 +1,16 @@
 {
  "rows": [
   {
+   "id": "premier-escocia-reglas-2112",
+   "fecha": "2026-12-22 00:35",
+   "jornada": "32",
+   "medicion": "¿Valen en Premier League y Premiership escocesa las reglas medidas en España (R12b X del favorito 65-75 %, R19 tras ganar una sorpresa, R20 X en igualados con pocos goles)?",
+   "muestra": "5.694 partidos 2017-26 (3.580 Premier + 2.114 Premiership), cuota de cierre sin margen, dos mitades (17-21 / 22-26)",
+   "resultado": "R12b, X dada/real: Premier 18,8/14,6 y 18,4/19,9 %; Escocia 19,0/21,0 y 18,5/15,0 %. R20: Premier 30,8/22,3 y 30,2/24,5 % (al revés que en España); Escocia 30,2/31,2 y 30,2/29,1 %. R19: el ganador vuelve a ganar lo que dice su cuota (31,6/31,6 y 33,2/33,9 % en Premier; 29,5/28,7 y 34,0/34,3 % en Escocia).",
+   "entra": "NO se aplican en Inglaterra ni Escocia: ninguna se repite en las dos mitades. El boleto usa la probabilidad de las casas tal cual.",
+   "script": "modelo/medir_premier_escocia_2112.py"
+  },
+  {
    "id": "esperado-real-j23-j28-0812",
    "fecha": "2026-12-08 23:55",
    "jornada": "28",

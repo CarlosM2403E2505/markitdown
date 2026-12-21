@@ -311,6 +311,27 @@
    "log_loss_mercado": null,
    "log_loss_publico": null,
    "premio": null
+  },
+  {
+   "jornada": 32,
+   "fechas": "26-27/12/2026",
+   "tipo": "Premier League (9) + Premiership escocesa (5); Pleno Crystal Palace–Arsenal",
+   "estado": "Provisional (martes 22/12)",
+   "boleto": "24 sencillas",
+   "coste": 18.0,
+   "p14": 0.00041,
+   "p13": 0.00532,
+   "p10": 0.3209,
+   "mejor_columna": null,
+   "sueltas_aciertos": null,
+   "sueltas_total": null,
+   "sueltas_p_todas": null,
+   "pleno_jugado": "0-M",
+   "pleno_resultado": null,
+   "log_loss_modelo": null,
+   "log_loss_mercado": null,
+   "log_loss_publico": null,
+   "premio": null
   }
  ]
 }
