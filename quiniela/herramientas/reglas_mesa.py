@@ -198,7 +198,9 @@ def optimizadas(probs, n, Y, ya=()):
     return elegidas
 
 
-SOLO_REDUCIDAS_LAE = True  # Carlos 1/12/2026: solo reducciones autorizadas LAE (1.ª-6.ª), solas o + sencillas; nada de directas ni solo sencillas
+SOLO_REDUCIDAS_LAE = False  # derogada por R22 (abajo). Era: Carlos 1/12/2026: solo reducciones autorizadas LAE (1.ª-6.ª), solas o + sencillas; nada de directas ni solo sencillas
+
+SIN_REDUCIDAS = True  # R22, Carlos 21/12/2026: nada de reducidas ni directas, solo sencillas. El boleto vigente sale de boleto_r17.sencillas
 
 
 def formatos(probs, Y, presupuesto=PRESUPUESTO_MAX):
@@ -207,6 +209,10 @@ def formatos(probs, Y, presupuesto=PRESUPUESTO_MAX):
     max_ap = int(presupuesto / PRECIO + 1e-9)
     bo.CODIGOS = getattr(bo, "CODIGOS", None) or {"R1": bo.ternario42(), "R2": bo.hamming74(), "R3": bo.codigo_cubridor(3, 3)}
     out = {}
+    if SIN_REDUCIDAS:
+        out[f"{max_ap} sencillas optimizadas"] = optimizadas(probs, max_ap, Y)
+        out[f"{max_ap} sencillas más probables"] = qc.columnas_mas_probables(probs, max_ap)
+        return out
     for nombre, d, t, cod in [("Directa 3 dobles + 1 triple", 3, 1, None), ("Directa 4 dobles", 4, 0, None),
                               ("Directa 1 doble + 2 triples", 1, 2, None), ("Reducida 3 (3 dobles + 3 triples)", 3, 3, "R3"),
                               ("Reducida 2 (7 dobles)", 7, 0, "R2"), ("Reducida 1 (4 triples)", 0, 4, "R1")]:
@@ -244,7 +250,7 @@ def presupuesto_r7(probs):
     return PRECIO * n, p13
 
 
-R15 = True  # Carlos 7/12/2026 (tarjeta): la Reducida 3 oficial sola compite aunque no cumpla R3 (diversificar); gana si da más P(≥13).
+R15 = False  # derogada por R22 (sin reducidas). Era: Carlos 7/12/2026 (tarjeta): la Reducida 3 oficial sola compite aunque no cumpla R3 (diversificar); gana si da más P(≥13).
 # modelo/caida_columnas/backtest_estructuras.py, 165 jornadas reales 2019-26: P(≥13) 0,646→0,748 %, P(14) +22 % en las dos mitades;
 # a cambio, P(todas <10) 60,5→64,8 %.
 

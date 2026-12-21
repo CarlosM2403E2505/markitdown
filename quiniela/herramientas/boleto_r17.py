@@ -1,5 +1,7 @@
 #!/usr/bin/env python3
-"""Boleto de 18 € con R17 + R10 + R18 (desde la J30).
+"""R22 (Carlos 21/12/2026): boleto de 24 sencillas, 18 €, SIN reducidas, con los fijos repartidos → `sencillas()`. Es el vigente.
+`boleto()` y `regla_x4()` (R17: Reducida 1 + 15) quedan solo para rehacer jornadas anteriores a la J32.
+Boleto de 18 € con R17 + R10 + R18 (desde la J30).
 R17 (8/12/2026, autopsia J28): Reducida 1 oficial (4 triples en los 4 partidos de favorito más bajo, código T42 de la norma 21.ª B)
      + 15 sencillas top por probabilidad conjunta que no repiten columna de la reducida.
 R10 (3/12): cada sencilla ≤ X esperadas (redondeo arriba, mín. 3) y ≤ 4 cambios frente a la columna base.
@@ -73,6 +75,96 @@ def regla_x4(P, b, sencillas, nx=4, frac=0.5):
     return xs + quedan
 
 
+_IDX = None
+
+
+def _cambios4():
+    """Todas las columnas a ≤ 4 cambios de la base, como desplazamientos (19.321)."""
+    global _IDX
+    if _IDX is None:
+        f = [np.zeros(14, dtype=np.int8)]
+        for k in range(1, 5):
+            for q in itertools.combinations(range(14), k):
+                for v in itertools.product((1, 2), repeat=k):
+                    r = np.zeros(14, dtype=np.int8); r[list(q)] = v; f.append(r)
+        _IDX = np.array(f)
+    return _IDX
+
+
+def top24(P, n=24):
+    P = np.asarray(P); base = P.argmax(1); C = (base + _cambios4()) % 3
+    return C[np.argsort(-np.log(P)[np.arange(14), C].sum(1), kind="stable")[:n]]
+
+
+def sencillas(P, n=24, x4=True, min_fijo=1, frac=0.60, abierto=0.62, nx=4, media=3.0, arranques=6):
+    """R22 (Carlos 21/12/2026): solo sencillas, sin reducida, y fijos repartidos. Devuelve siempre n columnas distintas.
+    - R10: ≤ 4 cambios frente a la base; sin R21, X ≤ las esperadas.
+    - R21 (x4): la mitad de las columnas con ≥ nx X.
+    - R18: en los abiertos (< `abierto`) ningún signo en más de `frac` de las columnas. Con muchos abiertos eso no cabe en 4 cambios:
+      el tope sube lo justo para que basten `media` cambios por columna (11 abiertos → 17 de 24).
+    - Fijos (≥ `abierto`): su signo falta en ≥ min_fijo columnas, para que ningún fallo tumbe todas a la vez.
+    Método: parte de las más probables y cambia, una a una, la columna que arregla un tope perdiendo menos probabilidad; al final, mejora lo
+    que quede. Las reglas que no se pueden cumplir salen en `avisos`."""
+    P = np.asarray(P, float); base = P.argmax(1); mx = P.max(1); C = (base + _cambios4()) % 3
+    pr = P[np.arange(14), C].prod(1); o = np.argsort(-pr, kind="stable"); C = C[o]; pr = pr[o]
+    X = (C == 1).sum(1); xm = max(3, math.ceil(P[:, 1].sum())); g4 = X >= nx
+    ab = [i for i in range(14) if mx[i] < abierto]; fij = [i for i in range(14) if mx[i] >= abierto]
+    lim = int(frac * n)
+    if ab: lim = max(lim, math.ceil(n - (media * n - min_fijo * len(fij)) / len(ab)))
+    tope = np.full((14, 3), n)
+    for i in ab: tope[i] = lim
+    for i in fij: tope[i][base[i]] = n - min_fijo
+    val = np.ones(len(C), bool) if x4 else X <= xm
+    keep = np.zeros(len(C), bool)
+    for m in ((val & g4, val & ~g4) if x4 else (val,)):  # banco: las 1.200 mejores de cada clase + las 25 mejores con cada signo
+        keep[np.flatnonzero(m)[:1200]] = True
+        for i in range(14):
+            for v in range(3): keep[np.flatnonzero(m & (C[:, i] == v))[:25]] = True
+    C, pr, g4 = C[keep], pr[keep], g4[keep]
+    H = np.zeros((len(C), 42), int); H[np.arange(len(C))[:, None], np.arange(14) * 3 + C] = 1; T = tope.ravel()
+    if x4:
+        k = math.ceil(n / 2); sel = list(np.flatnonzero(g4)[:k]); sel += [j for j in range(len(C)) if j not in sel][:n - k]
+    else: sel = list(range(n))
+    fuera = lambda c: np.maximum(c - T, 0).sum(-1)  # noqa: E731
+    corte = math.ceil(n / 2); rng = np.random.default_rng(22); ini = sel; mejor_sel = None
+
+    def busca(sel, pq):
+        cnt = H[sel].sum(0); V = int(fuera(cnt))
+        for _ in range(400):
+            mejor = None; dentro = np.zeros(len(C), bool); dentro[sel] = True; n4 = int(g4[sel].sum())
+            for q, a in enumerate(sel):
+                ok = ~dentro
+                if x4 and g4[a] and n4 <= corte: ok &= g4
+                baja = V - fuera(cnt - H[a] + H); pierde = pq[a] - pq
+                ok &= (baja > 0) if V else (baja == 0) & (pierde < -1e-15)
+                w = np.flatnonzero(ok)
+                if not len(w): continue
+                coste = pierde[w] / np.maximum(baja[w], 1); t = int(np.argmin(coste))
+                if mejor is None or coste[t] < mejor[0]: mejor = (coste[t], q, w[t])
+            if mejor is None: break
+            _, q, c = mejor; cnt = cnt - H[sel[q]] + H[c]; sel[q] = c; V = int(fuera(cnt))
+        return V, sel
+
+    for r in range(arranques):  # varios arranques con la probabilidad algo movida (semilla fija) y remate con la real; gana la mayor P(14)
+        s1 = list(ini)
+        if r: s1 = busca(s1, pr * np.exp(rng.normal(0, 0.15, len(pr))))[1]
+        V, s1 = busca(s1, pr); clave = (V, -pr[s1].sum())
+        if mejor_sel is None or clave < mejor_sel[0]: mejor_sel = (clave, s1)
+    sel = sorted(mejor_sel[1], key=lambda j: -pr[j]); cnt = H[sel].sum(0)
+    cols = [''.join(S[v] for v in C[j]) for j in sel]
+    mal = [f"partido {i + 1} signo {S[v]}: {cnt[3 * i + v]} de {n} (tope {tope[i][v]})" for i in range(14) for v in range(3) if cnt[3 * i + v] > tope[i][v]]
+    return dict(columnas=cols, base=''.join(S[int(v)] for v in base), x_max=xm, tope=lim, fijos=[i + 1 for i in fij],
+                abiertos=[i + 1 for i in ab], avisos=mal)
+
+
+def en_boletos(cols, por=8):
+    """Reparte las columnas (ordenadas por probabilidad) en boletos de 8 en serpentina: las de los fijos fallados no quedan todas en el último."""
+    k = math.ceil(len(cols) / por); b = [[] for _ in range(k)]
+    for j, c in enumerate(cols):
+        r = j % (2 * k); b[r if r < k else 2 * k - 1 - r].append(c)
+    return b
+
+
 def metricas(P, cols, n=300000, semilla=30):
     Y = np.array(rm.muestras(np.asarray(P).tolist(), n, semilla=semilla), dtype=np.int8)
     C = np.array([[S.index(x) for x in c] for c in dict.fromkeys(cols)], dtype=np.int8)
@@ -83,42 +175,29 @@ def metricas(P, cols, n=300000, semilla=30):
 
 
 def main():
-    ap = argparse.ArgumentParser(); ap.add_argument("jornada"); ap.add_argument("--guardar", action="store_true")
-    ap.add_argument("--n", type=int, default=15); ap.add_argument("--triples")
-    a = ap.parse_args()
-    d = json.load(open(a.jornada, encoding="utf-8"))
-    P = rm.probabilidades(d["partidos"][:14])
-    tr = [int(v) for v in a.triples.split(",")] if a.triples else None
-    b = boleto(P, a.n, tr)
-    cols = b["reducida"] + b["sencillas"]
-    m = metricas(P, cols)
-    top24 = [''.join(S[v] for v in r) for r in columnas_ordenadas(P, 24)]
-    m24 = metricas(P, top24)
-    print(f"Base {b['base']} · triples {b['triples']} · abiertos {b['abiertos']} (tope {b['tope']} de {a.n}) · X máx {b['x_max']} · pool R10 {b['pool_r10']}")
-    print("R17+R18:", m, "| 24 top sin reglas:", m24)
-    if b["aviso"]: print("AVISO", b["aviso"])
+    ap = argparse.ArgumentParser(); ap.add_argument("jornada"); ap.add_argument("--guardar", action="store_true"); ap.add_argument("--n", type=int, default=24)
+    a = ap.parse_args(); d = json.load(open(a.jornada, encoding="utf-8")); P = rm.probabilidades(d["partidos"][:14])
+    b = sencillas(P, a.n); cols = b["columnas"]; m = metricas(P, cols)
+    m24 = metricas(P, [''.join(S[v] for v in r) for r in top24(P, a.n)])
+    print(f"Base {b['base']} · {len(set(cols))} sencillas, {len(cols) * rm.PRECIO:.2f} € · abiertos {b['abiertos']} (tope {b['tope']} de {a.n}) · fijos {b['fijos']}")
+    print("R22:", m, "| más probables sin reglas:", m24); print("Avisos:", b["avisos"] or "ninguno")
     for i, x in enumerate(d["partidos"][:14]):
-        cnt = {s: sum(c[i] == s for c in b["sencillas"]) for s in S}
-        print(f"  {i + 1:>2} {x['partido']:30s} P {'/'.join(f'{100 * v:.0f}' for v in P[i])}  sencillas 1:{cnt['1']:>2} X:{cnt['X']:>2} 2:{cnt['2']:>2}"
-              + ("  TRIPLE" if i + 1 in b["triples"] else ""))
-    pl = d.get("pleno", {})
-    pleno = pl.get("marcador_mesa")
+        print(f"  {i + 1:>2} {x['partido']:34s} P {'/'.join(f'{100 * v:.0f}' for v in P[i])}  " + " ".join(f"{s}:{sum(c[i] == s for c in cols):>2}" for s in S))
+    pl = d.get("pleno", {}); pleno = pl.get("marcador_mesa")
     try:
         from pleno_casas import aplicar
-        pc = aplicar(pl)
-        if pc: pleno = pc
+        pleno = aplicar(pl) or pleno
     except Exception as e:  # sin cuota: mesa
         print("Pleno casas no aplicado:", e)
     print("Pleno:", pleno)
     if a.guardar:
-        d["boleto_mesa"] = {"reglas": "herramientas/boleto_r17.py (R17 + R10 + R18; R5b/R11/R12/R16/R19 en reglas_mesa.probabilidades)",
+        bo = en_boletos(cols)
+        d["boleto_mesa"] = {"reglas": "herramientas/boleto_r17.py → sencillas (R22 + R10 + R18 + R21; probabilidades de reglas_mesa)",
                             "probabilidad": f"casas en {sum(1 for x in d['partidos'] if x.get('mercado'))} partidos, mesa en el resto",
-                            "formato": f"Reducida 1 (4 triples: {', '.join(map(str, b['triples']))}) + {len(b['sencillas'])} sencillas top",
-                            "apuestas": len(cols), "coste": len(cols) * rm.PRECIO, "columnas": cols, "pleno": pleno,
-                            "triples": b["triples"], "boletos": [b["reducida"], b["sencillas"][:8], b["sencillas"][8:]],
-                            **m, "r18": {k: b[k] for k in ("abiertos", "tope", "pool_r10", "aviso")}, "comparativa_24_top": m24}
-        json.dump(d, open(a.jornada, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
-        print("Guardado → boleto_mesa")
+                            "formato": f"{len(cols)} sencillas", "apuestas": len(cols), "coste": len(cols) * rm.PRECIO,
+                            "columnas": [c for q in bo for c in q], "pleno": pleno, "boletos": bo, **m,
+                            "r22": {k: b[k] for k in ("abiertos", "fijos", "tope", "avisos")}, "comparativa_24_top": m24}
+        json.dump(d, open(a.jornada, "w", encoding="utf-8"), ensure_ascii=False, indent=1); print("Guardado → boleto_mesa")
 
 
 if __name__ == "__main__":

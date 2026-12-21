@@ -92,3 +92,25 @@ Con cuota: si |P(1) − P(2)| < 0,10 y P(menos de 2,5) ≥ 0,55, la X se multipl
 
 ## R21 · 4 X en la mitad de las columnas (regla de Carlos, 13/12/2026 23:30 pen., desde la J30)
 Orden de Carlos: «quiero que añadan 4 X en cada jornada por lo menos en la mitad de las columnas. Con las más probables». Al menos la mitad de las columnas del boleto (reducida + sencillas) llevan 4 X, en los partidos de X más probable (en Copa, X tras prórroga): las columnas con ≥ 4 X de mayor probabilidad conjunta, ≤ 4 cambios frente a la base y tope R18. Manda sobre el límite de X de R10 en esas columnas. Código: `herramientas/boleto_r17.py` → `regla_x4`. Medido en la J30 (300k): P14 4,54→2,05 %, P13 20,6→14,0 %, P12 47,3→39,5 %; Pleno −55 %. Es regla de Carlos: se aplica aunque baje lo medido; se compara esperado frente a real tras cada jornada.
+
+## R22 · Solo sencillas y fijos repartidos (Carlos, 21/12/2026, desde la J32)
+Orden de Carlos: «no vuelve a hacer reducidas, solo sencillas × 18 euros» y queja por los fijos. **24 sencillas, 18 €, 3 boletos de 8, ninguna reducida.** Deroga R15, R17 y «solo reducidas LAE». Siguen R10, R18 y R21.
+- **Fijos (≥ 62 %):** su signo falta en al menos 1 de las 24 columnas. Ningún partido va igual en todas.
+- **Abiertos (< 62 %):** tope de R18 (60 %, 14 de 24). Con 8 o más abiertos no cabe en 4 cambios por columna y sube lo justo (11 abiertos → 18 de 24).
+- Siempre devuelve 24 distintas. Reparto en boletos en serpentina.
+- Código: `herramientas/boleto_r17.py` → `sencillas()` y `en_boletos()`; uso `python3 herramientas/boleto_r17.py jNN.json --guardar`. Test `herramientas/test_boleto_r22.py`.
+
+**Medido** (`modelo/fijos_2112/bt.py`, `datos/fijos_2112.json`): 294 bloques de 14 partidos, 1 de cada 8 de 32.928 partidos de 12 ligas 2019-26 con cuota de cierre. P simulada con 1.500 resultados por bloque.
+
+| 24 apuestas | P(14) | P(≥13) | P(≥12) | P(≥10) | Fijos iguales en todas |
+|---|---|---|---|---|---|
+| Reducida 1 + 15 (R17) | 0,107 % | 1,12 % | 5,3 % | 34,6 % | 2,3 |
+| 24 más probables, sin reglas | 0,116 % | 1,13 % | 5,0 % | 31,6 % | 2,3 |
+| R18 + R21, fijos en todas | 0,062 % | 0,80 % | 4,5 % | 35,5 % | 2,3 |
+| **R18 + R21, cada fijo falta en 1 (R22)** | **0,066 %** | **0,80 %** | **4,5 %** | **34,9 %** | **0** |
+| R18 + R21, falta en 3 | 0,060 % | 0,72 % | 4,1 % | 33,9 % | 0 |
+| R18 + R21, falta en 5 | 0,052 % | 0,65 % | 3,8 % | 33,1 % | 0 |
+
+- Quitar la reducida sube P(14) un 8 % (igual signo en las dos mitades), P(≥13) igual, P(≥10) baja 3 puntos.
+- Que cada fijo falte en 1 columna no cuesta P(14) ni P(≥13) (la diferencia a favor en P(14) es ruido de la búsqueda); P(≥10) baja 0,6 puntos. Faltar en 3 o 5 baja todo en las dos mitades: no entra.
+- R18 + R21 juntas dejan P(14) un 43 % por debajo de las 24 más probables. Son reglas de Carlos: se mantienen.
