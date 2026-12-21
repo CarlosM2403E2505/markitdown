@@ -1,0 +1,620 @@
+{
+ "partidos": [
+  {
+   "n": 1,
+   "partido": "Aston Villa – Leeds",
+   "hora": "sáb 26/12 13:30",
+   "competicion": "Premier League",
+   "notas": [],
+   "p": [
+    0.4527,
+    0.2454,
+    0.3019
+   ],
+   "xg": [
+    1.557,
+    1.241
+   ],
+   "fuente_p": "euro_model + football-data 2026-27 (X ×1,00, T 1,05)",
+   "mercado": [
+    0.4215,
+    0.2757,
+    0.3028
+   ],
+   "mercado_fuente": "OddsPortal, media de 4 casas (Shin) 2026-12-21 23:35 UTC",
+   "mercado_apertura": [
+    0.4215,
+    0.2757,
+    0.3028
+   ],
+   "mk": {
+    "Mas 2.5": 0.53,
+    "Ambos marcan": 0.561
+   },
+   "publico": [
+    53,
+    26,
+    21
+   ]
+  },
+  {
+   "n": 2,
+   "partido": "Everton – Sunderland",
+   "hora": "sáb 26/12 16:00",
+   "competicion": "Premier League",
+   "notas": [],
+   "p": [
+    0.4821,
+    0.2708,
+    0.2472
+   ],
+   "xg": [
+    1.38,
+    0.923
+   ],
+   "fuente_p": "euro_model + football-data 2026-27 (X ×1,00, T 1,05)",
+   "mercado": [
+    0.5272,
+    0.2682,
+    0.2046
+   ],
+   "mercado_fuente": "OddsPortal, media de 4 casas (Shin) 2026-12-21 23:35 UTC",
+   "mercado_apertura": [
+    0.5272,
+    0.2682,
+    0.2046
+   ],
+   "mk": {
+    "Mas 2.5": 0.4047,
+    "Ambos marcan": 0.451
+   },
+   "publico": [
+    58,
+    24,
+    18
+   ]
+  },
+  {
+   "n": 3,
+   "partido": "Fulham – Brighton",
+   "hora": "sáb 26/12 16:00",
+   "competicion": "Premier League",
+   "notas": [],
+   "p": [
+    0.3112,
+    0.2583,
+    0.4306
+   ],
+   "xg": [
+    1.178,
+    1.42
+   ],
+   "fuente_p": "euro_model + football-data 2026-27 (X ×1,00, T 1,05)",
+   "mercado": [
+    0.2345,
+    0.2551,
+    0.5104
+   ],
+   "mercado_fuente": "OddsPortal, media de 4 casas (Shin) 2026-12-21 23:35 UTC",
+   "mercado_apertura": [
+    0.2345,
+    0.2551,
+    0.5104
+   ],
+   "mk": {
+    "Mas 2.5": 0.4812,
+    "Ambos marcan": 0.5249
+   },
+   "publico": [
+    31,
+    28,
+    41
+   ]
+  },
+  {
+   "n": 4,
+   "partido": "Ipswich – Brentford",
+   "hora": "sáb 26/12 16:00",
+   "competicion": "Premier League",
+   "notas": [],
+   "p": [
+    0.189,
+    0.1968,
+    0.6141
+   ],
+   "xg": [
+    1.144,
+    2.139
+   ],
+   "fuente_p": "euro_model + football-data 2026-27 (X ×1,00, T 1,05)",
+   "mercado": [
+    0.2026,
+    0.2285,
+    0.5689
+   ],
+   "mercado_fuente": "OddsPortal, media de 4 casas (Shin) 2026-12-21 23:35 UTC",
+   "mercado_apertura": [
+    0.2026,
+    0.2285,
+    0.5689
+   ],
+   "mk": {
+    "Mas 2.5": 0.6371,
+    "Ambos marcan": 0.6011
+   },
+   "publico": [
+    32,
+    25,
+    43
+   ]
+  },
+  {
+   "n": 5,
+   "partido": "Tottenham – Bournemouth",
+   "hora": "sáb 26/12 16:00",
+   "competicion": "Premier League",
+   "notas": [],
+   "p": [
+    0.3871,
+    0.2456,
+    0.3673
+   ],
+   "xg": [
+    1.454,
+    1.412
+   ],
+   "fuente_p": "euro_model + football-data 2026-27 (X ×1,00, T 1,05)",
+   "mercado": [
+    0.4415,
+    0.266,
+    0.2925
+   ],
+   "mercado_fuente": "OddsPortal, media de 4 casas (Shin) 2026-12-21 23:35 UTC",
+   "mercado_apertura": [
+    0.4415,
+    0.266,
+    0.2925
+   ],
+   "mk": {
+    "Mas 2.5": 0.546,
+    "Ambos marcan": 0.5795
+   },
+   "publico": [
+    52,
+    26,
+    22
+   ]
+  },
+  {
+   "n": 6,
+   "partido": "Hull – Liverpool",
+   "hora": "sáb 26/12 18:30",
+   "competicion": "Premier League",
+   "notas": [],
+   "p": [
+    0.1704,
+    0.2028,
+    0.6268
+   ],
+   "xg": [
+    0.988,
+    2.022
+   ],
+   "fuente_p": "euro_model + football-data 2026-27 (X ×1,00, T 1,05)",
+   "mercado": [
+    0.1577,
+    0.2062,
+    0.6362
+   ],
+   "mercado_fuente": "OddsPortal, media de 4 casas (Shin) 2026-12-21 23:35 UTC",
+   "mercado_apertura": [
+    0.1577,
+    0.2062,
+    0.6362
+   ],
+   "mk": {
+    "Mas 2.5": 0.5789,
+    "Ambos marcan": 0.5444
+   },
+   "publico": [
+    26,
+    21,
+    53
+   ]
+  },
+  {
+   "n": 7,
+   "partido": "Newcastle – Manchester City",
+   "hora": "sáb 26/12 21:00",
+   "competicion": "Premier League",
+   "notas": [],
+   "p": [
+    0.3663,
+    0.2253,
+    0.4084
+   ],
+   "xg": [
+    1.605,
+    1.7
+   ],
+   "fuente_p": "euro_model + football-data 2026-27 (X ×1,00, T 1,05)",
+   "mercado": [
+    0.2439,
+    0.2324,
+    0.5237
+   ],
+   "mercado_fuente": "OddsPortal, media de 4 casas (Shin) 2026-12-21 23:35 UTC",
+   "mercado_apertura": [
+    0.2439,
+    0.2324,
+    0.5237
+   ],
+   "mk": {
+    "Mas 2.5": 0.6415,
+    "Ambos marcan": 0.653
+   },
+   "publico": [
+    29,
+    26,
+    45
+   ]
+  },
+  {
+   "n": 8,
+   "partido": "Coventry – Chelsea",
+   "hora": "dom 27/12 15:00",
+   "competicion": "Premier League",
+   "notas": [],
+   "p": [
+    0.2429,
+    0.2047,
+    0.5524
+   ],
+   "xg": [
+    1.363,
+    2.089
+   ],
+   "fuente_p": "euro_model + football-data 2026-27 (X ×1,00, T 1,05)",
+   "mercado": [
+    0.1929,
+    0.2136,
+    0.5935
+   ],
+   "mercado_fuente": "OddsPortal, media de 4 casas (Shin) 2026-12-21 23:35 UTC",
+   "mercado_apertura": [
+    0.1929,
+    0.2136,
+    0.5935
+   ],
+   "mk": {
+    "Mas 2.5": 0.6702,
+    "Ambos marcan": 0.652
+   },
+   "publico": [
+    26,
+    20,
+    54
+   ]
+  },
+  {
+   "n": 9,
+   "partido": "Manchester United – Nottingham Forest",
+   "hora": "dom 27/12 17:30",
+   "competicion": "Premier League",
+   "notas": [],
+   "p": [
+    0.4342,
+    0.2373,
+    0.3285
+   ],
+   "xg": [
+    1.612,
+    1.384
+   ],
+   "fuente_p": "euro_model + football-data 2026-27 (X ×1,00, T 1,05)",
+   "mercado": [
+    0.4579,
+    0.2533,
+    0.2888
+   ],
+   "mercado_fuente": "OddsPortal, media de 4 casas (Shin) 2026-12-21 23:35 UTC",
+   "mercado_apertura": [
+    0.4579,
+    0.2533,
+    0.2888
+   ],
+   "mk": {
+    "Mas 2.5": 0.5758,
+    "Ambos marcan": 0.5998
+   },
+   "publico": [
+    50,
+    29,
+    21
+   ]
+  },
+  {
+   "n": 10,
+   "partido": "Celtic – Motherwell",
+   "hora": "sáb 26/12 16:00",
+   "competicion": "Premiership",
+   "notas": [],
+   "p": [
+    0.7435,
+    0.1523,
+    0.1042
+   ],
+   "xg": [
+    2.521,
+    0.893
+   ],
+   "fuente_p": "euro_model + football-data 2026-27 (X ×1,00, T 1,05)",
+   "mercado": [
+    0.7831,
+    0.1297,
+    0.0872
+   ],
+   "mercado_fuente": "OddsPortal, media de 4 casas (Shin) 2026-12-21 23:35 UTC",
+   "mercado_apertura": [
+    0.7831,
+    0.1297,
+    0.0872
+   ],
+   "mk": {
+    "Mas 2.5": 0.6629,
+    "Ambos marcan": 0.543
+   },
+   "publico": [
+    65,
+    19,
+    16
+   ]
+  },
+  {
+   "n": 11,
+   "partido": "Dundee FC – St Mirren",
+   "hora": "sáb 26/12 16:00",
+   "competicion": "Premiership",
+   "notas": [],
+   "p": [
+    0.4184,
+    0.2333,
+    0.3484
+   ],
+   "xg": [
+    1.629,
+    1.476
+   ],
+   "fuente_p": "euro_model + football-data 2026-27 (X ×1,00, T 1,05)",
+   "mercado": [
+    0.4148,
+    0.2625,
+    0.3227
+   ],
+   "mercado_fuente": "OddsPortal, media de 4 casas (Shin) 2026-12-21 23:35 UTC",
+   "mercado_apertura": [
+    0.4148,
+    0.2625,
+    0.3227
+   ],
+   "mk": {
+    "Mas 2.5": 0.6,
+    "Ambos marcan": 0.6202
+   },
+   "publico": [
+    45,
+    27,
+    28
+   ]
+  },
+  {
+   "n": 12,
+   "partido": "Falkirk – Dundee United",
+   "hora": "sáb 26/12 16:00",
+   "competicion": "Premiership",
+   "notas": [],
+   "p": [
+    0.4998,
+    0.2371,
+    0.2631
+   ],
+   "xg": [
+    1.675,
+    1.171
+   ],
+   "fuente_p": "euro_model + football-data 2026-27 (X ×1,00, T 1,05)",
+   "mercado": [
+    0.3552,
+    0.2519,
+    0.393
+   ],
+   "mercado_fuente": "OddsPortal, media de 4 casas (Shin) 2026-12-21 23:35 UTC",
+   "mercado_apertura": [
+    0.3552,
+    0.2519,
+    0.393
+   ],
+   "mk": {
+    "Mas 2.5": 0.5414,
+    "Ambos marcan": 0.5607
+   },
+   "publico": [
+    37,
+    34,
+    29
+   ]
+  },
+  {
+   "n": 13,
+   "partido": "St Johnstone – Aberdeen",
+   "hora": "sáb 26/12 16:00",
+   "competicion": "Premiership",
+   "notas": [],
+   "p": [
+    0.5023,
+    0.2197,
+    0.278
+   ],
+   "xg": [
+    1.879,
+    1.372
+   ],
+   "fuente_p": "euro_model + football-data 2026-27 (X ×1,00, T 1,05)",
+   "mercado": [
+    0.3948,
+    0.2629,
+    0.3423
+   ],
+   "mercado_fuente": "OddsPortal, media de 4 casas (Shin) 2026-12-21 23:35 UTC",
+   "mercado_apertura": [
+    0.3948,
+    0.2629,
+    0.3423
+   ],
+   "mk": {
+    "Mas 2.5": 0.6306,
+    "Ambos marcan": 0.6324
+   },
+   "publico": [
+    42,
+    30,
+    28
+   ]
+  },
+  {
+   "n": 14,
+   "partido": "Kilmarnock – Rangers",
+   "hora": "sáb 26/12 18:45",
+   "competicion": "Premiership",
+   "notas": [],
+   "p": [
+    0.1985,
+    0.2072,
+    0.5943
+   ],
+   "xg": [
+    1.111,
+    2.011
+   ],
+   "fuente_p": "euro_model + football-data 2026-27 (X ×1,00, T 1,05)",
+   "mercado": [
+    0.1302,
+    0.1671,
+    0.7027
+   ],
+   "mercado_fuente": "OddsPortal, media de 4 casas (Shin) 2026-12-21 23:35 UTC",
+   "mercado_apertura": [
+    0.1302,
+    0.1671,
+    0.7027
+   ],
+   "mk": {
+    "Mas 2.5": 0.6035,
+    "Ambos marcan": 0.5809
+   },
+   "publico": [
+    27,
+    20,
+    53
+   ]
+  }
+ ],
+ "pleno": {
+  "n": 15,
+  "partido": "Crystal Palace – Arsenal",
+  "hora": "dom 27/12 20:00",
+  "competicion": "Premier League",
+  "notas": [],
+  "p": [
+   0.2213,
+   0.2349,
+   0.5438
+  ],
+  "xg": [
+   1.023,
+   1.705
+  ],
+  "fuente_p": "euro_model + football-data 2026-27 (X ×1,00, T 1,05)",
+  "mercado": [
+   0.1367,
+   0.194,
+   0.6694
+  ],
+  "mercado_fuente": "OddsPortal, media de 4 casas (Shin) 2026-12-21 23:35 UTC",
+  "mercado_apertura": [
+   0.1367,
+   0.194,
+   0.6694
+  ],
+  "mk": {
+   "Mas 2.5": 0.5131,
+   "Ambos marcan": 0.524
+  },
+  "lambda_local": 1.023,
+  "lambda_visitante": 1.705,
+  "factor_x": 1.0,
+  "cats": {
+   "0-0": 0.0662,
+   "0-1": 0.1046,
+   "0-2": 0.0861,
+   "0-M": 0.0787,
+   "1-0": 0.073,
+   "1-1": 0.1137,
+   "1-2": 0.0919,
+   "1-M": 0.0802,
+   "2-0": 0.0412,
+   "2-1": 0.0639,
+   "2-2": 0.0504,
+   "2-M": 0.0424,
+   "M-0": 0.0266,
+   "M-1": 0.0347,
+   "M-2": 0.0259,
+   "M-M": 0.0207
+  },
+  "marcador_mesa": "1-1",
+  "mercado_over25": 0.601,
+  "cats_casas": {
+   "0-0": 0.0446,
+   "0-1": 0.0986,
+   "0-2": 0.109,
+   "0-M": 0.1545,
+   "1-0": 0.0402,
+   "1-1": 0.0887,
+   "1-2": 0.098,
+   "1-M": 0.139,
+   "2-0": 0.0181,
+   "2-1": 0.0399,
+   "2-2": 0.0441,
+   "2-M": 0.0625,
+   "M-0": 0.0069,
+   "M-1": 0.0152,
+   "M-2": 0.0168,
+   "M-M": 0.0238
+  },
+  "lambdas_casas": [
+   0.899,
+   2.21
+  ],
+  "over25_casas": 0.601,
+  "marcador_casas": "0-M"
+ },
+ "jornada": 32,
+ "fechas": "26-27/12/2026",
+ "tipo": "Premier League (9) + Premiership escocesa (5); Pleno Crystal Palace–Arsenal",
+ "cierre": "sábado 26/12 13:30 pen. (12:30 de Carlos)",
+ "primer_partido": "sáb 26/12 13:30 pen.",
+ "definitivo": "sáb 26/12 11:15 pen. (10:15 de Carlos)",
+ "ultimo_partido": "2026-12-27",
+ "bote": null,
+ "estado": "Provisional (martes 22/12)",
+ "presupuesto": 18,
+ "lista": "quiniela15.com y pronosticosfiablesquiniela.es (B), horas cruzadas con OddsPortal; LAE bloquea la lectura directa",
+ "datos_modelo": {
+  "fichero": "euro_j24.json + football-data E0/SC0 hasta 21/12"
+ },
+ "empates": {
+  "x_esperadas": 3.27,
+  "p_ninguna_x": 0.0236
+ },
+ "publico_leido": "% LAE vía pronosticosfiablesquiniela.es 21/12 (C, solo desempate R13)"
+}
