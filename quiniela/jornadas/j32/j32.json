@@ -596,7 +596,8 @@
    2.21
   ],
   "over25_casas": 0.601,
-  "marcador_casas": "0-M"
+  "marcador_casas": "0-M",
+  "mercado_pleno": 0.1545
  },
  "jornada": 32,
  "fechas": "26-27/12/2026",
@@ -616,5 +617,84 @@
   "x_esperadas": 3.27,
   "p_ninguna_x": 0.0236
  },
- "publico_leido": "% LAE vía pronosticosfiablesquiniela.es 21/12 (C, solo desempate R13)"
+ "publico_leido": "% LAE vía pronosticosfiablesquiniela.es 21/12 (C, solo desempate R13)",
+ "boleto_mesa": {
+  "reglas": "jornadas/j32/montar_24.py: solo sencillas (Carlos 21/12); R18 tope 14 de 24 en abiertos; fijos nunca en las 24 (máx. 21); R21 ≥ 12 columnas con 4 X; ≤ 6 cambios (con 4 no hay 24 columnas posibles)",
+  "probabilidad": "casas (OddsPortal, 4 casas, Shin) en los 14",
+  "formato": "24 sencillas",
+  "apuestas": 24,
+  "coste": 18.0,
+  "columnas": [
+   "11221222111212",
+   "11221222111122",
+   "11XXX2X2212212",
+   "X1XX122X211222",
+   "X1X2X2221X2212",
+   "1X22XX2X112112",
+   "X122X2X21X1222",
+   "XX2X122211112X",
+   "11221222111112",
+   "1X22X2X2X12222",
+   "XX2212XX212212",
+   "X1X212XX212212",
+   "1X2XX22X211112",
+   "X122XX2X211222",
+   "XXX2122221121X",
+   "11X2X2X211112X",
+   "11221222111222",
+   "1X2XX2X2212212",
+   "1XXX122X112112",
+   "1X2X12XX111122",
+   "X12XXX22212212",
+   "11XX12XX111122",
+   "11XX12XX112212",
+   "XXX212221X1112"
+  ],
+  "boletos": [
+   [
+    "11221222111212",
+    "11221222111122",
+    "11XXX2X2212212",
+    "X1XX122X211222",
+    "X1X2X2221X2212",
+    "1X22XX2X112112",
+    "X122X2X21X1222",
+    "XX2X122211112X"
+   ],
+   [
+    "11221222111112",
+    "1X22X2X2X12222",
+    "XX2212XX212212",
+    "X1X212XX212212",
+    "1X2XX22X211112",
+    "X122XX2X211222",
+    "XXX2122221121X",
+    "11X2X2X211112X"
+   ],
+   [
+    "11221222111222",
+    "1X2XX2X2212212",
+    "1XXX122X112112",
+    "1X2X12XX111122",
+    "X12XXX22212212",
+    "11XX12XX111122",
+    "11XX12XX112212",
+    "XXX212221X1112"
+   ]
+  ],
+  "pleno": "0-M",
+  "app_sin_signos": true,
+  "p14": 0.000373,
+  "p13": 0.0052,
+  "p12": 0.0365,
+  "p11": 0.1504,
+  "p10": 0.3878,
+  "comparativa_24_top": {
+   "p14": 0.001489,
+   "p13": 0.0141,
+   "p12": 0.0627,
+   "p11": 0.1798,
+   "p10": 0.3699
+  }
+ }
 }
