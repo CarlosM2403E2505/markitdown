@@ -8,8 +8,8 @@
    "notas": [],
    "p": [
     0.4527,
-    0.2454,
-    0.3019
+    0.2453,
+    0.302
    ],
    "xg": [
     1.557,
@@ -17,24 +17,24 @@
    ],
    "fuente_p": "euro_model + football-data 2026-27 (X ×1,00, T 1,05)",
    "mercado": [
-    0.4215,
-    0.2757,
-    0.3028
+    0.4598,
+    0.2668,
+    0.2735
    ],
-   "mercado_fuente": "OddsPortal, media de 4 casas (Shin) 2026-12-21 23:35 UTC",
+   "mercado_fuente": "OddsPortal, media de 5 casas (Shin) 2026-12-26 09:01 UTC",
    "mercado_apertura": [
     0.4215,
     0.2757,
     0.3028
    ],
    "mk": {
-    "Mas 2.5": 0.53,
-    "Ambos marcan": 0.561
+    "Mas 2.5": 0.5301,
+    "Ambos marcan": 0.5611
    },
    "publico": [
-    53,
-    26,
-    21
+    62,
+    23,
+    15
    ]
   },
   {
@@ -44,9 +44,9 @@
    "competicion": "Premier League",
    "notas": [],
    "p": [
-    0.4821,
-    0.2708,
-    0.2472
+    0.482,
+    0.2707,
+    0.2473
    ],
    "xg": [
     1.38,
@@ -54,24 +54,24 @@
    ],
    "fuente_p": "euro_model + football-data 2026-27 (X ×1,00, T 1,05)",
    "mercado": [
-    0.5272,
-    0.2682,
-    0.2046
+    0.503,
+    0.2771,
+    0.2199
    ],
-   "mercado_fuente": "OddsPortal, media de 4 casas (Shin) 2026-12-21 23:35 UTC",
+   "mercado_fuente": "OddsPortal, media de 5 casas (Shin) 2026-12-26 09:01 UTC",
    "mercado_apertura": [
     0.5272,
     0.2682,
     0.2046
    ],
    "mk": {
-    "Mas 2.5": 0.4047,
-    "Ambos marcan": 0.451
+    "Mas 2.5": 0.4049,
+    "Ambos marcan": 0.4512
    },
    "publico": [
-    58,
-    24,
-    18
+    66,
+    23,
+    11
    ]
   },
   {
@@ -81,34 +81,34 @@
    "competicion": "Premier League",
    "notas": [],
    "p": [
-    0.3112,
+    0.3113,
     0.2583,
-    0.4306
+    0.4304
    ],
    "xg": [
-    1.178,
+    1.179,
     1.42
    ],
    "fuente_p": "euro_model + football-data 2026-27 (X ×1,00, T 1,05)",
    "mercado": [
-    0.2345,
-    0.2551,
-    0.5104
+    0.2142,
+    0.2547,
+    0.5311
    ],
-   "mercado_fuente": "OddsPortal, media de 4 casas (Shin) 2026-12-21 23:35 UTC",
+   "mercado_fuente": "OddsPortal, media de 5 casas (Shin) 2026-12-26 09:01 UTC",
    "mercado_apertura": [
     0.2345,
     0.2551,
     0.5104
    ],
    "mk": {
-    "Mas 2.5": 0.4812,
-    "Ambos marcan": 0.5249
+    "Mas 2.5": 0.4813,
+    "Ambos marcan": 0.525
    },
    "publico": [
-    31,
-    28,
-    41
+    17,
+    21,
+    62
    ]
   },
   {
@@ -118,34 +118,34 @@
    "competicion": "Premier League",
    "notas": [],
    "p": [
-    0.189,
-    0.1968,
+    0.1891,
+    0.1969,
     0.6141
    ],
    "xg": [
     1.144,
-    2.139
+    2.138
    ],
    "fuente_p": "euro_model + football-data 2026-27 (X ×1,00, T 1,05)",
    "mercado": [
-    0.2026,
-    0.2285,
-    0.5689
+    0.2035,
+    0.2255,
+    0.571
    ],
-   "mercado_fuente": "OddsPortal, media de 4 casas (Shin) 2026-12-21 23:35 UTC",
+   "mercado_fuente": "OddsPortal, media de 5 casas (Shin) 2026-12-26 09:01 UTC",
    "mercado_apertura": [
     0.2026,
     0.2285,
     0.5689
    ],
    "mk": {
-    "Mas 2.5": 0.6371,
+    "Mas 2.5": 0.637,
     "Ambos marcan": 0.6011
    },
    "publico": [
-    32,
-    25,
-    43
+    15,
+    18,
+    67
    ]
   },
   {
@@ -165,11 +165,11 @@
    ],
    "fuente_p": "euro_model + football-data 2026-27 (X ×1,00, T 1,05)",
    "mercado": [
-    0.4415,
+    0.43,
     0.266,
-    0.2925
+    0.304
    ],
-   "mercado_fuente": "OddsPortal, media de 4 casas (Shin) 2026-12-21 23:35 UTC",
+   "mercado_fuente": "OddsPortal, media de 5 casas (Shin) 2026-12-26 09:01 UTC",
    "mercado_apertura": [
     0.4415,
     0.266,
@@ -180,9 +180,9 @@
     "Ambos marcan": 0.5795
    },
    "publico": [
-    52,
-    26,
-    22
+    59,
+    25,
+    16
    ]
   },
   {
@@ -192,9 +192,9 @@
    "competicion": "Premier League",
    "notas": [],
    "p": [
-    0.1704,
+    0.1705,
     0.2028,
-    0.6268
+    0.6267
    ],
    "xg": [
     0.988,
@@ -202,11 +202,11 @@
    ],
    "fuente_p": "euro_model + football-data 2026-27 (X ×1,00, T 1,05)",
    "mercado": [
-    0.1577,
-    0.2062,
-    0.6362
+    0.1513,
+    0.1851,
+    0.6635
    ],
-   "mercado_fuente": "OddsPortal, media de 4 casas (Shin) 2026-12-21 23:35 UTC",
+   "mercado_fuente": "OddsPortal, media de 5 casas (Shin) 2026-12-26 09:01 UTC",
    "mercado_apertura": [
     0.1577,
     0.2062,
@@ -217,9 +217,9 @@
     "Ambos marcan": 0.5444
    },
    "publico": [
-    26,
-    21,
-    53
+    13,
+    16,
+    71
    ]
   },
   {
@@ -229,34 +229,34 @@
    "competicion": "Premier League",
    "notas": [],
    "p": [
-    0.3663,
+    0.3664,
     0.2253,
-    0.4084
+    0.4083
    ],
    "xg": [
     1.605,
-    1.7
+    1.699
    ],
    "fuente_p": "euro_model + football-data 2026-27 (X ×1,00, T 1,05)",
    "mercado": [
-    0.2439,
-    0.2324,
-    0.5237
+    0.2775,
+    0.2438,
+    0.4787
    ],
-   "mercado_fuente": "OddsPortal, media de 4 casas (Shin) 2026-12-21 23:35 UTC",
+   "mercado_fuente": "OddsPortal, media de 5 casas (Shin) 2026-12-26 09:01 UTC",
    "mercado_apertura": [
     0.2439,
     0.2324,
     0.5237
    ],
    "mk": {
-    "Mas 2.5": 0.6415,
+    "Mas 2.5": 0.6414,
     "Ambos marcan": 0.653
    },
    "publico": [
-    29,
-    26,
-    45
+    18,
+    22,
+    60
    ]
   },
   {
@@ -272,28 +272,28 @@
    ],
    "xg": [
     1.363,
-    2.089
+    2.088
    ],
    "fuente_p": "euro_model + football-data 2026-27 (X ×1,00, T 1,05)",
    "mercado": [
-    0.1929,
-    0.2136,
-    0.5935
+    0.2005,
+    0.2144,
+    0.585
    ],
-   "mercado_fuente": "OddsPortal, media de 4 casas (Shin) 2026-12-21 23:35 UTC",
+   "mercado_fuente": "OddsPortal, media de 5 casas (Shin) 2026-12-26 09:01 UTC",
    "mercado_apertura": [
     0.1929,
     0.2136,
     0.5935
    ],
    "mk": {
-    "Mas 2.5": 0.6702,
-    "Ambos marcan": 0.652
+    "Mas 2.5": 0.67,
+    "Ambos marcan": 0.6519
    },
    "publico": [
-    26,
-    20,
-    54
+    12,
+    14,
+    74
    ]
   },
   {
@@ -313,11 +313,11 @@
    ],
    "fuente_p": "euro_model + football-data 2026-27 (X ×1,00, T 1,05)",
    "mercado": [
-    0.4579,
-    0.2533,
-    0.2888
+    0.4738,
+    0.2479,
+    0.2783
    ],
-   "mercado_fuente": "OddsPortal, media de 4 casas (Shin) 2026-12-21 23:35 UTC",
+   "mercado_fuente": "OddsPortal, media de 5 casas (Shin) 2026-12-26 09:01 UTC",
    "mercado_apertura": [
     0.4579,
     0.2533,
@@ -328,9 +328,9 @@
     "Ambos marcan": 0.5998
    },
    "publico": [
-    50,
-    29,
-    21
+    57,
+    24,
+    19
    ]
   },
   {
@@ -340,34 +340,34 @@
    "competicion": "Premiership",
    "notas": [],
    "p": [
-    0.7435,
-    0.1523,
-    0.1042
+    0.7431,
+    0.1525,
+    0.1044
    ],
    "xg": [
-    2.521,
+    2.52,
     0.893
    ],
    "fuente_p": "euro_model + football-data 2026-27 (X ×1,00, T 1,05)",
    "mercado": [
-    0.7831,
-    0.1297,
-    0.0872
+    0.8122,
+    0.1143,
+    0.0735
    ],
-   "mercado_fuente": "OddsPortal, media de 4 casas (Shin) 2026-12-21 23:35 UTC",
+   "mercado_fuente": "OddsPortal, media de 4 casas (Shin) 2026-12-26 09:01 UTC",
    "mercado_apertura": [
     0.7831,
     0.1297,
     0.0872
    ],
    "mk": {
-    "Mas 2.5": 0.6629,
-    "Ambos marcan": 0.543
+    "Mas 2.5": 0.6628,
+    "Ambos marcan": 0.5432
    },
    "publico": [
-    65,
-    19,
-    16
+    85,
+    9,
+    6
    ]
   },
   {
@@ -379,7 +379,7 @@
    "p": [
     0.4184,
     0.2333,
-    0.3484
+    0.3483
    ],
    "xg": [
     1.629,
@@ -387,11 +387,11 @@
    ],
    "fuente_p": "euro_model + football-data 2026-27 (X ×1,00, T 1,05)",
    "mercado": [
-    0.4148,
-    0.2625,
-    0.3227
+    0.3785,
+    0.2704,
+    0.3511
    ],
-   "mercado_fuente": "OddsPortal, media de 4 casas (Shin) 2026-12-21 23:35 UTC",
+   "mercado_fuente": "OddsPortal, media de 4 casas (Shin) 2026-12-26 09:01 UTC",
    "mercado_apertura": [
     0.4148,
     0.2625,
@@ -402,9 +402,9 @@
     "Ambos marcan": 0.6202
    },
    "publico": [
-    45,
-    27,
-    28
+    46,
+    30,
+    24
    ]
   },
   {
@@ -414,9 +414,9 @@
    "competicion": "Premiership",
    "notas": [],
    "p": [
-    0.4998,
+    0.4997,
     0.2371,
-    0.2631
+    0.2632
    ],
    "xg": [
     1.675,
@@ -424,23 +424,23 @@
    ],
    "fuente_p": "euro_model + football-data 2026-27 (X ×1,00, T 1,05)",
    "mercado": [
-    0.3552,
-    0.2519,
-    0.393
+    0.368,
+    0.2545,
+    0.3775
    ],
-   "mercado_fuente": "OddsPortal, media de 4 casas (Shin) 2026-12-21 23:35 UTC",
+   "mercado_fuente": "OddsPortal, media de 4 casas (Shin) 2026-12-26 09:01 UTC",
    "mercado_apertura": [
     0.3552,
     0.2519,
     0.393
    ],
    "mk": {
-    "Mas 2.5": 0.5414,
-    "Ambos marcan": 0.5607
+    "Mas 2.5": 0.5416,
+    "Ambos marcan": 0.5608
    },
    "publico": [
-    37,
-    34,
+    38,
+    33,
     29
    ]
   },
@@ -451,34 +451,34 @@
    "competicion": "Premiership",
    "notas": [],
    "p": [
-    0.5023,
+    0.5022,
     0.2197,
-    0.278
+    0.2781
    ],
    "xg": [
-    1.879,
+    1.878,
     1.372
    ],
    "fuente_p": "euro_model + football-data 2026-27 (X ×1,00, T 1,05)",
    "mercado": [
-    0.3948,
-    0.2629,
-    0.3423
+    0.418,
+    0.2633,
+    0.3188
    ],
-   "mercado_fuente": "OddsPortal, media de 4 casas (Shin) 2026-12-21 23:35 UTC",
+   "mercado_fuente": "OddsPortal, media de 4 casas (Shin) 2026-12-26 09:01 UTC",
    "mercado_apertura": [
     0.3948,
     0.2629,
     0.3423
    ],
    "mk": {
-    "Mas 2.5": 0.6306,
-    "Ambos marcan": 0.6324
+    "Mas 2.5": 0.6305,
+    "Ambos marcan": 0.6323
    },
    "publico": [
-    42,
-    30,
-    28
+    50,
+    27,
+    23
    ]
   },
   {
@@ -488,21 +488,21 @@
    "competicion": "Premiership",
    "notas": [],
    "p": [
-    0.1985,
-    0.2072,
-    0.5943
+    0.1988,
+    0.2073,
+    0.5939
    ],
    "xg": [
-    1.111,
-    2.011
+    1.112,
+    2.01
    ],
    "fuente_p": "euro_model + football-data 2026-27 (X ×1,00, T 1,05)",
    "mercado": [
-    0.1302,
-    0.1671,
-    0.7027
+    0.1106,
+    0.1558,
+    0.7336
    ],
-   "mercado_fuente": "OddsPortal, media de 4 casas (Shin) 2026-12-21 23:35 UTC",
+   "mercado_fuente": "OddsPortal, media de 4 casas (Shin) 2026-12-26 09:01 UTC",
    "mercado_apertura": [
     0.1302,
     0.1671,
@@ -510,12 +510,12 @@
    ],
    "mk": {
     "Mas 2.5": 0.6035,
-    "Ambos marcan": 0.5809
+    "Ambos marcan": 0.5811
    },
    "publico": [
-    27,
-    20,
-    53
+    11,
+    11,
+    78
    ]
   }
  ],
@@ -526,21 +526,21 @@
   "competicion": "Premier League",
   "notas": [],
   "p": [
-   0.2213,
+   0.2215,
    0.2349,
-   0.5438
+   0.5435
   ],
   "xg": [
    1.023,
-   1.705
+   1.704
   ],
   "fuente_p": "euro_model + football-data 2026-27 (X ×1,00, T 1,05)",
   "mercado": [
-   0.1367,
-   0.194,
-   0.6694
+   0.1248,
+   0.1832,
+   0.6921
   ],
-  "mercado_fuente": "OddsPortal, media de 4 casas (Shin) 2026-12-21 23:35 UTC",
+  "mercado_fuente": "OddsPortal, media de 5 casas (Shin) 2026-12-26 09:01 UTC",
   "mercado_apertura": [
    0.1367,
    0.194,
@@ -548,23 +548,23 @@
   ],
   "mk": {
    "Mas 2.5": 0.5131,
-   "Ambos marcan": 0.524
+   "Ambos marcan": 0.5241
   },
   "lambda_local": 1.023,
-  "lambda_visitante": 1.705,
+  "lambda_visitante": 1.704,
   "factor_x": 1.0,
   "cats": {
    "0-0": 0.0662,
-   "0-1": 0.1046,
-   "0-2": 0.0861,
-   "0-M": 0.0787,
+   "0-1": 0.1045,
+   "0-2": 0.086,
+   "0-M": 0.0786,
    "1-0": 0.073,
    "1-1": 0.1137,
    "1-2": 0.0919,
-   "1-M": 0.0802,
+   "1-M": 0.0801,
    "2-0": 0.0412,
    "2-1": 0.0639,
-   "2-2": 0.0504,
+   "2-2": 0.0505,
    "2-M": 0.0424,
    "M-0": 0.0266,
    "M-1": 0.0347,
@@ -572,32 +572,32 @@
    "M-M": 0.0207
   },
   "marcador_mesa": "1-1",
-  "mercado_over25": 0.601,
+  "mercado_over25": 0.6015,
   "cats_casas": {
-   "0-0": 0.0446,
-   "0-1": 0.0986,
-   "0-2": 0.109,
-   "0-M": 0.1545,
-   "1-0": 0.0402,
-   "1-1": 0.0887,
-   "1-2": 0.098,
-   "1-M": 0.139,
-   "2-0": 0.0181,
-   "2-1": 0.0399,
-   "2-2": 0.0441,
-   "2-M": 0.0625,
-   "M-0": 0.0069,
-   "M-1": 0.0152,
-   "M-2": 0.0168,
-   "M-M": 0.0238
+   "0-0": 0.0445,
+   "0-1": 0.1007,
+   "0-2": 0.1139,
+   "0-M": 0.1683,
+   "1-0": 0.0378,
+   "1-1": 0.0856,
+   "1-2": 0.0968,
+   "1-M": 0.1431,
+   "2-0": 0.0161,
+   "2-1": 0.0364,
+   "2-2": 0.0411,
+   "2-M": 0.0608,
+   "M-0": 0.0057,
+   "M-1": 0.0129,
+   "M-2": 0.0146,
+   "M-M": 0.0216
   },
   "lambdas_casas": [
-   0.899,
-   2.21
+   0.85,
+   2.262
   ],
-  "over25_casas": 0.601,
+  "over25_casas": 0.6015,
   "marcador_casas": "0-M",
-  "mercado_pleno": 0.1545
+  "mercado_pleno": 0.1683
  },
  "jornada": 32,
  "fechas": "26-27/12/2026",
@@ -607,15 +607,15 @@
  "definitivo": "sáb 26/12 11:15 pen. (10:15 de Carlos)",
  "ultimo_partido": "2026-12-27",
  "bote": null,
- "estado": "Provisional (martes 22/12)",
+ "estado": "Definitivo (sáb 26/12 10:10 pen.)",
  "presupuesto": 18,
  "lista": "quiniela15.com y pronosticosfiablesquiniela.es (B), horas cruzadas con OddsPortal; LAE bloquea la lectura directa",
  "datos_modelo": {
   "fichero": "euro_j24.json + football-data E0/SC0 hasta 21/12"
  },
  "empates": {
-  "x_esperadas": 3.27,
-  "p_ninguna_x": 0.0236
+  "x_esperadas": 3.24,
+  "p_ninguna_x": 0.0245
  },
  "publico_leido": "% LAE vía pronosticosfiablesquiniela.es 21/12 (C, solo desempate R13)",
  "boleto_mesa": {
@@ -625,6 +625,100 @@
   "apuestas": 24,
   "coste": 18.0,
   "columnas": [
+   "11221222111212",
+   "11221222112222",
+   "11221222112122",
+   "21221222112222",
+   "X12XX2221112X2",
+   "XX2X12X2111212",
+   "11X2X2XX111212",
+   "112212XX1X121X",
+   "11221222111112",
+   "11221222111222",
+   "11222222111112",
+   "11221222211112",
+   "X122X22X1112X2",
+   "1XX212X2X11212",
+   "1XXX12X2111212",
+   "1X221XXX111212",
+   "11221222112212",
+   "11221222112112",
+   "11222222112112",
+   "11221222211212",
+   "XXX21222X11212",
+   "X1XXX222111212",
+   "1X2X122XX11212",
+   "11XX122XX11212"
+  ],
+  "pleno": "0-M",
+  "boletos": [
+   [
+    "11221222111212",
+    "11221222112222",
+    "11221222112122",
+    "21221222112222",
+    "X12XX2221112X2",
+    "XX2X12X2111212",
+    "11X2X2XX111212",
+    "112212XX1X121X"
+   ],
+   [
+    "11221222111112",
+    "11221222111222",
+    "11222222111112",
+    "11221222211112",
+    "X122X22X1112X2",
+    "1XX212X2X11212",
+    "1XXX12X2111212",
+    "1X221XXX111212"
+   ],
+   [
+    "11221222112212",
+    "11221222112112",
+    "11222222112112",
+    "11221222211212",
+    "XXX21222X11212",
+    "X1XXX222111212",
+    "1X2X122XX11212",
+    "11XX122XX11212"
+   ]
+  ],
+  "p14": 0.000935,
+  "p13": 0.0107,
+  "p12": 0.0595,
+  "p11": 0.1961,
+  "p10": 0.4302,
+  "r22": {
+   "abiertos": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    7,
+    8,
+    9,
+    11,
+    12,
+    13
+   ],
+   "fijos": [
+    6,
+    10,
+    14
+   ],
+   "tope": 18,
+   "avisos": []
+  },
+  "comparativa_24_top": {
+   "p14": 0.001659,
+   "p13": 0.0157,
+   "p12": 0.0699,
+   "p11": 0.197,
+   "p10": 0.3979
+  },
+  "app_sin_signos": true,
+  "provisional_2112": [
    "11221222111212",
    "21221222111212",
    "11221222112112",
@@ -649,74 +743,6 @@
    "1X22122XX112X2",
    "112XX2XX111212",
    "11XX12XX111212"
-  ],
-  "pleno": "0-M",
-  "boletos": [
-   [
-    "11221222111212",
-    "21221222111212",
-    "11221222112112",
-    "21X22222111112",
-    "XX221222X1X212",
-    "1X2XX2X2111212",
-    "1X2X12X2X11212",
-    "1X221X2X11121X"
-   ],
-   [
-    "11221222111112",
-    "11221222112212",
-    "11221222112222",
-    "21222222111212",
-    "11X2X2X21112X2",
-    "1XXX1222X11212",
-    "11XX122XX11212",
-    "1122X22X1XX212"
-   ],
-   [
-    "11221222111222",
-    "11221222111122",
-    "21221222111112",
-    "11221222112122",
-    "X1X212X2X11212",
-    "1X22122XX112X2",
-    "112XX2XX111212",
-    "11XX12XX111212"
-   ]
-  ],
-  "p14": 0.000826,
-  "p13": 0.0099,
-  "p12": 0.0555,
-  "p11": 0.1863,
-  "p10": 0.4145,
-  "r22": {
-   "abiertos": [
-    1,
-    2,
-    3,
-    4,
-    5,
-    7,
-    8,
-    9,
-    11,
-    12,
-    13
-   ],
-   "fijos": [
-    6,
-    10,
-    14
-   ],
-   "tope": 18,
-   "avisos": []
-  },
-  "comparativa_24_top": {
-   "p14": 0.001489,
-   "p13": 0.0141,
-   "p12": 0.0627,
-   "p11": 0.1798,
-   "p10": 0.3699
-  },
-  "app_sin_signos": true
+  ]
  }
 }

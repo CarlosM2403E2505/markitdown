@@ -10,7 +10,7 @@ H = os.path.dirname(os.path.abspath(__file__)); Q = os.path.dirname(H); J = os.p
 def imp(n, f):
     s = importlib.util.spec_from_file_location(n, os.path.join(H, f)); m = importlib.util.module_from_spec(s); s.loader.exec_module(m); return m
 em = imp("em", "euro_model.py"); j16 = imp("j16", "j16_run.py"); af = imp("af", "afinado.py")
-REF = date(2026, 12, 22)
+REF = date(2026, 12, 26)
 F = [(1, "Aston Villa – Leeds", "aston villa", "leeds united", "sáb 26/12 13:30"), (2, "Everton – Sunderland", "everton", "sunderland", "sáb 26/12 16:00"),
      (3, "Fulham – Brighton", "fulham", "brighton hove albion", "sáb 26/12 16:00"), (4, "Ipswich – Brentford", "ipswich town", "brentford", "sáb 26/12 16:00"),
      (5, "Tottenham – Bournemouth", "tottenham", "bournemouth", "sáb 26/12 16:00"), (6, "Hull – Liverpool", "hull city", "liverpool", "sáb 26/12 18:30"),
@@ -62,7 +62,7 @@ for n, lab, h, a, hora in F:
     print(f"{n:2d} {lab:40s} mesa {'/'.join(f'{100*v:.0f}' for v in p)}  casas {'/'.join(f'{100*v:.1f}' for v in m)}")
 pl = rows.pop(); out = dict(prev); xs = [r["mercado"][1] for r in rows]
 out.update({"jornada": 32, "fechas": "26-27/12/2026", "tipo": "Premier League (9) + Premiership escocesa (5); Pleno Crystal Palace–Arsenal", "cierre": "sábado 26/12 13:30 pen. (12:30 de Carlos)",
-    "primer_partido": "sáb 26/12 13:30 pen.", "definitivo": "sáb 26/12 11:15 pen. (10:15 de Carlos)", "ultimo_partido": "2026-12-27", "bote": None, "estado": "Provisional (martes 22/12)", "presupuesto": 18,
+    "primer_partido": "sáb 26/12 13:30 pen.", "definitivo": "sáb 26/12 11:15 pen. (10:15 de Carlos)", "ultimo_partido": "2026-12-27", "bote": None, "estado": "Definitivo (sáb 26/12 10:10 pen.)", "presupuesto": 18,
     "lista": "quiniela15.com y pronosticosfiablesquiniela.es (B), horas cruzadas con OddsPortal; LAE bloquea la lectura directa", "datos_modelo": {"fichero": "euro_j24.json + football-data E0/SC0 hasta 21/12"},
     "partidos": rows, "pleno": pl, "empates": {"x_esperadas": round(sum(xs), 2), "p_ninguna_x": round(float(np.prod([1 - v for v in xs])), 4)}})
 json.dump(out, open(OUT, "w", encoding="utf-8"), ensure_ascii=False, indent=1); print(out["empates"])
