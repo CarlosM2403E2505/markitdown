@@ -137,6 +137,34 @@
     "R21": "12 columnas de 4 X: máx 10 (una), media 7,9; las 2 top 10 y 9; sorpresa 9",
     "R18/R17": "triples 6-7-8-9 acertaron los 4 (1,2,2,2); falló el resto: 1 y 3 X en prórroga"
    }
+  },
+  {
+   "jornada": 32,
+   "estado": "cerrada dom 27/12 (14 de 14 + Pleno); escrutada 30/12 15:00 UTC",
+   "fuente": "quiniela15, football-data y combinacionganadora (B); escrutinio SELAE vía quiniela15 y combinacionganadora",
+   "signos": {
+    "favoritos_esperados": 7.43,
+    "favoritos_acertados": 9,
+    "resultado": "122X1X221X1222",
+    "log_loss_boleto": 1.0354,
+    "log_loss_mesa": 1.101
+   },
+   "x": {
+    "x_esperadas": 3.24,
+    "x_reales": 3,
+    "nota": "Ipswich–Brentford (23 %), Hull–Liverpool (19 %), Celtic–Motherwell (11 %)"
+   },
+   "boleto": {
+    "jugado": "recomendado (no consta lo sellado): 24 sencillas R22, 18 €, Pleno 0-M",
+    "esperado": "P14 0,094 %, P13 1,07 %, P12 5,95 %, P11 19,6 %, P10 43,0 %; media 6,81 aciertos por columna",
+    "real": "mejor columna 10 (boleto 2, C4) → 5,21 €; dos con 9; media 7,46; Pleno 1-1 (0-M fallado)"
+   },
+   "reglas": {
+    "R21": "12 columnas con 4 X: máx 8, media 7,0; las otras 12: máx 10, media 7,9",
+    "R22": "las 24 más probables sin R21/R22: máx 10 también",
+    "R11": "Newcastle–City: salió el 2",
+    "definitivo vs provisional": "los dos máx 10 y media 7,46"
+   }
   }
  ]
 }

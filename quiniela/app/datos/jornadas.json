@@ -301,37 +301,37 @@
    "p14": 0.00505,
    "p13": 0.05692,
    "p10": 0.7823,
-   "mejor_columna": null,
+   "mejor_columna": 11,
    "sueltas_aciertos": null,
    "sueltas_total": null,
    "sueltas_p_todas": null,
    "pleno_jugado": "M-0",
-   "pleno_resultado": null,
+   "pleno_resultado": "1-2",
    "log_loss_modelo": 0.7857,
    "log_loss_mercado": null,
    "log_loss_publico": null,
-   "premio": null
+   "premio": "11 aciertos: 2,64 € (boleto recomendado; no consta lo sellado)"
   },
   {
    "jornada": 32,
    "fechas": "26-27/12/2026",
    "tipo": "Premier League (9) + Premiership escocesa (5); Pleno Crystal Palace–Arsenal",
-   "estado": "Definitivo (sáb 26/12 10:10 pen.)",
+   "estado": "Cerrada",
    "boleto": "24 sencillas",
    "coste": 18.0,
    "p14": 0.000458,
    "p13": 0.00567,
    "p10": 0.3198,
-   "mejor_columna": null,
+   "mejor_columna": 10,
    "sueltas_aciertos": null,
    "sueltas_total": null,
    "sueltas_p_todas": null,
    "pleno_jugado": "0-M",
-   "pleno_resultado": null,
-   "log_loss_modelo": null,
-   "log_loss_mercado": null,
+   "pleno_resultado": "1-1",
+   "log_loss_modelo": 1.101,
+   "log_loss_mercado": 1.038,
    "log_loss_publico": null,
-   "premio": null
+   "premio": "10 aciertos: 5,21 € (boleto recomendado; no consta lo sellado)"
   }
  ]
 }

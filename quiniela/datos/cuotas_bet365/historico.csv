@@ -5399,393 +5399,393 @@ jornada,n,partido,mercado,seleccion,cuota,p_implicita,momento,leido,fuente,dudos
 30,15,Ajax – Getafe,Resultado correcto,7-1,201.0,,lunes,2026-12-13 22:50 pen. (Chrome de Carlos),bet365.es,False,1-2,False
 30,15,Ajax – Getafe,Resultado correcto,7-1,126.0,,definitiva,2026-12-15 13:30 pen. (Chrome de Carlos),bet365.es,False,1-2,False
 30,15,Ajax – Getafe,Resultado correcto,8-0,301.0,,definitiva,2026-12-15 13:30 pen. (Chrome de Carlos),bet365.es,False,1-2,False
-32,1,Aston Villa – Leeds,1X2,1,2.2,0.4234,apertura,2026-12-21 23:35 UTC (curl),oddsportal.com casa 549,False,,
-32,1,Aston Villa – Leeds,1X2,1,2.25,0.4153,apertura,2026-12-21 23:35 UTC (curl),oddsportal.com casa 1133,False,,
-32,1,Aston Villa – Leeds,1X2,1,2.3,0.41,apertura,2026-12-21 23:35 UTC (curl),oddsportal.com casa 1149,False,,
-32,1,Aston Villa – Leeds,1X2,1,2.25,0.4209,apertura,2026-12-21 23:35 UTC (curl),oddsportal.com casa 1205,False,,
-32,1,Aston Villa – Leeds,1X2,1,2.1,0.4509,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 1133,False,,
-32,1,Aston Villa – Leeds,1X2,1,2.1,0.4474,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 1149,False,,
-32,1,Aston Villa – Leeds,1X2,1,2.05,0.4658,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 1205,False,,
-32,1,Aston Villa – Leeds,1X2,1,2.1,0.4543,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 549,False,,
-32,1,Aston Villa – Leeds,1X2,1,2.05,0.4545,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 851,False,,
-32,1,Aston Villa – Leeds,1X2,2,3.0,0.3105,apertura,2026-12-21 23:35 UTC (curl),oddsportal.com casa 549,False,,
-32,1,Aston Villa – Leeds,1X2,2,3.1,0.3015,apertura,2026-12-21 23:35 UTC (curl),oddsportal.com casa 1133,False,,
-32,1,Aston Villa – Leeds,1X2,2,3.1,0.3042,apertura,2026-12-21 23:35 UTC (curl),oddsportal.com casa 1149,False,,
-32,1,Aston Villa – Leeds,1X2,2,3.15,0.3006,apertura,2026-12-21 23:35 UTC (curl),oddsportal.com casa 1205,False,,
-32,1,Aston Villa – Leeds,1X2,2,3.5,0.2706,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 1133,False,,
-32,1,Aston Villa – Leeds,1X2,2,3.4,0.2763,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 1149,False,,
-32,1,Aston Villa – Leeds,1X2,2,3.6,0.2652,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 1205,False,,
-32,1,Aston Villa – Leeds,1X2,2,3.4,0.2806,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 549,False,,
-32,1,Aston Villa – Leeds,1X2,2,3.25,0.2867,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 851,False,,
-32,1,Aston Villa – Leeds,1X2,X,3.5,0.2661,apertura,2026-12-21 23:35 UTC (curl),oddsportal.com casa 549,False,,
-32,1,Aston Villa – Leeds,1X2,X,3.3,0.2832,apertura,2026-12-21 23:35 UTC (curl),oddsportal.com casa 1133,False,,
-32,1,Aston Villa – Leeds,1X2,X,3.3,0.2858,apertura,2026-12-21 23:35 UTC (curl),oddsportal.com casa 1149,False,,
-32,1,Aston Villa – Leeds,1X2,X,3.4,0.2785,apertura,2026-12-21 23:35 UTC (curl),oddsportal.com casa 1205,False,,
-32,1,Aston Villa – Leeds,1X2,X,3.4,0.2785,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 1133,False,,
-32,1,Aston Villa – Leeds,1X2,X,3.4,0.2763,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 1149,False,,
-32,1,Aston Villa – Leeds,1X2,X,3.55,0.269,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 1205,False,,
-32,1,Aston Villa – Leeds,1X2,X,3.6,0.265,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 549,False,,
-32,1,Aston Villa – Leeds,1X2,X,3.6,0.2588,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 851,False,,
-32,2,Everton – Sunderland,1X2,1,1.8,0.5224,apertura,2026-12-21 23:35 UTC (curl),oddsportal.com casa 549,False,,
-32,2,Everton – Sunderland,1X2,1,1.8,0.514,apertura,2026-12-21 23:35 UTC (curl),oddsportal.com casa 1133,False,,
-32,2,Everton – Sunderland,1X2,1,1.8,0.5282,apertura,2026-12-21 23:35 UTC (curl),oddsportal.com casa 1149,False,,
-32,2,Everton – Sunderland,1X2,1,1.86,0.5097,apertura,2026-12-21 23:35 UTC (curl),oddsportal.com casa 1205,False,,
-32,2,Everton – Sunderland,1X2,1,1.91,0.4943,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 1133,False,,
-32,2,Everton – Sunderland,1X2,1,1.86,0.5101,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 1149,False,,
-32,2,Everton – Sunderland,1X2,1,1.95,0.4907,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 1205,False,,
-32,2,Everton – Sunderland,1X2,1,1.91,0.4959,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 549,False,,
-32,2,Everton – Sunderland,1X2,1,1.93,0.4917,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 851,False,,
-32,2,Everton – Sunderland,1X2,2,4.5,0.209,apertura,2026-12-21 23:35 UTC (curl),oddsportal.com casa 549,False,,
-32,2,Everton – Sunderland,1X2,2,4.5,0.2056,apertura,2026-12-21 23:35 UTC (curl),oddsportal.com casa 1133,False,,
-32,2,Everton – Sunderland,1X2,2,4.5,0.2113,apertura,2026-12-21 23:35 UTC (curl),oddsportal.com casa 1149,False,,
-32,2,Everton – Sunderland,1X2,2,4.4,0.2155,apertura,2026-12-21 23:35 UTC (curl),oddsportal.com casa 1205,False,,
-32,2,Everton – Sunderland,1X2,2,4.3,0.2196,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 1133,False,,
-32,2,Everton – Sunderland,1X2,2,4.5,0.2108,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 1149,False,,
-32,2,Everton – Sunderland,1X2,2,4.2,0.2278,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 1205,False,,
-32,2,Everton – Sunderland,1X2,2,4.2,0.2255,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 549,False,,
-32,2,Everton – Sunderland,1X2,2,4.0,0.2372,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 851,False,,
-32,2,Everton – Sunderland,1X2,X,3.5,0.2687,apertura,2026-12-21 23:35 UTC (curl),oddsportal.com casa 549,False,,
-32,2,Everton – Sunderland,1X2,X,3.3,0.2804,apertura,2026-12-21 23:35 UTC (curl),oddsportal.com casa 1133,False,,
-32,2,Everton – Sunderland,1X2,X,3.65,0.2605,apertura,2026-12-21 23:35 UTC (curl),oddsportal.com casa 1149,False,,
-32,2,Everton – Sunderland,1X2,X,3.45,0.2748,apertura,2026-12-21 23:35 UTC (curl),oddsportal.com casa 1205,False,,
-32,2,Everton – Sunderland,1X2,X,3.3,0.2861,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 1133,False,,
-32,2,Everton – Sunderland,1X2,X,3.4,0.2791,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 1149,False,,
-32,2,Everton – Sunderland,1X2,X,3.4,0.2814,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 1205,False,,
-32,2,Everton – Sunderland,1X2,X,3.4,0.2786,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 549,False,,
-32,2,Everton – Sunderland,1X2,X,3.5,0.2711,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 851,False,,
-32,3,Fulham – Brighton,1X2,1,3.8,0.245,apertura,2026-12-21 23:35 UTC (curl),oddsportal.com casa 549,False,,
-32,3,Fulham – Brighton,1X2,1,4.0,0.2327,apertura,2026-12-21 23:35 UTC (curl),oddsportal.com casa 1133,False,,
-32,3,Fulham – Brighton,1X2,1,4.0,0.2402,apertura,2026-12-21 23:35 UTC (curl),oddsportal.com casa 1149,False,,
-32,3,Fulham – Brighton,1X2,1,3.95,0.2378,apertura,2026-12-21 23:35 UTC (curl),oddsportal.com casa 1205,False,,
-32,3,Fulham – Brighton,1X2,1,4.5,0.212,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 1133,False,,
-32,3,Fulham – Brighton,1X2,1,4.3,0.2201,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 1149,False,,
-32,3,Fulham – Brighton,1X2,1,4.3,0.2224,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 1205,False,,
-32,3,Fulham – Brighton,1X2,1,4.5,0.2105,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 549,False,,
-32,3,Fulham – Brighton,1X2,1,4.1,0.2288,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 851,False,,
-32,3,Fulham – Brighton,1X2,2,1.85,0.5033,apertura,2026-12-21 23:35 UTC (curl),oddsportal.com casa 549,False,,
-32,3,Fulham – Brighton,1X2,2,1.83,0.5087,apertura,2026-12-21 23:35 UTC (curl),oddsportal.com casa 1133,False,,
-32,3,Fulham – Brighton,1X2,2,1.95,0.4928,apertura,2026-12-21 23:35 UTC (curl),oddsportal.com casa 1149,False,,
-32,3,Fulham – Brighton,1X2,2,1.86,0.5049,apertura,2026-12-21 23:35 UTC (curl),oddsportal.com casa 1205,False,,
-32,3,Fulham – Brighton,1X2,2,1.8,0.5301,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 1133,False,,
-32,3,Fulham – Brighton,1X2,2,1.83,0.5171,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 1149,False,,
-32,3,Fulham – Brighton,1X2,2,1.83,0.5226,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 1205,False,,
-32,3,Fulham – Brighton,1X2,2,1.8,0.5263,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 549,False,,
-32,3,Fulham – Brighton,1X2,2,1.8,0.5211,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 851,False,,
-32,3,Fulham – Brighton,1X2,X,3.7,0.2517,apertura,2026-12-21 23:35 UTC (curl),oddsportal.com casa 549,False,,
-32,3,Fulham – Brighton,1X2,X,3.6,0.2586,apertura,2026-12-21 23:35 UTC (curl),oddsportal.com casa 1133,False,,
-32,3,Fulham – Brighton,1X2,X,3.6,0.2669,apertura,2026-12-21 23:35 UTC (curl),oddsportal.com casa 1149,False,,
-32,3,Fulham – Brighton,1X2,X,3.65,0.2573,apertura,2026-12-21 23:35 UTC (curl),oddsportal.com casa 1205,False,,
-32,3,Fulham – Brighton,1X2,X,3.7,0.2579,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 1133,False,,
-32,3,Fulham – Brighton,1X2,X,3.6,0.2629,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 1149,False,,
-32,3,Fulham – Brighton,1X2,X,3.75,0.255,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 1205,False,,
-32,3,Fulham – Brighton,1X2,X,3.6,0.2632,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 549,False,,
-32,3,Fulham – Brighton,1X2,X,3.75,0.2501,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 851,False,,
-32,4,Ipswich – Brentford,1X2,1,4.5,0.2063,apertura,2026-12-21 23:35 UTC (curl),oddsportal.com casa 549,False,,
-32,4,Ipswich – Brentford,1X2,1,4.5,0.2075,apertura,2026-12-21 23:35 UTC (curl),oddsportal.com casa 1133,False,,
-32,4,Ipswich – Brentford,1X2,1,4.5,0.2102,apertura,2026-12-21 23:35 UTC (curl),oddsportal.com casa 1149,False,,
-32,4,Ipswich – Brentford,1X2,1,4.5,0.2105,apertura,2026-12-21 23:35 UTC (curl),oddsportal.com casa 1205,False,,
-32,4,Ipswich – Brentford,1X2,1,4.8,0.1982,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 1133,False,,
-32,4,Ipswich – Brentford,1X2,1,4.5,0.2094,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 1149,False,,
-32,4,Ipswich – Brentford,1X2,1,4.6,0.2058,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 1205,False,,
-32,4,Ipswich – Brentford,1X2,1,4.5,0.2096,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 549,False,,
-32,4,Ipswich – Brentford,1X2,1,4.2,0.2222,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 851,False,,
-32,4,Ipswich – Brentford,1X2,2,1.67,0.5558,apertura,2026-12-21 23:35 UTC (curl),oddsportal.com casa 549,False,,
-32,4,Ipswich – Brentford,1X2,2,1.67,0.5591,apertura,2026-12-21 23:35 UTC (curl),oddsportal.com casa 1133,False,,
-32,4,Ipswich – Brentford,1X2,2,1.71,0.5533,apertura,2026-12-21 23:35 UTC (curl),oddsportal.com casa 1149,False,,
-32,4,Ipswich – Brentford,1X2,2,1.68,0.5639,apertura,2026-12-21 23:35 UTC (curl),oddsportal.com casa 1205,False,,
-32,4,Ipswich – Brentford,1X2,2,1.67,0.5697,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 1133,False,,
-32,4,Ipswich – Brentford,1X2,2,1.68,0.5608,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 1149,False,,
-32,4,Ipswich – Brentford,1X2,2,1.68,0.5634,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 1205,False,,
-32,4,Ipswich – Brentford,1X2,2,1.7,0.5547,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 549,False,,
-32,4,Ipswich – Brentford,1X2,2,1.68,0.5556,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 851,False,,
-32,4,Ipswich – Brentford,1X2,X,3.9,0.238,apertura,2026-12-21 23:35 UTC (curl),oddsportal.com casa 549,False,,
-32,4,Ipswich – Brentford,1X2,X,4.0,0.2334,apertura,2026-12-21 23:35 UTC (curl),oddsportal.com casa 1133,False,,
-32,4,Ipswich – Brentford,1X2,X,4.0,0.2365,apertura,2026-12-21 23:35 UTC (curl),oddsportal.com casa 1149,False,,
-32,4,Ipswich – Brentford,1X2,X,4.2,0.2256,apertura,2026-12-21 23:35 UTC (curl),oddsportal.com casa 1205,False,,
-32,4,Ipswich – Brentford,1X2,X,4.1,0.2321,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 1133,False,,
-32,4,Ipswich – Brentford,1X2,X,4.1,0.2298,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 1149,False,,
-32,4,Ipswich – Brentford,1X2,X,4.1,0.2309,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 1205,False,,
-32,4,Ipswich – Brentford,1X2,X,4.0,0.2357,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 549,False,,
-32,4,Ipswich – Brentford,1X2,X,4.2,0.2222,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 851,False,,
-32,5,Tottenham – Bournemouth,1X2,1,2.1,0.4432,apertura,2026-12-21 23:35 UTC (curl),oddsportal.com casa 549,False,,
-32,5,Tottenham – Bournemouth,1X2,1,2.15,0.434,apertura,2026-12-21 23:35 UTC (curl),oddsportal.com casa 1133,False,,
-32,5,Tottenham – Bournemouth,1X2,1,2.15,0.4374,apertura,2026-12-21 23:35 UTC (curl),oddsportal.com casa 1149,False,,
-32,5,Tottenham – Bournemouth,1X2,1,2.2,0.4314,apertura,2026-12-21 23:35 UTC (curl),oddsportal.com casa 1205,False,,
-32,5,Tottenham – Bournemouth,1X2,1,2.2,0.4277,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 1133,False,,
-32,5,Tottenham – Bournemouth,1X2,1,2.25,0.4222,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 1149,False,,
-32,5,Tottenham – Bournemouth,1X2,1,2.25,0.4263,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 1205,False,,
-32,5,Tottenham – Bournemouth,1X2,1,2.2,0.4309,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 549,False,,
-32,5,Tottenham – Bournemouth,1X2,1,2.2,0.4234,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 851,False,,
-32,5,Tottenham – Bournemouth,1X2,2,3.2,0.2909,apertura,2026-12-21 23:35 UTC (curl),oddsportal.com casa 549,False,,
-32,5,Tottenham – Bournemouth,1X2,2,3.2,0.2916,apertura,2026-12-21 23:35 UTC (curl),oddsportal.com casa 1133,False,,
-32,5,Tottenham – Bournemouth,1X2,2,3.2,0.2939,apertura,2026-12-21 23:35 UTC (curl),oddsportal.com casa 1149,False,,
-32,5,Tottenham – Bournemouth,1X2,2,3.15,0.3013,apertura,2026-12-21 23:35 UTC (curl),oddsportal.com casa 1205,False,,
-32,5,Tottenham – Bournemouth,1X2,2,3.1,0.3035,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 1133,False,,
-32,5,Tottenham – Bournemouth,1X2,2,3.1,0.3064,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 1149,False,,
-32,5,Tottenham – Bournemouth,1X2,2,3.2,0.2997,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 1205,False,,
-32,5,Tottenham – Bournemouth,1X2,2,3.1,0.3058,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 549,False,,
-32,5,Tottenham – Bournemouth,1X2,2,3.0,0.3105,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 851,False,,
-32,5,Tottenham – Bournemouth,1X2,X,3.5,0.2659,apertura,2026-12-21 23:35 UTC (curl),oddsportal.com casa 549,False,,
-32,5,Tottenham – Bournemouth,1X2,X,3.4,0.2744,apertura,2026-12-21 23:35 UTC (curl),oddsportal.com casa 1133,False,,
-32,5,Tottenham – Bournemouth,1X2,X,3.5,0.2687,apertura,2026-12-21 23:35 UTC (curl),oddsportal.com casa 1149,False,,
-32,5,Tottenham – Bournemouth,1X2,X,3.55,0.2673,apertura,2026-12-21 23:35 UTC (curl),oddsportal.com casa 1205,False,,
-32,5,Tottenham – Bournemouth,1X2,X,3.5,0.2688,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 1133,False,,
-32,5,Tottenham – Bournemouth,1X2,X,3.5,0.2714,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 1149,False,,
-32,5,Tottenham – Bournemouth,1X2,X,3.5,0.274,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 1205,False,,
-32,5,Tottenham – Bournemouth,1X2,X,3.6,0.2633,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 549,False,,
-32,5,Tottenham – Bournemouth,1X2,X,3.5,0.2661,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 851,False,,
-32,6,Hull – Liverpool,1X2,1,5.25,0.1772,apertura,2026-12-21 23:35 UTC (curl),oddsportal.com casa 549,False,,
-32,6,Hull – Liverpool,1X2,1,6.0,0.1558,apertura,2026-12-21 23:35 UTC (curl),oddsportal.com casa 1133,False,,
-32,6,Hull – Liverpool,1X2,1,5.75,0.165,apertura,2026-12-21 23:35 UTC (curl),oddsportal.com casa 1149,False,,
-32,6,Hull – Liverpool,1X2,1,5.75,0.1643,apertura,2026-12-21 23:35 UTC (curl),oddsportal.com casa 1205,False,,
-32,6,Hull – Liverpool,1X2,1,6.0,0.1586,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 1133,False,,
-32,6,Hull – Liverpool,1X2,1,6.0,0.1571,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 1149,False,,
-32,6,Hull – Liverpool,1X2,1,6.5,0.1474,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 1205,False,,
-32,6,Hull – Liverpool,1X2,1,6.25,0.1509,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 549,False,,
-32,6,Hull – Liverpool,1X2,1,5.25,0.1787,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 851,False,,
-32,6,Hull – Liverpool,1X2,2,1.53,0.608,apertura,2026-12-21 23:35 UTC (curl),oddsportal.com casa 549,False,,
-32,6,Hull – Liverpool,1X2,2,1.48,0.6317,apertura,2026-12-21 23:35 UTC (curl),oddsportal.com casa 1133,False,,
-32,6,Hull – Liverpool,1X2,2,1.52,0.6242,apertura,2026-12-21 23:35 UTC (curl),oddsportal.com casa 1149,False,,
-32,6,Hull – Liverpool,1X2,2,1.51,0.6257,apertura,2026-12-21 23:35 UTC (curl),oddsportal.com casa 1205,False,,
-32,6,Hull – Liverpool,1X2,2,1.48,0.6431,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 1133,False,,
-32,6,Hull – Liverpool,1X2,2,1.44,0.6545,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 1149,False,,
-32,6,Hull – Liverpool,1X2,2,1.45,0.6609,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 1205,False,,
-32,6,Hull – Liverpool,1X2,2,1.45,0.6505,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 549,False,,
-32,6,Hull – Liverpool,1X2,2,1.46,0.6426,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 851,False,,
-32,6,Hull – Liverpool,1X2,X,4.33,0.2148,apertura,2026-12-21 23:35 UTC (curl),oddsportal.com casa 549,False,,
-32,6,Hull – Liverpool,1X2,X,4.4,0.2125,apertura,2026-12-21 23:35 UTC (curl),oddsportal.com casa 1133,False,,
-32,6,Hull – Liverpool,1X2,X,4.5,0.2108,apertura,2026-12-21 23:35 UTC (curl),oddsportal.com casa 1149,False,,
-32,6,Hull – Liverpool,1X2,X,4.5,0.21,apertura,2026-12-21 23:35 UTC (curl),oddsportal.com casa 1205,False,,
-32,6,Hull – Liverpool,1X2,X,4.8,0.1983,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 1133,False,,
-32,6,Hull – Liverpool,1X2,X,5.0,0.1885,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 1149,False,,
-32,6,Hull – Liverpool,1X2,X,5.0,0.1917,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 1205,False,,
-32,6,Hull – Liverpool,1X2,X,4.75,0.1986,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 549,False,,
-32,6,Hull – Liverpool,1X2,X,5.25,0.1787,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 851,False,,
-32,7,Newcastle – Manchester City,1X2,1,3.7,0.2532,apertura,2026-12-21 23:35 UTC (curl),oddsportal.com casa 549,False,,
-32,7,Newcastle – Manchester City,1X2,1,3.9,0.2393,apertura,2026-12-21 23:35 UTC (curl),oddsportal.com casa 1133,False,,
-32,7,Newcastle – Manchester City,1X2,1,3.8,0.2504,apertura,2026-12-21 23:35 UTC (curl),oddsportal.com casa 1149,False,,
-32,7,Newcastle – Manchester City,1X2,1,3.8,0.2484,apertura,2026-12-21 23:35 UTC (curl),oddsportal.com casa 1205,False,,
-32,7,Newcastle – Manchester City,1X2,1,3.5,0.2724,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 1133,False,,
-32,7,Newcastle – Manchester City,1X2,1,3.4,0.2782,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 1149,False,,
-32,7,Newcastle – Manchester City,1X2,1,3.4,0.2824,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 1205,False,,
-32,7,Newcastle – Manchester City,1X2,1,3.4,0.2773,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 549,False,,
-32,7,Newcastle – Manchester City,1X2,1,3.2,0.2889,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 851,False,,
-32,7,Newcastle – Manchester City,1X2,2,1.85,0.5065,apertura,2026-12-21 23:35 UTC (curl),oddsportal.com casa 549,False,,
-32,7,Newcastle – Manchester City,1X2,2,1.77,0.5273,apertura,2026-12-21 23:35 UTC (curl),oddsportal.com casa 1133,False,,
-32,7,Newcastle – Manchester City,1X2,2,1.86,0.5116,apertura,2026-12-21 23:35 UTC (curl),oddsportal.com casa 1149,False,,
-32,7,Newcastle – Manchester City,1X2,2,1.83,0.5157,apertura,2026-12-21 23:35 UTC (curl),oddsportal.com casa 1205,False,,
-32,7,Newcastle – Manchester City,1X2,2,2.0,0.4767,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 1133,False,,
-32,7,Newcastle – Manchester City,1X2,2,2.0,0.4729,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 1149,False,,
-32,7,Newcastle – Manchester City,1X2,2,2.05,0.4683,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 1205,False,,
-32,7,Newcastle – Manchester City,1X2,2,2.0,0.4713,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 549,False,,
-32,7,Newcastle – Manchester City,1X2,2,1.95,0.4741,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 851,False,,
-32,7,Newcastle – Manchester City,1X2,X,3.9,0.2403,apertura,2026-12-21 23:35 UTC (curl),oddsportal.com casa 549,False,,
-32,7,Newcastle – Manchester City,1X2,X,4.0,0.2333,apertura,2026-12-21 23:35 UTC (curl),oddsportal.com casa 1133,False,,
-32,7,Newcastle – Manchester City,1X2,X,4.0,0.2379,apertura,2026-12-21 23:35 UTC (curl),oddsportal.com casa 1149,False,,
-32,7,Newcastle – Manchester City,1X2,X,4.0,0.2359,apertura,2026-12-21 23:35 UTC (curl),oddsportal.com casa 1205,False,,
-32,7,Newcastle – Manchester City,1X2,X,3.8,0.2509,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 1133,False,,
-32,7,Newcastle – Manchester City,1X2,X,3.8,0.2489,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 1149,False,,
-32,7,Newcastle – Manchester City,1X2,X,3.85,0.2494,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 1205,False,,
-32,7,Newcastle – Manchester City,1X2,X,3.75,0.2514,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 549,False,,
-32,7,Newcastle – Manchester City,1X2,X,3.9,0.237,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 851,False,,
-32,8,Coventry – Chelsea,1X2,1,4.75,0.1975,apertura,2026-12-21 23:35 UTC (curl),oddsportal.com casa 549,False,,
-32,8,Coventry – Chelsea,1X2,1,4.7,0.1976,apertura,2026-12-21 23:35 UTC (curl),oddsportal.com casa 1133,False,,
-32,8,Coventry – Chelsea,1X2,1,4.75,0.2014,apertura,2026-12-21 23:35 UTC (curl),oddsportal.com casa 1149,False,,
-32,8,Coventry – Chelsea,1X2,1,4.7,0.2002,apertura,2026-12-21 23:35 UTC (curl),oddsportal.com casa 1205,False,,
-32,8,Coventry – Chelsea,1X2,1,4.7,0.2024,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 1133,False,,
-32,8,Coventry – Chelsea,1X2,1,4.75,0.2014,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 1149,False,,
-32,8,Coventry – Chelsea,1X2,1,4.7,0.2017,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 1205,False,,
-32,8,Coventry – Chelsea,1X2,1,4.5,0.2112,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 549,False,,
-32,8,Coventry – Chelsea,1X2,1,4.4,0.212,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 851,False,,
-32,8,Coventry – Chelsea,1X2,2,1.62,0.5791,apertura,2026-12-21 23:35 UTC (curl),oddsportal.com casa 549,False,,
-32,8,Coventry – Chelsea,1X2,2,1.57,0.5914,apertura,2026-12-21 23:35 UTC (curl),oddsportal.com casa 1133,False,,
-32,8,Coventry – Chelsea,1X2,2,1.66,0.5762,apertura,2026-12-21 23:35 UTC (curl),oddsportal.com casa 1149,False,,
-32,8,Coventry – Chelsea,1X2,2,1.62,0.5809,apertura,2026-12-21 23:35 UTC (curl),oddsportal.com casa 1205,False,,
-32,8,Coventry – Chelsea,1X2,2,1.65,0.5764,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 1133,False,,
-32,8,Coventry – Chelsea,1X2,2,1.66,0.5762,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 1149,False,,
-32,8,Coventry – Chelsea,1X2,2,1.64,0.5779,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 1205,False,,
-32,8,Coventry – Chelsea,1X2,2,1.67,0.5692,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 549,False,,
-32,8,Coventry – Chelsea,1X2,2,1.62,0.5759,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 851,False,,
-32,8,Coventry – Chelsea,1X2,X,4.2,0.2234,apertura,2026-12-21 23:35 UTC (curl),oddsportal.com casa 549,False,,
-32,8,Coventry – Chelsea,1X2,X,4.4,0.211,apertura,2026-12-21 23:35 UTC (curl),oddsportal.com casa 1133,False,,
-32,8,Coventry – Chelsea,1X2,X,4.3,0.2224,apertura,2026-12-21 23:35 UTC (curl),oddsportal.com casa 1149,False,,
-32,8,Coventry – Chelsea,1X2,X,4.3,0.2189,apertura,2026-12-21 23:35 UTC (curl),oddsportal.com casa 1205,False,,
-32,8,Coventry – Chelsea,1X2,X,4.3,0.2212,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 1133,False,,
-32,8,Coventry – Chelsea,1X2,X,4.3,0.2224,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 1149,False,,
-32,8,Coventry – Chelsea,1X2,X,4.3,0.2204,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 1205,False,,
-32,8,Coventry – Chelsea,1X2,X,4.33,0.2195,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 549,False,,
-32,8,Coventry – Chelsea,1X2,X,4.4,0.212,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 851,False,,
-32,9,Manchester United – Nottingham Forest,1X2,1,2.05,0.4525,apertura,2026-12-21 23:35 UTC (curl),oddsportal.com casa 549,False,,
-32,9,Manchester United – Nottingham Forest,1X2,1,2.05,0.4556,apertura,2026-12-21 23:35 UTC (curl),oddsportal.com casa 1133,False,,
-32,9,Manchester United – Nottingham Forest,1X2,1,2.1,0.4505,apertura,2026-12-21 23:35 UTC (curl),oddsportal.com casa 1149,False,,
-32,9,Manchester United – Nottingham Forest,1X2,1,2.1,0.4497,apertura,2026-12-21 23:35 UTC (curl),oddsportal.com casa 1205,False,,
-32,9,Manchester United – Nottingham Forest,1X2,1,2.0,0.4698,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 1133,False,,
-32,9,Manchester United – Nottingham Forest,1X2,1,2.05,0.4603,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 1149,False,,
-32,9,Manchester United – Nottingham Forest,1X2,1,2.05,0.4652,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 1205,False,,
-32,9,Manchester United – Nottingham Forest,1X2,1,2.0,0.4729,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 549,False,,
-32,9,Manchester United – Nottingham Forest,1X2,1,1.98,0.4703,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 851,False,,
-32,9,Manchester United – Nottingham Forest,1X2,2,3.2,0.2899,apertura,2026-12-21 23:35 UTC (curl),oddsportal.com casa 549,False,,
-32,9,Manchester United – Nottingham Forest,1X2,2,3.2,0.2919,apertura,2026-12-21 23:35 UTC (curl),oddsportal.com casa 1133,False,,
-32,9,Manchester United – Nottingham Forest,1X2,2,3.3,0.2867,apertura,2026-12-21 23:35 UTC (curl),oddsportal.com casa 1149,False,,
-32,9,Manchester United – Nottingham Forest,1X2,2,3.2,0.2951,apertura,2026-12-21 23:35 UTC (curl),oddsportal.com casa 1205,False,,
-32,9,Manchester United – Nottingham Forest,1X2,2,3.4,0.2763,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 1133,False,,
-32,9,Manchester United – Nottingham Forest,1X2,2,3.4,0.2775,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 1149,False,,
-32,9,Manchester United – Nottingham Forest,1X2,2,3.4,0.2805,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 1205,False,,
-32,9,Manchester United – Nottingham Forest,1X2,2,3.4,0.2782,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 549,False,,
-32,9,Manchester United – Nottingham Forest,1X2,2,3.2,0.291,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 851,False,,
-32,9,Manchester United – Nottingham Forest,1X2,X,3.6,0.2577,apertura,2026-12-21 23:35 UTC (curl),oddsportal.com casa 549,False,,
-32,9,Manchester United – Nottingham Forest,1X2,X,3.7,0.2525,apertura,2026-12-21 23:35 UTC (curl),oddsportal.com casa 1133,False,,
-32,9,Manchester United – Nottingham Forest,1X2,X,3.6,0.2628,apertura,2026-12-21 23:35 UTC (curl),oddsportal.com casa 1149,False,,
-32,9,Manchester United – Nottingham Forest,1X2,X,3.7,0.2552,apertura,2026-12-21 23:35 UTC (curl),oddsportal.com casa 1205,False,,
-32,9,Manchester United – Nottingham Forest,1X2,X,3.7,0.2539,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 1133,False,,
-32,9,Manchester United – Nottingham Forest,1X2,X,3.6,0.2621,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 1149,False,,
-32,9,Manchester United – Nottingham Forest,1X2,X,3.75,0.2543,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 1205,False,,
-32,9,Manchester United – Nottingham Forest,1X2,X,3.8,0.2489,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 549,False,,
-32,9,Manchester United – Nottingham Forest,1X2,X,3.9,0.2388,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 851,False,,
-32,10,Celtic – Motherwell,1X2,1,1.19,0.768,apertura,2026-12-21 23:35 UTC (curl),oddsportal.com casa 549,False,,
-32,10,Celtic – Motherwell,1X2,1,1.23,0.7583,apertura,2026-12-21 23:35 UTC (curl),oddsportal.com casa 1149,False,,
-32,10,Celtic – Motherwell,1X2,1,1.22,0.7557,apertura,2026-12-21 23:35 UTC (curl),oddsportal.com casa 1205,False,,
-32,10,Celtic – Motherwell,1X2,1,1.25,0.7506,apertura,2026-12-21 23:35 UTC (curl),oddsportal.com casa 851,False,,
-32,10,Celtic – Motherwell,1X2,1,1.2,0.788,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 1149,False,,
-32,10,Celtic – Motherwell,1X2,1,1.19,0.795,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 1205,False,,
-32,10,Celtic – Motherwell,1X2,1,1.15,0.795,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 549,False,,
-32,10,Celtic – Motherwell,1X2,1,1.21,0.7798,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 851,False,,
-32,10,Celtic – Motherwell,1X2,2,10.0,0.0914,apertura,2026-12-21 23:35 UTC (curl),oddsportal.com casa 549,False,,
-32,10,Celtic – Motherwell,1X2,2,9.5,0.0982,apertura,2026-12-21 23:35 UTC (curl),oddsportal.com casa 1149,False,,
-32,10,Celtic – Motherwell,1X2,2,9.0,0.1024,apertura,2026-12-21 23:35 UTC (curl),oddsportal.com casa 1205,False,,
-32,10,Celtic – Motherwell,1X2,2,8.5,0.1104,apertura,2026-12-21 23:35 UTC (curl),oddsportal.com casa 851,False,,
-32,10,Celtic – Motherwell,1X2,2,11.0,0.086,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 1149,False,,
-32,10,Celtic – Motherwell,1X2,2,12.0,0.0788,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 1205,False,,
-32,10,Celtic – Motherwell,1X2,2,11.0,0.0831,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 549,False,,
-32,10,Celtic – Motherwell,1X2,2,10.0,0.0944,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 851,False,,
-32,10,Celtic – Motherwell,1X2,X,6.5,0.1406,apertura,2026-12-21 23:35 UTC (curl),oddsportal.com casa 549,False,,
-32,10,Celtic – Motherwell,1X2,X,6.5,0.1435,apertura,2026-12-21 23:35 UTC (curl),oddsportal.com casa 1149,False,,
-32,10,Celtic – Motherwell,1X2,X,6.5,0.1418,apertura,2026-12-21 23:35 UTC (curl),oddsportal.com casa 1205,False,,
-32,10,Celtic – Motherwell,1X2,X,6.75,0.139,apertura,2026-12-21 23:35 UTC (curl),oddsportal.com casa 851,False,,
-32,10,Celtic – Motherwell,1X2,X,7.5,0.1261,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 1149,False,,
-32,10,Celtic – Motherwell,1X2,X,7.5,0.1261,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 1205,False,,
-32,10,Celtic – Motherwell,1X2,X,7.5,0.1219,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 549,False,,
-32,10,Celtic – Motherwell,1X2,X,7.5,0.1258,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 851,False,,
-32,11,Dundee FC – St Mirren,1X2,1,2.25,0.4063,apertura,2026-12-21 23:35 UTC (curl),oddsportal.com casa 549,False,,
-32,11,Dundee FC – St Mirren,1X2,1,2.3,0.4126,apertura,2026-12-21 23:35 UTC (curl),oddsportal.com casa 1149,False,,
-32,11,Dundee FC – St Mirren,1X2,1,2.25,0.4119,apertura,2026-12-21 23:35 UTC (curl),oddsportal.com casa 1205,False,,
-32,11,Dundee FC – St Mirren,1X2,1,2.25,0.4111,apertura,2026-12-21 23:35 UTC (curl),oddsportal.com casa 851,False,,
-32,11,Dundee FC – St Mirren,1X2,1,2.5,0.3782,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 1149,False,,
-32,11,Dundee FC – St Mirren,1X2,1,2.5,0.3782,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 1205,False,,
-32,11,Dundee FC – St Mirren,1X2,1,2.45,0.3785,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 549,False,,
-32,11,Dundee FC – St Mirren,1X2,1,2.5,0.3708,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 851,False,,
-32,11,Dundee FC – St Mirren,1X2,2,2.75,0.3325,apertura,2026-12-21 23:35 UTC (curl),oddsportal.com casa 549,False,,
-32,11,Dundee FC – St Mirren,1X2,2,3.0,0.3163,apertura,2026-12-21 23:35 UTC (curl),oddsportal.com casa 1149,False,,
-32,11,Dundee FC – St Mirren,1X2,2,2.9,0.3195,apertura,2026-12-21 23:35 UTC (curl),oddsportal.com casa 1205,False,,
-32,11,Dundee FC – St Mirren,1X2,2,2.85,0.3246,apertura,2026-12-21 23:35 UTC (curl),oddsportal.com casa 851,False,,
-32,11,Dundee FC – St Mirren,1X2,2,2.75,0.3438,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 1149,False,,
-32,11,Dundee FC – St Mirren,1X2,2,2.75,0.3438,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 1205,False,,
-32,11,Dundee FC – St Mirren,1X2,2,2.6,0.3566,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 549,False,,
-32,11,Dundee FC – St Mirren,1X2,2,2.6,0.3565,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 851,False,,
-32,11,Dundee FC – St Mirren,1X2,X,3.5,0.2612,apertura,2026-12-21 23:35 UTC (curl),oddsportal.com casa 549,False,,
-32,11,Dundee FC – St Mirren,1X2,X,3.5,0.2711,apertura,2026-12-21 23:35 UTC (curl),oddsportal.com casa 1149,False,,
-32,11,Dundee FC – St Mirren,1X2,X,3.45,0.2686,apertura,2026-12-21 23:35 UTC (curl),oddsportal.com casa 1205,False,,
-32,11,Dundee FC – St Mirren,1X2,X,3.5,0.2643,apertura,2026-12-21 23:35 UTC (curl),oddsportal.com casa 851,False,,
-32,11,Dundee FC – St Mirren,1X2,X,3.4,0.2781,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 1149,False,,
-32,11,Dundee FC – St Mirren,1X2,X,3.4,0.2781,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 1205,False,,
-32,11,Dundee FC – St Mirren,1X2,X,3.5,0.2649,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 549,False,,
-32,11,Dundee FC – St Mirren,1X2,X,3.4,0.2727,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 851,False,,
-32,12,Falkirk – Dundee United,1X2,1,2.55,0.3568,apertura,2026-12-21 23:35 UTC (curl),oddsportal.com casa 549,False,,
-32,12,Falkirk – Dundee United,1X2,1,2.75,0.3437,apertura,2026-12-21 23:35 UTC (curl),oddsportal.com casa 1149,False,,
-32,12,Falkirk – Dundee United,1X2,1,2.6,0.3564,apertura,2026-12-21 23:35 UTC (curl),oddsportal.com casa 1205,False,,
-32,12,Falkirk – Dundee United,1X2,1,2.6,0.3589,apertura,2026-12-21 23:35 UTC (curl),oddsportal.com casa 851,False,,
-32,12,Falkirk – Dundee United,1X2,1,2.6,0.3593,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 1149,False,,
-32,12,Falkirk – Dundee United,1X2,1,2.6,0.3633,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 1205,False,,
-32,12,Falkirk – Dundee United,1X2,1,2.5,0.3711,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 549,False,,
-32,12,Falkirk – Dundee United,1X2,1,2.5,0.3711,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 851,False,,
-32,12,Falkirk – Dundee United,1X2,2,2.33,0.3905,apertura,2026-12-21 23:35 UTC (curl),oddsportal.com casa 549,False,,
-32,12,Falkirk – Dundee United,1X2,2,2.4,0.3938,apertura,2026-12-21 23:35 UTC (curl),oddsportal.com casa 1149,False,,
-32,12,Falkirk – Dundee United,1X2,2,2.4,0.3861,apertura,2026-12-21 23:35 UTC (curl),oddsportal.com casa 1205,False,,
-32,12,Falkirk – Dundee United,1X2,2,2.4,0.3888,apertura,2026-12-21 23:35 UTC (curl),oddsportal.com casa 851,False,,
-32,12,Falkirk – Dundee United,1X2,2,2.45,0.3813,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 1149,False,,
-32,12,Falkirk – Dundee United,1X2,2,2.5,0.3779,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 1205,False,,
-32,12,Falkirk – Dundee United,1X2,2,2.5,0.3711,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 549,False,,
-32,12,Falkirk – Dundee United,1X2,2,2.5,0.3711,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 851,False,,
-32,12,Falkirk – Dundee United,1X2,X,3.6,0.2527,apertura,2026-12-21 23:35 UTC (curl),oddsportal.com casa 549,False,,
-32,12,Falkirk – Dundee United,1X2,X,3.6,0.2625,apertura,2026-12-21 23:35 UTC (curl),oddsportal.com casa 1149,False,,
-32,12,Falkirk – Dundee United,1X2,X,3.6,0.2574,apertura,2026-12-21 23:35 UTC (curl),oddsportal.com casa 1205,False,,
-32,12,Falkirk – Dundee United,1X2,X,3.7,0.2522,apertura,2026-12-21 23:35 UTC (curl),oddsportal.com casa 851,False,,
-32,12,Falkirk – Dundee United,1X2,X,3.6,0.2595,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 1149,False,,
-32,12,Falkirk – Dundee United,1X2,X,3.65,0.2588,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 1205,False,,
-32,12,Falkirk – Dundee United,1X2,X,3.6,0.2577,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 549,False,,
-32,12,Falkirk – Dundee United,1X2,X,3.6,0.2577,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 851,False,,
-32,13,St Johnstone – Aberdeen,1X2,1,2.3,0.3963,apertura,2026-12-21 23:35 UTC (curl),oddsportal.com casa 549,False,,
-32,13,St Johnstone – Aberdeen,1X2,1,2.4,0.3925,apertura,2026-12-21 23:35 UTC (curl),oddsportal.com casa 1149,False,,
-32,13,St Johnstone – Aberdeen,1X2,1,2.4,0.3854,apertura,2026-12-21 23:35 UTC (curl),oddsportal.com casa 1205,False,,
-32,13,St Johnstone – Aberdeen,1X2,1,2.37,0.3914,apertura,2026-12-21 23:35 UTC (curl),oddsportal.com casa 851,False,,
-32,13,St Johnstone – Aberdeen,1X2,1,2.3,0.4126,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 1149,False,,
-32,13,St Johnstone – Aberdeen,1X2,1,2.35,0.4045,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 1205,False,,
-32,13,St Johnstone – Aberdeen,1X2,1,2.2,0.4265,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 549,False,,
-32,13,St Johnstone – Aberdeen,1X2,1,2.25,0.4134,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 851,False,,
-32,13,St Johnstone – Aberdeen,1X2,2,2.6,0.3506,apertura,2026-12-21 23:35 UTC (curl),oddsportal.com casa 549,False,,
-32,13,St Johnstone – Aberdeen,1X2,2,2.85,0.3305,apertura,2026-12-21 23:35 UTC (curl),oddsportal.com casa 1149,False,,
-32,13,St Johnstone – Aberdeen,1X2,2,2.7,0.3426,apertura,2026-12-21 23:35 UTC (curl),oddsportal.com casa 1205,False,,
-32,13,St Johnstone – Aberdeen,1X2,2,2.7,0.3436,apertura,2026-12-21 23:35 UTC (curl),oddsportal.com casa 851,False,,
-32,13,St Johnstone – Aberdeen,1X2,2,3.0,0.3163,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 1149,False,,
-32,13,St Johnstone – Aberdeen,1X2,2,2.9,0.3278,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 1205,False,,
-32,13,St Johnstone – Aberdeen,1X2,2,3.0,0.3128,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 549,False,,
-32,13,St Johnstone – Aberdeen,1X2,2,2.9,0.3208,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 851,False,,
-32,13,St Johnstone – Aberdeen,1X2,X,3.6,0.2532,apertura,2026-12-21 23:35 UTC (curl),oddsportal.com casa 549,False,,
-32,13,St Johnstone – Aberdeen,1X2,X,3.4,0.277,apertura,2026-12-21 23:35 UTC (curl),oddsportal.com casa 1149,False,,
-32,13,St Johnstone – Aberdeen,1X2,X,3.4,0.272,apertura,2026-12-21 23:35 UTC (curl),oddsportal.com casa 1205,False,,
-32,13,St Johnstone – Aberdeen,1X2,X,3.5,0.265,apertura,2026-12-21 23:35 UTC (curl),oddsportal.com casa 851,False,,
-32,13,St Johnstone – Aberdeen,1X2,X,3.5,0.2711,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 1149,False,,
-32,13,St Johnstone – Aberdeen,1X2,X,3.55,0.2678,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 1205,False,,
-32,13,St Johnstone – Aberdeen,1X2,X,3.6,0.2607,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 549,False,,
-32,13,St Johnstone – Aberdeen,1X2,X,3.5,0.2658,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 851,False,,
-32,14,Kilmarnock – Rangers,1X2,1,6.0,0.1503,apertura,2026-12-21 23:35 UTC (curl),oddsportal.com casa 549,False,,
-32,14,Kilmarnock – Rangers,1X2,1,7.0,0.1348,apertura,2026-12-21 23:35 UTC (curl),oddsportal.com casa 1149,False,,
-32,14,Kilmarnock – Rangers,1X2,1,6.5,0.142,apertura,2026-12-21 23:35 UTC (curl),oddsportal.com casa 1205,False,,
-32,14,Kilmarnock – Rangers,1X2,1,6.75,0.1386,apertura,2026-12-21 23:35 UTC (curl),oddsportal.com casa 851,False,,
-32,14,Kilmarnock – Rangers,1X2,1,8.0,0.117,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 1149,False,,
-32,14,Kilmarnock – Rangers,1X2,1,8.5,0.1115,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 1205,False,,
-32,14,Kilmarnock – Rangers,1X2,1,7.0,0.1315,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 549,False,,
-32,14,Kilmarnock – Rangers,1X2,1,7.5,0.125,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 851,False,,
-32,14,Kilmarnock – Rangers,1X2,2,1.33,0.678,apertura,2026-12-21 23:35 UTC (curl),oddsportal.com casa 549,False,,
-32,14,Kilmarnock – Rangers,1X2,2,1.36,0.6937,apertura,2026-12-21 23:35 UTC (curl),oddsportal.com casa 1149,False,,
-32,14,Kilmarnock – Rangers,1X2,2,1.37,0.6735,apertura,2026-12-21 23:35 UTC (curl),oddsportal.com casa 1205,False,,
-32,14,Kilmarnock – Rangers,1X2,2,1.37,0.6831,apertura,2026-12-21 23:35 UTC (curl),oddsportal.com casa 851,False,,
-32,14,Kilmarnock – Rangers,1X2,2,1.3,0.7202,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 1149,False,,
-32,14,Kilmarnock – Rangers,1X2,2,1.31,0.7236,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 1205,False,,
-32,14,Kilmarnock – Rangers,1X2,2,1.3,0.7083,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 549,False,,
-32,14,Kilmarnock – Rangers,1X2,2,1.33,0.7046,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 851,False,,
-32,14,Kilmarnock – Rangers,1X2,X,5.25,0.1718,apertura,2026-12-21 23:35 UTC (curl),oddsportal.com casa 549,False,,
-32,14,Kilmarnock – Rangers,1X2,X,5.5,0.1715,apertura,2026-12-21 23:35 UTC (curl),oddsportal.com casa 1149,False,,
-32,14,Kilmarnock – Rangers,1X2,X,5.0,0.1845,apertura,2026-12-21 23:35 UTC (curl),oddsportal.com casa 1205,False,,
-32,14,Kilmarnock – Rangers,1X2,X,5.25,0.1783,apertura,2026-12-21 23:35 UTC (curl),oddsportal.com casa 851,False,,
-32,14,Kilmarnock – Rangers,1X2,X,5.75,0.1628,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 1149,False,,
-32,14,Kilmarnock – Rangers,1X2,X,5.75,0.1649,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 1205,False,,
-32,14,Kilmarnock – Rangers,1X2,X,5.75,0.1601,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 549,False,,
-32,14,Kilmarnock – Rangers,1X2,X,5.5,0.1704,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 851,False,,
-32,15,Crystal Palace – Arsenal,1X2,1,6.5,0.1413,apertura,2026-12-21 23:35 UTC (curl),oddsportal.com casa 549,False,,
-32,15,Crystal Palace – Arsenal,1X2,1,6.5,0.1443,apertura,2026-12-21 23:35 UTC (curl),oddsportal.com casa 1133,False,,
-32,15,Crystal Palace – Arsenal,1X2,1,6.0,0.1555,apertura,2026-12-21 23:35 UTC (curl),oddsportal.com casa 1149,False,,
-32,15,Crystal Palace – Arsenal,1X2,1,6.5,0.145,apertura,2026-12-21 23:35 UTC (curl),oddsportal.com casa 1205,False,,
-32,15,Crystal Palace – Arsenal,1X2,1,7.5,0.126,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 1133,False,,
-32,15,Crystal Palace – Arsenal,1X2,1,7.0,0.1351,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 1149,False,,
-32,15,Crystal Palace – Arsenal,1X2,1,7.0,0.1353,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 1205,False,,
-32,15,Crystal Palace – Arsenal,1X2,1,8.0,0.1203,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 549,False,,
-32,15,Crystal Palace – Arsenal,1X2,1,6.5,0.146,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 851,False,,
-32,15,Crystal Palace – Arsenal,1X2,2,1.42,0.6467,apertura,2026-12-21 23:35 UTC (curl),oddsportal.com casa 549,False,,
-32,15,Crystal Palace – Arsenal,1X2,2,1.42,0.6604,apertura,2026-12-21 23:35 UTC (curl),oddsportal.com casa 1133,False,,
-32,15,Crystal Palace – Arsenal,1X2,2,1.44,0.648,apertura,2026-12-21 23:35 UTC (curl),oddsportal.com casa 1149,False,,
-32,15,Crystal Palace – Arsenal,1X2,2,1.44,0.6545,apertura,2026-12-21 23:35 UTC (curl),oddsportal.com casa 1205,False,,
-32,15,Crystal Palace – Arsenal,1X2,2,1.38,0.6849,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 1133,False,,
-32,15,Crystal Palace – Arsenal,1X2,2,1.4,0.6757,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 1149,False,,
-32,15,Crystal Palace – Arsenal,1X2,2,1.41,0.6715,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 1205,False,,
-32,15,Crystal Palace – Arsenal,1X2,2,1.4,0.6873,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 549,False,,
-32,15,Crystal Palace – Arsenal,1X2,2,1.41,0.6732,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 851,False,,
-32,15,Crystal Palace – Arsenal,1X2,X,4.33,0.2121,apertura,2026-12-21 23:35 UTC (curl),oddsportal.com casa 549,False,,
-32,15,Crystal Palace – Arsenal,1X2,X,4.8,0.1954,apertura,2026-12-21 23:35 UTC (curl),oddsportal.com casa 1133,False,,
-32,15,Crystal Palace – Arsenal,1X2,X,4.75,0.1965,apertura,2026-12-21 23:35 UTC (curl),oddsportal.com casa 1149,False,,
-32,15,Crystal Palace – Arsenal,1X2,X,4.7,0.2005,apertura,2026-12-21 23:35 UTC (curl),oddsportal.com casa 1205,False,,
-32,15,Crystal Palace – Arsenal,1X2,X,5.0,0.189,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 1133,False,,
-32,15,Crystal Palace – Arsenal,1X2,X,5.0,0.1892,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 1149,False,,
-32,15,Crystal Palace – Arsenal,1X2,X,4.9,0.1932,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 1205,False,,
-32,15,Crystal Palace – Arsenal,1X2,X,5.0,0.1924,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 549,False,,
-32,15,Crystal Palace – Arsenal,1X2,X,5.25,0.1808,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 851,False,,
+32,1,Aston Villa – Leeds,1X2,1,2.2,0.4234,apertura,2026-12-21 23:35 UTC (curl),oddsportal.com casa 549,False,2-0,True
+32,1,Aston Villa – Leeds,1X2,1,2.25,0.4153,apertura,2026-12-21 23:35 UTC (curl),oddsportal.com casa 1133,False,2-0,True
+32,1,Aston Villa – Leeds,1X2,1,2.3,0.41,apertura,2026-12-21 23:35 UTC (curl),oddsportal.com casa 1149,False,2-0,True
+32,1,Aston Villa – Leeds,1X2,1,2.25,0.4209,apertura,2026-12-21 23:35 UTC (curl),oddsportal.com casa 1205,False,2-0,True
+32,1,Aston Villa – Leeds,1X2,1,2.1,0.4509,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 1133,False,2-0,True
+32,1,Aston Villa – Leeds,1X2,1,2.1,0.4474,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 1149,False,2-0,True
+32,1,Aston Villa – Leeds,1X2,1,2.05,0.4658,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 1205,False,2-0,True
+32,1,Aston Villa – Leeds,1X2,1,2.1,0.4543,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 549,False,2-0,True
+32,1,Aston Villa – Leeds,1X2,1,2.05,0.4545,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 851,False,2-0,True
+32,1,Aston Villa – Leeds,1X2,2,3.0,0.3105,apertura,2026-12-21 23:35 UTC (curl),oddsportal.com casa 549,False,2-0,False
+32,1,Aston Villa – Leeds,1X2,2,3.1,0.3015,apertura,2026-12-21 23:35 UTC (curl),oddsportal.com casa 1133,False,2-0,False
+32,1,Aston Villa – Leeds,1X2,2,3.1,0.3042,apertura,2026-12-21 23:35 UTC (curl),oddsportal.com casa 1149,False,2-0,False
+32,1,Aston Villa – Leeds,1X2,2,3.15,0.3006,apertura,2026-12-21 23:35 UTC (curl),oddsportal.com casa 1205,False,2-0,False
+32,1,Aston Villa – Leeds,1X2,2,3.5,0.2706,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 1133,False,2-0,False
+32,1,Aston Villa – Leeds,1X2,2,3.4,0.2763,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 1149,False,2-0,False
+32,1,Aston Villa – Leeds,1X2,2,3.6,0.2652,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 1205,False,2-0,False
+32,1,Aston Villa – Leeds,1X2,2,3.4,0.2806,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 549,False,2-0,False
+32,1,Aston Villa – Leeds,1X2,2,3.25,0.2867,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 851,False,2-0,False
+32,1,Aston Villa – Leeds,1X2,X,3.5,0.2661,apertura,2026-12-21 23:35 UTC (curl),oddsportal.com casa 549,False,2-0,False
+32,1,Aston Villa – Leeds,1X2,X,3.3,0.2832,apertura,2026-12-21 23:35 UTC (curl),oddsportal.com casa 1133,False,2-0,False
+32,1,Aston Villa – Leeds,1X2,X,3.3,0.2858,apertura,2026-12-21 23:35 UTC (curl),oddsportal.com casa 1149,False,2-0,False
+32,1,Aston Villa – Leeds,1X2,X,3.4,0.2785,apertura,2026-12-21 23:35 UTC (curl),oddsportal.com casa 1205,False,2-0,False
+32,1,Aston Villa – Leeds,1X2,X,3.4,0.2785,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 1133,False,2-0,False
+32,1,Aston Villa – Leeds,1X2,X,3.4,0.2763,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 1149,False,2-0,False
+32,1,Aston Villa – Leeds,1X2,X,3.55,0.269,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 1205,False,2-0,False
+32,1,Aston Villa – Leeds,1X2,X,3.6,0.265,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 549,False,2-0,False
+32,1,Aston Villa – Leeds,1X2,X,3.6,0.2588,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 851,False,2-0,False
+32,2,Everton – Sunderland,1X2,1,1.8,0.5224,apertura,2026-12-21 23:35 UTC (curl),oddsportal.com casa 549,False,0-2,False
+32,2,Everton – Sunderland,1X2,1,1.8,0.514,apertura,2026-12-21 23:35 UTC (curl),oddsportal.com casa 1133,False,0-2,False
+32,2,Everton – Sunderland,1X2,1,1.8,0.5282,apertura,2026-12-21 23:35 UTC (curl),oddsportal.com casa 1149,False,0-2,False
+32,2,Everton – Sunderland,1X2,1,1.86,0.5097,apertura,2026-12-21 23:35 UTC (curl),oddsportal.com casa 1205,False,0-2,False
+32,2,Everton – Sunderland,1X2,1,1.91,0.4943,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 1133,False,0-2,False
+32,2,Everton – Sunderland,1X2,1,1.86,0.5101,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 1149,False,0-2,False
+32,2,Everton – Sunderland,1X2,1,1.95,0.4907,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 1205,False,0-2,False
+32,2,Everton – Sunderland,1X2,1,1.91,0.4959,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 549,False,0-2,False
+32,2,Everton – Sunderland,1X2,1,1.93,0.4917,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 851,False,0-2,False
+32,2,Everton – Sunderland,1X2,2,4.5,0.209,apertura,2026-12-21 23:35 UTC (curl),oddsportal.com casa 549,False,0-2,True
+32,2,Everton – Sunderland,1X2,2,4.5,0.2056,apertura,2026-12-21 23:35 UTC (curl),oddsportal.com casa 1133,False,0-2,True
+32,2,Everton – Sunderland,1X2,2,4.5,0.2113,apertura,2026-12-21 23:35 UTC (curl),oddsportal.com casa 1149,False,0-2,True
+32,2,Everton – Sunderland,1X2,2,4.4,0.2155,apertura,2026-12-21 23:35 UTC (curl),oddsportal.com casa 1205,False,0-2,True
+32,2,Everton – Sunderland,1X2,2,4.3,0.2196,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 1133,False,0-2,True
+32,2,Everton – Sunderland,1X2,2,4.5,0.2108,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 1149,False,0-2,True
+32,2,Everton – Sunderland,1X2,2,4.2,0.2278,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 1205,False,0-2,True
+32,2,Everton – Sunderland,1X2,2,4.2,0.2255,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 549,False,0-2,True
+32,2,Everton – Sunderland,1X2,2,4.0,0.2372,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 851,False,0-2,True
+32,2,Everton – Sunderland,1X2,X,3.5,0.2687,apertura,2026-12-21 23:35 UTC (curl),oddsportal.com casa 549,False,0-2,False
+32,2,Everton – Sunderland,1X2,X,3.3,0.2804,apertura,2026-12-21 23:35 UTC (curl),oddsportal.com casa 1133,False,0-2,False
+32,2,Everton – Sunderland,1X2,X,3.65,0.2605,apertura,2026-12-21 23:35 UTC (curl),oddsportal.com casa 1149,False,0-2,False
+32,2,Everton – Sunderland,1X2,X,3.45,0.2748,apertura,2026-12-21 23:35 UTC (curl),oddsportal.com casa 1205,False,0-2,False
+32,2,Everton – Sunderland,1X2,X,3.3,0.2861,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 1133,False,0-2,False
+32,2,Everton – Sunderland,1X2,X,3.4,0.2791,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 1149,False,0-2,False
+32,2,Everton – Sunderland,1X2,X,3.4,0.2814,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 1205,False,0-2,False
+32,2,Everton – Sunderland,1X2,X,3.4,0.2786,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 549,False,0-2,False
+32,2,Everton – Sunderland,1X2,X,3.5,0.2711,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 851,False,0-2,False
+32,3,Fulham – Brighton,1X2,1,3.8,0.245,apertura,2026-12-21 23:35 UTC (curl),oddsportal.com casa 549,False,0-4,False
+32,3,Fulham – Brighton,1X2,1,4.0,0.2327,apertura,2026-12-21 23:35 UTC (curl),oddsportal.com casa 1133,False,0-4,False
+32,3,Fulham – Brighton,1X2,1,4.0,0.2402,apertura,2026-12-21 23:35 UTC (curl),oddsportal.com casa 1149,False,0-4,False
+32,3,Fulham – Brighton,1X2,1,3.95,0.2378,apertura,2026-12-21 23:35 UTC (curl),oddsportal.com casa 1205,False,0-4,False
+32,3,Fulham – Brighton,1X2,1,4.5,0.212,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 1133,False,0-4,False
+32,3,Fulham – Brighton,1X2,1,4.3,0.2201,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 1149,False,0-4,False
+32,3,Fulham – Brighton,1X2,1,4.3,0.2224,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 1205,False,0-4,False
+32,3,Fulham – Brighton,1X2,1,4.5,0.2105,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 549,False,0-4,False
+32,3,Fulham – Brighton,1X2,1,4.1,0.2288,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 851,False,0-4,False
+32,3,Fulham – Brighton,1X2,2,1.85,0.5033,apertura,2026-12-21 23:35 UTC (curl),oddsportal.com casa 549,False,0-4,True
+32,3,Fulham – Brighton,1X2,2,1.83,0.5087,apertura,2026-12-21 23:35 UTC (curl),oddsportal.com casa 1133,False,0-4,True
+32,3,Fulham – Brighton,1X2,2,1.95,0.4928,apertura,2026-12-21 23:35 UTC (curl),oddsportal.com casa 1149,False,0-4,True
+32,3,Fulham – Brighton,1X2,2,1.86,0.5049,apertura,2026-12-21 23:35 UTC (curl),oddsportal.com casa 1205,False,0-4,True
+32,3,Fulham – Brighton,1X2,2,1.8,0.5301,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 1133,False,0-4,True
+32,3,Fulham – Brighton,1X2,2,1.83,0.5171,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 1149,False,0-4,True
+32,3,Fulham – Brighton,1X2,2,1.83,0.5226,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 1205,False,0-4,True
+32,3,Fulham – Brighton,1X2,2,1.8,0.5263,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 549,False,0-4,True
+32,3,Fulham – Brighton,1X2,2,1.8,0.5211,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 851,False,0-4,True
+32,3,Fulham – Brighton,1X2,X,3.7,0.2517,apertura,2026-12-21 23:35 UTC (curl),oddsportal.com casa 549,False,0-4,False
+32,3,Fulham – Brighton,1X2,X,3.6,0.2586,apertura,2026-12-21 23:35 UTC (curl),oddsportal.com casa 1133,False,0-4,False
+32,3,Fulham – Brighton,1X2,X,3.6,0.2669,apertura,2026-12-21 23:35 UTC (curl),oddsportal.com casa 1149,False,0-4,False
+32,3,Fulham – Brighton,1X2,X,3.65,0.2573,apertura,2026-12-21 23:35 UTC (curl),oddsportal.com casa 1205,False,0-4,False
+32,3,Fulham – Brighton,1X2,X,3.7,0.2579,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 1133,False,0-4,False
+32,3,Fulham – Brighton,1X2,X,3.6,0.2629,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 1149,False,0-4,False
+32,3,Fulham – Brighton,1X2,X,3.75,0.255,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 1205,False,0-4,False
+32,3,Fulham – Brighton,1X2,X,3.6,0.2632,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 549,False,0-4,False
+32,3,Fulham – Brighton,1X2,X,3.75,0.2501,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 851,False,0-4,False
+32,4,Ipswich – Brentford,1X2,1,4.5,0.2063,apertura,2026-12-21 23:35 UTC (curl),oddsportal.com casa 549,False,0-0,False
+32,4,Ipswich – Brentford,1X2,1,4.5,0.2075,apertura,2026-12-21 23:35 UTC (curl),oddsportal.com casa 1133,False,0-0,False
+32,4,Ipswich – Brentford,1X2,1,4.5,0.2102,apertura,2026-12-21 23:35 UTC (curl),oddsportal.com casa 1149,False,0-0,False
+32,4,Ipswich – Brentford,1X2,1,4.5,0.2105,apertura,2026-12-21 23:35 UTC (curl),oddsportal.com casa 1205,False,0-0,False
+32,4,Ipswich – Brentford,1X2,1,4.8,0.1982,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 1133,False,0-0,False
+32,4,Ipswich – Brentford,1X2,1,4.5,0.2094,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 1149,False,0-0,False
+32,4,Ipswich – Brentford,1X2,1,4.6,0.2058,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 1205,False,0-0,False
+32,4,Ipswich – Brentford,1X2,1,4.5,0.2096,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 549,False,0-0,False
+32,4,Ipswich – Brentford,1X2,1,4.2,0.2222,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 851,False,0-0,False
+32,4,Ipswich – Brentford,1X2,2,1.67,0.5558,apertura,2026-12-21 23:35 UTC (curl),oddsportal.com casa 549,False,0-0,False
+32,4,Ipswich – Brentford,1X2,2,1.67,0.5591,apertura,2026-12-21 23:35 UTC (curl),oddsportal.com casa 1133,False,0-0,False
+32,4,Ipswich – Brentford,1X2,2,1.71,0.5533,apertura,2026-12-21 23:35 UTC (curl),oddsportal.com casa 1149,False,0-0,False
+32,4,Ipswich – Brentford,1X2,2,1.68,0.5639,apertura,2026-12-21 23:35 UTC (curl),oddsportal.com casa 1205,False,0-0,False
+32,4,Ipswich – Brentford,1X2,2,1.67,0.5697,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 1133,False,0-0,False
+32,4,Ipswich – Brentford,1X2,2,1.68,0.5608,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 1149,False,0-0,False
+32,4,Ipswich – Brentford,1X2,2,1.68,0.5634,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 1205,False,0-0,False
+32,4,Ipswich – Brentford,1X2,2,1.7,0.5547,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 549,False,0-0,False
+32,4,Ipswich – Brentford,1X2,2,1.68,0.5556,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 851,False,0-0,False
+32,4,Ipswich – Brentford,1X2,X,3.9,0.238,apertura,2026-12-21 23:35 UTC (curl),oddsportal.com casa 549,False,0-0,True
+32,4,Ipswich – Brentford,1X2,X,4.0,0.2334,apertura,2026-12-21 23:35 UTC (curl),oddsportal.com casa 1133,False,0-0,True
+32,4,Ipswich – Brentford,1X2,X,4.0,0.2365,apertura,2026-12-21 23:35 UTC (curl),oddsportal.com casa 1149,False,0-0,True
+32,4,Ipswich – Brentford,1X2,X,4.2,0.2256,apertura,2026-12-21 23:35 UTC (curl),oddsportal.com casa 1205,False,0-0,True
+32,4,Ipswich – Brentford,1X2,X,4.1,0.2321,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 1133,False,0-0,True
+32,4,Ipswich – Brentford,1X2,X,4.1,0.2298,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 1149,False,0-0,True
+32,4,Ipswich – Brentford,1X2,X,4.1,0.2309,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 1205,False,0-0,True
+32,4,Ipswich – Brentford,1X2,X,4.0,0.2357,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 549,False,0-0,True
+32,4,Ipswich – Brentford,1X2,X,4.2,0.2222,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 851,False,0-0,True
+32,5,Tottenham – Bournemouth,1X2,1,2.1,0.4432,apertura,2026-12-21 23:35 UTC (curl),oddsportal.com casa 549,False,1-0,True
+32,5,Tottenham – Bournemouth,1X2,1,2.15,0.434,apertura,2026-12-21 23:35 UTC (curl),oddsportal.com casa 1133,False,1-0,True
+32,5,Tottenham – Bournemouth,1X2,1,2.15,0.4374,apertura,2026-12-21 23:35 UTC (curl),oddsportal.com casa 1149,False,1-0,True
+32,5,Tottenham – Bournemouth,1X2,1,2.2,0.4314,apertura,2026-12-21 23:35 UTC (curl),oddsportal.com casa 1205,False,1-0,True
+32,5,Tottenham – Bournemouth,1X2,1,2.2,0.4277,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 1133,False,1-0,True
+32,5,Tottenham – Bournemouth,1X2,1,2.25,0.4222,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 1149,False,1-0,True
+32,5,Tottenham – Bournemouth,1X2,1,2.25,0.4263,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 1205,False,1-0,True
+32,5,Tottenham – Bournemouth,1X2,1,2.2,0.4309,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 549,False,1-0,True
+32,5,Tottenham – Bournemouth,1X2,1,2.2,0.4234,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 851,False,1-0,True
+32,5,Tottenham – Bournemouth,1X2,2,3.2,0.2909,apertura,2026-12-21 23:35 UTC (curl),oddsportal.com casa 549,False,1-0,False
+32,5,Tottenham – Bournemouth,1X2,2,3.2,0.2916,apertura,2026-12-21 23:35 UTC (curl),oddsportal.com casa 1133,False,1-0,False
+32,5,Tottenham – Bournemouth,1X2,2,3.2,0.2939,apertura,2026-12-21 23:35 UTC (curl),oddsportal.com casa 1149,False,1-0,False
+32,5,Tottenham – Bournemouth,1X2,2,3.15,0.3013,apertura,2026-12-21 23:35 UTC (curl),oddsportal.com casa 1205,False,1-0,False
+32,5,Tottenham – Bournemouth,1X2,2,3.1,0.3035,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 1133,False,1-0,False
+32,5,Tottenham – Bournemouth,1X2,2,3.1,0.3064,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 1149,False,1-0,False
+32,5,Tottenham – Bournemouth,1X2,2,3.2,0.2997,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 1205,False,1-0,False
+32,5,Tottenham – Bournemouth,1X2,2,3.1,0.3058,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 549,False,1-0,False
+32,5,Tottenham – Bournemouth,1X2,2,3.0,0.3105,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 851,False,1-0,False
+32,5,Tottenham – Bournemouth,1X2,X,3.5,0.2659,apertura,2026-12-21 23:35 UTC (curl),oddsportal.com casa 549,False,1-0,False
+32,5,Tottenham – Bournemouth,1X2,X,3.4,0.2744,apertura,2026-12-21 23:35 UTC (curl),oddsportal.com casa 1133,False,1-0,False
+32,5,Tottenham – Bournemouth,1X2,X,3.5,0.2687,apertura,2026-12-21 23:35 UTC (curl),oddsportal.com casa 1149,False,1-0,False
+32,5,Tottenham – Bournemouth,1X2,X,3.55,0.2673,apertura,2026-12-21 23:35 UTC (curl),oddsportal.com casa 1205,False,1-0,False
+32,5,Tottenham – Bournemouth,1X2,X,3.5,0.2688,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 1133,False,1-0,False
+32,5,Tottenham – Bournemouth,1X2,X,3.5,0.2714,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 1149,False,1-0,False
+32,5,Tottenham – Bournemouth,1X2,X,3.5,0.274,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 1205,False,1-0,False
+32,5,Tottenham – Bournemouth,1X2,X,3.6,0.2633,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 549,False,1-0,False
+32,5,Tottenham – Bournemouth,1X2,X,3.5,0.2661,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 851,False,1-0,False
+32,6,Hull – Liverpool,1X2,1,5.25,0.1772,apertura,2026-12-21 23:35 UTC (curl),oddsportal.com casa 549,False,1-1,False
+32,6,Hull – Liverpool,1X2,1,6.0,0.1558,apertura,2026-12-21 23:35 UTC (curl),oddsportal.com casa 1133,False,1-1,False
+32,6,Hull – Liverpool,1X2,1,5.75,0.165,apertura,2026-12-21 23:35 UTC (curl),oddsportal.com casa 1149,False,1-1,False
+32,6,Hull – Liverpool,1X2,1,5.75,0.1643,apertura,2026-12-21 23:35 UTC (curl),oddsportal.com casa 1205,False,1-1,False
+32,6,Hull – Liverpool,1X2,1,6.0,0.1586,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 1133,False,1-1,False
+32,6,Hull – Liverpool,1X2,1,6.0,0.1571,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 1149,False,1-1,False
+32,6,Hull – Liverpool,1X2,1,6.5,0.1474,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 1205,False,1-1,False
+32,6,Hull – Liverpool,1X2,1,6.25,0.1509,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 549,False,1-1,False
+32,6,Hull – Liverpool,1X2,1,5.25,0.1787,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 851,False,1-1,False
+32,6,Hull – Liverpool,1X2,2,1.53,0.608,apertura,2026-12-21 23:35 UTC (curl),oddsportal.com casa 549,False,1-1,False
+32,6,Hull – Liverpool,1X2,2,1.48,0.6317,apertura,2026-12-21 23:35 UTC (curl),oddsportal.com casa 1133,False,1-1,False
+32,6,Hull – Liverpool,1X2,2,1.52,0.6242,apertura,2026-12-21 23:35 UTC (curl),oddsportal.com casa 1149,False,1-1,False
+32,6,Hull – Liverpool,1X2,2,1.51,0.6257,apertura,2026-12-21 23:35 UTC (curl),oddsportal.com casa 1205,False,1-1,False
+32,6,Hull – Liverpool,1X2,2,1.48,0.6431,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 1133,False,1-1,False
+32,6,Hull – Liverpool,1X2,2,1.44,0.6545,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 1149,False,1-1,False
+32,6,Hull – Liverpool,1X2,2,1.45,0.6609,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 1205,False,1-1,False
+32,6,Hull – Liverpool,1X2,2,1.45,0.6505,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 549,False,1-1,False
+32,6,Hull – Liverpool,1X2,2,1.46,0.6426,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 851,False,1-1,False
+32,6,Hull – Liverpool,1X2,X,4.33,0.2148,apertura,2026-12-21 23:35 UTC (curl),oddsportal.com casa 549,False,1-1,True
+32,6,Hull – Liverpool,1X2,X,4.4,0.2125,apertura,2026-12-21 23:35 UTC (curl),oddsportal.com casa 1133,False,1-1,True
+32,6,Hull – Liverpool,1X2,X,4.5,0.2108,apertura,2026-12-21 23:35 UTC (curl),oddsportal.com casa 1149,False,1-1,True
+32,6,Hull – Liverpool,1X2,X,4.5,0.21,apertura,2026-12-21 23:35 UTC (curl),oddsportal.com casa 1205,False,1-1,True
+32,6,Hull – Liverpool,1X2,X,4.8,0.1983,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 1133,False,1-1,True
+32,6,Hull – Liverpool,1X2,X,5.0,0.1885,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 1149,False,1-1,True
+32,6,Hull – Liverpool,1X2,X,5.0,0.1917,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 1205,False,1-1,True
+32,6,Hull – Liverpool,1X2,X,4.75,0.1986,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 549,False,1-1,True
+32,6,Hull – Liverpool,1X2,X,5.25,0.1787,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 851,False,1-1,True
+32,7,Newcastle – Manchester City,1X2,1,3.7,0.2532,apertura,2026-12-21 23:35 UTC (curl),oddsportal.com casa 549,False,1-2,False
+32,7,Newcastle – Manchester City,1X2,1,3.9,0.2393,apertura,2026-12-21 23:35 UTC (curl),oddsportal.com casa 1133,False,1-2,False
+32,7,Newcastle – Manchester City,1X2,1,3.8,0.2504,apertura,2026-12-21 23:35 UTC (curl),oddsportal.com casa 1149,False,1-2,False
+32,7,Newcastle – Manchester City,1X2,1,3.8,0.2484,apertura,2026-12-21 23:35 UTC (curl),oddsportal.com casa 1205,False,1-2,False
+32,7,Newcastle – Manchester City,1X2,1,3.5,0.2724,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 1133,False,1-2,False
+32,7,Newcastle – Manchester City,1X2,1,3.4,0.2782,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 1149,False,1-2,False
+32,7,Newcastle – Manchester City,1X2,1,3.4,0.2824,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 1205,False,1-2,False
+32,7,Newcastle – Manchester City,1X2,1,3.4,0.2773,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 549,False,1-2,False
+32,7,Newcastle – Manchester City,1X2,1,3.2,0.2889,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 851,False,1-2,False
+32,7,Newcastle – Manchester City,1X2,2,1.85,0.5065,apertura,2026-12-21 23:35 UTC (curl),oddsportal.com casa 549,False,1-2,True
+32,7,Newcastle – Manchester City,1X2,2,1.77,0.5273,apertura,2026-12-21 23:35 UTC (curl),oddsportal.com casa 1133,False,1-2,True
+32,7,Newcastle – Manchester City,1X2,2,1.86,0.5116,apertura,2026-12-21 23:35 UTC (curl),oddsportal.com casa 1149,False,1-2,True
+32,7,Newcastle – Manchester City,1X2,2,1.83,0.5157,apertura,2026-12-21 23:35 UTC (curl),oddsportal.com casa 1205,False,1-2,True
+32,7,Newcastle – Manchester City,1X2,2,2.0,0.4767,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 1133,False,1-2,True
+32,7,Newcastle – Manchester City,1X2,2,2.0,0.4729,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 1149,False,1-2,True
+32,7,Newcastle – Manchester City,1X2,2,2.05,0.4683,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 1205,False,1-2,True
+32,7,Newcastle – Manchester City,1X2,2,2.0,0.4713,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 549,False,1-2,True
+32,7,Newcastle – Manchester City,1X2,2,1.95,0.4741,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 851,False,1-2,True
+32,7,Newcastle – Manchester City,1X2,X,3.9,0.2403,apertura,2026-12-21 23:35 UTC (curl),oddsportal.com casa 549,False,1-2,False
+32,7,Newcastle – Manchester City,1X2,X,4.0,0.2333,apertura,2026-12-21 23:35 UTC (curl),oddsportal.com casa 1133,False,1-2,False
+32,7,Newcastle – Manchester City,1X2,X,4.0,0.2379,apertura,2026-12-21 23:35 UTC (curl),oddsportal.com casa 1149,False,1-2,False
+32,7,Newcastle – Manchester City,1X2,X,4.0,0.2359,apertura,2026-12-21 23:35 UTC (curl),oddsportal.com casa 1205,False,1-2,False
+32,7,Newcastle – Manchester City,1X2,X,3.8,0.2509,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 1133,False,1-2,False
+32,7,Newcastle – Manchester City,1X2,X,3.8,0.2489,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 1149,False,1-2,False
+32,7,Newcastle – Manchester City,1X2,X,3.85,0.2494,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 1205,False,1-2,False
+32,7,Newcastle – Manchester City,1X2,X,3.75,0.2514,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 549,False,1-2,False
+32,7,Newcastle – Manchester City,1X2,X,3.9,0.237,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 851,False,1-2,False
+32,8,Coventry – Chelsea,1X2,1,4.75,0.1975,apertura,2026-12-21 23:35 UTC (curl),oddsportal.com casa 549,False,1-3,False
+32,8,Coventry – Chelsea,1X2,1,4.7,0.1976,apertura,2026-12-21 23:35 UTC (curl),oddsportal.com casa 1133,False,1-3,False
+32,8,Coventry – Chelsea,1X2,1,4.75,0.2014,apertura,2026-12-21 23:35 UTC (curl),oddsportal.com casa 1149,False,1-3,False
+32,8,Coventry – Chelsea,1X2,1,4.7,0.2002,apertura,2026-12-21 23:35 UTC (curl),oddsportal.com casa 1205,False,1-3,False
+32,8,Coventry – Chelsea,1X2,1,4.7,0.2024,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 1133,False,1-3,False
+32,8,Coventry – Chelsea,1X2,1,4.75,0.2014,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 1149,False,1-3,False
+32,8,Coventry – Chelsea,1X2,1,4.7,0.2017,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 1205,False,1-3,False
+32,8,Coventry – Chelsea,1X2,1,4.5,0.2112,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 549,False,1-3,False
+32,8,Coventry – Chelsea,1X2,1,4.4,0.212,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 851,False,1-3,False
+32,8,Coventry – Chelsea,1X2,2,1.62,0.5791,apertura,2026-12-21 23:35 UTC (curl),oddsportal.com casa 549,False,1-3,True
+32,8,Coventry – Chelsea,1X2,2,1.57,0.5914,apertura,2026-12-21 23:35 UTC (curl),oddsportal.com casa 1133,False,1-3,True
+32,8,Coventry – Chelsea,1X2,2,1.66,0.5762,apertura,2026-12-21 23:35 UTC (curl),oddsportal.com casa 1149,False,1-3,True
+32,8,Coventry – Chelsea,1X2,2,1.62,0.5809,apertura,2026-12-21 23:35 UTC (curl),oddsportal.com casa 1205,False,1-3,True
+32,8,Coventry – Chelsea,1X2,2,1.65,0.5764,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 1133,False,1-3,True
+32,8,Coventry – Chelsea,1X2,2,1.66,0.5762,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 1149,False,1-3,True
+32,8,Coventry – Chelsea,1X2,2,1.64,0.5779,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 1205,False,1-3,True
+32,8,Coventry – Chelsea,1X2,2,1.67,0.5692,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 549,False,1-3,True
+32,8,Coventry – Chelsea,1X2,2,1.62,0.5759,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 851,False,1-3,True
+32,8,Coventry – Chelsea,1X2,X,4.2,0.2234,apertura,2026-12-21 23:35 UTC (curl),oddsportal.com casa 549,False,1-3,False
+32,8,Coventry – Chelsea,1X2,X,4.4,0.211,apertura,2026-12-21 23:35 UTC (curl),oddsportal.com casa 1133,False,1-3,False
+32,8,Coventry – Chelsea,1X2,X,4.3,0.2224,apertura,2026-12-21 23:35 UTC (curl),oddsportal.com casa 1149,False,1-3,False
+32,8,Coventry – Chelsea,1X2,X,4.3,0.2189,apertura,2026-12-21 23:35 UTC (curl),oddsportal.com casa 1205,False,1-3,False
+32,8,Coventry – Chelsea,1X2,X,4.3,0.2212,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 1133,False,1-3,False
+32,8,Coventry – Chelsea,1X2,X,4.3,0.2224,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 1149,False,1-3,False
+32,8,Coventry – Chelsea,1X2,X,4.3,0.2204,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 1205,False,1-3,False
+32,8,Coventry – Chelsea,1X2,X,4.33,0.2195,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 549,False,1-3,False
+32,8,Coventry – Chelsea,1X2,X,4.4,0.212,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 851,False,1-3,False
+32,9,Manchester United – Nottingham Forest,1X2,1,2.05,0.4525,apertura,2026-12-21 23:35 UTC (curl),oddsportal.com casa 549,False,2-0,True
+32,9,Manchester United – Nottingham Forest,1X2,1,2.05,0.4556,apertura,2026-12-21 23:35 UTC (curl),oddsportal.com casa 1133,False,2-0,True
+32,9,Manchester United – Nottingham Forest,1X2,1,2.1,0.4505,apertura,2026-12-21 23:35 UTC (curl),oddsportal.com casa 1149,False,2-0,True
+32,9,Manchester United – Nottingham Forest,1X2,1,2.1,0.4497,apertura,2026-12-21 23:35 UTC (curl),oddsportal.com casa 1205,False,2-0,True
+32,9,Manchester United – Nottingham Forest,1X2,1,2.0,0.4698,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 1133,False,2-0,True
+32,9,Manchester United – Nottingham Forest,1X2,1,2.05,0.4603,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 1149,False,2-0,True
+32,9,Manchester United – Nottingham Forest,1X2,1,2.05,0.4652,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 1205,False,2-0,True
+32,9,Manchester United – Nottingham Forest,1X2,1,2.0,0.4729,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 549,False,2-0,True
+32,9,Manchester United – Nottingham Forest,1X2,1,1.98,0.4703,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 851,False,2-0,True
+32,9,Manchester United – Nottingham Forest,1X2,2,3.2,0.2899,apertura,2026-12-21 23:35 UTC (curl),oddsportal.com casa 549,False,2-0,False
+32,9,Manchester United – Nottingham Forest,1X2,2,3.2,0.2919,apertura,2026-12-21 23:35 UTC (curl),oddsportal.com casa 1133,False,2-0,False
+32,9,Manchester United – Nottingham Forest,1X2,2,3.3,0.2867,apertura,2026-12-21 23:35 UTC (curl),oddsportal.com casa 1149,False,2-0,False
+32,9,Manchester United – Nottingham Forest,1X2,2,3.2,0.2951,apertura,2026-12-21 23:35 UTC (curl),oddsportal.com casa 1205,False,2-0,False
+32,9,Manchester United – Nottingham Forest,1X2,2,3.4,0.2763,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 1133,False,2-0,False
+32,9,Manchester United – Nottingham Forest,1X2,2,3.4,0.2775,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 1149,False,2-0,False
+32,9,Manchester United – Nottingham Forest,1X2,2,3.4,0.2805,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 1205,False,2-0,False
+32,9,Manchester United – Nottingham Forest,1X2,2,3.4,0.2782,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 549,False,2-0,False
+32,9,Manchester United – Nottingham Forest,1X2,2,3.2,0.291,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 851,False,2-0,False
+32,9,Manchester United – Nottingham Forest,1X2,X,3.6,0.2577,apertura,2026-12-21 23:35 UTC (curl),oddsportal.com casa 549,False,2-0,False
+32,9,Manchester United – Nottingham Forest,1X2,X,3.7,0.2525,apertura,2026-12-21 23:35 UTC (curl),oddsportal.com casa 1133,False,2-0,False
+32,9,Manchester United – Nottingham Forest,1X2,X,3.6,0.2628,apertura,2026-12-21 23:35 UTC (curl),oddsportal.com casa 1149,False,2-0,False
+32,9,Manchester United – Nottingham Forest,1X2,X,3.7,0.2552,apertura,2026-12-21 23:35 UTC (curl),oddsportal.com casa 1205,False,2-0,False
+32,9,Manchester United – Nottingham Forest,1X2,X,3.7,0.2539,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 1133,False,2-0,False
+32,9,Manchester United – Nottingham Forest,1X2,X,3.6,0.2621,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 1149,False,2-0,False
+32,9,Manchester United – Nottingham Forest,1X2,X,3.75,0.2543,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 1205,False,2-0,False
+32,9,Manchester United – Nottingham Forest,1X2,X,3.8,0.2489,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 549,False,2-0,False
+32,9,Manchester United – Nottingham Forest,1X2,X,3.9,0.2388,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 851,False,2-0,False
+32,10,Celtic – Motherwell,1X2,1,1.19,0.768,apertura,2026-12-21 23:35 UTC (curl),oddsportal.com casa 549,False,1-1,False
+32,10,Celtic – Motherwell,1X2,1,1.23,0.7583,apertura,2026-12-21 23:35 UTC (curl),oddsportal.com casa 1149,False,1-1,False
+32,10,Celtic – Motherwell,1X2,1,1.22,0.7557,apertura,2026-12-21 23:35 UTC (curl),oddsportal.com casa 1205,False,1-1,False
+32,10,Celtic – Motherwell,1X2,1,1.25,0.7506,apertura,2026-12-21 23:35 UTC (curl),oddsportal.com casa 851,False,1-1,False
+32,10,Celtic – Motherwell,1X2,1,1.2,0.788,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 1149,False,1-1,False
+32,10,Celtic – Motherwell,1X2,1,1.19,0.795,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 1205,False,1-1,False
+32,10,Celtic – Motherwell,1X2,1,1.15,0.795,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 549,False,1-1,False
+32,10,Celtic – Motherwell,1X2,1,1.21,0.7798,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 851,False,1-1,False
+32,10,Celtic – Motherwell,1X2,2,10.0,0.0914,apertura,2026-12-21 23:35 UTC (curl),oddsportal.com casa 549,False,1-1,False
+32,10,Celtic – Motherwell,1X2,2,9.5,0.0982,apertura,2026-12-21 23:35 UTC (curl),oddsportal.com casa 1149,False,1-1,False
+32,10,Celtic – Motherwell,1X2,2,9.0,0.1024,apertura,2026-12-21 23:35 UTC (curl),oddsportal.com casa 1205,False,1-1,False
+32,10,Celtic – Motherwell,1X2,2,8.5,0.1104,apertura,2026-12-21 23:35 UTC (curl),oddsportal.com casa 851,False,1-1,False
+32,10,Celtic – Motherwell,1X2,2,11.0,0.086,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 1149,False,1-1,False
+32,10,Celtic – Motherwell,1X2,2,12.0,0.0788,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 1205,False,1-1,False
+32,10,Celtic – Motherwell,1X2,2,11.0,0.0831,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 549,False,1-1,False
+32,10,Celtic – Motherwell,1X2,2,10.0,0.0944,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 851,False,1-1,False
+32,10,Celtic – Motherwell,1X2,X,6.5,0.1406,apertura,2026-12-21 23:35 UTC (curl),oddsportal.com casa 549,False,1-1,True
+32,10,Celtic – Motherwell,1X2,X,6.5,0.1435,apertura,2026-12-21 23:35 UTC (curl),oddsportal.com casa 1149,False,1-1,True
+32,10,Celtic – Motherwell,1X2,X,6.5,0.1418,apertura,2026-12-21 23:35 UTC (curl),oddsportal.com casa 1205,False,1-1,True
+32,10,Celtic – Motherwell,1X2,X,6.75,0.139,apertura,2026-12-21 23:35 UTC (curl),oddsportal.com casa 851,False,1-1,True
+32,10,Celtic – Motherwell,1X2,X,7.5,0.1261,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 1149,False,1-1,True
+32,10,Celtic – Motherwell,1X2,X,7.5,0.1261,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 1205,False,1-1,True
+32,10,Celtic – Motherwell,1X2,X,7.5,0.1219,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 549,False,1-1,True
+32,10,Celtic – Motherwell,1X2,X,7.5,0.1258,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 851,False,1-1,True
+32,11,Dundee FC – St Mirren,1X2,1,2.25,0.4063,apertura,2026-12-21 23:35 UTC (curl),oddsportal.com casa 549,False,3-2,True
+32,11,Dundee FC – St Mirren,1X2,1,2.3,0.4126,apertura,2026-12-21 23:35 UTC (curl),oddsportal.com casa 1149,False,3-2,True
+32,11,Dundee FC – St Mirren,1X2,1,2.25,0.4119,apertura,2026-12-21 23:35 UTC (curl),oddsportal.com casa 1205,False,3-2,True
+32,11,Dundee FC – St Mirren,1X2,1,2.25,0.4111,apertura,2026-12-21 23:35 UTC (curl),oddsportal.com casa 851,False,3-2,True
+32,11,Dundee FC – St Mirren,1X2,1,2.5,0.3782,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 1149,False,3-2,True
+32,11,Dundee FC – St Mirren,1X2,1,2.5,0.3782,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 1205,False,3-2,True
+32,11,Dundee FC – St Mirren,1X2,1,2.45,0.3785,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 549,False,3-2,True
+32,11,Dundee FC – St Mirren,1X2,1,2.5,0.3708,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 851,False,3-2,True
+32,11,Dundee FC – St Mirren,1X2,2,2.75,0.3325,apertura,2026-12-21 23:35 UTC (curl),oddsportal.com casa 549,False,3-2,False
+32,11,Dundee FC – St Mirren,1X2,2,3.0,0.3163,apertura,2026-12-21 23:35 UTC (curl),oddsportal.com casa 1149,False,3-2,False
+32,11,Dundee FC – St Mirren,1X2,2,2.9,0.3195,apertura,2026-12-21 23:35 UTC (curl),oddsportal.com casa 1205,False,3-2,False
+32,11,Dundee FC – St Mirren,1X2,2,2.85,0.3246,apertura,2026-12-21 23:35 UTC (curl),oddsportal.com casa 851,False,3-2,False
+32,11,Dundee FC – St Mirren,1X2,2,2.75,0.3438,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 1149,False,3-2,False
+32,11,Dundee FC – St Mirren,1X2,2,2.75,0.3438,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 1205,False,3-2,False
+32,11,Dundee FC – St Mirren,1X2,2,2.6,0.3566,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 549,False,3-2,False
+32,11,Dundee FC – St Mirren,1X2,2,2.6,0.3565,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 851,False,3-2,False
+32,11,Dundee FC – St Mirren,1X2,X,3.5,0.2612,apertura,2026-12-21 23:35 UTC (curl),oddsportal.com casa 549,False,3-2,False
+32,11,Dundee FC – St Mirren,1X2,X,3.5,0.2711,apertura,2026-12-21 23:35 UTC (curl),oddsportal.com casa 1149,False,3-2,False
+32,11,Dundee FC – St Mirren,1X2,X,3.45,0.2686,apertura,2026-12-21 23:35 UTC (curl),oddsportal.com casa 1205,False,3-2,False
+32,11,Dundee FC – St Mirren,1X2,X,3.5,0.2643,apertura,2026-12-21 23:35 UTC (curl),oddsportal.com casa 851,False,3-2,False
+32,11,Dundee FC – St Mirren,1X2,X,3.4,0.2781,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 1149,False,3-2,False
+32,11,Dundee FC – St Mirren,1X2,X,3.4,0.2781,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 1205,False,3-2,False
+32,11,Dundee FC – St Mirren,1X2,X,3.5,0.2649,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 549,False,3-2,False
+32,11,Dundee FC – St Mirren,1X2,X,3.4,0.2727,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 851,False,3-2,False
+32,12,Falkirk – Dundee United,1X2,1,2.55,0.3568,apertura,2026-12-21 23:35 UTC (curl),oddsportal.com casa 549,False,0-1,False
+32,12,Falkirk – Dundee United,1X2,1,2.75,0.3437,apertura,2026-12-21 23:35 UTC (curl),oddsportal.com casa 1149,False,0-1,False
+32,12,Falkirk – Dundee United,1X2,1,2.6,0.3564,apertura,2026-12-21 23:35 UTC (curl),oddsportal.com casa 1205,False,0-1,False
+32,12,Falkirk – Dundee United,1X2,1,2.6,0.3589,apertura,2026-12-21 23:35 UTC (curl),oddsportal.com casa 851,False,0-1,False
+32,12,Falkirk – Dundee United,1X2,1,2.6,0.3593,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 1149,False,0-1,False
+32,12,Falkirk – Dundee United,1X2,1,2.6,0.3633,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 1205,False,0-1,False
+32,12,Falkirk – Dundee United,1X2,1,2.5,0.3711,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 549,False,0-1,False
+32,12,Falkirk – Dundee United,1X2,1,2.5,0.3711,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 851,False,0-1,False
+32,12,Falkirk – Dundee United,1X2,2,2.33,0.3905,apertura,2026-12-21 23:35 UTC (curl),oddsportal.com casa 549,False,0-1,True
+32,12,Falkirk – Dundee United,1X2,2,2.4,0.3938,apertura,2026-12-21 23:35 UTC (curl),oddsportal.com casa 1149,False,0-1,True
+32,12,Falkirk – Dundee United,1X2,2,2.4,0.3861,apertura,2026-12-21 23:35 UTC (curl),oddsportal.com casa 1205,False,0-1,True
+32,12,Falkirk – Dundee United,1X2,2,2.4,0.3888,apertura,2026-12-21 23:35 UTC (curl),oddsportal.com casa 851,False,0-1,True
+32,12,Falkirk – Dundee United,1X2,2,2.45,0.3813,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 1149,False,0-1,True
+32,12,Falkirk – Dundee United,1X2,2,2.5,0.3779,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 1205,False,0-1,True
+32,12,Falkirk – Dundee United,1X2,2,2.5,0.3711,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 549,False,0-1,True
+32,12,Falkirk – Dundee United,1X2,2,2.5,0.3711,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 851,False,0-1,True
+32,12,Falkirk – Dundee United,1X2,X,3.6,0.2527,apertura,2026-12-21 23:35 UTC (curl),oddsportal.com casa 549,False,0-1,False
+32,12,Falkirk – Dundee United,1X2,X,3.6,0.2625,apertura,2026-12-21 23:35 UTC (curl),oddsportal.com casa 1149,False,0-1,False
+32,12,Falkirk – Dundee United,1X2,X,3.6,0.2574,apertura,2026-12-21 23:35 UTC (curl),oddsportal.com casa 1205,False,0-1,False
+32,12,Falkirk – Dundee United,1X2,X,3.7,0.2522,apertura,2026-12-21 23:35 UTC (curl),oddsportal.com casa 851,False,0-1,False
+32,12,Falkirk – Dundee United,1X2,X,3.6,0.2595,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 1149,False,0-1,False
+32,12,Falkirk – Dundee United,1X2,X,3.65,0.2588,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 1205,False,0-1,False
+32,12,Falkirk – Dundee United,1X2,X,3.6,0.2577,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 549,False,0-1,False
+32,12,Falkirk – Dundee United,1X2,X,3.6,0.2577,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 851,False,0-1,False
+32,13,St Johnstone – Aberdeen,1X2,1,2.3,0.3963,apertura,2026-12-21 23:35 UTC (curl),oddsportal.com casa 549,False,2-3,False
+32,13,St Johnstone – Aberdeen,1X2,1,2.4,0.3925,apertura,2026-12-21 23:35 UTC (curl),oddsportal.com casa 1149,False,2-3,False
+32,13,St Johnstone – Aberdeen,1X2,1,2.4,0.3854,apertura,2026-12-21 23:35 UTC (curl),oddsportal.com casa 1205,False,2-3,False
+32,13,St Johnstone – Aberdeen,1X2,1,2.37,0.3914,apertura,2026-12-21 23:35 UTC (curl),oddsportal.com casa 851,False,2-3,False
+32,13,St Johnstone – Aberdeen,1X2,1,2.3,0.4126,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 1149,False,2-3,False
+32,13,St Johnstone – Aberdeen,1X2,1,2.35,0.4045,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 1205,False,2-3,False
+32,13,St Johnstone – Aberdeen,1X2,1,2.2,0.4265,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 549,False,2-3,False
+32,13,St Johnstone – Aberdeen,1X2,1,2.25,0.4134,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 851,False,2-3,False
+32,13,St Johnstone – Aberdeen,1X2,2,2.6,0.3506,apertura,2026-12-21 23:35 UTC (curl),oddsportal.com casa 549,False,2-3,True
+32,13,St Johnstone – Aberdeen,1X2,2,2.85,0.3305,apertura,2026-12-21 23:35 UTC (curl),oddsportal.com casa 1149,False,2-3,True
+32,13,St Johnstone – Aberdeen,1X2,2,2.7,0.3426,apertura,2026-12-21 23:35 UTC (curl),oddsportal.com casa 1205,False,2-3,True
+32,13,St Johnstone – Aberdeen,1X2,2,2.7,0.3436,apertura,2026-12-21 23:35 UTC (curl),oddsportal.com casa 851,False,2-3,True
+32,13,St Johnstone – Aberdeen,1X2,2,3.0,0.3163,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 1149,False,2-3,True
+32,13,St Johnstone – Aberdeen,1X2,2,2.9,0.3278,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 1205,False,2-3,True
+32,13,St Johnstone – Aberdeen,1X2,2,3.0,0.3128,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 549,False,2-3,True
+32,13,St Johnstone – Aberdeen,1X2,2,2.9,0.3208,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 851,False,2-3,True
+32,13,St Johnstone – Aberdeen,1X2,X,3.6,0.2532,apertura,2026-12-21 23:35 UTC (curl),oddsportal.com casa 549,False,2-3,False
+32,13,St Johnstone – Aberdeen,1X2,X,3.4,0.277,apertura,2026-12-21 23:35 UTC (curl),oddsportal.com casa 1149,False,2-3,False
+32,13,St Johnstone – Aberdeen,1X2,X,3.4,0.272,apertura,2026-12-21 23:35 UTC (curl),oddsportal.com casa 1205,False,2-3,False
+32,13,St Johnstone – Aberdeen,1X2,X,3.5,0.265,apertura,2026-12-21 23:35 UTC (curl),oddsportal.com casa 851,False,2-3,False
+32,13,St Johnstone – Aberdeen,1X2,X,3.5,0.2711,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 1149,False,2-3,False
+32,13,St Johnstone – Aberdeen,1X2,X,3.55,0.2678,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 1205,False,2-3,False
+32,13,St Johnstone – Aberdeen,1X2,X,3.6,0.2607,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 549,False,2-3,False
+32,13,St Johnstone – Aberdeen,1X2,X,3.5,0.2658,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 851,False,2-3,False
+32,14,Kilmarnock – Rangers,1X2,1,6.0,0.1503,apertura,2026-12-21 23:35 UTC (curl),oddsportal.com casa 549,False,1-4,False
+32,14,Kilmarnock – Rangers,1X2,1,7.0,0.1348,apertura,2026-12-21 23:35 UTC (curl),oddsportal.com casa 1149,False,1-4,False
+32,14,Kilmarnock – Rangers,1X2,1,6.5,0.142,apertura,2026-12-21 23:35 UTC (curl),oddsportal.com casa 1205,False,1-4,False
+32,14,Kilmarnock – Rangers,1X2,1,6.75,0.1386,apertura,2026-12-21 23:35 UTC (curl),oddsportal.com casa 851,False,1-4,False
+32,14,Kilmarnock – Rangers,1X2,1,8.0,0.117,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 1149,False,1-4,False
+32,14,Kilmarnock – Rangers,1X2,1,8.5,0.1115,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 1205,False,1-4,False
+32,14,Kilmarnock – Rangers,1X2,1,7.0,0.1315,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 549,False,1-4,False
+32,14,Kilmarnock – Rangers,1X2,1,7.5,0.125,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 851,False,1-4,False
+32,14,Kilmarnock – Rangers,1X2,2,1.33,0.678,apertura,2026-12-21 23:35 UTC (curl),oddsportal.com casa 549,False,1-4,True
+32,14,Kilmarnock – Rangers,1X2,2,1.36,0.6937,apertura,2026-12-21 23:35 UTC (curl),oddsportal.com casa 1149,False,1-4,True
+32,14,Kilmarnock – Rangers,1X2,2,1.37,0.6735,apertura,2026-12-21 23:35 UTC (curl),oddsportal.com casa 1205,False,1-4,True
+32,14,Kilmarnock – Rangers,1X2,2,1.37,0.6831,apertura,2026-12-21 23:35 UTC (curl),oddsportal.com casa 851,False,1-4,True
+32,14,Kilmarnock – Rangers,1X2,2,1.3,0.7202,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 1149,False,1-4,True
+32,14,Kilmarnock – Rangers,1X2,2,1.31,0.7236,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 1205,False,1-4,True
+32,14,Kilmarnock – Rangers,1X2,2,1.3,0.7083,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 549,False,1-4,True
+32,14,Kilmarnock – Rangers,1X2,2,1.33,0.7046,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 851,False,1-4,True
+32,14,Kilmarnock – Rangers,1X2,X,5.25,0.1718,apertura,2026-12-21 23:35 UTC (curl),oddsportal.com casa 549,False,1-4,False
+32,14,Kilmarnock – Rangers,1X2,X,5.5,0.1715,apertura,2026-12-21 23:35 UTC (curl),oddsportal.com casa 1149,False,1-4,False
+32,14,Kilmarnock – Rangers,1X2,X,5.0,0.1845,apertura,2026-12-21 23:35 UTC (curl),oddsportal.com casa 1205,False,1-4,False
+32,14,Kilmarnock – Rangers,1X2,X,5.25,0.1783,apertura,2026-12-21 23:35 UTC (curl),oddsportal.com casa 851,False,1-4,False
+32,14,Kilmarnock – Rangers,1X2,X,5.75,0.1628,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 1149,False,1-4,False
+32,14,Kilmarnock – Rangers,1X2,X,5.75,0.1649,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 1205,False,1-4,False
+32,14,Kilmarnock – Rangers,1X2,X,5.75,0.1601,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 549,False,1-4,False
+32,14,Kilmarnock – Rangers,1X2,X,5.5,0.1704,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 851,False,1-4,False
+32,15,Crystal Palace – Arsenal,1X2,1,6.5,0.1413,apertura,2026-12-21 23:35 UTC (curl),oddsportal.com casa 549,False,1-1,False
+32,15,Crystal Palace – Arsenal,1X2,1,6.5,0.1443,apertura,2026-12-21 23:35 UTC (curl),oddsportal.com casa 1133,False,1-1,False
+32,15,Crystal Palace – Arsenal,1X2,1,6.0,0.1555,apertura,2026-12-21 23:35 UTC (curl),oddsportal.com casa 1149,False,1-1,False
+32,15,Crystal Palace – Arsenal,1X2,1,6.5,0.145,apertura,2026-12-21 23:35 UTC (curl),oddsportal.com casa 1205,False,1-1,False
+32,15,Crystal Palace – Arsenal,1X2,1,7.5,0.126,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 1133,False,1-1,False
+32,15,Crystal Palace – Arsenal,1X2,1,7.0,0.1351,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 1149,False,1-1,False
+32,15,Crystal Palace – Arsenal,1X2,1,7.0,0.1353,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 1205,False,1-1,False
+32,15,Crystal Palace – Arsenal,1X2,1,8.0,0.1203,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 549,False,1-1,False
+32,15,Crystal Palace – Arsenal,1X2,1,6.5,0.146,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 851,False,1-1,False
+32,15,Crystal Palace – Arsenal,1X2,2,1.42,0.6467,apertura,2026-12-21 23:35 UTC (curl),oddsportal.com casa 549,False,1-1,False
+32,15,Crystal Palace – Arsenal,1X2,2,1.42,0.6604,apertura,2026-12-21 23:35 UTC (curl),oddsportal.com casa 1133,False,1-1,False
+32,15,Crystal Palace – Arsenal,1X2,2,1.44,0.648,apertura,2026-12-21 23:35 UTC (curl),oddsportal.com casa 1149,False,1-1,False
+32,15,Crystal Palace – Arsenal,1X2,2,1.44,0.6545,apertura,2026-12-21 23:35 UTC (curl),oddsportal.com casa 1205,False,1-1,False
+32,15,Crystal Palace – Arsenal,1X2,2,1.38,0.6849,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 1133,False,1-1,False
+32,15,Crystal Palace – Arsenal,1X2,2,1.4,0.6757,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 1149,False,1-1,False
+32,15,Crystal Palace – Arsenal,1X2,2,1.41,0.6715,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 1205,False,1-1,False
+32,15,Crystal Palace – Arsenal,1X2,2,1.4,0.6873,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 549,False,1-1,False
+32,15,Crystal Palace – Arsenal,1X2,2,1.41,0.6732,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 851,False,1-1,False
+32,15,Crystal Palace – Arsenal,1X2,X,4.33,0.2121,apertura,2026-12-21 23:35 UTC (curl),oddsportal.com casa 549,False,1-1,True
+32,15,Crystal Palace – Arsenal,1X2,X,4.8,0.1954,apertura,2026-12-21 23:35 UTC (curl),oddsportal.com casa 1133,False,1-1,True
+32,15,Crystal Palace – Arsenal,1X2,X,4.75,0.1965,apertura,2026-12-21 23:35 UTC (curl),oddsportal.com casa 1149,False,1-1,True
+32,15,Crystal Palace – Arsenal,1X2,X,4.7,0.2005,apertura,2026-12-21 23:35 UTC (curl),oddsportal.com casa 1205,False,1-1,True
+32,15,Crystal Palace – Arsenal,1X2,X,5.0,0.189,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 1133,False,1-1,True
+32,15,Crystal Palace – Arsenal,1X2,X,5.0,0.1892,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 1149,False,1-1,True
+32,15,Crystal Palace – Arsenal,1X2,X,4.9,0.1932,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 1205,False,1-1,True
+32,15,Crystal Palace – Arsenal,1X2,X,5.0,0.1924,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 549,False,1-1,True
+32,15,Crystal Palace – Arsenal,1X2,X,5.25,0.1808,definitiva,2026-12-26 09:01 UTC (curl),oddsportal.com casa 851,False,1-1,True
