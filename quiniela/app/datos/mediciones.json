@@ -402,6 +402,16 @@
    "resultado": "Reducida 1 + 15 frente a 24 más probables: P14 0,107→0,116 %, P13 1,12→1,13 %, P10 34,6→31,6 %. Con R18 + R21: fijos en todas P14 0,062 %, P13 0,80 %, P10 35,5 %; falta en 1 columna 0,066 / 0,80 / 34,9; en 3 columnas 0,060 / 0,72 / 33,9; en 5 columnas 0,052 / 0,65 / 33,1.",
    "entra": "SÍ desde la J32: sin reducidas (orden de Carlos) y cada fijo falta en 1 columna. Faltar en 3 o 5: NO.",
    "script": "modelo/fijos_2112/bt.py"
+  },
+  {
+   "id": "r23-sin-x4-ni-tope-3012",
+   "fecha": "2026-12-30 17:05",
+   "jornada": "33",
+   "medicion": "R23, orden de Carlos: quitar R21 (4 X en la mitad de las columnas) y R18 (tope por signo en los abiertos). Ningún partido va igual en las 24.",
+   "muestra": "295 bloques de 14 partidos (de 32.966 partidos de 12 ligas, 2019-26, cuota de cierre), 1.500 resultados simulados por bloque, dos mitades",
+   "resultado": "P14 0,066→0,102 %, P13 0,80→0,96 % (suben en las dos mitades); P12 4,5→4,2 %, P10 34,9→28,0 % (bajan en las dos). J33: P14 0,073→0,116 %, P13 0,87→1,11 %, P10 38,8→34,2 %.",
+   "entra": "SÍ desde la J33 (orden de Carlos)",
+   "script": "modelo/fijos_2112/bt.py"
   }
  ]
 }

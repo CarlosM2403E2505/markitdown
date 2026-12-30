@@ -81,7 +81,7 @@ Las columnas de la 9 a la 16 rinden el 57 % de lo que rinden las 8 primeras. Las
 - Honestidad: el 13 sale en 1-2 de cada 133 bloques con 24 columnas. R10 sube la probabilidad, pero ningún reparto lo garantiza.
 - Datos: `datos/backtest_r10.json`.
 
-## R18 · Tope del 60 % por signo en los partidos abiertos (Carlos, 13/12/2026, desde la J30)
+## R18 (QUITADA por Carlos el 30/12/2026, ver R23) · Tope del 60 % por signo en los partidos abiertos (Carlos, 13/12/2026, desde la J30)
 En las sencillas que acompañan a la reducida, en cada partido abierto (máximo < 62 %) ningún signo puede ir en más del 60 % de esas sencillas. Se rellenan en orden de probabilidad conjunta saltando las que superan el tope (función `tope_signo` en `modelo/autopsia_j30_muestreo.py`, frac=0,60). Medido en 2.133 bloques: P(≥13) 3,19 % frente a 3,14 % (3,10/3,28 frente a 3,10/3,19), 14 reales iguales (9), P14 −0,4 %. Neutro: entra por decisión de Carlos (diversificar en los abiertos). Muestreo aleatorio de columnas medido y descartado (P13 1,36 %). **Codificada (J30):** `herramientas/boleto_r17.py` (R17 + R10 + R18); el pool crece hasta todas las columnas que cumplen R10 y nunca se rellena saltándose el tope.
 
 ## R19 · Tras ganar una sorpresa (13/12/2026, estudio X de la J29)
@@ -90,7 +90,7 @@ Si un equipo ganó su último partido con menos de un 30 % según las casas, en 
 ## R20 · X en partidos igualados con pocos goles (13/12/2026, desde la J30) — codificada en reglas_mesa.r20 (campo `menos25`)
 Con cuota: si |P(1) − P(2)| < 0,10 y P(menos de 2,5) ≥ 0,55, la X se multiplica por 1,08 (se resta del 1 y del 2 en proporción). 15.205 partidos de Liga: X real 32,3/35,0 % frente a 30,4/32,0 % dada; mismo corte elegido en las dos mitades, +0,0018/+0,0007; en columnas, ≥13 y ≥12 suben en las dos mitades. `analisis/x-colocacion-1312.md`.
 
-## R21 · 4 X en la mitad de las columnas (regla de Carlos, 13/12/2026 23:30 pen., desde la J30)
+## R21 (QUITADA por Carlos el 30/12/2026, ver R23) · 4 X en la mitad de las columnas (regla de Carlos, 13/12/2026 23:30 pen., desde la J30)
 Orden de Carlos: «quiero que añadan 4 X en cada jornada por lo menos en la mitad de las columnas. Con las más probables». Al menos la mitad de las columnas del boleto (reducida + sencillas) llevan 4 X, en los partidos de X más probable (en Copa, X tras prórroga): las columnas con ≥ 4 X de mayor probabilidad conjunta, ≤ 4 cambios frente a la base y tope R18. Manda sobre el límite de X de R10 en esas columnas. Código: `herramientas/boleto_r17.py` → `regla_x4`. Medido en la J30 (300k): P14 4,54→2,05 %, P13 20,6→14,0 %, P12 47,3→39,5 %; Pleno −55 %. Es regla de Carlos: se aplica aunque baje lo medido; se compara esperado frente a real tras cada jornada.
 
 ## R22 · Solo sencillas y fijos repartidos (Carlos, 21/12/2026, desde la J32)
@@ -114,3 +114,16 @@ Orden de Carlos: «no vuelve a hacer reducidas, solo sencillas × 18 euros» y q
 - Quitar la reducida sube P(14) un 8 % (igual signo en las dos mitades), P(≥13) igual, P(≥10) baja 3 puntos.
 - Que cada fijo falte en 1 columna no cuesta P(14) ni P(≥13) (la diferencia a favor en P(14) es ruido de la búsqueda); P(≥10) baja 0,6 puntos. Faltar en 3 o 5 baja todo en las dos mitades: no entra.
 - R18 + R21 juntas dejan P(14) un 43 % por debajo de las 24 más probables. Son reglas de Carlos: se mantienen.
+
+## R23 · Fuera las 4 X y el tope por signo (Carlos, 30/12/2026, desde la J33)
+Orden de Carlos: «Cambia las dos reglas que dices que disminuyen la prob de 14». **Se quitan R21 (4 X en la mitad de las columnas) y R18 (tope del 60 % por signo en los abiertos).** Siguen: 24 sencillas, 18 €, sin reducidas, R10 (≤ 4 cambios frente a la base y X ≤ las esperadas) y la parte de R22 de que **ningún partido va igual en las 24**, ahora también en los abiertos (el signo principal falta en al menos 1 columna).
+- Código: `herramientas/boleto_r17.py` → `sencillas()`; `x4=False, r18=False` por defecto. Test `test_boleto_r22.py`.
+- **Medido** (`modelo/fijos_2112/bt.py`, `datos/r23_sin_r18_r21.json`, 295 bloques de 14 partidos, 2019-26):
+
+| 24 sencillas | P(14) | P(≥13) | P(≥12) | P(≥10) | Bloques reales con ≥ 10 |
+|---|---|---|---|---|---|
+| Con R18 + R21 | 0,066 % | 0,80 % | 4,5 % | 34,9 % | 35,6 % |
+| **R23** | **0,102 %** | **0,96 %** | **4,2 %** | **28,0 %** | **31,5 %** |
+| 24 más probables, sin ninguna regla | 0,116 % | 1,13 % | 5,0 % | 31,6 % | 33,6 % |
+
+- P(14) y P(≥13) suben en las dos mitades; P(≥12) y P(≥10) bajan en las dos. Coste conocido: más signos casi repetidos (J33: 11 partidos con el mismo signo en 23 de 24).

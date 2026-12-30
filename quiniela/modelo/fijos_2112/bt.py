@@ -11,14 +11,16 @@ br.columnas_ordenadas = lambda P, top=None: br.top24(P, top or 10**6).astype(np.
 ARMS = {  # nombre: (tipo, R21, columnas sin cada fijo, tope R18)
  "R1 + 15 top (R17)": ("red",), "24 top por probabilidad, sin reglas": ("top",),
  "24 R18+R21, fijos en todas": ("s", True, 0, .6), "24 R18+R21, fijo falta en 1": ("s", True, 1, .6),
- "24 R18+R21, fijo falta en 3": ("s", True, 3, .6), "24 R18+R21, fijo falta en 5": ("s", True, 5, .6)}
+ "24 R18+R21, fijo falta en 3": ("s", True, 3, .6), "24 R18+R21, fijo falta en 5": ("s", True, 5, .6),
+ "24 sin R18 ni R21, ningún signo en las 24 (R23)": ("s", False, 1, .6)}
+if os.environ.get("ARMS"): ARMS = {k: v for j, (k, v) in enumerate(ARMS.items()) if str(j) in os.environ["ARMS"].split(",")}
 
 def cols_de(P, arm):
     t = arm[0]
     if t == "top": return [''.join(S[v] for v in r) for r in br.top24(P)]
     if t == "red":
         b = br.boleto(P, 1)["reducida"]; return b + [c for c in (''.join(S[v] for v in r) for r in br.top24(P, 40)) if c not in b][:15]
-    return br.sencillas(P, 24, x4=arm[1], min_fijo=arm[2], frac=arm[3], arranques=3)["columnas"]
+    return br.sencillas(P, 24, x4=arm[1], r18=arm[1], min_fijo=arm[2], frac=arm[3], arranques=3)["columnas"]
 
 def uno(a):
     k, P, y = a; P = np.array(P); rng = np.random.default_rng(k); r = {}
@@ -48,4 +50,4 @@ if __name__ == "__main__":
               "P14": round(100*float(g[1]), 4), **{f"P>={t}": round(100*float(g[2+j]), 3) for j, t in enumerate((10, 11, 12, 13))}, "fijos_en_todas": round(float(g[6]), 2), "cols>=10": round(float(g[7]), 2), "distintas": round(float(g[8]), 2)}
         v = A[a]; print(a)
         for m in v: print("  %-7s"%m, v[m])
-    json.dump(A, open('datos/fijos_2112.json', 'w'), ensure_ascii=False, indent=1)
+    json.dump(A, open(os.environ.get('SALIDA', 'datos/fijos_2112.json'), 'w'), ensure_ascii=False, indent=1)

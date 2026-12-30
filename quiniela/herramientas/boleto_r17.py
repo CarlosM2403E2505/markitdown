@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
 """R22 (Carlos 21/12/2026): boleto de 24 sencillas, 18 €, SIN reducidas, con los fijos repartidos → `sencillas()`. Es el vigente.
+Carlos 30/12/2026 (R23): R18 y R21 quitadas desde la J33 → `sencillas()` por defecto usa x4=False y r18=False; se conservan como opción para medir.
 `boleto()` y `regla_x4()` (R17: Reducida 1 + 15) quedan solo para rehacer jornadas anteriores a la J32.
 Boleto de 18 € con R17 + R10 + R18 (desde la J30).
 R17 (8/12/2026, autopsia J28): Reducida 1 oficial (4 triples en los 4 partidos de favorito más bajo, código T42 de la norma 21.ª B)
@@ -96,11 +97,12 @@ def top24(P, n=24):
     return C[np.argsort(-np.log(P)[np.arange(14), C].sum(1), kind="stable")[:n]]
 
 
-def sencillas(P, n=24, x4=True, min_fijo=1, frac=0.60, abierto=0.62, nx=4, media=3.0, arranques=6):
+def sencillas(P, n=24, x4=False, min_fijo=1, r18=False, frac=0.60, abierto=0.62, nx=4, media=3.0, arranques=6):
     """R22 (Carlos 21/12/2026): solo sencillas, sin reducida, y fijos repartidos. Devuelve siempre n columnas distintas.
     - R10: ≤ 4 cambios frente a la base; sin R21, X ≤ las esperadas.
-    - R21 (x4): la mitad de las columnas con ≥ nx X.
-    - R18: en los abiertos (< `abierto`) ningún signo en más de `frac` de las columnas. Con muchos abiertos eso no cabe en 4 cambios:
+    - R23 (30/12/2026, vigente): sin R21 ni R18. En los 14 partidos el signo principal falta en ≥ min_fijo columnas: ninguno va igual en las 24.
+    - R21 (x4, quitada): la mitad de las columnas con ≥ nx X.
+    - R18 (r18, quitada): en los abiertos (< `abierto`) ningún signo en más de `frac` de las columnas. Con muchos abiertos eso no cabe en 4 cambios:
       el tope sube lo justo para que basten `media` cambios por columna (11 abiertos → 17 de 24).
     - Fijos (≥ `abierto`): su signo falta en ≥ min_fijo columnas, para que ningún fallo tumbe todas a la vez.
     Método: parte de las más probables y cambia, una a una, la columna que arregla un tope perdiendo menos probabilidad; al final, mejora lo
@@ -112,7 +114,9 @@ def sencillas(P, n=24, x4=True, min_fijo=1, frac=0.60, abierto=0.62, nx=4, media
     lim = int(frac * n)
     if ab: lim = max(lim, math.ceil(n - (media * n - min_fijo * len(fij)) / len(ab)))
     tope = np.full((14, 3), n)
-    for i in ab: tope[i] = lim
+    for i in ab:
+        if r18: tope[i] = lim
+        else: tope[i][base[i]] = n - min_fijo
     for i in fij: tope[i][base[i]] = n - min_fijo
     val = np.ones(len(C), bool) if x4 else X <= xm
     keep = np.zeros(len(C), bool)
@@ -153,7 +157,7 @@ def sencillas(P, n=24, x4=True, min_fijo=1, frac=0.60, abierto=0.62, nx=4, media
     sel = sorted(mejor_sel[1], key=lambda j: -pr[j]); cnt = H[sel].sum(0)
     cols = [''.join(S[v] for v in C[j]) for j in sel]
     mal = [f"partido {i + 1} signo {S[v]}: {cnt[3 * i + v]} de {n} (tope {tope[i][v]})" for i in range(14) for v in range(3) if cnt[3 * i + v] > tope[i][v]]
-    return dict(columnas=cols, base=''.join(S[int(v)] for v in base), x_max=xm, tope=lim, fijos=[i + 1 for i in fij],
+    return dict(columnas=cols, base=''.join(S[int(v)] for v in base), x_max=xm, tope=lim if r18 else n - min_fijo, fijos=[i + 1 for i in fij],
                 abiertos=[i + 1 for i in ab], avisos=mal)
 
 
@@ -180,7 +184,7 @@ def main():
     b = sencillas(P, a.n); cols = b["columnas"]; m = metricas(P, cols)
     m24 = metricas(P, [''.join(S[v] for v in r) for r in top24(P, a.n)])
     print(f"Base {b['base']} · {len(set(cols))} sencillas, {len(cols) * rm.PRECIO:.2f} € · abiertos {b['abiertos']} (tope {b['tope']} de {a.n}) · fijos {b['fijos']}")
-    print("R22:", m, "| más probables sin reglas:", m24); print("Avisos:", b["avisos"] or "ninguno")
+    print("R23:", m, "| más probables sin reglas:", m24); print("Avisos:", b["avisos"] or "ninguno")
     for i, x in enumerate(d["partidos"][:14]):
         print(f"  {i + 1:>2} {x['partido']:34s} P {'/'.join(f'{100 * v:.0f}' for v in P[i])}  " + " ".join(f"{s}:{sum(c[i] == s for c in cols):>2}" for s in S))
     pl = d.get("pleno", {}); pleno = pl.get("marcador_mesa")
@@ -192,7 +196,7 @@ def main():
     print("Pleno:", pleno)
     if a.guardar:
         bo = en_boletos(cols)
-        d["boleto_mesa"] = {"reglas": "herramientas/boleto_r17.py → sencillas (R22 + R10 + R18 + R21; probabilidades de reglas_mesa)",
+        d["boleto_mesa"] = {"reglas": "herramientas/boleto_r17.py → sencillas (R22 + R10, sin R18 ni R21 desde el 30/12 = R23; probabilidades de reglas_mesa)",
                             "probabilidad": f"casas en {sum(1 for x in d['partidos'] if x.get('mercado'))} partidos, mesa en el resto",
                             "formato": f"{len(cols)} sencillas", "apuestas": len(cols), "coste": len(cols) * rm.PRECIO,
                             "columnas": [c for q in bo for c in q], "pleno": pleno, "boletos": bo, **m,

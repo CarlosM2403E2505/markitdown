@@ -1263,6 +1263,14 @@
    "origen": "Mesa J33",
    "aporte": "J33 abierta (9 Primera + 5 Segunda, Pleno Espanyol–Barcelona). PROVISIONAL: 24 sencillas, 18 €, Pleno 0-M (casas 28,6 %). P(14) 0,073 %, P(≥13) 0,87 %, P(≥10) 38,8 %. Cuotas de 4-5 casas y bajas de los 30 equipos leídas el 30/12. Solo el Real Madrid supera el 62 %: 13 de los 14 partidos son abiertos. R19 aplicada a Valladolid. Falta el más/menos de Granada–Almería (R20).",
    "cambia": "Sí"
+  },
+  {
+   "id": "j33-r23-3012",
+   "fecha": "2026-12-30 17:05",
+   "jornada": 33,
+   "origen": "Carlos",
+   "aporte": "Quitadas las dos reglas que bajaban la probabilidad del 14 (4 X en la mitad de las columnas y tope por signo). J33 rehecha: cambian 14 de las 24 sencillas. P(14) 0,073→0,116 %, P(≥13) 0,87→1,11 %, P(≥10) 38,8→34,2 %. Pleno 0-M igual. A cambio, 11 partidos llevan el mismo signo en 23 de las 24 columnas.",
+   "cambia": "Sí"
   }
  ]
 }
