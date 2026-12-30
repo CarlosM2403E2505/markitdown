@@ -8,7 +8,7 @@
    "n_sencillas": 24,
    "etiquetas": "C1 C2 C3 C4 C5 C6 C7 C8 C9 C10 C11 C12 C13 C14 C15 C16 C17 C18 C19 C20 C21 C22 C23 C24",
    "titulo_sencillas": null,
-   "nota": "DEFINITIVO (sáb 26/12, 10:10 pen.)",
+   "nota": "Jornada terminada: todas las columnas, con sus aciertos (registro)",
    "quitadas": "",
    "id": "j32-01",
    "n": 1,
@@ -17,7 +17,7 @@
    "mesa": "45 · 25 · 30",
    "signos_boleto": "",
    "sencillas": "1 1 1 2 1 X X 1 1 1 1 1 1 X 1 1 1 1 1 1 X X 1 1",
-   "resultado": null
+   "resultado": "1"
   },
   {
    "jornada": 32,
@@ -27,7 +27,7 @@
    "n_sencillas": 24,
    "etiquetas": "C1 C2 C3 C4 C5 C6 C7 C8 C9 C10 C11 C12 C13 C14 C15 C16 C17 C18 C19 C20 C21 C22 C23 C24",
    "titulo_sencillas": null,
-   "nota": "DEFINITIVO (sáb 26/12, 10:10 pen.)",
+   "nota": "Jornada terminada: todas las columnas, con sus aciertos (registro)",
    "quitadas": "",
    "id": "j32-02",
    "n": 2,
@@ -36,7 +36,7 @@
    "mesa": "48 · 27 · 25",
    "signos_boleto": "",
    "sencillas": "1 1 1 1 1 X 1 1 1 1 1 1 X 1 X X 1 1 1 1 X 1 1 X",
-   "resultado": null
+   "resultado": "2"
   },
   {
    "jornada": 32,
@@ -46,7 +46,7 @@
    "n_sencillas": 24,
    "etiquetas": "C1 C2 C3 C4 C5 C6 C7 C8 C9 C10 C11 C12 C13 C14 C15 C16 C17 C18 C19 C20 C21 C22 C23 C24",
    "titulo_sencillas": null,
-   "nota": "DEFINITIVO (sáb 26/12, 10:10 pen.)",
+   "nota": "Jornada terminada: todas las columnas, con sus aciertos (registro)",
    "quitadas": "",
    "id": "j32-03",
    "n": 3,
@@ -55,7 +55,7 @@
    "mesa": "31 · 26 · 43",
    "signos_boleto": "",
    "sencillas": "2 2 2 2 X 2 2 2 2 2 2 2 X 2 X 2 2 2 2 2 X X X 2",
-   "resultado": null
+   "resultado": "2"
   },
   {
    "jornada": 32,
@@ -65,7 +65,7 @@
    "n_sencillas": 24,
    "etiquetas": "C1 C2 C3 C4 C5 C6 C7 C8 C9 C10 C11 C12 C13 C14 C15 C16 C17 C18 C19 C20 C21 C22 C23 C24",
    "titulo_sencillas": null,
-   "nota": "DEFINITIVO (sáb 26/12, 10:10 pen.)",
+   "nota": "Jornada terminada: todas las columnas, con sus aciertos (registro)",
    "quitadas": "",
    "id": "j32-04",
    "n": 4,
@@ -74,7 +74,7 @@
    "mesa": "19 · 20 · 61",
    "signos_boleto": "",
    "sencillas": "2 2 2 2 2 X X 2 2 2 2 2 2 2 X 2 2 2 2 2 2 X X X",
-   "resultado": null
+   "resultado": "X"
   },
   {
    "jornada": 32,
@@ -84,7 +84,7 @@
    "n_sencillas": 24,
    "etiquetas": "C1 C2 C3 C4 C5 C6 C7 C8 C9 C10 C11 C12 C13 C14 C15 C16 C17 C18 C19 C20 C21 C22 C23 C24",
    "titulo_sencillas": null,
-   "nota": "DEFINITIVO (sáb 26/12, 10:10 pen.)",
+   "nota": "Jornada terminada: todas las columnas, con sus aciertos (registro)",
    "quitadas": "",
    "id": "j32-05",
    "n": 5,
@@ -93,7 +93,7 @@
    "mesa": "39 · 25 · 37",
    "signos_boleto": "",
    "sencillas": "1 1 1 1 X 1 X 1 1 2 1 1 1 X 1 1 1 2 1 1 1 X 1 1",
-   "resultado": null
+   "resultado": "1"
   },
   {
    "jornada": 32,
@@ -103,7 +103,7 @@
    "n_sencillas": 24,
    "etiquetas": "C1 C2 C3 C4 C5 C6 C7 C8 C9 C10 C11 C12 C13 C14 C15 C16 C17 C18 C19 C20 C21 C22 C23 C24",
    "titulo_sencillas": null,
-   "nota": "DEFINITIVO (sáb 26/12, 10:10 pen.)",
+   "nota": "Jornada terminada: todas las columnas, con sus aciertos (registro)",
    "quitadas": "",
    "id": "j32-06",
    "n": 6,
@@ -112,7 +112,7 @@
    "mesa": "17 · 20 · 63",
    "signos_boleto": "",
    "sencillas": "2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 X 2 2 2 2 2 2 2 2",
-   "resultado": null
+   "resultado": "X"
   },
   {
    "jornada": 32,
@@ -122,7 +122,7 @@
    "n_sencillas": 24,
    "etiquetas": "C1 C2 C3 C4 C5 C6 C7 C8 C9 C10 C11 C12 C13 C14 C15 C16 C17 C18 C19 C20 C21 C22 C23 C24",
    "titulo_sencillas": null,
-   "nota": "DEFINITIVO (sáb 26/12, 10:10 pen.)",
+   "nota": "Jornada terminada: todas las columnas, con sus aciertos (registro)",
    "quitadas": "",
    "id": "j32-07",
    "n": 7,
@@ -131,7 +131,7 @@
    "mesa": "37 · 23 · 41",
    "signos_boleto": "",
    "sencillas": "2 2 2 2 X X 2 X 2 2 2 2 X 2 X X 2 2 2 2 2 2 2 2",
-   "resultado": null
+   "resultado": "2"
   },
   {
    "jornada": 32,
@@ -141,7 +141,7 @@
    "n_sencillas": 24,
    "etiquetas": "C1 C2 C3 C4 C5 C6 C7 C8 C9 C10 C11 C12 C13 C14 C15 C16 C17 C18 C19 C20 C21 C22 C23 C24",
    "titulo_sencillas": null,
-   "nota": "DEFINITIVO (sáb 26/12, 10:10 pen.)",
+   "nota": "Jornada terminada: todas las columnas, con sus aciertos (registro)",
    "quitadas": "",
    "id": "j32-08",
    "n": 8,
@@ -150,7 +150,7 @@
    "mesa": "24 · 20 · 55",
    "signos_boleto": "",
    "sencillas": "2 2 2 2 X 2 2 X 2 2 2 2 2 X 2 X 2 2 2 2 2 2 X X",
-   "resultado": null
+   "resultado": "2"
   },
   {
    "jornada": 32,
@@ -160,7 +160,7 @@
    "n_sencillas": 24,
    "etiquetas": "C1 C2 C3 C4 C5 C6 C7 C8 C9 C10 C11 C12 C13 C14 C15 C16 C17 C18 C19 C20 C21 C22 C23 C24",
    "titulo_sencillas": null,
-   "nota": "DEFINITIVO (sáb 26/12, 10:10 pen.)",
+   "nota": "Jornada terminada: todas las columnas, con sus aciertos (registro)",
    "quitadas": "",
    "id": "j32-09",
    "n": 9,
@@ -169,7 +169,7 @@
    "mesa": "43 · 24 · 33",
    "signos_boleto": "",
    "sencillas": "1 1 1 1 1 1 1 1 1 1 2 1 X 1 1 1 1 1 1 2 X 1 X X",
-   "resultado": null
+   "resultado": "1"
   },
   {
    "jornada": 32,
@@ -179,7 +179,7 @@
    "n_sencillas": 24,
    "etiquetas": "C1 C2 C3 C4 C5 C6 C7 C8 C9 C10 C11 C12 C13 C14 C15 C16 C17 C18 C19 C20 C21 C22 C23 C24",
    "titulo_sencillas": null,
-   "nota": "DEFINITIVO (sáb 26/12, 10:10 pen.)",
+   "nota": "Jornada terminada: todas las columnas, con sus aciertos (registro)",
    "quitadas": "",
    "id": "j32-10",
    "n": 10,
@@ -188,7 +188,7 @@
    "mesa": "74 · 15 · 10",
    "signos_boleto": "",
    "sencillas": "1 1 1 1 1 1 1 X 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
-   "resultado": null
+   "resultado": "X"
   },
   {
    "jornada": 32,
@@ -198,7 +198,7 @@
    "n_sencillas": 24,
    "etiquetas": "C1 C2 C3 C4 C5 C6 C7 C8 C9 C10 C11 C12 C13 C14 C15 C16 C17 C18 C19 C20 C21 C22 C23 C24",
    "titulo_sencillas": null,
-   "nota": "DEFINITIVO (sáb 26/12, 10:10 pen.)",
+   "nota": "Jornada terminada: todas las columnas, con sus aciertos (registro)",
    "quitadas": "",
    "id": "j32-11",
    "n": 11,
@@ -207,7 +207,7 @@
    "mesa": "42 · 23 · 35",
    "signos_boleto": "",
    "sencillas": "1 2 2 2 1 1 1 1 1 1 1 1 1 1 1 1 2 2 2 1 1 1 1 1",
-   "resultado": null
+   "resultado": "1"
   },
   {
    "jornada": 32,
@@ -217,7 +217,7 @@
    "n_sencillas": 24,
    "etiquetas": "C1 C2 C3 C4 C5 C6 C7 C8 C9 C10 C11 C12 C13 C14 C15 C16 C17 C18 C19 C20 C21 C22 C23 C24",
    "titulo_sencillas": null,
-   "nota": "DEFINITIVO (sáb 26/12, 10:10 pen.)",
+   "nota": "Jornada terminada: todas las columnas, con sus aciertos (registro)",
    "quitadas": "",
    "id": "j32-12",
    "n": 12,
@@ -226,7 +226,7 @@
    "mesa": "50 · 24 · 26",
    "signos_boleto": "",
    "sencillas": "2 1 2 2 2 2 2 2 1 1 1 2 2 2 2 2 1 1 2 2 2 2 2 2",
-   "resultado": null
+   "resultado": "2"
   },
   {
    "jornada": 32,
@@ -236,7 +236,7 @@
    "n_sencillas": 24,
    "etiquetas": "C1 C2 C3 C4 C5 C6 C7 C8 C9 C10 C11 C12 C13 C14 C15 C16 C17 C18 C19 C20 C21 C22 C23 C24",
    "titulo_sencillas": null,
-   "nota": "DEFINITIVO (sáb 26/12, 10:10 pen.)",
+   "nota": "Jornada terminada: todas las columnas, con sus aciertos (registro)",
    "quitadas": "",
    "id": "j32-13",
    "n": 13,
@@ -245,7 +245,7 @@
    "mesa": "50 · 22 · 28",
    "signos_boleto": "",
    "sencillas": "1 2 2 2 1 1 X 1 1 1 1 2 1 X 1 1 1 1 1 1 1 1 1 1",
-   "resultado": null
+   "resultado": "2"
   },
   {
    "jornada": 32,
@@ -255,7 +255,7 @@
    "n_sencillas": 24,
    "etiquetas": "C1 C2 C3 C4 C5 C6 C7 C8 C9 C10 C11 C12 C13 C14 C15 C16 C17 C18 C19 C20 C21 C22 C23 C24",
    "titulo_sencillas": null,
-   "nota": "DEFINITIVO (sáb 26/12, 10:10 pen.)",
+   "nota": "Jornada terminada: todas las columnas, con sus aciertos (registro)",
    "quitadas": "",
    "id": "j32-14",
    "n": 14,
@@ -264,7 +264,7 @@
    "mesa": "20 · 21 · 59",
    "signos_boleto": "",
    "sencillas": "2 2 2 2 2 2 2 X 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2",
-   "resultado": null
+   "resultado": "2"
   },
   {
    "jornada": 32,
@@ -274,7 +274,7 @@
    "n_sencillas": 24,
    "etiquetas": "C1 C2 C3 C4 C5 C6 C7 C8 C9 C10 C11 C12 C13 C14 C15 C16 C17 C18 C19 C20 C21 C22 C23 C24",
    "titulo_sencillas": null,
-   "nota": "DEFINITIVO (sáb 26/12, 10:10 pen.)",
+   "nota": "Jornada terminada: todas las columnas, con sus aciertos (registro)",
    "quitadas": "",
    "id": "j32-15",
    "n": 15,
@@ -293,7 +293,7 @@
    "n_sencillas": 24,
    "etiquetas": "C1 C2 C3 C4 C5 C6 C7 C8 C9 C10 C11 C12 C13 C14 C15 C16 C17 C18 C19 C20 C21 C22 C23 C24",
    "titulo_sencillas": null,
-   "nota": "DEFINITIVO (sáb 26/12, 10:10 pen.)",
+   "nota": "Jornada terminada: todas las columnas, con sus aciertos (registro)",
    "quitadas": "",
    "id": "j32-16",
    "n": 16,

@@ -81012,8 +81012,8 @@
    "leido": "2026-12-21 23:35 UTC (curl)",
    "fuente": "oddsportal.com casa 549",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "2-0",
+   "salio": true
   },
   {
    "jornada": 32,
@@ -81027,8 +81027,8 @@
    "leido": "2026-12-21 23:35 UTC (curl)",
    "fuente": "oddsportal.com casa 1133",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "2-0",
+   "salio": true
   },
   {
    "jornada": 32,
@@ -81042,8 +81042,8 @@
    "leido": "2026-12-21 23:35 UTC (curl)",
    "fuente": "oddsportal.com casa 1149",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "2-0",
+   "salio": true
   },
   {
    "jornada": 32,
@@ -81057,8 +81057,8 @@
    "leido": "2026-12-21 23:35 UTC (curl)",
    "fuente": "oddsportal.com casa 1205",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "2-0",
+   "salio": true
   },
   {
    "jornada": 32,
@@ -81072,8 +81072,8 @@
    "leido": "2026-12-26 09:01 UTC (curl)",
    "fuente": "oddsportal.com casa 1133",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "2-0",
+   "salio": true
   },
   {
    "jornada": 32,
@@ -81087,8 +81087,8 @@
    "leido": "2026-12-26 09:01 UTC (curl)",
    "fuente": "oddsportal.com casa 1149",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "2-0",
+   "salio": true
   },
   {
    "jornada": 32,
@@ -81102,8 +81102,8 @@
    "leido": "2026-12-26 09:01 UTC (curl)",
    "fuente": "oddsportal.com casa 1205",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "2-0",
+   "salio": true
   },
   {
    "jornada": 32,
@@ -81117,8 +81117,8 @@
    "leido": "2026-12-26 09:01 UTC (curl)",
    "fuente": "oddsportal.com casa 549",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "2-0",
+   "salio": true
   },
   {
    "jornada": 32,
@@ -81132,8 +81132,8 @@
    "leido": "2026-12-26 09:01 UTC (curl)",
    "fuente": "oddsportal.com casa 851",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "2-0",
+   "salio": true
   },
   {
    "jornada": 32,
@@ -81147,8 +81147,8 @@
    "leido": "2026-12-21 23:35 UTC (curl)",
    "fuente": "oddsportal.com casa 549",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "2-0",
+   "salio": false
   },
   {
    "jornada": 32,
@@ -81162,8 +81162,8 @@
    "leido": "2026-12-21 23:35 UTC (curl)",
    "fuente": "oddsportal.com casa 1133",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "2-0",
+   "salio": false
   },
   {
    "jornada": 32,
@@ -81177,8 +81177,8 @@
    "leido": "2026-12-21 23:35 UTC (curl)",
    "fuente": "oddsportal.com casa 1149",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "2-0",
+   "salio": false
   },
   {
    "jornada": 32,
@@ -81192,8 +81192,8 @@
    "leido": "2026-12-21 23:35 UTC (curl)",
    "fuente": "oddsportal.com casa 1205",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "2-0",
+   "salio": false
   },
   {
    "jornada": 32,
@@ -81207,8 +81207,8 @@
    "leido": "2026-12-26 09:01 UTC (curl)",
    "fuente": "oddsportal.com casa 1133",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "2-0",
+   "salio": false
   },
   {
    "jornada": 32,
@@ -81222,8 +81222,8 @@
    "leido": "2026-12-26 09:01 UTC (curl)",
    "fuente": "oddsportal.com casa 1149",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "2-0",
+   "salio": false
   },
   {
    "jornada": 32,
@@ -81237,8 +81237,8 @@
    "leido": "2026-12-26 09:01 UTC (curl)",
    "fuente": "oddsportal.com casa 1205",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "2-0",
+   "salio": false
   },
   {
    "jornada": 32,
@@ -81252,8 +81252,8 @@
    "leido": "2026-12-26 09:01 UTC (curl)",
    "fuente": "oddsportal.com casa 549",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "2-0",
+   "salio": false
   },
   {
    "jornada": 32,
@@ -81267,8 +81267,8 @@
    "leido": "2026-12-26 09:01 UTC (curl)",
    "fuente": "oddsportal.com casa 851",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "2-0",
+   "salio": false
   },
   {
    "jornada": 32,
@@ -81282,8 +81282,8 @@
    "leido": "2026-12-21 23:35 UTC (curl)",
    "fuente": "oddsportal.com casa 549",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "2-0",
+   "salio": false
   },
   {
    "jornada": 32,
@@ -81297,8 +81297,8 @@
    "leido": "2026-12-21 23:35 UTC (curl)",
    "fuente": "oddsportal.com casa 1133",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "2-0",
+   "salio": false
   },
   {
    "jornada": 32,
@@ -81312,8 +81312,8 @@
    "leido": "2026-12-21 23:35 UTC (curl)",
    "fuente": "oddsportal.com casa 1149",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "2-0",
+   "salio": false
   },
   {
    "jornada": 32,
@@ -81327,8 +81327,8 @@
    "leido": "2026-12-21 23:35 UTC (curl)",
    "fuente": "oddsportal.com casa 1205",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "2-0",
+   "salio": false
   },
   {
    "jornada": 32,
@@ -81342,8 +81342,8 @@
    "leido": "2026-12-26 09:01 UTC (curl)",
    "fuente": "oddsportal.com casa 1133",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "2-0",
+   "salio": false
   },
   {
    "jornada": 32,
@@ -81357,8 +81357,8 @@
    "leido": "2026-12-26 09:01 UTC (curl)",
    "fuente": "oddsportal.com casa 1149",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "2-0",
+   "salio": false
   },
   {
    "jornada": 32,
@@ -81372,8 +81372,8 @@
    "leido": "2026-12-26 09:01 UTC (curl)",
    "fuente": "oddsportal.com casa 1205",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "2-0",
+   "salio": false
   },
   {
    "jornada": 32,
@@ -81387,8 +81387,8 @@
    "leido": "2026-12-26 09:01 UTC (curl)",
    "fuente": "oddsportal.com casa 549",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "2-0",
+   "salio": false
   },
   {
    "jornada": 32,
@@ -81402,8 +81402,8 @@
    "leido": "2026-12-26 09:01 UTC (curl)",
    "fuente": "oddsportal.com casa 851",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "2-0",
+   "salio": false
   },
   {
    "jornada": 32,
@@ -81417,8 +81417,8 @@
    "leido": "2026-12-21 23:35 UTC (curl)",
    "fuente": "oddsportal.com casa 549",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "0-2",
+   "salio": false
   },
   {
    "jornada": 32,
@@ -81432,8 +81432,8 @@
    "leido": "2026-12-21 23:35 UTC (curl)",
    "fuente": "oddsportal.com casa 1133",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "0-2",
+   "salio": false
   },
   {
    "jornada": 32,
@@ -81447,8 +81447,8 @@
    "leido": "2026-12-21 23:35 UTC (curl)",
    "fuente": "oddsportal.com casa 1149",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "0-2",
+   "salio": false
   },
   {
    "jornada": 32,
@@ -81462,8 +81462,8 @@
    "leido": "2026-12-21 23:35 UTC (curl)",
    "fuente": "oddsportal.com casa 1205",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "0-2",
+   "salio": false
   },
   {
    "jornada": 32,
@@ -81477,8 +81477,8 @@
    "leido": "2026-12-26 09:01 UTC (curl)",
    "fuente": "oddsportal.com casa 1133",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "0-2",
+   "salio": false
   },
   {
    "jornada": 32,
@@ -81492,8 +81492,8 @@
    "leido": "2026-12-26 09:01 UTC (curl)",
    "fuente": "oddsportal.com casa 1149",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "0-2",
+   "salio": false
   },
   {
    "jornada": 32,
@@ -81507,8 +81507,8 @@
    "leido": "2026-12-26 09:01 UTC (curl)",
    "fuente": "oddsportal.com casa 1205",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "0-2",
+   "salio": false
   },
   {
    "jornada": 32,
@@ -81522,8 +81522,8 @@
    "leido": "2026-12-26 09:01 UTC (curl)",
    "fuente": "oddsportal.com casa 549",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "0-2",
+   "salio": false
   },
   {
    "jornada": 32,
@@ -81537,8 +81537,8 @@
    "leido": "2026-12-26 09:01 UTC (curl)",
    "fuente": "oddsportal.com casa 851",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "0-2",
+   "salio": false
   },
   {
    "jornada": 32,
@@ -81552,8 +81552,8 @@
    "leido": "2026-12-21 23:35 UTC (curl)",
    "fuente": "oddsportal.com casa 549",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "0-2",
+   "salio": true
   },
   {
    "jornada": 32,
@@ -81567,8 +81567,8 @@
    "leido": "2026-12-21 23:35 UTC (curl)",
    "fuente": "oddsportal.com casa 1133",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "0-2",
+   "salio": true
   },
   {
    "jornada": 32,
@@ -81582,8 +81582,8 @@
    "leido": "2026-12-21 23:35 UTC (curl)",
    "fuente": "oddsportal.com casa 1149",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "0-2",
+   "salio": true
   },
   {
    "jornada": 32,
@@ -81597,8 +81597,8 @@
    "leido": "2026-12-21 23:35 UTC (curl)",
    "fuente": "oddsportal.com casa 1205",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "0-2",
+   "salio": true
   },
   {
    "jornada": 32,
@@ -81612,8 +81612,8 @@
    "leido": "2026-12-26 09:01 UTC (curl)",
    "fuente": "oddsportal.com casa 1133",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "0-2",
+   "salio": true
   },
   {
    "jornada": 32,
@@ -81627,8 +81627,8 @@
    "leido": "2026-12-26 09:01 UTC (curl)",
    "fuente": "oddsportal.com casa 1149",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "0-2",
+   "salio": true
   },
   {
    "jornada": 32,
@@ -81642,8 +81642,8 @@
    "leido": "2026-12-26 09:01 UTC (curl)",
    "fuente": "oddsportal.com casa 1205",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "0-2",
+   "salio": true
   },
   {
    "jornada": 32,
@@ -81657,8 +81657,8 @@
    "leido": "2026-12-26 09:01 UTC (curl)",
    "fuente": "oddsportal.com casa 549",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "0-2",
+   "salio": true
   },
   {
    "jornada": 32,
@@ -81672,8 +81672,8 @@
    "leido": "2026-12-26 09:01 UTC (curl)",
    "fuente": "oddsportal.com casa 851",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "0-2",
+   "salio": true
   },
   {
    "jornada": 32,
@@ -81687,8 +81687,8 @@
    "leido": "2026-12-21 23:35 UTC (curl)",
    "fuente": "oddsportal.com casa 549",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "0-2",
+   "salio": false
   },
   {
    "jornada": 32,
@@ -81702,8 +81702,8 @@
    "leido": "2026-12-21 23:35 UTC (curl)",
    "fuente": "oddsportal.com casa 1133",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "0-2",
+   "salio": false
   },
   {
    "jornada": 32,
@@ -81717,8 +81717,8 @@
    "leido": "2026-12-21 23:35 UTC (curl)",
    "fuente": "oddsportal.com casa 1149",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "0-2",
+   "salio": false
   },
   {
    "jornada": 32,
@@ -81732,8 +81732,8 @@
    "leido": "2026-12-21 23:35 UTC (curl)",
    "fuente": "oddsportal.com casa 1205",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "0-2",
+   "salio": false
   },
   {
    "jornada": 32,
@@ -81747,8 +81747,8 @@
    "leido": "2026-12-26 09:01 UTC (curl)",
    "fuente": "oddsportal.com casa 1133",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "0-2",
+   "salio": false
   },
   {
    "jornada": 32,
@@ -81762,8 +81762,8 @@
    "leido": "2026-12-26 09:01 UTC (curl)",
    "fuente": "oddsportal.com casa 1149",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "0-2",
+   "salio": false
   },
   {
    "jornada": 32,
@@ -81777,8 +81777,8 @@
    "leido": "2026-12-26 09:01 UTC (curl)",
    "fuente": "oddsportal.com casa 1205",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "0-2",
+   "salio": false
   },
   {
    "jornada": 32,
@@ -81792,8 +81792,8 @@
    "leido": "2026-12-26 09:01 UTC (curl)",
    "fuente": "oddsportal.com casa 549",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "0-2",
+   "salio": false
   },
   {
    "jornada": 32,
@@ -81807,8 +81807,8 @@
    "leido": "2026-12-26 09:01 UTC (curl)",
    "fuente": "oddsportal.com casa 851",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "0-2",
+   "salio": false
   },
   {
    "jornada": 32,
@@ -81822,8 +81822,8 @@
    "leido": "2026-12-21 23:35 UTC (curl)",
    "fuente": "oddsportal.com casa 549",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "0-4",
+   "salio": false
   },
   {
    "jornada": 32,
@@ -81837,8 +81837,8 @@
    "leido": "2026-12-21 23:35 UTC (curl)",
    "fuente": "oddsportal.com casa 1133",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "0-4",
+   "salio": false
   },
   {
    "jornada": 32,
@@ -81852,8 +81852,8 @@
    "leido": "2026-12-21 23:35 UTC (curl)",
    "fuente": "oddsportal.com casa 1149",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "0-4",
+   "salio": false
   },
   {
    "jornada": 32,
@@ -81867,8 +81867,8 @@
    "leido": "2026-12-21 23:35 UTC (curl)",
    "fuente": "oddsportal.com casa 1205",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "0-4",
+   "salio": false
   },
   {
    "jornada": 32,
@@ -81882,8 +81882,8 @@
    "leido": "2026-12-26 09:01 UTC (curl)",
    "fuente": "oddsportal.com casa 1133",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "0-4",
+   "salio": false
   },
   {
    "jornada": 32,
@@ -81897,8 +81897,8 @@
    "leido": "2026-12-26 09:01 UTC (curl)",
    "fuente": "oddsportal.com casa 1149",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "0-4",
+   "salio": false
   },
   {
    "jornada": 32,
@@ -81912,8 +81912,8 @@
    "leido": "2026-12-26 09:01 UTC (curl)",
    "fuente": "oddsportal.com casa 1205",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "0-4",
+   "salio": false
   },
   {
    "jornada": 32,
@@ -81927,8 +81927,8 @@
    "leido": "2026-12-26 09:01 UTC (curl)",
    "fuente": "oddsportal.com casa 549",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "0-4",
+   "salio": false
   },
   {
    "jornada": 32,
@@ -81942,8 +81942,8 @@
    "leido": "2026-12-26 09:01 UTC (curl)",
    "fuente": "oddsportal.com casa 851",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "0-4",
+   "salio": false
   },
   {
    "jornada": 32,
@@ -81957,8 +81957,8 @@
    "leido": "2026-12-21 23:35 UTC (curl)",
    "fuente": "oddsportal.com casa 549",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "0-4",
+   "salio": true
   },
   {
    "jornada": 32,
@@ -81972,8 +81972,8 @@
    "leido": "2026-12-21 23:35 UTC (curl)",
    "fuente": "oddsportal.com casa 1133",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "0-4",
+   "salio": true
   },
   {
    "jornada": 32,
@@ -81987,8 +81987,8 @@
    "leido": "2026-12-21 23:35 UTC (curl)",
    "fuente": "oddsportal.com casa 1149",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "0-4",
+   "salio": true
   },
   {
    "jornada": 32,
@@ -82002,8 +82002,8 @@
    "leido": "2026-12-21 23:35 UTC (curl)",
    "fuente": "oddsportal.com casa 1205",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "0-4",
+   "salio": true
   },
   {
    "jornada": 32,
@@ -82017,8 +82017,8 @@
    "leido": "2026-12-26 09:01 UTC (curl)",
    "fuente": "oddsportal.com casa 1133",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "0-4",
+   "salio": true
   },
   {
    "jornada": 32,
@@ -82032,8 +82032,8 @@
    "leido": "2026-12-26 09:01 UTC (curl)",
    "fuente": "oddsportal.com casa 1149",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "0-4",
+   "salio": true
   },
   {
    "jornada": 32,
@@ -82047,8 +82047,8 @@
    "leido": "2026-12-26 09:01 UTC (curl)",
    "fuente": "oddsportal.com casa 1205",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "0-4",
+   "salio": true
   },
   {
    "jornada": 32,
@@ -82062,8 +82062,8 @@
    "leido": "2026-12-26 09:01 UTC (curl)",
    "fuente": "oddsportal.com casa 549",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "0-4",
+   "salio": true
   },
   {
    "jornada": 32,
@@ -82077,8 +82077,8 @@
    "leido": "2026-12-26 09:01 UTC (curl)",
    "fuente": "oddsportal.com casa 851",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "0-4",
+   "salio": true
   },
   {
    "jornada": 32,
@@ -82092,8 +82092,8 @@
    "leido": "2026-12-21 23:35 UTC (curl)",
    "fuente": "oddsportal.com casa 549",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "0-4",
+   "salio": false
   },
   {
    "jornada": 32,
@@ -82107,8 +82107,8 @@
    "leido": "2026-12-21 23:35 UTC (curl)",
    "fuente": "oddsportal.com casa 1133",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "0-4",
+   "salio": false
   },
   {
    "jornada": 32,
@@ -82122,8 +82122,8 @@
    "leido": "2026-12-21 23:35 UTC (curl)",
    "fuente": "oddsportal.com casa 1149",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "0-4",
+   "salio": false
   },
   {
    "jornada": 32,
@@ -82137,8 +82137,8 @@
    "leido": "2026-12-21 23:35 UTC (curl)",
    "fuente": "oddsportal.com casa 1205",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "0-4",
+   "salio": false
   },
   {
    "jornada": 32,
@@ -82152,8 +82152,8 @@
    "leido": "2026-12-26 09:01 UTC (curl)",
    "fuente": "oddsportal.com casa 1133",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "0-4",
+   "salio": false
   },
   {
    "jornada": 32,
@@ -82167,8 +82167,8 @@
    "leido": "2026-12-26 09:01 UTC (curl)",
    "fuente": "oddsportal.com casa 1149",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "0-4",
+   "salio": false
   },
   {
    "jornada": 32,
@@ -82182,8 +82182,8 @@
    "leido": "2026-12-26 09:01 UTC (curl)",
    "fuente": "oddsportal.com casa 1205",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "0-4",
+   "salio": false
   },
   {
    "jornada": 32,
@@ -82197,8 +82197,8 @@
    "leido": "2026-12-26 09:01 UTC (curl)",
    "fuente": "oddsportal.com casa 549",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "0-4",
+   "salio": false
   },
   {
    "jornada": 32,
@@ -82212,8 +82212,8 @@
    "leido": "2026-12-26 09:01 UTC (curl)",
    "fuente": "oddsportal.com casa 851",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "0-4",
+   "salio": false
   },
   {
    "jornada": 32,
@@ -82227,8 +82227,8 @@
    "leido": "2026-12-21 23:35 UTC (curl)",
    "fuente": "oddsportal.com casa 549",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "0-0",
+   "salio": false
   },
   {
    "jornada": 32,
@@ -82242,8 +82242,8 @@
    "leido": "2026-12-21 23:35 UTC (curl)",
    "fuente": "oddsportal.com casa 1133",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "0-0",
+   "salio": false
   },
   {
    "jornada": 32,
@@ -82257,8 +82257,8 @@
    "leido": "2026-12-21 23:35 UTC (curl)",
    "fuente": "oddsportal.com casa 1149",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "0-0",
+   "salio": false
   },
   {
    "jornada": 32,
@@ -82272,8 +82272,8 @@
    "leido": "2026-12-21 23:35 UTC (curl)",
    "fuente": "oddsportal.com casa 1205",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "0-0",
+   "salio": false
   },
   {
    "jornada": 32,
@@ -82287,8 +82287,8 @@
    "leido": "2026-12-26 09:01 UTC (curl)",
    "fuente": "oddsportal.com casa 1133",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "0-0",
+   "salio": false
   },
   {
    "jornada": 32,
@@ -82302,8 +82302,8 @@
    "leido": "2026-12-26 09:01 UTC (curl)",
    "fuente": "oddsportal.com casa 1149",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "0-0",
+   "salio": false
   },
   {
    "jornada": 32,
@@ -82317,8 +82317,8 @@
    "leido": "2026-12-26 09:01 UTC (curl)",
    "fuente": "oddsportal.com casa 1205",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "0-0",
+   "salio": false
   },
   {
    "jornada": 32,
@@ -82332,8 +82332,8 @@
    "leido": "2026-12-26 09:01 UTC (curl)",
    "fuente": "oddsportal.com casa 549",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "0-0",
+   "salio": false
   },
   {
    "jornada": 32,
@@ -82347,8 +82347,8 @@
    "leido": "2026-12-26 09:01 UTC (curl)",
    "fuente": "oddsportal.com casa 851",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "0-0",
+   "salio": false
   },
   {
    "jornada": 32,
@@ -82362,8 +82362,8 @@
    "leido": "2026-12-21 23:35 UTC (curl)",
    "fuente": "oddsportal.com casa 549",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "0-0",
+   "salio": false
   },
   {
    "jornada": 32,
@@ -82377,8 +82377,8 @@
    "leido": "2026-12-21 23:35 UTC (curl)",
    "fuente": "oddsportal.com casa 1133",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "0-0",
+   "salio": false
   },
   {
    "jornada": 32,
@@ -82392,8 +82392,8 @@
    "leido": "2026-12-21 23:35 UTC (curl)",
    "fuente": "oddsportal.com casa 1149",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "0-0",
+   "salio": false
   },
   {
    "jornada": 32,
@@ -82407,8 +82407,8 @@
    "leido": "2026-12-21 23:35 UTC (curl)",
    "fuente": "oddsportal.com casa 1205",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "0-0",
+   "salio": false
   },
   {
    "jornada": 32,
@@ -82422,8 +82422,8 @@
    "leido": "2026-12-26 09:01 UTC (curl)",
    "fuente": "oddsportal.com casa 1133",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "0-0",
+   "salio": false
   },
   {
    "jornada": 32,
@@ -82437,8 +82437,8 @@
    "leido": "2026-12-26 09:01 UTC (curl)",
    "fuente": "oddsportal.com casa 1149",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "0-0",
+   "salio": false
   },
   {
    "jornada": 32,
@@ -82452,8 +82452,8 @@
    "leido": "2026-12-26 09:01 UTC (curl)",
    "fuente": "oddsportal.com casa 1205",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "0-0",
+   "salio": false
   },
   {
    "jornada": 32,
@@ -82467,8 +82467,8 @@
    "leido": "2026-12-26 09:01 UTC (curl)",
    "fuente": "oddsportal.com casa 549",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "0-0",
+   "salio": false
   },
   {
    "jornada": 32,
@@ -82482,8 +82482,8 @@
    "leido": "2026-12-26 09:01 UTC (curl)",
    "fuente": "oddsportal.com casa 851",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "0-0",
+   "salio": false
   },
   {
    "jornada": 32,
@@ -82497,8 +82497,8 @@
    "leido": "2026-12-21 23:35 UTC (curl)",
    "fuente": "oddsportal.com casa 549",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "0-0",
+   "salio": true
   },
   {
    "jornada": 32,
@@ -82512,8 +82512,8 @@
    "leido": "2026-12-21 23:35 UTC (curl)",
    "fuente": "oddsportal.com casa 1133",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "0-0",
+   "salio": true
   },
   {
    "jornada": 32,
@@ -82527,8 +82527,8 @@
    "leido": "2026-12-21 23:35 UTC (curl)",
    "fuente": "oddsportal.com casa 1149",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "0-0",
+   "salio": true
   },
   {
    "jornada": 32,
@@ -82542,8 +82542,8 @@
    "leido": "2026-12-21 23:35 UTC (curl)",
    "fuente": "oddsportal.com casa 1205",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "0-0",
+   "salio": true
   },
   {
    "jornada": 32,
@@ -82557,8 +82557,8 @@
    "leido": "2026-12-26 09:01 UTC (curl)",
    "fuente": "oddsportal.com casa 1133",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "0-0",
+   "salio": true
   },
   {
    "jornada": 32,
@@ -82572,8 +82572,8 @@
    "leido": "2026-12-26 09:01 UTC (curl)",
    "fuente": "oddsportal.com casa 1149",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "0-0",
+   "salio": true
   },
   {
    "jornada": 32,
@@ -82587,8 +82587,8 @@
    "leido": "2026-12-26 09:01 UTC (curl)",
    "fuente": "oddsportal.com casa 1205",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "0-0",
+   "salio": true
   },
   {
    "jornada": 32,
@@ -82602,8 +82602,8 @@
    "leido": "2026-12-26 09:01 UTC (curl)",
    "fuente": "oddsportal.com casa 549",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "0-0",
+   "salio": true
   },
   {
    "jornada": 32,
@@ -82617,8 +82617,8 @@
    "leido": "2026-12-26 09:01 UTC (curl)",
    "fuente": "oddsportal.com casa 851",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "0-0",
+   "salio": true
   },
   {
    "jornada": 32,
@@ -82632,8 +82632,8 @@
    "leido": "2026-12-21 23:35 UTC (curl)",
    "fuente": "oddsportal.com casa 549",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "1-0",
+   "salio": true
   },
   {
    "jornada": 32,
@@ -82647,8 +82647,8 @@
    "leido": "2026-12-21 23:35 UTC (curl)",
    "fuente": "oddsportal.com casa 1133",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "1-0",
+   "salio": true
   },
   {
    "jornada": 32,
@@ -82662,8 +82662,8 @@
    "leido": "2026-12-21 23:35 UTC (curl)",
    "fuente": "oddsportal.com casa 1149",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "1-0",
+   "salio": true
   },
   {
    "jornada": 32,
@@ -82677,8 +82677,8 @@
    "leido": "2026-12-21 23:35 UTC (curl)",
    "fuente": "oddsportal.com casa 1205",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "1-0",
+   "salio": true
   },
   {
    "jornada": 32,
@@ -82692,8 +82692,8 @@
    "leido": "2026-12-26 09:01 UTC (curl)",
    "fuente": "oddsportal.com casa 1133",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "1-0",
+   "salio": true
   },
   {
    "jornada": 32,
@@ -82707,8 +82707,8 @@
    "leido": "2026-12-26 09:01 UTC (curl)",
    "fuente": "oddsportal.com casa 1149",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "1-0",
+   "salio": true
   },
   {
    "jornada": 32,
@@ -82722,8 +82722,8 @@
    "leido": "2026-12-26 09:01 UTC (curl)",
    "fuente": "oddsportal.com casa 1205",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "1-0",
+   "salio": true
   },
   {
    "jornada": 32,
@@ -82737,8 +82737,8 @@
    "leido": "2026-12-26 09:01 UTC (curl)",
    "fuente": "oddsportal.com casa 549",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "1-0",
+   "salio": true
   },
   {
    "jornada": 32,
@@ -82752,8 +82752,8 @@
    "leido": "2026-12-26 09:01 UTC (curl)",
    "fuente": "oddsportal.com casa 851",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "1-0",
+   "salio": true
   },
   {
    "jornada": 32,
@@ -82767,8 +82767,8 @@
    "leido": "2026-12-21 23:35 UTC (curl)",
    "fuente": "oddsportal.com casa 549",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "1-0",
+   "salio": false
   },
   {
    "jornada": 32,
@@ -82782,8 +82782,8 @@
    "leido": "2026-12-21 23:35 UTC (curl)",
    "fuente": "oddsportal.com casa 1133",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "1-0",
+   "salio": false
   },
   {
    "jornada": 32,
@@ -82797,8 +82797,8 @@
    "leido": "2026-12-21 23:35 UTC (curl)",
    "fuente": "oddsportal.com casa 1149",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "1-0",
+   "salio": false
   },
   {
    "jornada": 32,
@@ -82812,8 +82812,8 @@
    "leido": "2026-12-21 23:35 UTC (curl)",
    "fuente": "oddsportal.com casa 1205",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "1-0",
+   "salio": false
   },
   {
    "jornada": 32,
@@ -82827,8 +82827,8 @@
    "leido": "2026-12-26 09:01 UTC (curl)",
    "fuente": "oddsportal.com casa 1133",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "1-0",
+   "salio": false
   },
   {
    "jornada": 32,
@@ -82842,8 +82842,8 @@
    "leido": "2026-12-26 09:01 UTC (curl)",
    "fuente": "oddsportal.com casa 1149",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "1-0",
+   "salio": false
   },
   {
    "jornada": 32,
@@ -82857,8 +82857,8 @@
    "leido": "2026-12-26 09:01 UTC (curl)",
    "fuente": "oddsportal.com casa 1205",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "1-0",
+   "salio": false
   },
   {
    "jornada": 32,
@@ -82872,8 +82872,8 @@
    "leido": "2026-12-26 09:01 UTC (curl)",
    "fuente": "oddsportal.com casa 549",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "1-0",
+   "salio": false
   },
   {
    "jornada": 32,
@@ -82887,8 +82887,8 @@
    "leido": "2026-12-26 09:01 UTC (curl)",
    "fuente": "oddsportal.com casa 851",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "1-0",
+   "salio": false
   },
   {
    "jornada": 32,
@@ -82902,8 +82902,8 @@
    "leido": "2026-12-21 23:35 UTC (curl)",
    "fuente": "oddsportal.com casa 549",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "1-0",
+   "salio": false
   },
   {
    "jornada": 32,
@@ -82917,8 +82917,8 @@
    "leido": "2026-12-21 23:35 UTC (curl)",
    "fuente": "oddsportal.com casa 1133",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "1-0",
+   "salio": false
   },
   {
    "jornada": 32,
@@ -82932,8 +82932,8 @@
    "leido": "2026-12-21 23:35 UTC (curl)",
    "fuente": "oddsportal.com casa 1149",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "1-0",
+   "salio": false
   },
   {
    "jornada": 32,
@@ -82947,8 +82947,8 @@
    "leido": "2026-12-21 23:35 UTC (curl)",
    "fuente": "oddsportal.com casa 1205",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "1-0",
+   "salio": false
   },
   {
    "jornada": 32,
@@ -82962,8 +82962,8 @@
    "leido": "2026-12-26 09:01 UTC (curl)",
    "fuente": "oddsportal.com casa 1133",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "1-0",
+   "salio": false
   },
   {
    "jornada": 32,
@@ -82977,8 +82977,8 @@
    "leido": "2026-12-26 09:01 UTC (curl)",
    "fuente": "oddsportal.com casa 1149",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "1-0",
+   "salio": false
   },
   {
    "jornada": 32,
@@ -82992,8 +82992,8 @@
    "leido": "2026-12-26 09:01 UTC (curl)",
    "fuente": "oddsportal.com casa 1205",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "1-0",
+   "salio": false
   },
   {
    "jornada": 32,
@@ -83007,8 +83007,8 @@
    "leido": "2026-12-26 09:01 UTC (curl)",
    "fuente": "oddsportal.com casa 549",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "1-0",
+   "salio": false
   },
   {
    "jornada": 32,
@@ -83022,8 +83022,8 @@
    "leido": "2026-12-26 09:01 UTC (curl)",
    "fuente": "oddsportal.com casa 851",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "1-0",
+   "salio": false
   },
   {
    "jornada": 32,
@@ -83037,8 +83037,8 @@
    "leido": "2026-12-21 23:35 UTC (curl)",
    "fuente": "oddsportal.com casa 549",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "1-1",
+   "salio": false
   },
   {
    "jornada": 32,
@@ -83052,8 +83052,8 @@
    "leido": "2026-12-21 23:35 UTC (curl)",
    "fuente": "oddsportal.com casa 1133",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "1-1",
+   "salio": false
   },
   {
    "jornada": 32,
@@ -83067,8 +83067,8 @@
    "leido": "2026-12-21 23:35 UTC (curl)",
    "fuente": "oddsportal.com casa 1149",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "1-1",
+   "salio": false
   },
   {
    "jornada": 32,
@@ -83082,8 +83082,8 @@
    "leido": "2026-12-21 23:35 UTC (curl)",
    "fuente": "oddsportal.com casa 1205",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "1-1",
+   "salio": false
   },
   {
    "jornada": 32,
@@ -83097,8 +83097,8 @@
    "leido": "2026-12-26 09:01 UTC (curl)",
    "fuente": "oddsportal.com casa 1133",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "1-1",
+   "salio": false
   },
   {
    "jornada": 32,
@@ -83112,8 +83112,8 @@
    "leido": "2026-12-26 09:01 UTC (curl)",
    "fuente": "oddsportal.com casa 1149",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "1-1",
+   "salio": false
   },
   {
    "jornada": 32,
@@ -83127,8 +83127,8 @@
    "leido": "2026-12-26 09:01 UTC (curl)",
    "fuente": "oddsportal.com casa 1205",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "1-1",
+   "salio": false
   },
   {
    "jornada": 32,
@@ -83142,8 +83142,8 @@
    "leido": "2026-12-26 09:01 UTC (curl)",
    "fuente": "oddsportal.com casa 549",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "1-1",
+   "salio": false
   },
   {
    "jornada": 32,
@@ -83157,8 +83157,8 @@
    "leido": "2026-12-26 09:01 UTC (curl)",
    "fuente": "oddsportal.com casa 851",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "1-1",
+   "salio": false
   },
   {
    "jornada": 32,
@@ -83172,8 +83172,8 @@
    "leido": "2026-12-21 23:35 UTC (curl)",
    "fuente": "oddsportal.com casa 549",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "1-1",
+   "salio": false
   },
   {
    "jornada": 32,
@@ -83187,8 +83187,8 @@
    "leido": "2026-12-21 23:35 UTC (curl)",
    "fuente": "oddsportal.com casa 1133",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "1-1",
+   "salio": false
   },
   {
    "jornada": 32,
@@ -83202,8 +83202,8 @@
    "leido": "2026-12-21 23:35 UTC (curl)",
    "fuente": "oddsportal.com casa 1149",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "1-1",
+   "salio": false
   },
   {
    "jornada": 32,
@@ -83217,8 +83217,8 @@
    "leido": "2026-12-21 23:35 UTC (curl)",
    "fuente": "oddsportal.com casa 1205",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "1-1",
+   "salio": false
   },
   {
    "jornada": 32,
@@ -83232,8 +83232,8 @@
    "leido": "2026-12-26 09:01 UTC (curl)",
    "fuente": "oddsportal.com casa 1133",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "1-1",
+   "salio": false
   },
   {
    "jornada": 32,
@@ -83247,8 +83247,8 @@
    "leido": "2026-12-26 09:01 UTC (curl)",
    "fuente": "oddsportal.com casa 1149",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "1-1",
+   "salio": false
   },
   {
    "jornada": 32,
@@ -83262,8 +83262,8 @@
    "leido": "2026-12-26 09:01 UTC (curl)",
    "fuente": "oddsportal.com casa 1205",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "1-1",
+   "salio": false
   },
   {
    "jornada": 32,
@@ -83277,8 +83277,8 @@
    "leido": "2026-12-26 09:01 UTC (curl)",
    "fuente": "oddsportal.com casa 549",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "1-1",
+   "salio": false
   },
   {
    "jornada": 32,
@@ -83292,8 +83292,8 @@
    "leido": "2026-12-26 09:01 UTC (curl)",
    "fuente": "oddsportal.com casa 851",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "1-1",
+   "salio": false
   },
   {
    "jornada": 32,
@@ -83307,8 +83307,8 @@
    "leido": "2026-12-21 23:35 UTC (curl)",
    "fuente": "oddsportal.com casa 549",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "1-1",
+   "salio": true
   },
   {
    "jornada": 32,
@@ -83322,8 +83322,8 @@
    "leido": "2026-12-21 23:35 UTC (curl)",
    "fuente": "oddsportal.com casa 1133",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "1-1",
+   "salio": true
   },
   {
    "jornada": 32,
@@ -83337,8 +83337,8 @@
    "leido": "2026-12-21 23:35 UTC (curl)",
    "fuente": "oddsportal.com casa 1149",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "1-1",
+   "salio": true
   },
   {
    "jornada": 32,
@@ -83352,8 +83352,8 @@
    "leido": "2026-12-21 23:35 UTC (curl)",
    "fuente": "oddsportal.com casa 1205",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "1-1",
+   "salio": true
   },
   {
    "jornada": 32,
@@ -83367,8 +83367,8 @@
    "leido": "2026-12-26 09:01 UTC (curl)",
    "fuente": "oddsportal.com casa 1133",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "1-1",
+   "salio": true
   },
   {
    "jornada": 32,
@@ -83382,8 +83382,8 @@
    "leido": "2026-12-26 09:01 UTC (curl)",
    "fuente": "oddsportal.com casa 1149",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "1-1",
+   "salio": true
   },
   {
    "jornada": 32,
@@ -83397,8 +83397,8 @@
    "leido": "2026-12-26 09:01 UTC (curl)",
    "fuente": "oddsportal.com casa 1205",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "1-1",
+   "salio": true
   },
   {
    "jornada": 32,
@@ -83412,8 +83412,8 @@
    "leido": "2026-12-26 09:01 UTC (curl)",
    "fuente": "oddsportal.com casa 549",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "1-1",
+   "salio": true
   },
   {
    "jornada": 32,
@@ -83427,8 +83427,8 @@
    "leido": "2026-12-26 09:01 UTC (curl)",
    "fuente": "oddsportal.com casa 851",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "1-1",
+   "salio": true
   },
   {
    "jornada": 32,
@@ -83442,8 +83442,8 @@
    "leido": "2026-12-21 23:35 UTC (curl)",
    "fuente": "oddsportal.com casa 549",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "1-2",
+   "salio": false
   },
   {
    "jornada": 32,
@@ -83457,8 +83457,8 @@
    "leido": "2026-12-21 23:35 UTC (curl)",
    "fuente": "oddsportal.com casa 1133",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "1-2",
+   "salio": false
   },
   {
    "jornada": 32,
@@ -83472,8 +83472,8 @@
    "leido": "2026-12-21 23:35 UTC (curl)",
    "fuente": "oddsportal.com casa 1149",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "1-2",
+   "salio": false
   },
   {
    "jornada": 32,
@@ -83487,8 +83487,8 @@
    "leido": "2026-12-21 23:35 UTC (curl)",
    "fuente": "oddsportal.com casa 1205",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "1-2",
+   "salio": false
   },
   {
    "jornada": 32,
@@ -83502,8 +83502,8 @@
    "leido": "2026-12-26 09:01 UTC (curl)",
    "fuente": "oddsportal.com casa 1133",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "1-2",
+   "salio": false
   },
   {
    "jornada": 32,
@@ -83517,8 +83517,8 @@
    "leido": "2026-12-26 09:01 UTC (curl)",
    "fuente": "oddsportal.com casa 1149",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "1-2",
+   "salio": false
   },
   {
    "jornada": 32,
@@ -83532,8 +83532,8 @@
    "leido": "2026-12-26 09:01 UTC (curl)",
    "fuente": "oddsportal.com casa 1205",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "1-2",
+   "salio": false
   },
   {
    "jornada": 32,
@@ -83547,8 +83547,8 @@
    "leido": "2026-12-26 09:01 UTC (curl)",
    "fuente": "oddsportal.com casa 549",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "1-2",
+   "salio": false
   },
   {
    "jornada": 32,
@@ -83562,8 +83562,8 @@
    "leido": "2026-12-26 09:01 UTC (curl)",
    "fuente": "oddsportal.com casa 851",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "1-2",
+   "salio": false
   },
   {
    "jornada": 32,
@@ -83577,8 +83577,8 @@
    "leido": "2026-12-21 23:35 UTC (curl)",
    "fuente": "oddsportal.com casa 549",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "1-2",
+   "salio": true
   },
   {
    "jornada": 32,
@@ -83592,8 +83592,8 @@
    "leido": "2026-12-21 23:35 UTC (curl)",
    "fuente": "oddsportal.com casa 1133",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "1-2",
+   "salio": true
   },
   {
    "jornada": 32,
@@ -83607,8 +83607,8 @@
    "leido": "2026-12-21 23:35 UTC (curl)",
    "fuente": "oddsportal.com casa 1149",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "1-2",
+   "salio": true
   },
   {
    "jornada": 32,
@@ -83622,8 +83622,8 @@
    "leido": "2026-12-21 23:35 UTC (curl)",
    "fuente": "oddsportal.com casa 1205",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "1-2",
+   "salio": true
   },
   {
    "jornada": 32,
@@ -83637,8 +83637,8 @@
    "leido": "2026-12-26 09:01 UTC (curl)",
    "fuente": "oddsportal.com casa 1133",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "1-2",
+   "salio": true
   },
   {
    "jornada": 32,
@@ -83652,8 +83652,8 @@
    "leido": "2026-12-26 09:01 UTC (curl)",
    "fuente": "oddsportal.com casa 1149",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "1-2",
+   "salio": true
   },
   {
    "jornada": 32,
@@ -83667,8 +83667,8 @@
    "leido": "2026-12-26 09:01 UTC (curl)",
    "fuente": "oddsportal.com casa 1205",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "1-2",
+   "salio": true
   },
   {
    "jornada": 32,
@@ -83682,8 +83682,8 @@
    "leido": "2026-12-26 09:01 UTC (curl)",
    "fuente": "oddsportal.com casa 549",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "1-2",
+   "salio": true
   },
   {
    "jornada": 32,
@@ -83697,8 +83697,8 @@
    "leido": "2026-12-26 09:01 UTC (curl)",
    "fuente": "oddsportal.com casa 851",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "1-2",
+   "salio": true
   },
   {
    "jornada": 32,
@@ -83712,8 +83712,8 @@
    "leido": "2026-12-21 23:35 UTC (curl)",
    "fuente": "oddsportal.com casa 549",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "1-2",
+   "salio": false
   },
   {
    "jornada": 32,
@@ -83727,8 +83727,8 @@
    "leido": "2026-12-21 23:35 UTC (curl)",
    "fuente": "oddsportal.com casa 1133",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "1-2",
+   "salio": false
   },
   {
    "jornada": 32,
@@ -83742,8 +83742,8 @@
    "leido": "2026-12-21 23:35 UTC (curl)",
    "fuente": "oddsportal.com casa 1149",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "1-2",
+   "salio": false
   },
   {
    "jornada": 32,
@@ -83757,8 +83757,8 @@
    "leido": "2026-12-21 23:35 UTC (curl)",
    "fuente": "oddsportal.com casa 1205",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "1-2",
+   "salio": false
   },
   {
    "jornada": 32,
@@ -83772,8 +83772,8 @@
    "leido": "2026-12-26 09:01 UTC (curl)",
    "fuente": "oddsportal.com casa 1133",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "1-2",
+   "salio": false
   },
   {
    "jornada": 32,
@@ -83787,8 +83787,8 @@
    "leido": "2026-12-26 09:01 UTC (curl)",
    "fuente": "oddsportal.com casa 1149",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "1-2",
+   "salio": false
   },
   {
    "jornada": 32,
@@ -83802,8 +83802,8 @@
    "leido": "2026-12-26 09:01 UTC (curl)",
    "fuente": "oddsportal.com casa 1205",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "1-2",
+   "salio": false
   },
   {
    "jornada": 32,
@@ -83817,8 +83817,8 @@
    "leido": "2026-12-26 09:01 UTC (curl)",
    "fuente": "oddsportal.com casa 549",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "1-2",
+   "salio": false
   },
   {
    "jornada": 32,
@@ -83832,8 +83832,8 @@
    "leido": "2026-12-26 09:01 UTC (curl)",
    "fuente": "oddsportal.com casa 851",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "1-2",
+   "salio": false
   },
   {
    "jornada": 32,
@@ -83847,8 +83847,8 @@
    "leido": "2026-12-21 23:35 UTC (curl)",
    "fuente": "oddsportal.com casa 549",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "1-3",
+   "salio": false
   },
   {
    "jornada": 32,
@@ -83862,8 +83862,8 @@
    "leido": "2026-12-21 23:35 UTC (curl)",
    "fuente": "oddsportal.com casa 1133",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "1-3",
+   "salio": false
   },
   {
    "jornada": 32,
@@ -83877,8 +83877,8 @@
    "leido": "2026-12-21 23:35 UTC (curl)",
    "fuente": "oddsportal.com casa 1149",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "1-3",
+   "salio": false
   },
   {
    "jornada": 32,
@@ -83892,8 +83892,8 @@
    "leido": "2026-12-21 23:35 UTC (curl)",
    "fuente": "oddsportal.com casa 1205",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "1-3",
+   "salio": false
   },
   {
    "jornada": 32,
@@ -83907,8 +83907,8 @@
    "leido": "2026-12-26 09:01 UTC (curl)",
    "fuente": "oddsportal.com casa 1133",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "1-3",
+   "salio": false
   },
   {
    "jornada": 32,
@@ -83922,8 +83922,8 @@
    "leido": "2026-12-26 09:01 UTC (curl)",
    "fuente": "oddsportal.com casa 1149",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "1-3",
+   "salio": false
   },
   {
    "jornada": 32,
@@ -83937,8 +83937,8 @@
    "leido": "2026-12-26 09:01 UTC (curl)",
    "fuente": "oddsportal.com casa 1205",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "1-3",
+   "salio": false
   },
   {
    "jornada": 32,
@@ -83952,8 +83952,8 @@
    "leido": "2026-12-26 09:01 UTC (curl)",
    "fuente": "oddsportal.com casa 549",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "1-3",
+   "salio": false
   },
   {
    "jornada": 32,
@@ -83967,8 +83967,8 @@
    "leido": "2026-12-26 09:01 UTC (curl)",
    "fuente": "oddsportal.com casa 851",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "1-3",
+   "salio": false
   },
   {
    "jornada": 32,
@@ -83982,8 +83982,8 @@
    "leido": "2026-12-21 23:35 UTC (curl)",
    "fuente": "oddsportal.com casa 549",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "1-3",
+   "salio": true
   },
   {
    "jornada": 32,
@@ -83997,8 +83997,8 @@
    "leido": "2026-12-21 23:35 UTC (curl)",
    "fuente": "oddsportal.com casa 1133",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "1-3",
+   "salio": true
   },
   {
    "jornada": 32,
@@ -84012,8 +84012,8 @@
    "leido": "2026-12-21 23:35 UTC (curl)",
    "fuente": "oddsportal.com casa 1149",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "1-3",
+   "salio": true
   },
   {
    "jornada": 32,
@@ -84027,8 +84027,8 @@
    "leido": "2026-12-21 23:35 UTC (curl)",
    "fuente": "oddsportal.com casa 1205",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "1-3",
+   "salio": true
   },
   {
    "jornada": 32,
@@ -84042,8 +84042,8 @@
    "leido": "2026-12-26 09:01 UTC (curl)",
    "fuente": "oddsportal.com casa 1133",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "1-3",
+   "salio": true
   },
   {
    "jornada": 32,
@@ -84057,8 +84057,8 @@
    "leido": "2026-12-26 09:01 UTC (curl)",
    "fuente": "oddsportal.com casa 1149",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "1-3",
+   "salio": true
   },
   {
    "jornada": 32,
@@ -84072,8 +84072,8 @@
    "leido": "2026-12-26 09:01 UTC (curl)",
    "fuente": "oddsportal.com casa 1205",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "1-3",
+   "salio": true
   },
   {
    "jornada": 32,
@@ -84087,8 +84087,8 @@
    "leido": "2026-12-26 09:01 UTC (curl)",
    "fuente": "oddsportal.com casa 549",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "1-3",
+   "salio": true
   },
   {
    "jornada": 32,
@@ -84102,8 +84102,8 @@
    "leido": "2026-12-26 09:01 UTC (curl)",
    "fuente": "oddsportal.com casa 851",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "1-3",
+   "salio": true
   },
   {
    "jornada": 32,
@@ -84117,8 +84117,8 @@
    "leido": "2026-12-21 23:35 UTC (curl)",
    "fuente": "oddsportal.com casa 549",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "1-3",
+   "salio": false
   },
   {
    "jornada": 32,
@@ -84132,8 +84132,8 @@
    "leido": "2026-12-21 23:35 UTC (curl)",
    "fuente": "oddsportal.com casa 1133",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "1-3",
+   "salio": false
   },
   {
    "jornada": 32,
@@ -84147,8 +84147,8 @@
    "leido": "2026-12-21 23:35 UTC (curl)",
    "fuente": "oddsportal.com casa 1149",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "1-3",
+   "salio": false
   },
   {
    "jornada": 32,
@@ -84162,8 +84162,8 @@
    "leido": "2026-12-21 23:35 UTC (curl)",
    "fuente": "oddsportal.com casa 1205",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "1-3",
+   "salio": false
   },
   {
    "jornada": 32,
@@ -84177,8 +84177,8 @@
    "leido": "2026-12-26 09:01 UTC (curl)",
    "fuente": "oddsportal.com casa 1133",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "1-3",
+   "salio": false
   },
   {
    "jornada": 32,
@@ -84192,8 +84192,8 @@
    "leido": "2026-12-26 09:01 UTC (curl)",
    "fuente": "oddsportal.com casa 1149",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "1-3",
+   "salio": false
   },
   {
    "jornada": 32,
@@ -84207,8 +84207,8 @@
    "leido": "2026-12-26 09:01 UTC (curl)",
    "fuente": "oddsportal.com casa 1205",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "1-3",
+   "salio": false
   },
   {
    "jornada": 32,
@@ -84222,8 +84222,8 @@
    "leido": "2026-12-26 09:01 UTC (curl)",
    "fuente": "oddsportal.com casa 549",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "1-3",
+   "salio": false
   },
   {
    "jornada": 32,
@@ -84237,8 +84237,8 @@
    "leido": "2026-12-26 09:01 UTC (curl)",
    "fuente": "oddsportal.com casa 851",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "1-3",
+   "salio": false
   },
   {
    "jornada": 32,
@@ -84252,8 +84252,8 @@
    "leido": "2026-12-21 23:35 UTC (curl)",
    "fuente": "oddsportal.com casa 549",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "2-0",
+   "salio": true
   },
   {
    "jornada": 32,
@@ -84267,8 +84267,8 @@
    "leido": "2026-12-21 23:35 UTC (curl)",
    "fuente": "oddsportal.com casa 1133",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "2-0",
+   "salio": true
   },
   {
    "jornada": 32,
@@ -84282,8 +84282,8 @@
    "leido": "2026-12-21 23:35 UTC (curl)",
    "fuente": "oddsportal.com casa 1149",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "2-0",
+   "salio": true
   },
   {
    "jornada": 32,
@@ -84297,8 +84297,8 @@
    "leido": "2026-12-21 23:35 UTC (curl)",
    "fuente": "oddsportal.com casa 1205",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "2-0",
+   "salio": true
   },
   {
    "jornada": 32,
@@ -84312,8 +84312,8 @@
    "leido": "2026-12-26 09:01 UTC (curl)",
    "fuente": "oddsportal.com casa 1133",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "2-0",
+   "salio": true
   },
   {
    "jornada": 32,
@@ -84327,8 +84327,8 @@
    "leido": "2026-12-26 09:01 UTC (curl)",
    "fuente": "oddsportal.com casa 1149",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "2-0",
+   "salio": true
   },
   {
    "jornada": 32,
@@ -84342,8 +84342,8 @@
    "leido": "2026-12-26 09:01 UTC (curl)",
    "fuente": "oddsportal.com casa 1205",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "2-0",
+   "salio": true
   },
   {
    "jornada": 32,
@@ -84357,8 +84357,8 @@
    "leido": "2026-12-26 09:01 UTC (curl)",
    "fuente": "oddsportal.com casa 549",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "2-0",
+   "salio": true
   },
   {
    "jornada": 32,
@@ -84372,8 +84372,8 @@
    "leido": "2026-12-26 09:01 UTC (curl)",
    "fuente": "oddsportal.com casa 851",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "2-0",
+   "salio": true
   },
   {
    "jornada": 32,
@@ -84387,8 +84387,8 @@
    "leido": "2026-12-21 23:35 UTC (curl)",
    "fuente": "oddsportal.com casa 549",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "2-0",
+   "salio": false
   },
   {
    "jornada": 32,
@@ -84402,8 +84402,8 @@
    "leido": "2026-12-21 23:35 UTC (curl)",
    "fuente": "oddsportal.com casa 1133",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "2-0",
+   "salio": false
   },
   {
    "jornada": 32,
@@ -84417,8 +84417,8 @@
    "leido": "2026-12-21 23:35 UTC (curl)",
    "fuente": "oddsportal.com casa 1149",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "2-0",
+   "salio": false
   },
   {
    "jornada": 32,
@@ -84432,8 +84432,8 @@
    "leido": "2026-12-21 23:35 UTC (curl)",
    "fuente": "oddsportal.com casa 1205",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "2-0",
+   "salio": false
   },
   {
    "jornada": 32,
@@ -84447,8 +84447,8 @@
    "leido": "2026-12-26 09:01 UTC (curl)",
    "fuente": "oddsportal.com casa 1133",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "2-0",
+   "salio": false
   },
   {
    "jornada": 32,
@@ -84462,8 +84462,8 @@
    "leido": "2026-12-26 09:01 UTC (curl)",
    "fuente": "oddsportal.com casa 1149",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "2-0",
+   "salio": false
   },
   {
    "jornada": 32,
@@ -84477,8 +84477,8 @@
    "leido": "2026-12-26 09:01 UTC (curl)",
    "fuente": "oddsportal.com casa 1205",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "2-0",
+   "salio": false
   },
   {
    "jornada": 32,
@@ -84492,8 +84492,8 @@
    "leido": "2026-12-26 09:01 UTC (curl)",
    "fuente": "oddsportal.com casa 549",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "2-0",
+   "salio": false
   },
   {
    "jornada": 32,
@@ -84507,8 +84507,8 @@
    "leido": "2026-12-26 09:01 UTC (curl)",
    "fuente": "oddsportal.com casa 851",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "2-0",
+   "salio": false
   },
   {
    "jornada": 32,
@@ -84522,8 +84522,8 @@
    "leido": "2026-12-21 23:35 UTC (curl)",
    "fuente": "oddsportal.com casa 549",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "2-0",
+   "salio": false
   },
   {
    "jornada": 32,
@@ -84537,8 +84537,8 @@
    "leido": "2026-12-21 23:35 UTC (curl)",
    "fuente": "oddsportal.com casa 1133",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "2-0",
+   "salio": false
   },
   {
    "jornada": 32,
@@ -84552,8 +84552,8 @@
    "leido": "2026-12-21 23:35 UTC (curl)",
    "fuente": "oddsportal.com casa 1149",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "2-0",
+   "salio": false
   },
   {
    "jornada": 32,
@@ -84567,8 +84567,8 @@
    "leido": "2026-12-21 23:35 UTC (curl)",
    "fuente": "oddsportal.com casa 1205",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "2-0",
+   "salio": false
   },
   {
    "jornada": 32,
@@ -84582,8 +84582,8 @@
    "leido": "2026-12-26 09:01 UTC (curl)",
    "fuente": "oddsportal.com casa 1133",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "2-0",
+   "salio": false
   },
   {
    "jornada": 32,
@@ -84597,8 +84597,8 @@
    "leido": "2026-12-26 09:01 UTC (curl)",
    "fuente": "oddsportal.com casa 1149",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "2-0",
+   "salio": false
   },
   {
    "jornada": 32,
@@ -84612,8 +84612,8 @@
    "leido": "2026-12-26 09:01 UTC (curl)",
    "fuente": "oddsportal.com casa 1205",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "2-0",
+   "salio": false
   },
   {
    "jornada": 32,
@@ -84627,8 +84627,8 @@
    "leido": "2026-12-26 09:01 UTC (curl)",
    "fuente": "oddsportal.com casa 549",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "2-0",
+   "salio": false
   },
   {
    "jornada": 32,
@@ -84642,8 +84642,8 @@
    "leido": "2026-12-26 09:01 UTC (curl)",
    "fuente": "oddsportal.com casa 851",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "2-0",
+   "salio": false
   },
   {
    "jornada": 32,
@@ -84657,8 +84657,8 @@
    "leido": "2026-12-21 23:35 UTC (curl)",
    "fuente": "oddsportal.com casa 549",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "1-1",
+   "salio": false
   },
   {
    "jornada": 32,
@@ -84672,8 +84672,8 @@
    "leido": "2026-12-21 23:35 UTC (curl)",
    "fuente": "oddsportal.com casa 1149",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "1-1",
+   "salio": false
   },
   {
    "jornada": 32,
@@ -84687,8 +84687,8 @@
    "leido": "2026-12-21 23:35 UTC (curl)",
    "fuente": "oddsportal.com casa 1205",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "1-1",
+   "salio": false
   },
   {
    "jornada": 32,
@@ -84702,8 +84702,8 @@
    "leido": "2026-12-21 23:35 UTC (curl)",
    "fuente": "oddsportal.com casa 851",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "1-1",
+   "salio": false
   },
   {
    "jornada": 32,
@@ -84717,8 +84717,8 @@
    "leido": "2026-12-26 09:01 UTC (curl)",
    "fuente": "oddsportal.com casa 1149",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "1-1",
+   "salio": false
   },
   {
    "jornada": 32,
@@ -84732,8 +84732,8 @@
    "leido": "2026-12-26 09:01 UTC (curl)",
    "fuente": "oddsportal.com casa 1205",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "1-1",
+   "salio": false
   },
   {
    "jornada": 32,
@@ -84747,8 +84747,8 @@
    "leido": "2026-12-26 09:01 UTC (curl)",
    "fuente": "oddsportal.com casa 549",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "1-1",
+   "salio": false
   },
   {
    "jornada": 32,
@@ -84762,8 +84762,8 @@
    "leido": "2026-12-26 09:01 UTC (curl)",
    "fuente": "oddsportal.com casa 851",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "1-1",
+   "salio": false
   },
   {
    "jornada": 32,
@@ -84777,8 +84777,8 @@
    "leido": "2026-12-21 23:35 UTC (curl)",
    "fuente": "oddsportal.com casa 549",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "1-1",
+   "salio": false
   },
   {
    "jornada": 32,
@@ -84792,8 +84792,8 @@
    "leido": "2026-12-21 23:35 UTC (curl)",
    "fuente": "oddsportal.com casa 1149",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "1-1",
+   "salio": false
   },
   {
    "jornada": 32,
@@ -84807,8 +84807,8 @@
    "leido": "2026-12-21 23:35 UTC (curl)",
    "fuente": "oddsportal.com casa 1205",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "1-1",
+   "salio": false
   },
   {
    "jornada": 32,
@@ -84822,8 +84822,8 @@
    "leido": "2026-12-21 23:35 UTC (curl)",
    "fuente": "oddsportal.com casa 851",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "1-1",
+   "salio": false
   },
   {
    "jornada": 32,
@@ -84837,8 +84837,8 @@
    "leido": "2026-12-26 09:01 UTC (curl)",
    "fuente": "oddsportal.com casa 1149",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "1-1",
+   "salio": false
   },
   {
    "jornada": 32,
@@ -84852,8 +84852,8 @@
    "leido": "2026-12-26 09:01 UTC (curl)",
    "fuente": "oddsportal.com casa 1205",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "1-1",
+   "salio": false
   },
   {
    "jornada": 32,
@@ -84867,8 +84867,8 @@
    "leido": "2026-12-26 09:01 UTC (curl)",
    "fuente": "oddsportal.com casa 549",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "1-1",
+   "salio": false
   },
   {
    "jornada": 32,
@@ -84882,8 +84882,8 @@
    "leido": "2026-12-26 09:01 UTC (curl)",
    "fuente": "oddsportal.com casa 851",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "1-1",
+   "salio": false
   },
   {
    "jornada": 32,
@@ -84897,8 +84897,8 @@
    "leido": "2026-12-21 23:35 UTC (curl)",
    "fuente": "oddsportal.com casa 549",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "1-1",
+   "salio": true
   },
   {
    "jornada": 32,
@@ -84912,8 +84912,8 @@
    "leido": "2026-12-21 23:35 UTC (curl)",
    "fuente": "oddsportal.com casa 1149",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "1-1",
+   "salio": true
   },
   {
    "jornada": 32,
@@ -84927,8 +84927,8 @@
    "leido": "2026-12-21 23:35 UTC (curl)",
    "fuente": "oddsportal.com casa 1205",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "1-1",
+   "salio": true
   },
   {
    "jornada": 32,
@@ -84942,8 +84942,8 @@
    "leido": "2026-12-21 23:35 UTC (curl)",
    "fuente": "oddsportal.com casa 851",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "1-1",
+   "salio": true
   },
   {
    "jornada": 32,
@@ -84957,8 +84957,8 @@
    "leido": "2026-12-26 09:01 UTC (curl)",
    "fuente": "oddsportal.com casa 1149",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "1-1",
+   "salio": true
   },
   {
    "jornada": 32,
@@ -84972,8 +84972,8 @@
    "leido": "2026-12-26 09:01 UTC (curl)",
    "fuente": "oddsportal.com casa 1205",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "1-1",
+   "salio": true
   },
   {
    "jornada": 32,
@@ -84987,8 +84987,8 @@
    "leido": "2026-12-26 09:01 UTC (curl)",
    "fuente": "oddsportal.com casa 549",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "1-1",
+   "salio": true
   },
   {
    "jornada": 32,
@@ -85002,8 +85002,8 @@
    "leido": "2026-12-26 09:01 UTC (curl)",
    "fuente": "oddsportal.com casa 851",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "1-1",
+   "salio": true
   },
   {
    "jornada": 32,
@@ -85017,8 +85017,8 @@
    "leido": "2026-12-21 23:35 UTC (curl)",
    "fuente": "oddsportal.com casa 549",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "3-2",
+   "salio": true
   },
   {
    "jornada": 32,
@@ -85032,8 +85032,8 @@
    "leido": "2026-12-21 23:35 UTC (curl)",
    "fuente": "oddsportal.com casa 1149",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "3-2",
+   "salio": true
   },
   {
    "jornada": 32,
@@ -85047,8 +85047,8 @@
    "leido": "2026-12-21 23:35 UTC (curl)",
    "fuente": "oddsportal.com casa 1205",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "3-2",
+   "salio": true
   },
   {
    "jornada": 32,
@@ -85062,8 +85062,8 @@
    "leido": "2026-12-21 23:35 UTC (curl)",
    "fuente": "oddsportal.com casa 851",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "3-2",
+   "salio": true
   },
   {
    "jornada": 32,
@@ -85077,8 +85077,8 @@
    "leido": "2026-12-26 09:01 UTC (curl)",
    "fuente": "oddsportal.com casa 1149",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "3-2",
+   "salio": true
   },
   {
    "jornada": 32,
@@ -85092,8 +85092,8 @@
    "leido": "2026-12-26 09:01 UTC (curl)",
    "fuente": "oddsportal.com casa 1205",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "3-2",
+   "salio": true
   },
   {
    "jornada": 32,
@@ -85107,8 +85107,8 @@
    "leido": "2026-12-26 09:01 UTC (curl)",
    "fuente": "oddsportal.com casa 549",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "3-2",
+   "salio": true
   },
   {
    "jornada": 32,
@@ -85122,8 +85122,8 @@
    "leido": "2026-12-26 09:01 UTC (curl)",
    "fuente": "oddsportal.com casa 851",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "3-2",
+   "salio": true
   },
   {
    "jornada": 32,
@@ -85137,8 +85137,8 @@
    "leido": "2026-12-21 23:35 UTC (curl)",
    "fuente": "oddsportal.com casa 549",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "3-2",
+   "salio": false
   },
   {
    "jornada": 32,
@@ -85152,8 +85152,8 @@
    "leido": "2026-12-21 23:35 UTC (curl)",
    "fuente": "oddsportal.com casa 1149",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "3-2",
+   "salio": false
   },
   {
    "jornada": 32,
@@ -85167,8 +85167,8 @@
    "leido": "2026-12-21 23:35 UTC (curl)",
    "fuente": "oddsportal.com casa 1205",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "3-2",
+   "salio": false
   },
   {
    "jornada": 32,
@@ -85182,8 +85182,8 @@
    "leido": "2026-12-21 23:35 UTC (curl)",
    "fuente": "oddsportal.com casa 851",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "3-2",
+   "salio": false
   },
   {
    "jornada": 32,
@@ -85197,8 +85197,8 @@
    "leido": "2026-12-26 09:01 UTC (curl)",
    "fuente": "oddsportal.com casa 1149",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "3-2",
+   "salio": false
   },
   {
    "jornada": 32,
@@ -85212,8 +85212,8 @@
    "leido": "2026-12-26 09:01 UTC (curl)",
    "fuente": "oddsportal.com casa 1205",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "3-2",
+   "salio": false
   },
   {
    "jornada": 32,
@@ -85227,8 +85227,8 @@
    "leido": "2026-12-26 09:01 UTC (curl)",
    "fuente": "oddsportal.com casa 549",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "3-2",
+   "salio": false
   },
   {
    "jornada": 32,
@@ -85242,8 +85242,8 @@
    "leido": "2026-12-26 09:01 UTC (curl)",
    "fuente": "oddsportal.com casa 851",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "3-2",
+   "salio": false
   },
   {
    "jornada": 32,
@@ -85257,8 +85257,8 @@
    "leido": "2026-12-21 23:35 UTC (curl)",
    "fuente": "oddsportal.com casa 549",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "3-2",
+   "salio": false
   },
   {
    "jornada": 32,
@@ -85272,8 +85272,8 @@
    "leido": "2026-12-21 23:35 UTC (curl)",
    "fuente": "oddsportal.com casa 1149",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "3-2",
+   "salio": false
   },
   {
    "jornada": 32,
@@ -85287,8 +85287,8 @@
    "leido": "2026-12-21 23:35 UTC (curl)",
    "fuente": "oddsportal.com casa 1205",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "3-2",
+   "salio": false
   },
   {
    "jornada": 32,
@@ -85302,8 +85302,8 @@
    "leido": "2026-12-21 23:35 UTC (curl)",
    "fuente": "oddsportal.com casa 851",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "3-2",
+   "salio": false
   },
   {
    "jornada": 32,
@@ -85317,8 +85317,8 @@
    "leido": "2026-12-26 09:01 UTC (curl)",
    "fuente": "oddsportal.com casa 1149",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "3-2",
+   "salio": false
   },
   {
    "jornada": 32,
@@ -85332,8 +85332,8 @@
    "leido": "2026-12-26 09:01 UTC (curl)",
    "fuente": "oddsportal.com casa 1205",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "3-2",
+   "salio": false
   },
   {
    "jornada": 32,
@@ -85347,8 +85347,8 @@
    "leido": "2026-12-26 09:01 UTC (curl)",
    "fuente": "oddsportal.com casa 549",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "3-2",
+   "salio": false
   },
   {
    "jornada": 32,
@@ -85362,8 +85362,8 @@
    "leido": "2026-12-26 09:01 UTC (curl)",
    "fuente": "oddsportal.com casa 851",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "3-2",
+   "salio": false
   },
   {
    "jornada": 32,
@@ -85377,8 +85377,8 @@
    "leido": "2026-12-21 23:35 UTC (curl)",
    "fuente": "oddsportal.com casa 549",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "0-1",
+   "salio": false
   },
   {
    "jornada": 32,
@@ -85392,8 +85392,8 @@
    "leido": "2026-12-21 23:35 UTC (curl)",
    "fuente": "oddsportal.com casa 1149",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "0-1",
+   "salio": false
   },
   {
    "jornada": 32,
@@ -85407,8 +85407,8 @@
    "leido": "2026-12-21 23:35 UTC (curl)",
    "fuente": "oddsportal.com casa 1205",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "0-1",
+   "salio": false
   },
   {
    "jornada": 32,
@@ -85422,8 +85422,8 @@
    "leido": "2026-12-21 23:35 UTC (curl)",
    "fuente": "oddsportal.com casa 851",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "0-1",
+   "salio": false
   },
   {
    "jornada": 32,
@@ -85437,8 +85437,8 @@
    "leido": "2026-12-26 09:01 UTC (curl)",
    "fuente": "oddsportal.com casa 1149",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "0-1",
+   "salio": false
   },
   {
    "jornada": 32,
@@ -85452,8 +85452,8 @@
    "leido": "2026-12-26 09:01 UTC (curl)",
    "fuente": "oddsportal.com casa 1205",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "0-1",
+   "salio": false
   },
   {
    "jornada": 32,
@@ -85467,8 +85467,8 @@
    "leido": "2026-12-26 09:01 UTC (curl)",
    "fuente": "oddsportal.com casa 549",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "0-1",
+   "salio": false
   },
   {
    "jornada": 32,
@@ -85482,8 +85482,8 @@
    "leido": "2026-12-26 09:01 UTC (curl)",
    "fuente": "oddsportal.com casa 851",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "0-1",
+   "salio": false
   },
   {
    "jornada": 32,
@@ -85497,8 +85497,8 @@
    "leido": "2026-12-21 23:35 UTC (curl)",
    "fuente": "oddsportal.com casa 549",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "0-1",
+   "salio": true
   },
   {
    "jornada": 32,
@@ -85512,8 +85512,8 @@
    "leido": "2026-12-21 23:35 UTC (curl)",
    "fuente": "oddsportal.com casa 1149",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "0-1",
+   "salio": true
   },
   {
    "jornada": 32,
@@ -85527,8 +85527,8 @@
    "leido": "2026-12-21 23:35 UTC (curl)",
    "fuente": "oddsportal.com casa 1205",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "0-1",
+   "salio": true
   },
   {
    "jornada": 32,
@@ -85542,8 +85542,8 @@
    "leido": "2026-12-21 23:35 UTC (curl)",
    "fuente": "oddsportal.com casa 851",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "0-1",
+   "salio": true
   },
   {
    "jornada": 32,
@@ -85557,8 +85557,8 @@
    "leido": "2026-12-26 09:01 UTC (curl)",
    "fuente": "oddsportal.com casa 1149",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "0-1",
+   "salio": true
   },
   {
    "jornada": 32,
@@ -85572,8 +85572,8 @@
    "leido": "2026-12-26 09:01 UTC (curl)",
    "fuente": "oddsportal.com casa 1205",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "0-1",
+   "salio": true
   },
   {
    "jornada": 32,
@@ -85587,8 +85587,8 @@
    "leido": "2026-12-26 09:01 UTC (curl)",
    "fuente": "oddsportal.com casa 549",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "0-1",
+   "salio": true
   },
   {
    "jornada": 32,
@@ -85602,8 +85602,8 @@
    "leido": "2026-12-26 09:01 UTC (curl)",
    "fuente": "oddsportal.com casa 851",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "0-1",
+   "salio": true
   },
   {
    "jornada": 32,
@@ -85617,8 +85617,8 @@
    "leido": "2026-12-21 23:35 UTC (curl)",
    "fuente": "oddsportal.com casa 549",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "0-1",
+   "salio": false
   },
   {
    "jornada": 32,
@@ -85632,8 +85632,8 @@
    "leido": "2026-12-21 23:35 UTC (curl)",
    "fuente": "oddsportal.com casa 1149",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "0-1",
+   "salio": false
   },
   {
    "jornada": 32,
@@ -85647,8 +85647,8 @@
    "leido": "2026-12-21 23:35 UTC (curl)",
    "fuente": "oddsportal.com casa 1205",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "0-1",
+   "salio": false
   },
   {
    "jornada": 32,
@@ -85662,8 +85662,8 @@
    "leido": "2026-12-21 23:35 UTC (curl)",
    "fuente": "oddsportal.com casa 851",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "0-1",
+   "salio": false
   },
   {
    "jornada": 32,
@@ -85677,8 +85677,8 @@
    "leido": "2026-12-26 09:01 UTC (curl)",
    "fuente": "oddsportal.com casa 1149",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "0-1",
+   "salio": false
   },
   {
    "jornada": 32,
@@ -85692,8 +85692,8 @@
    "leido": "2026-12-26 09:01 UTC (curl)",
    "fuente": "oddsportal.com casa 1205",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "0-1",
+   "salio": false
   },
   {
    "jornada": 32,
@@ -85707,8 +85707,8 @@
    "leido": "2026-12-26 09:01 UTC (curl)",
    "fuente": "oddsportal.com casa 549",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "0-1",
+   "salio": false
   },
   {
    "jornada": 32,
@@ -85722,8 +85722,8 @@
    "leido": "2026-12-26 09:01 UTC (curl)",
    "fuente": "oddsportal.com casa 851",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "0-1",
+   "salio": false
   },
   {
    "jornada": 32,
@@ -85737,8 +85737,8 @@
    "leido": "2026-12-21 23:35 UTC (curl)",
    "fuente": "oddsportal.com casa 549",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "2-3",
+   "salio": false
   },
   {
    "jornada": 32,
@@ -85752,8 +85752,8 @@
    "leido": "2026-12-21 23:35 UTC (curl)",
    "fuente": "oddsportal.com casa 1149",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "2-3",
+   "salio": false
   },
   {
    "jornada": 32,
@@ -85767,8 +85767,8 @@
    "leido": "2026-12-21 23:35 UTC (curl)",
    "fuente": "oddsportal.com casa 1205",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "2-3",
+   "salio": false
   },
   {
    "jornada": 32,
@@ -85782,8 +85782,8 @@
    "leido": "2026-12-21 23:35 UTC (curl)",
    "fuente": "oddsportal.com casa 851",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "2-3",
+   "salio": false
   },
   {
    "jornada": 32,
@@ -85797,8 +85797,8 @@
    "leido": "2026-12-26 09:01 UTC (curl)",
    "fuente": "oddsportal.com casa 1149",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "2-3",
+   "salio": false
   },
   {
    "jornada": 32,
@@ -85812,8 +85812,8 @@
    "leido": "2026-12-26 09:01 UTC (curl)",
    "fuente": "oddsportal.com casa 1205",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "2-3",
+   "salio": false
   },
   {
    "jornada": 32,
@@ -85827,8 +85827,8 @@
    "leido": "2026-12-26 09:01 UTC (curl)",
    "fuente": "oddsportal.com casa 549",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "2-3",
+   "salio": false
   },
   {
    "jornada": 32,
@@ -85842,8 +85842,8 @@
    "leido": "2026-12-26 09:01 UTC (curl)",
    "fuente": "oddsportal.com casa 851",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "2-3",
+   "salio": false
   },
   {
    "jornada": 32,
@@ -85857,8 +85857,8 @@
    "leido": "2026-12-21 23:35 UTC (curl)",
    "fuente": "oddsportal.com casa 549",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "2-3",
+   "salio": true
   },
   {
    "jornada": 32,
@@ -85872,8 +85872,8 @@
    "leido": "2026-12-21 23:35 UTC (curl)",
    "fuente": "oddsportal.com casa 1149",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "2-3",
+   "salio": true
   },
   {
    "jornada": 32,
@@ -85887,8 +85887,8 @@
    "leido": "2026-12-21 23:35 UTC (curl)",
    "fuente": "oddsportal.com casa 1205",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "2-3",
+   "salio": true
   },
   {
    "jornada": 32,
@@ -85902,8 +85902,8 @@
    "leido": "2026-12-21 23:35 UTC (curl)",
    "fuente": "oddsportal.com casa 851",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "2-3",
+   "salio": true
   },
   {
    "jornada": 32,
@@ -85917,8 +85917,8 @@
    "leido": "2026-12-26 09:01 UTC (curl)",
    "fuente": "oddsportal.com casa 1149",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "2-3",
+   "salio": true
   },
   {
    "jornada": 32,
@@ -85932,8 +85932,8 @@
    "leido": "2026-12-26 09:01 UTC (curl)",
    "fuente": "oddsportal.com casa 1205",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "2-3",
+   "salio": true
   },
   {
    "jornada": 32,
@@ -85947,8 +85947,8 @@
    "leido": "2026-12-26 09:01 UTC (curl)",
    "fuente": "oddsportal.com casa 549",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "2-3",
+   "salio": true
   },
   {
    "jornada": 32,
@@ -85962,8 +85962,8 @@
    "leido": "2026-12-26 09:01 UTC (curl)",
    "fuente": "oddsportal.com casa 851",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "2-3",
+   "salio": true
   },
   {
    "jornada": 32,
@@ -85977,8 +85977,8 @@
    "leido": "2026-12-21 23:35 UTC (curl)",
    "fuente": "oddsportal.com casa 549",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "2-3",
+   "salio": false
   },
   {
    "jornada": 32,
@@ -85992,8 +85992,8 @@
    "leido": "2026-12-21 23:35 UTC (curl)",
    "fuente": "oddsportal.com casa 1149",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "2-3",
+   "salio": false
   },
   {
    "jornada": 32,
@@ -86007,8 +86007,8 @@
    "leido": "2026-12-21 23:35 UTC (curl)",
    "fuente": "oddsportal.com casa 1205",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "2-3",
+   "salio": false
   },
   {
    "jornada": 32,
@@ -86022,8 +86022,8 @@
    "leido": "2026-12-21 23:35 UTC (curl)",
    "fuente": "oddsportal.com casa 851",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "2-3",
+   "salio": false
   },
   {
    "jornada": 32,
@@ -86037,8 +86037,8 @@
    "leido": "2026-12-26 09:01 UTC (curl)",
    "fuente": "oddsportal.com casa 1149",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "2-3",
+   "salio": false
   },
   {
    "jornada": 32,
@@ -86052,8 +86052,8 @@
    "leido": "2026-12-26 09:01 UTC (curl)",
    "fuente": "oddsportal.com casa 1205",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "2-3",
+   "salio": false
   },
   {
    "jornada": 32,
@@ -86067,8 +86067,8 @@
    "leido": "2026-12-26 09:01 UTC (curl)",
    "fuente": "oddsportal.com casa 549",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "2-3",
+   "salio": false
   },
   {
    "jornada": 32,
@@ -86082,8 +86082,8 @@
    "leido": "2026-12-26 09:01 UTC (curl)",
    "fuente": "oddsportal.com casa 851",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "2-3",
+   "salio": false
   },
   {
    "jornada": 32,
@@ -86097,8 +86097,8 @@
    "leido": "2026-12-21 23:35 UTC (curl)",
    "fuente": "oddsportal.com casa 549",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "1-4",
+   "salio": false
   },
   {
    "jornada": 32,
@@ -86112,8 +86112,8 @@
    "leido": "2026-12-21 23:35 UTC (curl)",
    "fuente": "oddsportal.com casa 1149",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "1-4",
+   "salio": false
   },
   {
    "jornada": 32,
@@ -86127,8 +86127,8 @@
    "leido": "2026-12-21 23:35 UTC (curl)",
    "fuente": "oddsportal.com casa 1205",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "1-4",
+   "salio": false
   },
   {
    "jornada": 32,
@@ -86142,8 +86142,8 @@
    "leido": "2026-12-21 23:35 UTC (curl)",
    "fuente": "oddsportal.com casa 851",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "1-4",
+   "salio": false
   },
   {
    "jornada": 32,
@@ -86157,8 +86157,8 @@
    "leido": "2026-12-26 09:01 UTC (curl)",
    "fuente": "oddsportal.com casa 1149",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "1-4",
+   "salio": false
   },
   {
    "jornada": 32,
@@ -86172,8 +86172,8 @@
    "leido": "2026-12-26 09:01 UTC (curl)",
    "fuente": "oddsportal.com casa 1205",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "1-4",
+   "salio": false
   },
   {
    "jornada": 32,
@@ -86187,8 +86187,8 @@
    "leido": "2026-12-26 09:01 UTC (curl)",
    "fuente": "oddsportal.com casa 549",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "1-4",
+   "salio": false
   },
   {
    "jornada": 32,
@@ -86202,8 +86202,8 @@
    "leido": "2026-12-26 09:01 UTC (curl)",
    "fuente": "oddsportal.com casa 851",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "1-4",
+   "salio": false
   },
   {
    "jornada": 32,
@@ -86217,8 +86217,8 @@
    "leido": "2026-12-21 23:35 UTC (curl)",
    "fuente": "oddsportal.com casa 549",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "1-4",
+   "salio": true
   },
   {
    "jornada": 32,
@@ -86232,8 +86232,8 @@
    "leido": "2026-12-21 23:35 UTC (curl)",
    "fuente": "oddsportal.com casa 1149",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "1-4",
+   "salio": true
   },
   {
    "jornada": 32,
@@ -86247,8 +86247,8 @@
    "leido": "2026-12-21 23:35 UTC (curl)",
    "fuente": "oddsportal.com casa 1205",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "1-4",
+   "salio": true
   },
   {
    "jornada": 32,
@@ -86262,8 +86262,8 @@
    "leido": "2026-12-21 23:35 UTC (curl)",
    "fuente": "oddsportal.com casa 851",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "1-4",
+   "salio": true
   },
   {
    "jornada": 32,
@@ -86277,8 +86277,8 @@
    "leido": "2026-12-26 09:01 UTC (curl)",
    "fuente": "oddsportal.com casa 1149",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "1-4",
+   "salio": true
   },
   {
    "jornada": 32,
@@ -86292,8 +86292,8 @@
    "leido": "2026-12-26 09:01 UTC (curl)",
    "fuente": "oddsportal.com casa 1205",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "1-4",
+   "salio": true
   },
   {
    "jornada": 32,
@@ -86307,8 +86307,8 @@
    "leido": "2026-12-26 09:01 UTC (curl)",
    "fuente": "oddsportal.com casa 549",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "1-4",
+   "salio": true
   },
   {
    "jornada": 32,
@@ -86322,8 +86322,8 @@
    "leido": "2026-12-26 09:01 UTC (curl)",
    "fuente": "oddsportal.com casa 851",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "1-4",
+   "salio": true
   },
   {
    "jornada": 32,
@@ -86337,8 +86337,8 @@
    "leido": "2026-12-21 23:35 UTC (curl)",
    "fuente": "oddsportal.com casa 549",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "1-4",
+   "salio": false
   },
   {
    "jornada": 32,
@@ -86352,8 +86352,8 @@
    "leido": "2026-12-21 23:35 UTC (curl)",
    "fuente": "oddsportal.com casa 1149",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "1-4",
+   "salio": false
   },
   {
    "jornada": 32,
@@ -86367,8 +86367,8 @@
    "leido": "2026-12-21 23:35 UTC (curl)",
    "fuente": "oddsportal.com casa 1205",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "1-4",
+   "salio": false
   },
   {
    "jornada": 32,
@@ -86382,8 +86382,8 @@
    "leido": "2026-12-21 23:35 UTC (curl)",
    "fuente": "oddsportal.com casa 851",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "1-4",
+   "salio": false
   },
   {
    "jornada": 32,
@@ -86397,8 +86397,8 @@
    "leido": "2026-12-26 09:01 UTC (curl)",
    "fuente": "oddsportal.com casa 1149",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "1-4",
+   "salio": false
   },
   {
    "jornada": 32,
@@ -86412,8 +86412,8 @@
    "leido": "2026-12-26 09:01 UTC (curl)",
    "fuente": "oddsportal.com casa 1205",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "1-4",
+   "salio": false
   },
   {
    "jornada": 32,
@@ -86427,8 +86427,8 @@
    "leido": "2026-12-26 09:01 UTC (curl)",
    "fuente": "oddsportal.com casa 549",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "1-4",
+   "salio": false
   },
   {
    "jornada": 32,
@@ -86442,8 +86442,8 @@
    "leido": "2026-12-26 09:01 UTC (curl)",
    "fuente": "oddsportal.com casa 851",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "1-4",
+   "salio": false
   },
   {
    "jornada": 32,
@@ -86457,8 +86457,8 @@
    "leido": "2026-12-21 23:35 UTC (curl)",
    "fuente": "oddsportal.com casa 549",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "1-1",
+   "salio": false
   },
   {
    "jornada": 32,
@@ -86472,8 +86472,8 @@
    "leido": "2026-12-21 23:35 UTC (curl)",
    "fuente": "oddsportal.com casa 1133",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "1-1",
+   "salio": false
   },
   {
    "jornada": 32,
@@ -86487,8 +86487,8 @@
    "leido": "2026-12-21 23:35 UTC (curl)",
    "fuente": "oddsportal.com casa 1149",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "1-1",
+   "salio": false
   },
   {
    "jornada": 32,
@@ -86502,8 +86502,8 @@
    "leido": "2026-12-21 23:35 UTC (curl)",
    "fuente": "oddsportal.com casa 1205",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "1-1",
+   "salio": false
   },
   {
    "jornada": 32,
@@ -86517,8 +86517,8 @@
    "leido": "2026-12-26 09:01 UTC (curl)",
    "fuente": "oddsportal.com casa 1133",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "1-1",
+   "salio": false
   },
   {
    "jornada": 32,
@@ -86532,8 +86532,8 @@
    "leido": "2026-12-26 09:01 UTC (curl)",
    "fuente": "oddsportal.com casa 1149",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "1-1",
+   "salio": false
   },
   {
    "jornada": 32,
@@ -86547,8 +86547,8 @@
    "leido": "2026-12-26 09:01 UTC (curl)",
    "fuente": "oddsportal.com casa 1205",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "1-1",
+   "salio": false
   },
   {
    "jornada": 32,
@@ -86562,8 +86562,8 @@
    "leido": "2026-12-26 09:01 UTC (curl)",
    "fuente": "oddsportal.com casa 549",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "1-1",
+   "salio": false
   },
   {
    "jornada": 32,
@@ -86577,8 +86577,8 @@
    "leido": "2026-12-26 09:01 UTC (curl)",
    "fuente": "oddsportal.com casa 851",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "1-1",
+   "salio": false
   },
   {
    "jornada": 32,
@@ -86592,8 +86592,8 @@
    "leido": "2026-12-21 23:35 UTC (curl)",
    "fuente": "oddsportal.com casa 549",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "1-1",
+   "salio": false
   },
   {
    "jornada": 32,
@@ -86607,8 +86607,8 @@
    "leido": "2026-12-21 23:35 UTC (curl)",
    "fuente": "oddsportal.com casa 1133",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "1-1",
+   "salio": false
   },
   {
    "jornada": 32,
@@ -86622,8 +86622,8 @@
    "leido": "2026-12-21 23:35 UTC (curl)",
    "fuente": "oddsportal.com casa 1149",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "1-1",
+   "salio": false
   },
   {
    "jornada": 32,
@@ -86637,8 +86637,8 @@
    "leido": "2026-12-21 23:35 UTC (curl)",
    "fuente": "oddsportal.com casa 1205",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "1-1",
+   "salio": false
   },
   {
    "jornada": 32,
@@ -86652,8 +86652,8 @@
    "leido": "2026-12-26 09:01 UTC (curl)",
    "fuente": "oddsportal.com casa 1133",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "1-1",
+   "salio": false
   },
   {
    "jornada": 32,
@@ -86667,8 +86667,8 @@
    "leido": "2026-12-26 09:01 UTC (curl)",
    "fuente": "oddsportal.com casa 1149",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "1-1",
+   "salio": false
   },
   {
    "jornada": 32,
@@ -86682,8 +86682,8 @@
    "leido": "2026-12-26 09:01 UTC (curl)",
    "fuente": "oddsportal.com casa 1205",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "1-1",
+   "salio": false
   },
   {
    "jornada": 32,
@@ -86697,8 +86697,8 @@
    "leido": "2026-12-26 09:01 UTC (curl)",
    "fuente": "oddsportal.com casa 549",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "1-1",
+   "salio": false
   },
   {
    "jornada": 32,
@@ -86712,8 +86712,8 @@
    "leido": "2026-12-26 09:01 UTC (curl)",
    "fuente": "oddsportal.com casa 851",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "1-1",
+   "salio": false
   },
   {
    "jornada": 32,
@@ -86727,8 +86727,8 @@
    "leido": "2026-12-21 23:35 UTC (curl)",
    "fuente": "oddsportal.com casa 549",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "1-1",
+   "salio": true
   },
   {
    "jornada": 32,
@@ -86742,8 +86742,8 @@
    "leido": "2026-12-21 23:35 UTC (curl)",
    "fuente": "oddsportal.com casa 1133",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "1-1",
+   "salio": true
   },
   {
    "jornada": 32,
@@ -86757,8 +86757,8 @@
    "leido": "2026-12-21 23:35 UTC (curl)",
    "fuente": "oddsportal.com casa 1149",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "1-1",
+   "salio": true
   },
   {
    "jornada": 32,
@@ -86772,8 +86772,8 @@
    "leido": "2026-12-21 23:35 UTC (curl)",
    "fuente": "oddsportal.com casa 1205",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "1-1",
+   "salio": true
   },
   {
    "jornada": 32,
@@ -86787,8 +86787,8 @@
    "leido": "2026-12-26 09:01 UTC (curl)",
    "fuente": "oddsportal.com casa 1133",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "1-1",
+   "salio": true
   },
   {
    "jornada": 32,
@@ -86802,8 +86802,8 @@
    "leido": "2026-12-26 09:01 UTC (curl)",
    "fuente": "oddsportal.com casa 1149",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "1-1",
+   "salio": true
   },
   {
    "jornada": 32,
@@ -86817,8 +86817,8 @@
    "leido": "2026-12-26 09:01 UTC (curl)",
    "fuente": "oddsportal.com casa 1205",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "1-1",
+   "salio": true
   },
   {
    "jornada": 32,
@@ -86832,8 +86832,8 @@
    "leido": "2026-12-26 09:01 UTC (curl)",
    "fuente": "oddsportal.com casa 549",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "1-1",
+   "salio": true
   },
   {
    "jornada": 32,
@@ -86847,8 +86847,8 @@
    "leido": "2026-12-26 09:01 UTC (curl)",
    "fuente": "oddsportal.com casa 851",
    "dudosa": false,
-   "resultado": null,
-   "salio": null
+   "resultado": "1-1",
+   "salio": true
   }
  ]
 }

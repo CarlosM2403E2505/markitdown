@@ -35,7 +35,9 @@
     62,
     23,
     15
-   ]
+   ],
+   "resultado": "1",
+   "marcador": "2-0"
   },
   {
    "n": 2,
@@ -72,7 +74,9 @@
     66,
     23,
     11
-   ]
+   ],
+   "resultado": "2",
+   "marcador": "0-2"
   },
   {
    "n": 3,
@@ -109,7 +113,9 @@
     17,
     21,
     62
-   ]
+   ],
+   "resultado": "2",
+   "marcador": "0-4"
   },
   {
    "n": 4,
@@ -146,7 +152,9 @@
     15,
     18,
     67
-   ]
+   ],
+   "resultado": "X",
+   "marcador": "0-0"
   },
   {
    "n": 5,
@@ -183,7 +191,9 @@
     59,
     25,
     16
-   ]
+   ],
+   "resultado": "1",
+   "marcador": "1-0"
   },
   {
    "n": 6,
@@ -220,7 +230,9 @@
     13,
     16,
     71
-   ]
+   ],
+   "resultado": "X",
+   "marcador": "1-1"
   },
   {
    "n": 7,
@@ -257,7 +269,9 @@
     18,
     22,
     60
-   ]
+   ],
+   "resultado": "2",
+   "marcador": "1-2"
   },
   {
    "n": 8,
@@ -294,7 +308,9 @@
     12,
     14,
     74
-   ]
+   ],
+   "resultado": "2",
+   "marcador": "1-3"
   },
   {
    "n": 9,
@@ -331,7 +347,9 @@
     57,
     24,
     19
-   ]
+   ],
+   "resultado": "1",
+   "marcador": "2-0"
   },
   {
    "n": 10,
@@ -368,7 +386,9 @@
     85,
     9,
     6
-   ]
+   ],
+   "resultado": "X",
+   "marcador": "1-1"
   },
   {
    "n": 11,
@@ -405,7 +425,9 @@
     46,
     30,
     24
-   ]
+   ],
+   "resultado": "1",
+   "marcador": "3-2"
   },
   {
    "n": 12,
@@ -442,7 +464,9 @@
     38,
     33,
     29
-   ]
+   ],
+   "resultado": "2",
+   "marcador": "0-1"
   },
   {
    "n": 13,
@@ -479,7 +503,9 @@
     50,
     27,
     23
-   ]
+   ],
+   "resultado": "2",
+   "marcador": "2-3"
   },
   {
    "n": 14,
@@ -516,7 +542,9 @@
     11,
     11,
     78
-   ]
+   ],
+   "resultado": "2",
+   "marcador": "1-4"
   }
  ],
  "pleno": {
@@ -597,7 +625,9 @@
   ],
   "over25_casas": 0.6015,
   "marcador_casas": "0-M",
-  "mercado_pleno": 0.1683
+  "mercado_pleno": 0.1683,
+  "marcador": "1-1",
+  "resultado": "X"
  },
  "jornada": 32,
  "fechas": "26-27/12/2026",
@@ -744,5 +774,6 @@
    "112XX2XX111212",
    "11XX12XX111212"
   ]
- }
+ },
+ "resultados_fuente": "quiniela15 + football-data + combinacionganadora (B), leído 30/12; escrutinio SELAE vía quiniela15, combinacionganadora y El Periódico de Ceuta: P15 0 acertantes; 14 → 79.575,48 €; 13 → 4.973,47 €; 12 → 348,61 €; 11 → 33,25 €; 10 → 5,21 €"
 }
