@@ -627,7 +627,8 @@
   "marcador_casas": "0-M",
   "mercado_pleno": 0.1683,
   "marcador": "1-1",
-  "resultado": "X"
+  "resultado": "X",
+  "resultado_pleno": "1-1"
  },
  "jornada": 32,
  "fechas": "26-27/12/2026",
@@ -775,5 +776,8 @@
    "11XX12XX111212"
   ]
  },
- "resultados_fuente": "quiniela15 + football-data + combinacionganadora (B), leído 30/12; escrutinio SELAE vía quiniela15, combinacionganadora y El Periódico de Ceuta: P15 0 acertantes; 14 → 79.575,48 €; 13 → 4.973,47 €; 12 → 348,61 €; 11 → 33,25 €; 10 → 5,21 €"
+ "resultados_fuente": "quiniela15 + football-data + combinacionganadora (B), leído 30/12; escrutinio SELAE vía quiniela15, combinacionganadora y El Periódico de Ceuta: P15 0 acertantes; 14 → 79.575,48 €; 13 → 4.973,47 €; 12 → 348,61 €; 11 → 33,25 €; 10 → 5,21 €",
+ "mejor_columna": 10,
+ "premio": "10 aciertos: 5,21 € (boleto recomendado; no consta lo sellado)",
+ "log_loss_mercado": 1.038
 }

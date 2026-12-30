@@ -895,7 +895,8 @@
   "mercado_pleno": 0.1717,
   "mercado_pleno_fuente": "R12c: bet365 1X2 + más/menos 2,5 (Chrome 15/12 13:30 pen.)",
   "marcador": "1-2",
-  "resultado": "2"
+  "resultado": "2",
+  "resultado_pleno": "1-2"
  },
  "empates": {
   "x_esperadas": 2.22,
@@ -942,5 +943,7 @@
   "p14": 0.00496,
   "p13": 0.0468
  },
- "resultados_fuente": "SofaScore (Firecrawl, B) leído 21/12 23:20 UTC; Copa con prórroga, sin penaltis (norma SELAE)"
+ "resultados_fuente": "SofaScore (Firecrawl, B) leído 21/12 23:20 UTC; Copa con prórroga, sin penaltis (norma SELAE)",
+ "mejor_columna": 11,
+ "premio": "11 aciertos: 2,64 € (boleto recomendado; no consta lo sellado)"
 }
