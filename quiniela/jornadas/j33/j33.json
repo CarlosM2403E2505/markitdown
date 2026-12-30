@@ -1,0 +1,825 @@
+{
+ "partidos": [
+  {
+   "n": 1,
+   "partido": "Rayo – Atlético",
+   "hora": "sáb 2/1 14:00",
+   "competicion": "Primera",
+   "notas": [
+    "EURO_F visitante"
+   ],
+   "p_modelo": [
+    0.2386,
+    0.2713,
+    0.4901
+   ],
+   "p": [
+    0.2375,
+    0.27,
+    0.4925
+   ],
+   "xg": [
+    1.218,
+    1.748
+   ],
+   "fuente_p": "euro_model + football-data 2026-27, R9 ±8",
+   "forma_favorito": 7,
+   "mercado": [
+    0.1915,
+    0.236,
+    0.5725
+   ],
+   "mercado_fuente": "OddsPortal, media de 5 casas (Shin) 2026-12-30 14:58 UTC",
+   "mercado_apertura": [
+    0.1915,
+    0.236,
+    0.5725
+   ],
+   "mk": {
+    "Mas 2.5": 0.5643,
+    "Ambos marcan": 0.5852
+   },
+   "publico": [
+    12,
+    16,
+    72
+   ]
+  },
+  {
+   "n": 2,
+   "partido": "Levante – Valencia",
+   "hora": "sáb 2/1 16:15",
+   "competicion": "Primera",
+   "notas": [],
+   "p_modelo": [
+    0.4561,
+    0.2881,
+    0.2558
+   ],
+   "p": [
+    0.4472,
+    0.2848,
+    0.268
+   ],
+   "xg": [
+    1.591,
+    1.182
+   ],
+   "fuente_p": "euro_model + football-data 2026-27, R9 ±8",
+   "forma_favorito": 2,
+   "mercado": [
+    0.3724,
+    0.2795,
+    0.348
+   ],
+   "mercado_fuente": "OddsPortal, media de 5 casas (Shin) 2026-12-30 14:58 UTC",
+   "mercado_apertura": [
+    0.3724,
+    0.2795,
+    0.348
+   ],
+   "mk": {
+    "Mas 2.5": 0.5191,
+    "Ambos marcan": 0.5558
+   },
+   "publico": [
+    27,
+    34,
+    39
+   ],
+   "menos25": 0.5047
+  },
+  {
+   "n": 3,
+   "partido": "Real Sociedad – Osasuna",
+   "hora": "sáb 2/1 18:30",
+   "competicion": "Primera",
+   "notas": [
+    "EURO_F local"
+   ],
+   "p_modelo": [
+    0.6228,
+    0.1982,
+    0.179
+   ],
+   "p": [
+    0.6228,
+    0.1982,
+    0.179
+   ],
+   "xg": [
+    2.145,
+    1.175
+   ],
+   "fuente_p": "euro_model + football-data 2026-27, R9 ±8",
+   "forma_favorito": 3,
+   "mercado": [
+    0.5931,
+    0.2245,
+    0.1824
+   ],
+   "mercado_fuente": "OddsPortal, media de 5 casas (Shin) 2026-12-30 14:58 UTC",
+   "mercado_apertura": [
+    0.5931,
+    0.2245,
+    0.1824
+   ],
+   "mk": {
+    "Mas 2.5": 0.6402,
+    "Ambos marcan": 0.6136
+   },
+   "publico": [
+    74,
+    17,
+    9
+   ]
+  },
+  {
+   "n": 4,
+   "partido": "Villarreal – Sevilla",
+   "hora": "dom 3/1 14:00",
+   "competicion": "Primera",
+   "notas": [
+    "EURO_F local"
+   ],
+   "p_modelo": [
+    0.6958,
+    0.1464,
+    0.1578
+   ],
+   "p": [
+    0.5849,
+    0.1992,
+    0.2159
+   ],
+   "xg": [
+    2.445,
+    1.227
+   ],
+   "fuente_p": "euro_model + football-data 2026-27, R9 ±8",
+   "forma_favorito": 12,
+   "mercado": [
+    0.5049,
+    0.2408,
+    0.2543
+   ],
+   "mercado_fuente": "OddsPortal, media de 5 casas (Shin) 2026-12-30 14:58 UTC",
+   "mercado_apertura": [
+    0.5049,
+    0.2408,
+    0.2543
+   ],
+   "mk": {
+    "Mas 2.5": 0.706,
+    "Ambos marcan": 0.6486
+   },
+   "publico": [
+    56,
+    25,
+    19
+   ]
+  },
+  {
+   "n": 5,
+   "partido": "Real Madrid – Getafe",
+   "hora": "dom 3/1 16:15",
+   "competicion": "Primera",
+   "notas": [],
+   "p_modelo": [
+    0.8284,
+    0.1145,
+    0.0571
+   ],
+   "p": [
+    0.8284,
+    0.1145,
+    0.0571
+   ],
+   "xg": [
+    2.405,
+    0.61
+   ],
+   "fuente_p": "euro_model + football-data 2026-27, R9 ±8",
+   "forma_favorito": 10,
+   "mercado": [
+    0.8907,
+    0.0744,
+    0.0349
+   ],
+   "mercado_fuente": "OddsPortal, media de 5 casas (Shin) 2026-12-30 14:58 UTC",
+   "mercado_apertura": [
+    0.8907,
+    0.0744,
+    0.0349
+   ],
+   "mk": {
+    "Mas 2.5": 0.5755,
+    "Ambos marcan": 0.4184
+   },
+   "publico": [
+    88,
+    7,
+    5
+   ]
+  },
+  {
+   "n": 6,
+   "partido": "Málaga – Elche",
+   "hora": "dom 3/1 18:30",
+   "competicion": "Primera",
+   "notas": [],
+   "p_modelo": [
+    0.3249,
+    0.2567,
+    0.4184
+   ],
+   "p": [
+    0.3249,
+    0.2567,
+    0.4184
+   ],
+   "xg": [
+    1.312,
+    1.493
+   ],
+   "fuente_p": "euro_model + football-data 2026-27, R9 ±8",
+   "forma_favorito": 0,
+   "mercado": [
+    0.376,
+    0.2644,
+    0.3596
+   ],
+   "mercado_fuente": "OddsPortal, media de 5 casas (Shin) 2026-12-30 14:58 UTC",
+   "mercado_apertura": [
+    0.376,
+    0.2644,
+    0.3596
+   ],
+   "mk": {
+    "Mas 2.5": 0.5268,
+    "Ambos marcan": 0.5702
+   },
+   "publico": [
+    38,
+    32,
+    30
+   ],
+   "menos25": 0.4517
+  },
+  {
+   "n": 7,
+   "partido": "Racing – Athletic",
+   "hora": "dom 3/1 18:30",
+   "competicion": "Primera",
+   "notas": [],
+   "p_modelo": [
+    0.2921,
+    0.264,
+    0.4439
+   ],
+   "p": [
+    0.2703,
+    0.2444,
+    0.4853
+   ],
+   "xg": [
+    1.463,
+    1.792
+   ],
+   "fuente_p": "euro_model + football-data 2026-27, R9 ±8",
+   "forma_favorito": 8,
+   "mercado": [
+    0.2155,
+    0.2192,
+    0.5653
+   ],
+   "mercado_fuente": "OddsPortal, media de 5 casas (Shin) 2026-12-30 14:58 UTC",
+   "mercado_apertura": [
+    0.2155,
+    0.2192,
+    0.5653
+   ],
+   "mk": {
+    "Mas 2.5": 0.6272,
+    "Ambos marcan": 0.6439
+   },
+   "publico": [
+    21,
+    27,
+    52
+   ]
+  },
+  {
+   "n": 8,
+   "partido": "Celta – Deportivo",
+   "hora": "dom 3/1 21:00",
+   "competicion": "Primera",
+   "notas": [
+    "EURO_F local"
+   ],
+   "p_modelo": [
+    0.7155,
+    0.1594,
+    0.1252
+   ],
+   "p": [
+    0.5824,
+    0.2333,
+    0.1843
+   ],
+   "xg": [
+    2.115,
+    0.876
+   ],
+   "fuente_p": "euro_model + football-data 2026-27, R9 ±8",
+   "forma_favorito": 1,
+   "mercado": [
+    0.5024,
+    0.2686,
+    0.229
+   ],
+   "mercado_fuente": "OddsPortal, media de 5 casas (Shin) 2026-12-30 14:58 UTC",
+   "mercado_apertura": [
+    0.5024,
+    0.2686,
+    0.229
+   ],
+   "mk": {
+    "Mas 2.5": 0.5701,
+    "Ambos marcan": 0.5167
+   },
+   "publico": [
+    44,
+    34,
+    22
+   ]
+  },
+  {
+   "n": 9,
+   "partido": "Betis – Alavés",
+   "hora": "lun 4/1 21:00",
+   "competicion": "Primera",
+   "notas": [
+    "EURO_F local"
+   ],
+   "p_modelo": [
+    0.634,
+    0.1995,
+    0.1665
+   ],
+   "p": [
+    0.634,
+    0.1995,
+    0.1665
+   ],
+   "xg": [
+    2.101,
+    1.091
+   ],
+   "fuente_p": "euro_model + football-data 2026-27, R9 ±8",
+   "forma_favorito": 5,
+   "mercado": [
+    0.5762,
+    0.227,
+    0.1967
+   ],
+   "mercado_fuente": "OddsPortal, media de 5 casas (Shin) 2026-12-30 14:58 UTC",
+   "mercado_apertura": [
+    0.5762,
+    0.227,
+    0.1967
+   ],
+   "mk": {
+    "Mas 2.5": 0.6139,
+    "Ambos marcan": 0.5863
+   },
+   "publico": [
+    79,
+    13,
+    8
+   ]
+  },
+  {
+   "n": 10,
+   "partido": "Girona – Sabadell",
+   "hora": "sáb 2/1 16:15",
+   "competicion": "Segunda",
+   "notas": [],
+   "p_modelo": [
+    0.5656,
+    0.2511,
+    0.1832
+   ],
+   "p": [
+    0.5656,
+    0.2511,
+    0.1832
+   ],
+   "xg": [
+    1.548,
+    0.785
+   ],
+   "fuente_p": "euro_model + football-data 2026-27, R9 ±8",
+   "forma_favorito": 7,
+   "mercado": [
+    0.5062,
+    0.2683,
+    0.2255
+   ],
+   "mercado_fuente": "OddsPortal, media de 4 casas (Shin) 2026-12-30 14:58 UTC",
+   "mercado_apertura": [
+    0.5062,
+    0.2683,
+    0.2255
+   ],
+   "mk": {
+    "Mas 2.5": 0.4126,
+    "Ambos marcan": 0.4282
+   },
+   "publico": [
+    71,
+    20,
+    9
+   ]
+  },
+  {
+   "n": 11,
+   "partido": "Valladolid – Burgos",
+   "hora": "sáb 2/1 18:30",
+   "competicion": "Segunda",
+   "notas": [],
+   "p_modelo": [
+    0.3441,
+    0.2714,
+    0.3845
+   ],
+   "p": [
+    0.4238,
+    0.2688,
+    0.3074
+   ],
+   "xg": [
+    1.176,
+    1.256
+   ],
+   "fuente_p": "euro_model + football-data 2026-27, R9 ±8",
+   "forma_favorito": 10,
+   "mercado": [
+    0.5038,
+    0.2658,
+    0.2304
+   ],
+   "mercado_fuente": "OddsPortal, media de 4 casas (Shin) 2026-12-30 14:58 UTC",
+   "mercado_apertura": [
+    0.5038,
+    0.2658,
+    0.2304
+   ],
+   "mk": {
+    "Mas 2.5": 0.4386,
+    "Ambos marcan": 0.4945
+   },
+   "publico": [
+    45,
+    31,
+    24
+   ],
+   "r19": "1"
+  },
+  {
+   "n": 12,
+   "partido": "Granada – Almería",
+   "hora": "sáb 2/1 21:00",
+   "competicion": "Segunda",
+   "notas": [],
+   "p_modelo": [
+    0.3839,
+    0.2352,
+    0.3809
+   ],
+   "p": [
+    0.3839,
+    0.2352,
+    0.3809
+   ],
+   "xg": [
+    1.544,
+    1.537
+   ],
+   "fuente_p": "euro_model + football-data 2026-27, R9 ±8",
+   "forma_favorito": 5,
+   "mercado": [
+    0.3752,
+    0.2808,
+    0.3439
+   ],
+   "mercado_fuente": "OddsPortal, media de 4 casas (Shin) 2026-12-30 14:58 UTC",
+   "mercado_apertura": [
+    0.3752,
+    0.2808,
+    0.3439
+   ],
+   "mk": {
+    "Mas 2.5": 0.5946,
+    "Ambos marcan": 0.6173
+   },
+   "publico": [
+    30,
+    33,
+    37
+   ]
+  },
+  {
+   "n": 13,
+   "partido": "Las Palmas – Tenerife",
+   "hora": "dom 3/1 18:30",
+   "competicion": "Segunda",
+   "notas": [],
+   "p_modelo": [
+    0.5173,
+    0.2522,
+    0.2305
+   ],
+   "p": [
+    0.5173,
+    0.2522,
+    0.2305
+   ],
+   "xg": [
+    1.54,
+    0.959
+   ],
+   "fuente_p": "euro_model + football-data 2026-27, R9 ±8",
+   "forma_favorito": 7,
+   "mercado": [
+    0.4554,
+    0.2816,
+    0.2631
+   ],
+   "mercado_fuente": "OddsPortal, media de 4 casas (Shin) 2026-12-30 14:58 UTC",
+   "mercado_apertura": [
+    0.4554,
+    0.2816,
+    0.2631
+   ],
+   "mk": {
+    "Mas 2.5": 0.4559,
+    "Ambos marcan": 0.4845
+   },
+   "publico": [
+    57,
+    30,
+    13
+   ]
+  },
+  {
+   "n": 14,
+   "partido": "Oviedo – Castellón",
+   "hora": "dom 3/1 18:30",
+   "competicion": "Segunda",
+   "notas": [],
+   "p_modelo": [
+    0.3742,
+    0.2659,
+    0.3599
+   ],
+   "p": [
+    0.3189,
+    0.2656,
+    0.4155
+   ],
+   "xg": [
+    1.273,
+    1.244
+   ],
+   "fuente_p": "euro_model + football-data 2026-27, R9 ±8",
+   "forma_favorito": 13,
+   "mercado": [
+    0.2392,
+    0.2653,
+    0.4955
+   ],
+   "mercado_fuente": "OddsPortal, media de 4 casas (Shin) 2026-12-30 14:58 UTC",
+   "mercado_apertura": [
+    0.2392,
+    0.2653,
+    0.4955
+   ],
+   "mk": {
+    "Mas 2.5": 0.4606,
+    "Ambos marcan": 0.5125
+   },
+   "publico": [
+    20,
+    21,
+    59
+   ]
+  }
+ ],
+ "pleno": {
+  "n": 15,
+  "partido": "Espanyol – Barcelona",
+  "hora": "sáb 2/1 21:00",
+  "competicion": "Primera",
+  "notas": [
+   "EURO_F visitante"
+  ],
+  "p_modelo": [
+   0.136,
+   0.1358,
+   0.7281
+  ],
+  "p": [
+   0.1215,
+   0.1213,
+   0.7572
+  ],
+  "xg": [
+   1.18,
+   2.561
+  ],
+  "fuente_p": "euro_model + football-data 2026-27, R9 ±8",
+  "forma_favorito": 15,
+  "mercado": [
+   0.0602,
+   0.1026,
+   0.8372
+  ],
+  "mercado_fuente": "OddsPortal, media de 4 casas (Shin) 2026-12-30 14:58 UTC",
+  "mercado_apertura": [
+   0.0602,
+   0.1026,
+   0.8372
+  ],
+  "mk": {
+   "Mas 2.5": 0.7176,
+   "Ambos marcan": 0.6422
+  },
+  "menos25": 0.2623,
+  "lambda_local": 1.18,
+  "lambda_visitante": 2.561,
+  "factor_x": 1.08,
+  "cats": {
+   "0-0": 0.0342,
+   "0-1": 0.0634,
+   "0-2": 0.0715,
+   "0-M": 0.1229,
+   "1-0": 0.0416,
+   "1-1": 0.0837,
+   "1-2": 0.0866,
+   "1-M": 0.1434,
+   "2-0": 0.0269,
+   "2-1": 0.0506,
+   "2-2": 0.0568,
+   "2-M": 0.0853,
+   "M-0": 0.0213,
+   "M-1": 0.0318,
+   "M-2": 0.0312,
+   "M-M": 0.0488
+  },
+  "marcador_mesa": "1-M",
+  "mercado_over25": 0.7377,
+  "cats_casas": {
+   "0-0": 0.0214,
+   "0-1": 0.0666,
+   "0-2": 0.1033,
+   "0-M": 0.2864,
+   "1-0": 0.0158,
+   "1-1": 0.0492,
+   "1-2": 0.0763,
+   "1-M": 0.2116,
+   "2-0": 0.0059,
+   "2-1": 0.0182,
+   "2-2": 0.0282,
+   "2-M": 0.0782,
+   "M-0": 0.0018,
+   "M-1": 0.0054,
+   "M-2": 0.0084,
+   "M-M": 0.0234
+  },
+  "lambdas_casas": [
+   0.739,
+   3.104
+  ],
+  "over25_casas": 0.7377,
+  "marcador_casas": "0-M"
+ },
+ "jornada": 33,
+ "fechas": "2-4/1/2027",
+ "tipo": "Liga: 9 Primera + 5 Segunda; Pleno Espanyol–Barcelona",
+ "cierre": "sábado 2/1 14:00 pen. (13:00 de Carlos)",
+ "primer_partido": "sáb 2/1 14:00 pen.",
+ "definitivo": "sáb 2/1 11:45 pen. (10:45 de Carlos)",
+ "ultimo_partido": "2027-01-04",
+ "bote": 1100000,
+ "estado": "Provisional (2026-12-30 14:58 UTC)",
+ "presupuesto": 18,
+ "lista": "quiniela15.com (B), cruzada con OddsPortal y futbolfantasy; LAE bloquea la lectura directa",
+ "datos_modelo": {
+  "fichero": "euro_j24.json + football-data SP1/SP2 hasta 21/12"
+ },
+ "empates": {
+  "x_esperadas": 3.4,
+  "p_ninguna_x": 0.0199
+ },
+ "boleto_mesa": {
+  "reglas": "herramientas/boleto_r17.py → sencillas (R22 + R10 + R18 + R21; probabilidades de reglas_mesa)",
+  "probabilidad": "casas en 14 partidos, mesa en el resto",
+  "formato": "24 sencillas",
+  "apuestas": 24,
+  "coste": 18.0,
+  "columnas": [
+   "21111121111112",
+   "21111221111212",
+   "22111121111212",
+   "211X11211X11XX",
+   "X11111211XX1X2",
+   "21XX11211X111X",
+   "21X1112XX1X112",
+   "2XX1X12111X112",
+   "21111221111112",
+   "22111221111112",
+   "22111221111212",
+   "2111112111X112",
+   "211111XX1111XX",
+   "X11X112X1X1112",
+   "X111112XXX1112",
+   "21X111X1X111X2",
+   "22111121111112",
+   "21111121111212",
+   "2X111121111112",
+   "21111121111X12",
+   "X1X11X2111111X",
+   "211111X1X1X1X2",
+   "X11X11X111111X",
+   "211X11XXX11112"
+  ],
+  "pleno": "0-M",
+  "boletos": [
+   [
+    "21111121111112",
+    "21111221111212",
+    "22111121111212",
+    "211X11211X11XX",
+    "X11111211XX1X2",
+    "21XX11211X111X",
+    "21X1112XX1X112",
+    "2XX1X12111X112"
+   ],
+   [
+    "21111221111112",
+    "22111221111112",
+    "22111221111212",
+    "2111112111X112",
+    "211111XX1111XX",
+    "X11X112X1X1112",
+    "X111112XXX1112",
+    "21X111X1X111X2"
+   ],
+   [
+    "22111121111112",
+    "21111121111212",
+    "2X111121111112",
+    "21111121111X12",
+    "X1X11X2111111X",
+    "211111X1X1X1X2",
+    "X11X11X111111X",
+    "211X11XXX11112"
+   ]
+  ],
+  "p14": 0.000727,
+  "p13": 0.0087,
+  "p12": 0.0493,
+  "p11": 0.1693,
+  "p10": 0.3878,
+  "r22": {
+   "abiertos": [
+    1,
+    2,
+    3,
+    4,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14
+   ],
+   "fijos": [
+    5
+   ],
+   "tope": 19,
+   "avisos": []
+  },
+  "comparativa_24_top": {
+   "p14": 0.001297,
+   "p13": 0.0134,
+   "p12": 0.0622,
+   "p11": 0.1866,
+   "p10": 0.3889
+  }
+ }
+}
