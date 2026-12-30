@@ -332,6 +332,27 @@
    "log_loss_mercado": 1.038,
    "log_loss_publico": null,
    "premio": "10 aciertos: 5,21 € (boleto recomendado; no consta lo sellado)"
+  },
+  {
+   "jornada": 33,
+   "fechas": "2-4/1/2027",
+   "tipo": "Liga: 9 Primera + 5 Segunda; Pleno Espanyol–Barcelona",
+   "estado": "Provisional (2026-12-30 14:58 UTC)",
+   "boleto": "24 sencillas",
+   "coste": 18.0,
+   "p14": 0.000745,
+   "p13": 0.0086,
+   "p10": 0.3843,
+   "mejor_columna": null,
+   "sueltas_aciertos": null,
+   "sueltas_total": null,
+   "sueltas_p_todas": null,
+   "pleno_jugado": "0-M",
+   "pleno_resultado": null,
+   "log_loss_modelo": null,
+   "log_loss_mercado": null,
+   "log_loss_publico": null,
+   "premio": null
   }
  ]
 }

@@ -702,7 +702,8 @@
    3.104
   ],
   "over25_casas": 0.7377,
-  "marcador_casas": "0-M"
+  "marcador_casas": "0-M",
+  "mercado_pleno": 0.2864
  },
  "jornada": 33,
  "fechas": "2-4/1/2027",
@@ -820,6 +821,7 @@
    "p12": 0.0622,
    "p11": 0.1866,
    "p10": 0.3889
-  }
+  },
+  "app_sin_signos": true
  }
 }
