@@ -151,9 +151,9 @@
    "11": 0,
    "10": 0,
    "pleno": 4702.92,
-   "acertantes_14": null,
-   "recaudacion": null,
-   "fuente": "quinieladirecta.es/quiniela/escrutinio (1/1/2027), comprobado con eduardolosilla.es salvo J26, J31 y J32"
+   "acertantes_14": 929,
+   "recaudacion": 3169171.5,
+   "fuente": "loteriasyapuestas.es, escrutinio oficial leído por Carlos en Chrome (jornadas/j31/chrome_0101_2347.json), igual que quinieladirecta.es"
   },
   {
    "jornada": 32,

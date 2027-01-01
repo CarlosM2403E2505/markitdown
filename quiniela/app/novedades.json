@@ -1295,6 +1295,14 @@
    "origen": "Auditoría externa",
    "aporte": "Cerradas J24 a J29 con mejor columna y premio oficial (boletos recomendados J24-J32: 198 €, cobro 38,94 €). Fuera R20. La nota del boleto da la probabilidad de 10, 12 y 14.",
    "cambia": "No"
+  },
+  {
+   "id": "j31-escrutinio-0101",
+   "fecha": "2027-01-01 23:55",
+   "jornada": 31,
+   "origen": "Carlos (Chrome) y mesa",
+   "aporte": "Escrutinio J31, sin boleto nuestro: 1 2 2 1 1 2 1 2 1 1 2 1 1 X, Pleno 2-1. Premios: 14, 545,82 €; 13, 14,26 €; 12, 4,34 €; 11 y 10 sin premio. Acertó el favorito de las casas en 11 de 14 (esperado 7,8). No entra ninguna regla.",
+   "cambia": "No"
   }
  ]
 }
