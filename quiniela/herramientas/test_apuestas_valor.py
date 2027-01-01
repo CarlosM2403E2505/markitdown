@@ -49,13 +49,24 @@ class TestApuestasValor(unittest.TestCase):
         with open(ruta, "w") as f:
             json.dump(c, f)
         filas, bank, _ = av.proponer(J, ruta)
-        self.assertTrue(filas)
+        self.assertTrue(all(f["p_final"] == f["p_mercado"] for f in filas))  # peso 0 de la mesa (1/1/2027)
         self.assertLessEqual(sum(f["stake"] for f in filas), av.TOPE_JORNADA * bank + 1e-9)
         for f in filas:
             self.assertGreaterEqual(f["cuota"], av.CUOTA_MIN)
             self.assertGreaterEqual(f["valor"], av.VALOR_MIN)
             self.assertLessEqual(f["stake"], av.TOPE_APUESTA * bank)
         self.assertEqual(len({f["n"] for f in filas}), len(filas))
+
+    def test_solo_casas(self):
+        self.assertEqual(av.PESO_MESA, 0)
+        self.assertAlmostEqual(av.p_casas([0.5, 0.25, 0.25], "Doble oportunidad", "1X"), 0.75)
+        self.assertIsNone(av.p_casas([0.5, 0.25, 0.25], "Goles 2.5", "Más de 2,5"))
+        d = json.load(open(J, encoding="utf-8")); d["partidos"] = [x for x in d["partidos"] if x["n"] == 1]
+        d["partidos"][0]["mercado"] = [0.5, 0.25, 0.25]; r = os.path.join(self.tmp, "j.json"); json.dump(d, open(r, "w"))
+        for cuota, hay in ((2.3, True), (2.05, False)):  # 0,5 × 2,3 = +15 %; 0,5 × 2,05 = +2,5 %
+            c = os.path.join(self.tmp, "c.json"); json.dump({"partidos": [{"n": 1, "cuotas": {"1X2|1": cuota, "Goles 2.5|Más de 2,5": 9.0}}]}, open(c, "w"))
+            filas, _, _ = av.proponer(r, c)
+            self.assertEqual([f["mercado"] for f in filas], ["1X2"] if hay else [])
 
     def test_bank(self):
         with open(av.RUTA_BANK, "w") as f:
