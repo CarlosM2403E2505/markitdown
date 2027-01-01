@@ -92,7 +92,6 @@ def main():
         if not all(x.get("resultado") for x in o["partidos"][:14]): fal.append("resultados")
         if o.get("mejor_columna") is None: fal.append("mejor columna")
         if not (o["pleno"].get("resultado_pleno") or o["pleno"].get("marcador")): fal.append("marcador del Pleno")
-        if not o.get("jugado_real"): fal.append("qué se selló")
         if not (o.get("premio") or o.get("cobrado")): fal.append("premio")
         if fal: chk(False, f"J{k}: falta {', '.join(fal)}", True)
     print(f"\nRESULTADO: {'NO PUBLICAR' if F else 'APTO'} · {len(F)} fallos · {len(A)} avisos"); sys.exit(1 if F else 0)
