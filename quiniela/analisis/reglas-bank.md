@@ -7,7 +7,7 @@
 |---|---|---|
 | Cuota mínima | 1,80 | Carlos |
 | Valor mínimo | +5 % (prob. × cuota − 1) | Margen de error del modelo |
-| Probabilidad que cuenta (desde el 1/1/2027, aprobado por Carlos) | Solo las casas: media de varias casas sin margen. Sin precio de las casas no hay apuesta. Antes: 40 % mesa + 60 % mercado | J23-J32, 122 partidos: log-loss 0,918 frente a 0,972. Efecto: de las 18 apuestas ya jugadas no habría pasado ninguna (17 no tenían precio de las casas). Habrá muy pocas sueltas. Antes: | J18-J19: log-loss del mercado 0,786/0,729 frente a 0,897/0,858 de la mesa. Sin mezclar, la mesa «vería valor» en cada desacuerdo, y casi siempre es el mercado quien acierta |
+| Probabilidad que cuenta (desde el 1/1/2027, aprobado por Carlos) | Solo las casas: media de varias casas sin margen. Sin precio de las casas no hay apuesta. Antes: 40 % mesa + 60 % mercado | J23-J32, 122 partidos: log-loss 0,918 frente a 0,972. Efecto: de las 19 apuestas ya jugadas no habría pasado ninguna (18 no tenían precio de las casas). Habrá muy pocas sueltas. Antes: | J18-J19: log-loss del mercado 0,786/0,729 frente a 0,897/0,858 de la mesa. Sin mezclar, la mesa «vería valor» en cada desacuerdo, y casi siempre es el mercado quien acierta |
 | Stake | ¼ de Kelly, tope 2 % del bank por apuesta | Kelly entero arruina con probabilidades inexactas |
 | Exposición | máx. 10 % del bank por jornada | Evita una mala jornada catastrófica |
 | Stake mínimo | 2 €, redondeo a 0,50 € | |
