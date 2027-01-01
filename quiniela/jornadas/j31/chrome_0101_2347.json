@@ -1,0 +1,362 @@
+{
+ "jornada": 31,
+ "fuente": "loteriasyapuestas.es + flashscore.es",
+ "leido_el": "2027-01-01 23:47 (hora de España)",
+ "signos": [
+  "1",
+  "2",
+  "2",
+  "1",
+  "1",
+  "2",
+  "1",
+  "2",
+  "1",
+  "1",
+  "2",
+  "1",
+  "1",
+  "X"
+ ],
+ "pleno": "2-1",
+ "premios": {
+  "pleno15": [
+   175,
+   4702.92
+  ],
+  "14": [
+   929,
+   545.82
+  ],
+  "13": [
+   16673,
+   14.26
+  ],
+  "12": [
+   109637,
+   4.34
+  ],
+  "11": [
+   351731,
+   0
+  ],
+  "10": [
+   671942,
+   0
+  ]
+ },
+ "recaudacion": 3169171.5,
+ "bote_siguiente": 0,
+ "incidencias": "1) La lista y el orden de partidos coinciden con los tuyos. La web oficial fecha la jornada 31 el domingo 20/12/2026, no el 21/12; el Pleno se jugó el 21/12. 2) Las categorías de 11 y 10 aciertos figuran con acertantes pero con premio de 0,00 €. 3) bote_siguiente es el 'Bote publicitado: 0 €' que la web muestra en la jornada 32 (27/12/2026); la jornada 31 tenía un bote publicitado de 1.300.000 €. No se pudo abrir la nota de prensa en PDF. 4) Flashscore no indica quién es 'titular habitual'. En 'ausentes' van todos los que lista como ausentes, con su motivo, más los suplentes que no jugaron y suman al menos el 40 % de los minutos de su equipo. PJ y minutos son el total de la temporada leído el 01/01/2027, no el dato previo al partido. 5) 'ausentes' y 'lesionados' solo se han consultado en los partidos 2, 9, 14 y 15; en el resto van a null. 6) Lesionados: en los partidos 9 y 14 Flashscore no ofrece comentarios en directo, así que solo consta lo que marca el resumen. Una lista vacía significa que Flashscore no señala ninguno, no que esté confirmado que no los hubo. 7) Partido 12: la roja es a F. Costa, entrenador del Sabadell, no a un jugador.",
+ "partidos": [
+  {
+   "n": 1,
+   "marcador": "4-0",
+   "descanso": "2-0",
+   "xg": [
+    3.56,
+    0.68
+   ],
+   "a_puerta": [
+    10,
+    3
+   ],
+   "rojas": [],
+   "penaltis": [],
+   "goles": [
+    "14 local",
+    "34 local",
+    "83 local",
+    "90 local"
+   ],
+   "ausentes": null,
+   "lesionados": null,
+   "fuente": "https://www.flashscore.es/partido/futbol/racing-santander-nVpEwOrl/sevilla-h8oAv4Ts/?mid=6BmTnssn"
+  },
+  {
+   "n": 2,
+   "marcador": "0-2",
+   "descanso": "0-2",
+   "xg": [
+    0.87,
+    0.89
+   ],
+   "a_puerta": [
+    4,
+    6
+   ],
+   "rojas": [],
+   "penaltis": [],
+   "goles": [
+    "9 visitante",
+    "45+1 visitante (propia puerta de Copete)"
+   ],
+   "ausentes": [
+    "Valencia: H. Duro - sanción por tarjeta roja (17 PJ, 710 min)",
+    "Valencia: A. Dieng - lesión isquiotibiales (8 PJ, 317 min)",
+    "Valencia: S. Canós - lesión ligamento cruzado anterior (sin minutos en la plantilla de Flashscore)",
+    "Valencia: D. López - lesión rodilla (sin minutos en la plantilla de Flashscore)",
+    "Espanyol: Cala - lesión ligamento cruzado anterior (12 PJ, 616 min)",
+    "Espanyol: G. Moscardo - lesión ligamento cruzado anterior (10 PJ, 318 min)",
+    "Espanyol: Kike García - lesión isquiotibiales (0 PJ, 0 min)",
+    "Espanyol: T. Dolan - suplente sin jugar, motivo no indicado (14 PJ, 809 min)",
+    "Espanyol: M. Dmitrovic (portero) - suplente sin jugar, motivo no indicado (8 PJ, 750 min)"
+   ],
+   "lesionados": [],
+   "fuente": "https://www.flashscore.es/partido/futbol/rcd-espanyol-QFfPdh1J/valencia-cf-CQeaytrD/?mid=C8jyoLBb"
+  },
+  {
+   "n": 3,
+   "marcador": "1-3",
+   "descanso": "1-3",
+   "xg": [
+    2.1,
+    2.27
+   ],
+   "a_puerta": [
+    6,
+    6
+   ],
+   "rojas": [
+    "45+5 F. Boyomo (local)"
+   ],
+   "penaltis": [],
+   "goles": [
+    "5 local",
+    "8 visitante",
+    "31 visitante",
+    "35 visitante"
+   ],
+   "ausentes": null,
+   "lesionados": null,
+   "fuente": "https://www.flashscore.es/partido/futbol/ca-osasuna-ETdxjU8a/villarreal-cf-lUatW5jE/?mid=rZ9BUaRH"
+  },
+  {
+   "n": 4,
+   "marcador": "3-0",
+   "descanso": "2-0",
+   "xg": [
+    3.05,
+    0.94
+   ],
+   "a_puerta": [
+    7,
+    4
+   ],
+   "rojas": [
+    "38 G. Martín (local)"
+   ],
+   "penaltis": [],
+   "goles": [
+    "1 local",
+    "5 local",
+    "51 local"
+   ],
+   "ausentes": null,
+   "lesionados": null,
+   "fuente": "https://www.flashscore.es/partido/futbol/fc-barcelona-SKbpVP5K/real-sociedad-jNvak2f3/?mid=lh8eYsSh"
+  },
+  {
+   "n": 5,
+   "marcador": "3-2",
+   "descanso": "1-1",
+   "xg": [
+    1.52,
+    2.16
+   ],
+   "a_puerta": [
+    8,
+    4
+   ],
+   "rojas": [],
+   "penaltis": [],
+   "goles": [
+    "3 visitante",
+    "23 local (propia puerta de A. Herrero)",
+    "50 local",
+    "52 local",
+    "82 visitante"
+   ],
+   "ausentes": null,
+   "lesionados": null,
+   "fuente": "https://www.flashscore.es/partido/futbol/malaga-cf-25tIqYiJ/rayo-vallecano-8bcjFy6O/?mid=Gn8JSwdU"
+  },
+  {
+   "n": 6,
+   "marcador": "0-2",
+   "descanso": "0-1",
+   "xg": [
+    0.59,
+    0.95
+   ],
+   "a_puerta": [
+    3,
+    6
+   ],
+   "rojas": [],
+   "penaltis": [],
+   "goles": [
+    "45+2 visitante",
+    "84 visitante"
+   ],
+   "ausentes": null,
+   "lesionados": null,
+   "fuente": "https://www.flashscore.es/partido/futbol/atletico-madrid-jaarqpLQ/celta-vigo-8pvUZFhf/?mid=jagxTnjD"
+  },
+  {
+   "n": 7,
+   "marcador": "2-0",
+   "descanso": "0-0",
+   "xg": [
+    2.86,
+    0.35
+   ],
+   "a_puerta": [
+    7,
+    2
+   ],
+   "rojas": [],
+   "penaltis": [],
+   "goles": [
+    "60 local",
+    "71 local"
+   ],
+   "ausentes": null,
+   "lesionados": null,
+   "fuente": "https://www.flashscore.es/partido/futbol/alaves-hxt57t2q/elche-cf-4jl02tPF/?mid=ALiMWUjl"
+  },
+  {
+   "n": 8,
+   "marcador": "0-3",
+   "descanso": "0-1",
+   "xg": [
+    0.79,
+    3.31
+   ],
+   "a_puerta": [
+    7,
+    6
+   ],
+   "rojas": [],
+   "penaltis": [
+    "20 visitante, marcado (K. Mbappé)"
+   ],
+   "goles": [
+    "20 visitante (penalti)",
+    "65 visitante",
+    "78 visitante"
+   ],
+   "ausentes": null,
+   "lesionados": null,
+   "fuente": "https://www.flashscore.es/partido/futbol/deportivo-de-a-coruna-Q51ZzMS6/real-madrid-W8mj7MDD/?mid=GvAmz4ct"
+  },
+  {
+   "n": 9,
+   "marcador": "3-1",
+   "descanso": "0-1",
+   "xg": [
+    1.4,
+    0.8
+   ],
+   "a_puerta": [
+    4,
+    3
+   ],
+   "rojas": [
+    "40 A. Lizancos (local)",
+    "44 F. Beltrán (visitante, doble amarilla)",
+    "61 P. Gazzaniga (visitante, portero)"
+   ],
+   "penaltis": [],
+   "goles": [
+    "35 visitante",
+    "61 local",
+    "66 local",
+    "83 local"
+   ],
+   "ausentes": [
+    "Burgos: G. Sierra - lesión (15 PJ, 1222 min)",
+    "Burgos: D. González - lesión muslo (10 PJ, 844 min)",
+    "Burgos: J. Gragera - suplente sin jugar, motivo no indicado (16 PJ, 916 min)",
+    "Girona: A. Ruiz - 'Inactivo', sin más detalle (17 PJ, 849 min)",
+    "Girona: D. van de Beek - lesión isquiotibiales (13 PJ, 569 min)",
+    "Girona: C. Stuani - lesión tobillo (8 PJ, 168 min)",
+    "Girona: Jastin García - lesión muscular (2 PJ, 79 min)",
+    "Girona: M. Furtado - lesión rodilla (1 PJ, 74 min)"
+   ],
+   "lesionados": [],
+   "fuente": "https://www.flashscore.es/partido/futbol/burgos-cf-vTxTEFi6/girona-fc-nNNpcUSL/?mid=tEJiuc63"
+  },
+  {
+   "n": 10,
+   "marcador": "1-0",
+   "descanso": "0-0",
+   "xg": [
+    2.09,
+    1.05
+   ],
+   "a_puerta": [
+    1,
+    7
+   ],
+   "rojas": [],
+   "penaltis": [
+    "60 local, marcado (I. Suero)"
+   ],
+   "goles": [
+    "60 local (penalti)"
+   ],
+   "ausentes": null,
+   "lesionados": null,
+   "fuente": "https://www.flashscore.es/partido/futbol/cd-castellon-QyHHzdwl/granada-EXuxl1xP/?mid=lvNawyyG"
+  },
+  {
+   "n": 11,
+   "marcador": "0-2",
+   "descanso": "0-1",
+   "xg": [
+    0.97,
+    1.82
+   ],
+   "a_puerta": [
+    2,
+    4
+   ],
+   "rojas": [],
+   "penaltis": [],
+   "goles": [
+    "23 visitante",
+    "65 visitante"
+   ],
+   "ausentes": null,
+   "lesionados": null,
+   "fuente": "https://www.flashscore.es/partido/futbol/ceuta-xpWAk3h6/eibar-OEsEpExD/?mid=hzCwWhTk"
+  },
+  {
+   "n": 12,
+   "marcador": "2-1",
+   "descanso": "0-0",
+   "xg": [
+    1.22,
+    0.95
+   ],
+   "a_puerta": [
+    5,
+    4
+   ],
+   "rojas": [
+    "45 F. Costa (local, entrenador, fuera del campo)"
+   ],
+   "penaltis": [],
+   "goles": [
+    "55 visitante",
+    "80 local",
+    "85 local"
+   ],
+   "ausentes": null,
+   "lesionados": null,
+   "fuente": "https://www.flashscore.es/partido/futbol/las-palmas-IyRQC2vM/sabadell-lnS2YNhJ/?mid=hflVyqH8"
+  }
+ ],
+ "nota": "Pegado por Carlos el 1/1/2027; llegó cortado en el partido 13 (marcador 3-0, descanso 2-0). Faltan 13, 14 y 15."
+}
