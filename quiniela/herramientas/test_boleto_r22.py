@@ -29,3 +29,13 @@ def test_viejas(): comprueba([[0.42, 0.28, 0.30]] * 14, True)
 
 
 def test_todo_abierto(): comprueba([[0.42, 0.28, 0.30]] * 14)
+
+
+def test_reparto_r24():
+    import reparto as rp
+    rng = np.random.default_rng(3)
+    for P in [[[0.42, 0.28, 0.30]] * 14, [[0.75, 0.15, 0.10]] * 8 + [[0.4, 0.3, 0.3]] * 6] + [rng.dirichlet([6, 3.6, 4.4], 14).clip(0.04).tolist() for _ in range(3)]:
+        r = rp.reparto(P, sims=4000); c = r["columnas"]; P = np.array(P); P = P / P.sum(1, keepdims=True)
+        assert len(set(c)) == 24 and r["exceso"] == 0
+        assert all(x.count("X") <= r["x_max"] and sum(a != b for a, b in zip(x, r["base"])) <= 4 for x in c)  # R10
+        for i in range(14): assert max(sum(x[i] == s for x in c) for s in "1X2") <= (23 if P[i].max() >= 0.80 else 21)

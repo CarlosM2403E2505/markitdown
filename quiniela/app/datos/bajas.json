@@ -6787,8 +6787,8 @@
    "clase": "B",
    "estado": "Baja hasta agosto",
    "fuente": "https://www.futbolfantasy.com/laliga/lesionados",
-   "fecha": "2026-12-30",
-   "consultado": "2026-12-30"
+   "fecha": "2027-01-01",
+   "consultado": "2027-01-01"
   },
   {
    "id": "j33-rayo-augusto-batalla",
@@ -6797,12 +6797,26 @@
    "equipo": "Rayo",
    "jugador": "Augusto Batalla",
    "posicion": "Sin comprobar",
-   "tipo": "Fractura de tibia (desde 20/08; titularidad 10%)",
+   "tipo": "Fractura de tibia (desde 20/08; titularidad 0%)",
    "clase": "B",
-   "estado": "Duda para la jornada 18",
+   "estado": "Baja confirmada para la jornada 18",
    "fuente": "https://www.futbolfantasy.com/laliga/lesionados",
-   "fecha": "2026-12-30",
-   "consultado": "2026-12-30"
+   "fecha": "2027-01-01",
+   "consultado": "2027-01-01"
+  },
+  {
+   "id": "j33-rayo-fran-perez",
+   "jornada": 33,
+   "partido": "Rayo – Atlético",
+   "equipo": "Rayo",
+   "jugador": "Fran Pérez",
+   "posicion": "Sin comprobar",
+   "tipo": "Gripe (desde 28/12; titularidad 10%)",
+   "clase": "B",
+   "estado": "Disponible para la jornada 18",
+   "fuente": "https://www.futbolfantasy.com/laliga/lesionados",
+   "fecha": "2027-01-01",
+   "consultado": "2027-01-01"
   },
   {
    "id": "j33-rayo-florian-lejeune",
@@ -6815,8 +6829,8 @@
    "clase": "B",
    "estado": "Baja hasta principios de enero",
    "fuente": "https://www.futbolfantasy.com/laliga/lesionados",
-   "fecha": "2026-12-30",
-   "consultado": "2026-12-30"
+   "fecha": "2027-01-01",
+   "consultado": "2027-01-01"
   },
   {
    "id": "j33-atletico-alexander-sorloth",
@@ -6829,8 +6843,22 @@
    "clase": "B",
    "estado": "Baja confirmada para la jornada 18",
    "fuente": "https://www.futbolfantasy.com/laliga/lesionados",
-   "fecha": "2026-12-30",
-   "consultado": "2026-12-30"
+   "fecha": "2027-01-01",
+   "consultado": "2027-01-01"
+  },
+  {
+   "id": "j33-atletico-ademola-lookman",
+   "jornada": 33,
+   "partido": "Rayo – Atlético",
+   "equipo": "Atlético",
+   "jugador": "Ademola Lookman",
+   "posicion": "Sin comprobar",
+   "tipo": "Indisposición (desde 28/12; titularidad 0%)",
+   "clase": "B",
+   "estado": "Baja confirmada para la jornada 18",
+   "fuente": "https://www.futbolfantasy.com/laliga/lesionados",
+   "fecha": "2027-01-01",
+   "consultado": "2027-01-01"
   },
   {
    "id": "j33-atletico-alex-baena",
@@ -6843,22 +6871,8 @@
    "clase": "B",
    "estado": "Duda para la jornada 18",
    "fuente": "https://www.futbolfantasy.com/laliga/lesionados",
-   "fecha": "2026-12-30",
-   "consultado": "2026-12-30"
-  },
-  {
-   "id": "j33-atletico-david-hancko",
-   "jornada": 33,
-   "partido": "Rayo – Atlético",
-   "equipo": "Atlético",
-   "jugador": "David Hancko",
-   "posicion": "Sin comprobar",
-   "tipo": "Molestias sin determinar (desde 20/12; titularidad 60%)",
-   "clase": "B",
-   "estado": "Duda para la jornada 18",
-   "fuente": "https://www.futbolfantasy.com/laliga/lesionados",
-   "fecha": "2026-12-30",
-   "consultado": "2026-12-30"
+   "fecha": "2027-01-01",
+   "consultado": "2027-01-01"
   },
   {
    "id": "j33-atletico-morten-hjulmand",
@@ -6871,22 +6885,22 @@
    "clase": "B",
    "estado": "Baja hasta principios de enero",
    "fuente": "https://www.futbolfantasy.com/laliga/lesionados",
-   "fecha": "2026-12-30",
-   "consultado": "2026-12-30"
+   "fecha": "2027-01-01",
+   "consultado": "2027-01-01"
   },
   {
-   "id": "j33-atletico-ademola-lookman",
+   "id": "j33-atletico-david-hancko",
    "jornada": 33,
    "partido": "Rayo – Atlético",
    "equipo": "Atlético",
-   "jugador": "Ademola Lookman",
+   "jugador": "David Hancko",
    "posicion": "Sin comprobar",
-   "tipo": "Indisposición (desde 28/12; titularidad 10%)",
+   "tipo": "Molestias sin determinar (desde 20/12; titularidad 50%)",
    "clase": "B",
    "estado": "Disponible para la jornada 18",
    "fuente": "https://www.futbolfantasy.com/laliga/lesionados",
-   "fecha": "2026-12-30",
-   "consultado": "2026-12-30"
+   "fecha": "2027-01-01",
+   "consultado": "2027-01-01"
   },
   {
    "id": "j33-levante-manu-sanchez",
@@ -6899,8 +6913,8 @@
    "clase": "B",
    "estado": "Baja hasta junio",
    "fuente": "https://www.futbolfantasy.com/laliga/lesionados",
-   "fecha": "2026-12-30",
-   "consultado": "2026-12-30"
+   "fecha": "2027-01-01",
+   "consultado": "2027-01-01"
   },
   {
    "id": "j33-levante-oriol-rey",
@@ -6911,10 +6925,10 @@
    "posicion": "Sin comprobar",
    "tipo": "Rotura en el recto interno (desde 27/11; titularidad 30%)",
    "clase": "B",
-   "estado": "Duda para la jornada 18",
+   "estado": "Disponible para la jornada 18",
    "fuente": "https://www.futbolfantasy.com/laliga/lesionados",
-   "fecha": "2026-12-30",
-   "consultado": "2026-12-30"
+   "fecha": "2027-01-01",
+   "consultado": "2027-01-01"
   },
   {
    "id": "j33-levante-jeremy-toljan",
@@ -6925,10 +6939,10 @@
    "posicion": "Sin comprobar",
    "tipo": "Lesión en los isquiotibiales (desde 23/11; titularidad 50%)",
    "clase": "B",
-   "estado": "Duda para la jornada 18",
+   "estado": "Disponible para la jornada 18",
    "fuente": "https://www.futbolfantasy.com/laliga/lesionados",
-   "fecha": "2026-12-30",
-   "consultado": "2026-12-30"
+   "fecha": "2027-01-01",
+   "consultado": "2027-01-01"
   },
   {
    "id": "j33-levante-nacho-perez",
@@ -6941,8 +6955,36 @@
    "clase": "B",
    "estado": "Baja",
    "fuente": "https://www.futbolfantasy.com/laliga/sancionados",
-   "fecha": "2026-12-30",
-   "consultado": "2026-12-30"
+   "fecha": "2027-01-01",
+   "consultado": "2027-01-01"
+  },
+  {
+   "id": "j33-valencia-mouctar-diakhaby",
+   "jornada": 33,
+   "partido": "Levante – Valencia",
+   "equipo": "Valencia",
+   "jugador": "Mouctar Diakhaby",
+   "posicion": "Sin comprobar",
+   "tipo": "Fiebre (desde 01/01; titularidad 0%)",
+   "clase": "B",
+   "estado": "Baja confirmada para la jornada 18",
+   "fuente": "https://www.futbolfantasy.com/laliga/lesionados",
+   "fecha": "2027-01-01",
+   "consultado": "2027-01-01"
+  },
+  {
+   "id": "j33-valencia-arnaut-danjuma",
+   "jornada": 33,
+   "partido": "Levante – Valencia",
+   "equipo": "Valencia",
+   "jugador": "Arnaut Danjuma",
+   "posicion": "Sin comprobar",
+   "tipo": "Molestias en el pie (desde 28/12; titularidad 0%)",
+   "clase": "B",
+   "estado": "Baja confirmada para la jornada 18",
+   "fuente": "https://www.futbolfantasy.com/laliga/lesionados",
+   "fecha": "2027-01-01",
+   "consultado": "2027-01-01"
   },
   {
    "id": "j33-valencia-aliou-dieng",
@@ -6955,8 +6997,8 @@
    "clase": "B",
    "estado": "Baja hasta enero",
    "fuente": "https://www.futbolfantasy.com/laliga/lesionados",
-   "fecha": "2026-12-30",
-   "consultado": "2026-12-30"
+   "fecha": "2027-01-01",
+   "consultado": "2027-01-01"
   },
   {
    "id": "j33-valencia-diego-lopez",
@@ -6969,8 +7011,8 @@
    "clase": "B",
    "estado": "Baja hasta diciembre",
    "fuente": "https://www.futbolfantasy.com/laliga/lesionados",
-   "fecha": "2026-12-30",
-   "consultado": "2026-12-30"
+   "fecha": "2027-01-01",
+   "consultado": "2027-01-01"
   },
   {
    "id": "j33-valencia-jesus-vazquez",
@@ -6983,22 +7025,8 @@
    "clase": "B",
    "estado": "Baja hasta finales de enero",
    "fuente": "https://www.futbolfantasy.com/laliga/lesionados",
-   "fecha": "2026-12-30",
-   "consultado": "2026-12-30"
-  },
-  {
-   "id": "j33-valencia-arnaut-danjuma",
-   "jornada": 33,
-   "partido": "Levante – Valencia",
-   "equipo": "Valencia",
-   "jugador": "Arnaut Danjuma",
-   "posicion": "Sin comprobar",
-   "tipo": "Molestias en el pie (desde 28/12; titularidad 50%)",
-   "clase": "B",
-   "estado": "Disponible para la jornada 18",
-   "fuente": "https://www.futbolfantasy.com/laliga/lesionados",
-   "fecha": "2026-12-30",
-   "consultado": "2026-12-30"
+   "fecha": "2027-01-01",
+   "consultado": "2027-01-01"
   },
   {
    "id": "j33-valencia-david-otorbi",
@@ -7011,8 +7039,8 @@
    "clase": "B",
    "estado": "Disponible para la jornada 18",
    "fuente": "https://www.futbolfantasy.com/laliga/lesionados",
-   "fecha": "2026-12-30",
-   "consultado": "2026-12-30"
+   "fecha": "2027-01-01",
+   "consultado": "2027-01-01"
   },
   {
    "id": "j33-real-sociedad-ander-barrenetxea",
@@ -7025,8 +7053,8 @@
    "clase": "B",
    "estado": "Baja hasta mayo",
    "fuente": "https://www.futbolfantasy.com/laliga/lesionados",
-   "fecha": "2026-12-30",
-   "consultado": "2026-12-30"
+   "fecha": "2027-01-01",
+   "consultado": "2027-01-01"
   },
   {
    "id": "j33-real-sociedad-job-ochieng",
@@ -7035,12 +7063,26 @@
    "equipo": "Real Sociedad",
    "jugador": "Job Ochieng",
    "posicion": "Sin comprobar",
-   "tipo": "Esguince de tobillo (desde 17/12; titularidad 30%)",
+   "tipo": "Esguince de tobillo (desde 17/12; titularidad 0%)",
    "clase": "B",
-   "estado": "Duda para la jornada 20",
+   "estado": "Baja para la jornada 20",
    "fuente": "https://www.futbolfantasy.com/laliga/lesionados",
-   "fecha": "2026-12-30",
-   "consultado": "2026-12-30"
+   "fecha": "2027-01-01",
+   "consultado": "2027-01-01"
+  },
+  {
+   "id": "j33-real-sociedad-carlos-soler",
+   "jornada": 33,
+   "partido": "Real Sociedad – Osasuna",
+   "equipo": "Real Sociedad",
+   "jugador": "Carlos Soler",
+   "posicion": "Sin comprobar",
+   "tipo": "Molestias en los isquiotibiales (desde 28/12; titularidad 0%)",
+   "clase": "B",
+   "estado": "Baja confirmada para la jornada 18",
+   "fuente": "https://www.futbolfantasy.com/laliga/lesionados",
+   "fecha": "2027-01-01",
+   "consultado": "2027-01-01"
   },
   {
    "id": "j33-real-sociedad-alvaro-odriozola",
@@ -7053,22 +7095,8 @@
    "clase": "B",
    "estado": "Duda para la jornada 18",
    "fuente": "https://www.futbolfantasy.com/laliga/lesionados",
-   "fecha": "2026-12-30",
-   "consultado": "2026-12-30"
-  },
-  {
-   "id": "j33-real-sociedad-jon-gorrotxategi",
-   "jornada": 33,
-   "partido": "Real Sociedad – Osasuna",
-   "equipo": "Real Sociedad",
-   "jugador": "Jon Gorrotxategi",
-   "posicion": "Sin comprobar",
-   "tipo": "Fractura de nariz (desde 19/12; titularidad 70%)",
-   "clase": "B",
-   "estado": "Disponible para la jornada 18",
-   "fuente": "https://www.futbolfantasy.com/laliga/lesionados",
-   "fecha": "2026-12-30",
-   "consultado": "2026-12-30"
+   "fecha": "2027-01-01",
+   "consultado": "2027-01-01"
   },
   {
    "id": "j33-osasuna-jon-moncayola",
@@ -7081,8 +7109,8 @@
    "clase": "B",
    "estado": "Baja",
    "fuente": "https://www.futbolfantasy.com/laliga/sancionados",
-   "fecha": "2026-12-30",
-   "consultado": "2026-12-30"
+   "fecha": "2027-01-01",
+   "consultado": "2027-01-01"
   },
   {
    "id": "j33-osasuna-boyomo",
@@ -7095,8 +7123,8 @@
    "clase": "B",
    "estado": "Baja",
    "fuente": "https://www.futbolfantasy.com/laliga/sancionados",
-   "fecha": "2026-12-30",
-   "consultado": "2026-12-30"
+   "fecha": "2027-01-01",
+   "consultado": "2027-01-01"
   },
   {
    "id": "j33-villarreal-alassane-diatta",
@@ -7109,8 +7137,8 @@
    "clase": "B",
    "estado": "Baja hasta abril",
    "fuente": "https://www.futbolfantasy.com/laliga/lesionados",
-   "fecha": "2026-12-30",
-   "consultado": "2026-12-30"
+   "fecha": "2027-01-01",
+   "consultado": "2027-01-01"
   },
   {
    "id": "j33-villarreal-nathan-dylan-saliba",
@@ -7123,8 +7151,8 @@
    "clase": "B",
    "estado": "baja hasta finales de febrero",
    "fuente": "https://www.futbolfantasy.com/laliga/lesionados",
-   "fecha": "2026-12-30",
-   "consultado": "2026-12-30"
+   "fecha": "2027-01-01",
+   "consultado": "2027-01-01"
   },
   {
    "id": "j33-villarreal-tajon-buchanan",
@@ -7137,8 +7165,8 @@
    "clase": "B",
    "estado": "Duda para la jornada 18",
    "fuente": "https://www.futbolfantasy.com/laliga/lesionados",
-   "fecha": "2026-12-30",
-   "consultado": "2026-12-30"
+   "fecha": "2027-01-01",
+   "consultado": "2027-01-01"
   },
   {
    "id": "j33-villarreal-renato-veiga",
@@ -7151,8 +7179,8 @@
    "clase": "B",
    "estado": "Disponible para la jornada 18",
    "fuente": "https://www.futbolfantasy.com/laliga/lesionados",
-   "fecha": "2026-12-30",
-   "consultado": "2026-12-30"
+   "fecha": "2027-01-01",
+   "consultado": "2027-01-01"
   },
   {
    "id": "j33-villarreal-santi-comesana",
@@ -7165,8 +7193,8 @@
    "clase": "B",
    "estado": "Baja",
    "fuente": "https://www.futbolfantasy.com/laliga/sancionados",
-   "fecha": "2026-12-30",
-   "consultado": "2026-12-30"
+   "fecha": "2027-01-01",
+   "consultado": "2027-01-01"
   },
   {
    "id": "j33-sevilla-alfonso-gonzalez",
@@ -7179,8 +7207,8 @@
    "clase": "B",
    "estado": "Baja hasta julio",
    "fuente": "https://www.futbolfantasy.com/laliga/lesionados",
-   "fecha": "2026-12-30",
-   "consultado": "2026-12-30"
+   "fecha": "2027-01-01",
+   "consultado": "2027-01-01"
   },
   {
    "id": "j33-sevilla-peque",
@@ -7193,8 +7221,8 @@
    "clase": "B",
    "estado": "Baja hasta julio",
    "fuente": "https://www.futbolfantasy.com/laliga/lesionados",
-   "fecha": "2026-12-30",
-   "consultado": "2026-12-30"
+   "fecha": "2027-01-01",
+   "consultado": "2027-01-01"
   },
   {
    "id": "j33-sevilla-jose-angel-carmona",
@@ -7207,8 +7235,8 @@
    "clase": "B",
    "estado": "Baja hasta junio",
    "fuente": "https://www.futbolfantasy.com/laliga/lesionados",
-   "fecha": "2026-12-30",
-   "consultado": "2026-12-30"
+   "fecha": "2027-01-01",
+   "consultado": "2027-01-01"
   },
   {
    "id": "j33-sevilla-miguel-sierra",
@@ -7221,8 +7249,8 @@
    "clase": "B",
    "estado": "Baja hasta enero",
    "fuente": "https://www.futbolfantasy.com/laliga/lesionados",
-   "fecha": "2026-12-30",
-   "consultado": "2026-12-30"
+   "fecha": "2027-01-01",
+   "consultado": "2027-01-01"
   },
   {
    "id": "j33-sevilla-lucien-agoume",
@@ -7235,8 +7263,22 @@
    "clase": "B",
    "estado": "Baja",
    "fuente": "https://www.futbolfantasy.com/laliga/sancionados",
-   "fecha": "2026-12-30",
-   "consultado": "2026-12-30"
+   "fecha": "2027-01-01",
+   "consultado": "2027-01-01"
+  },
+  {
+   "id": "j33-real-madrid-thibaut-courtois",
+   "jornada": 33,
+   "partido": "Real Madrid – Getafe",
+   "equipo": "Real Madrid",
+   "jugador": "Thibaut Courtois",
+   "posicion": "Sin comprobar",
+   "tipo": "Esguince de tobillo (desde 31/12; titularidad 0%)",
+   "clase": "B",
+   "estado": "Baja hasta finales de enero",
+   "fuente": "https://www.futbolfantasy.com/laliga/lesionados",
+   "fecha": "2027-01-01",
+   "consultado": "2027-01-01"
   },
   {
    "id": "j33-real-madrid-raul-asencio",
@@ -7249,8 +7291,22 @@
    "clase": "B",
    "estado": "Baja hasta febrero",
    "fuente": "https://www.futbolfantasy.com/laliga/lesionados",
-   "fecha": "2026-12-30",
-   "consultado": "2026-12-30"
+   "fecha": "2027-01-01",
+   "consultado": "2027-01-01"
+  },
+  {
+   "id": "j33-real-madrid-endrick",
+   "jornada": 33,
+   "partido": "Real Madrid – Getafe",
+   "equipo": "Real Madrid",
+   "jugador": "Endrick",
+   "posicion": "Sin comprobar",
+   "tipo": "Fractura de metatarsiano (desde 30/12; titularidad 0%)",
+   "clase": "B",
+   "estado": "Baja estimada de cuatro meses, hasta finales de abril",
+   "fuente": "https://www.futbolfantasy.com/laliga/lesionados",
+   "fecha": "2027-01-01",
+   "consultado": "2027-01-01"
   },
   {
    "id": "j33-real-madrid-dean-huijsen",
@@ -7259,12 +7315,26 @@
    "equipo": "Real Madrid",
    "jugador": "Dean Huijsen",
    "posicion": "Sin comprobar",
-   "tipo": "Esguince de rodilla (desde 16/12; titularidad 50%)",
+   "tipo": "Esguince de rodilla (desde 16/12; titularidad 30%)",
    "clase": "B",
    "estado": "Duda para la jornada 18",
    "fuente": "https://www.futbolfantasy.com/laliga/lesionados",
-   "fecha": "2026-12-30",
-   "consultado": "2026-12-30"
+   "fecha": "2027-01-01",
+   "consultado": "2027-01-01"
+  },
+  {
+   "id": "j33-real-madrid-trent-alexander-arnold",
+   "jornada": 33,
+   "partido": "Real Madrid – Getafe",
+   "equipo": "Real Madrid",
+   "jugador": "Trent Alexander-Arnold",
+   "posicion": "Sin comprobar",
+   "tipo": "Sobrecarga muscular (desde 31/12; titularidad 20%)",
+   "clase": "B",
+   "estado": "Duda para la jornada 18",
+   "fuente": "https://www.futbolfantasy.com/laliga/lesionados",
+   "fecha": "2027-01-01",
+   "consultado": "2027-01-01"
   },
   {
    "id": "j33-real-madrid-rodrygo-goes",
@@ -7277,8 +7347,8 @@
    "clase": "B",
    "estado": "Baja hasta enero",
    "fuente": "https://www.futbolfantasy.com/laliga/lesionados",
-   "fecha": "2026-12-30",
-   "consultado": "2026-12-30"
+   "fecha": "2027-01-01",
+   "consultado": "2027-01-01"
   },
   {
    "id": "j33-getafe-juanmi-jimenez",
@@ -7291,8 +7361,8 @@
    "clase": "B",
    "estado": "Baja indefinida",
    "fuente": "https://www.futbolfantasy.com/laliga/lesionados",
-   "fecha": "2026-12-30",
-   "consultado": "2026-12-30"
+   "fecha": "2027-01-01",
+   "consultado": "2027-01-01"
   },
   {
    "id": "j33-getafe-christantus-uche",
@@ -7305,8 +7375,8 @@
    "clase": "B",
    "estado": "Baja hasta mayo 2027",
    "fuente": "https://www.futbolfantasy.com/laliga/lesionados",
-   "fecha": "2026-12-30",
-   "consultado": "2026-12-30"
+   "fecha": "2027-01-01",
+   "consultado": "2027-01-01"
   },
   {
    "id": "j33-getafe-kiko-femenia",
@@ -7319,8 +7389,8 @@
    "clase": "B",
    "estado": "Disponible para la jornada 18",
    "fuente": "https://www.futbolfantasy.com/laliga/lesionados",
-   "fecha": "2026-12-30",
-   "consultado": "2026-12-30"
+   "fecha": "2027-01-01",
+   "consultado": "2027-01-01"
   },
   {
    "id": "j33-getafe-orel-mangala",
@@ -7333,8 +7403,8 @@
    "clase": "B",
    "estado": "Disponible para la jornada 18",
    "fuente": "https://www.futbolfantasy.com/laliga/lesionados",
-   "fecha": "2026-12-30",
-   "consultado": "2026-12-30"
+   "fecha": "2027-01-01",
+   "consultado": "2027-01-01"
   },
   {
    "id": "j33-getafe-ramon-terrats",
@@ -7347,8 +7417,8 @@
    "clase": "B",
    "estado": "Baja",
    "fuente": "https://www.futbolfantasy.com/laliga/sancionados",
-   "fecha": "2026-12-30",
-   "consultado": "2026-12-30"
+   "fecha": "2027-01-01",
+   "consultado": "2027-01-01"
   },
   {
    "id": "j33-malaga-ramon-enriquez",
@@ -7361,8 +7431,8 @@
    "clase": "B",
    "estado": "Baja hasta finales de enero",
    "fuente": "https://www.futbolfantasy.com/laliga/lesionados",
-   "fecha": "2026-12-30",
-   "consultado": "2026-12-30"
+   "fecha": "2027-01-01",
+   "consultado": "2027-01-01"
   },
   {
    "id": "j33-malaga-dani-lorenzo",
@@ -7375,8 +7445,8 @@
    "clase": "B",
    "estado": "Baja hasta mediados de enero",
    "fuente": "https://www.futbolfantasy.com/laliga/lesionados",
-   "fecha": "2026-12-30",
-   "consultado": "2026-12-30"
+   "fecha": "2027-01-01",
+   "consultado": "2027-01-01"
   },
   {
    "id": "j33-malaga-julen-lobete",
@@ -7389,8 +7459,8 @@
    "clase": "B",
    "estado": "Baja hasta abril",
    "fuente": "https://www.futbolfantasy.com/laliga/lesionados",
-   "fecha": "2026-12-30",
-   "consultado": "2026-12-30"
+   "fecha": "2027-01-01",
+   "consultado": "2027-01-01"
   },
   {
    "id": "j33-malaga-rafa-garrido",
@@ -7403,8 +7473,8 @@
    "clase": "B",
    "estado": "Baja hasta febrero-marzo",
    "fuente": "https://www.futbolfantasy.com/laliga/lesionados",
-   "fecha": "2026-12-30",
-   "consultado": "2026-12-30"
+   "fecha": "2027-01-01",
+   "consultado": "2027-01-01"
   },
   {
    "id": "j33-malaga-aaron-ochoa",
@@ -7417,8 +7487,8 @@
    "clase": "B",
    "estado": "Baja hasta enero",
    "fuente": "https://www.futbolfantasy.com/laliga/lesionados",
-   "fecha": "2026-12-30",
-   "consultado": "2026-12-30"
+   "fecha": "2027-01-01",
+   "consultado": "2027-01-01"
   },
   {
    "id": "j33-malaga-carlos-dotor",
@@ -7431,8 +7501,8 @@
    "clase": "B",
    "estado": "Duda para la jornada 18",
    "fuente": "https://www.futbolfantasy.com/laliga/lesionados",
-   "fecha": "2026-12-30",
-   "consultado": "2026-12-30"
+   "fecha": "2027-01-01",
+   "consultado": "2027-01-01"
   },
   {
    "id": "j33-malaga-jose-salinas",
@@ -7443,10 +7513,10 @@
    "posicion": "Sin comprobar",
    "tipo": "Fractura de nariz (desde 15/12; titularidad 30%)",
    "clase": "B",
-   "estado": "Duda para la jornada 18",
+   "estado": "Disponible para la jornada 18",
    "fuente": "https://www.futbolfantasy.com/laliga/lesionados",
-   "fecha": "2026-12-30",
-   "consultado": "2026-12-30"
+   "fecha": "2027-01-01",
+   "consultado": "2027-01-01"
   },
   {
    "id": "j33-elche-yago-santiago",
@@ -7459,50 +7529,36 @@
    "clase": "B",
    "estado": "Duda para la jornada 18",
    "fuente": "https://www.futbolfantasy.com/laliga/lesionados",
-   "fecha": "2026-12-30",
-   "consultado": "2026-12-30"
+   "fecha": "2027-01-01",
+   "consultado": "2027-01-01"
   },
   {
-   "id": "j33-elche-pedro-bigas",
+   "id": "j33-elche-german-valera",
    "jornada": 33,
    "partido": "Málaga – Elche",
    "equipo": "Elche",
-   "jugador": "Pedro Bigas",
+   "jugador": "Germán Valera",
    "posicion": "Sin comprobar",
-   "tipo": "Molestias sin determinar (desde 20/12; titularidad 40%)",
+   "tipo": "Trabajo al margen (desde 01/01; titularidad 80%)",
    "clase": "B",
    "estado": "Disponible para la jornada 18",
    "fuente": "https://www.futbolfantasy.com/laliga/lesionados",
-   "fecha": "2026-12-30",
-   "consultado": "2026-12-30"
+   "fecha": "2027-01-01",
+   "consultado": "2027-01-01"
   },
   {
-   "id": "j33-elche-gonzalo-villar",
+   "id": "j33-elche-ruben-sanchez",
    "jornada": 33,
    "partido": "Málaga – Elche",
    "equipo": "Elche",
-   "jugador": "Gonzalo Villar",
+   "jugador": "Rubén Sánchez",
    "posicion": "Sin comprobar",
-   "tipo": "Trabajo al margen (desde 29/12; titularidad 50%)",
+   "tipo": "Trabajo al margen (desde 01/01; titularidad 40%)",
    "clase": "B",
    "estado": "Disponible para la jornada 18",
    "fuente": "https://www.futbolfantasy.com/laliga/lesionados",
-   "fecha": "2026-12-30",
-   "consultado": "2026-12-30"
-  },
-  {
-   "id": "j33-elche-thomas-lemar",
-   "jornada": 33,
-   "partido": "Málaga – Elche",
-   "equipo": "Elche",
-   "jugador": "Thomas Lemar",
-   "posicion": "Sin comprobar",
-   "tipo": "Rotura en los isquiotibiales (desde 11/12; titularidad 20%)",
-   "clase": "B",
-   "estado": "Disponible para la jornada 18",
-   "fuente": "https://www.futbolfantasy.com/laliga/lesionados",
-   "fecha": "2026-12-30",
-   "consultado": "2026-12-30"
+   "fecha": "2027-01-01",
+   "consultado": "2027-01-01"
   },
   {
    "id": "j33-racing-alvaro-mantilla",
@@ -7515,8 +7571,8 @@
    "clase": "B",
    "estado": "Baja hasta junio",
    "fuente": "https://www.futbolfantasy.com/laliga/lesionados",
-   "fecha": "2026-12-30",
-   "consultado": "2026-12-30"
+   "fecha": "2027-01-01",
+   "consultado": "2027-01-01"
   },
   {
    "id": "j33-racing-pablo-ramon",
@@ -7529,8 +7585,8 @@
    "clase": "B",
    "estado": "Baja hasta principios de enero",
    "fuente": "https://www.futbolfantasy.com/laliga/lesionados",
-   "fecha": "2026-12-30",
-   "consultado": "2026-12-30"
+   "fecha": "2027-01-01",
+   "consultado": "2027-01-01"
   },
   {
    "id": "j33-racing-andres-martin",
@@ -7543,8 +7599,8 @@
    "clase": "B",
    "estado": "Duda para la jornada 18",
    "fuente": "https://www.futbolfantasy.com/laliga/lesionados",
-   "fecha": "2026-12-30",
-   "consultado": "2026-12-30"
+   "fecha": "2027-01-01",
+   "consultado": "2027-01-01"
   },
   {
    "id": "j33-racing-maguette-gueye",
@@ -7557,8 +7613,8 @@
    "clase": "B",
    "estado": "Duda para la jornada 18",
    "fuente": "https://www.futbolfantasy.com/laliga/lesionados",
-   "fecha": "2026-12-30",
-   "consultado": "2026-12-30"
+   "fecha": "2027-01-01",
+   "consultado": "2027-01-01"
   },
   {
    "id": "j33-racing-pablo-garcia",
@@ -7571,8 +7627,22 @@
    "clase": "B",
    "estado": "Duda para la jornada 18",
    "fuente": "https://www.futbolfantasy.com/laliga/lesionados",
-   "fecha": "2026-12-30",
-   "consultado": "2026-12-30"
+   "fecha": "2027-01-01",
+   "consultado": "2027-01-01"
+  },
+  {
+   "id": "j33-racing-yassir-zabiri",
+   "jornada": 33,
+   "partido": "Racing – Athletic",
+   "equipo": "Racing",
+   "jugador": "Yassir Zabiri",
+   "posicion": "Sin comprobar",
+   "tipo": "Contusión (desde 31/12; titularidad 95%)",
+   "clase": "B",
+   "estado": "Disponible para la jornada 18",
+   "fuente": "https://www.futbolfantasy.com/laliga/lesionados",
+   "fecha": "2027-01-01",
+   "consultado": "2027-01-01"
   },
   {
    "id": "j33-racing-inigo-vicente",
@@ -7585,8 +7655,8 @@
    "clase": "B",
    "estado": "Baja",
    "fuente": "https://www.futbolfantasy.com/laliga/sancionados",
-   "fecha": "2026-12-30",
-   "consultado": "2026-12-30"
+   "fecha": "2027-01-01",
+   "consultado": "2027-01-01"
   },
   {
    "id": "j33-athletic-benat-prados",
@@ -7599,8 +7669,22 @@
    "clase": "B",
    "estado": "Baja hasta septiembre 2027",
    "fuente": "https://www.futbolfantasy.com/laliga/lesionados",
-   "fecha": "2026-12-30",
-   "consultado": "2026-12-30"
+   "fecha": "2027-01-01",
+   "consultado": "2027-01-01"
+  },
+  {
+   "id": "j33-athletic-alex-berenguer",
+   "jornada": 33,
+   "partido": "Racing – Athletic",
+   "equipo": "Athletic",
+   "jugador": "Álex Berenguer",
+   "posicion": "Sin comprobar",
+   "tipo": "Lesión en el sóleo (desde 31/12; titularidad 0%)",
+   "clase": "B",
+   "estado": "Baja hasta finales de enero",
+   "fuente": "https://www.futbolfantasy.com/laliga/lesionados",
+   "fecha": "2027-01-01",
+   "consultado": "2027-01-01"
   },
   {
    "id": "j33-athletic-gorka-guruzeta",
@@ -7613,8 +7697,8 @@
    "clase": "B",
    "estado": "Baja hasta mayo",
    "fuente": "https://www.futbolfantasy.com/laliga/lesionados",
-   "fecha": "2026-12-30",
-   "consultado": "2026-12-30"
+   "fecha": "2027-01-01",
+   "consultado": "2027-01-01"
   },
   {
    "id": "j33-athletic-inigo-ruiz-de-galarreta",
@@ -7627,8 +7711,22 @@
    "clase": "B",
    "estado": "Baja hasta mediados de enero",
    "fuente": "https://www.futbolfantasy.com/laliga/lesionados",
-   "fecha": "2026-12-30",
-   "consultado": "2026-12-30"
+   "fecha": "2027-01-01",
+   "consultado": "2027-01-01"
+  },
+  {
+   "id": "j33-athletic-benat-gerenabarrena",
+   "jornada": 33,
+   "partido": "Racing – Athletic",
+   "equipo": "Athletic",
+   "jugador": "Beñat Gerenabarrena",
+   "posicion": "Sin comprobar",
+   "tipo": "Esguince de rodilla (desde 21/12; titularidad 0%)",
+   "clase": "B",
+   "estado": "Baja confirmada para la jornada 18",
+   "fuente": "https://www.futbolfantasy.com/laliga/lesionados",
+   "fecha": "2027-01-01",
+   "consultado": "2027-01-01"
   },
   {
    "id": "j33-athletic-yeray-alvarez",
@@ -7641,8 +7739,8 @@
    "clase": "B",
    "estado": "Baja hasta enero",
    "fuente": "https://www.futbolfantasy.com/laliga/lesionados",
-   "fecha": "2026-12-30",
-   "consultado": "2026-12-30"
+   "fecha": "2027-01-01",
+   "consultado": "2027-01-01"
   },
   {
    "id": "j33-athletic-unai-egiluz",
@@ -7655,8 +7753,8 @@
    "clase": "B",
    "estado": "Duda para la jornada 18",
    "fuente": "https://www.futbolfantasy.com/laliga/lesionados",
-   "fecha": "2026-12-30",
-   "consultado": "2026-12-30"
+   "fecha": "2027-01-01",
+   "consultado": "2027-01-01"
   },
   {
    "id": "j33-athletic-aymeric-laporte",
@@ -7665,26 +7763,40 @@
    "equipo": "Athletic",
    "jugador": "Aymeric Laporte",
    "posicion": "Sin comprobar",
-   "tipo": "Condropatía de la rodilla derecha (desde 24/12; titularidad 50%)",
+   "tipo": "Condropatía de la rodilla derecha (desde 24/12; titularidad 40%)",
    "clase": "B",
    "estado": "Duda para la jornada 18",
    "fuente": "https://www.futbolfantasy.com/laliga/lesionados",
-   "fecha": "2026-12-30",
-   "consultado": "2026-12-30"
+   "fecha": "2027-01-01",
+   "consultado": "2027-01-01"
   },
   {
-   "id": "j33-athletic-benat-gerenabarrena",
+   "id": "j33-athletic-nico-williams",
    "jornada": 33,
    "partido": "Racing – Athletic",
    "equipo": "Athletic",
-   "jugador": "Beñat Gerenabarrena",
+   "jugador": "Nico Williams",
    "posicion": "Sin comprobar",
-   "tipo": "Esguince de rodilla (desde 21/12; titularidad 50%)",
+   "tipo": "Trabajo al margen (desde 01/01; titularidad 70%)",
    "clase": "B",
-   "estado": "Duda para la jornada 18",
+   "estado": "Disponible para la jornada 18",
    "fuente": "https://www.futbolfantasy.com/laliga/lesionados",
-   "fecha": "2026-12-30",
-   "consultado": "2026-12-30"
+   "fecha": "2027-01-01",
+   "consultado": "2027-01-01"
+  },
+  {
+   "id": "j33-athletic-yuri-berchiche",
+   "jornada": 33,
+   "partido": "Racing – Athletic",
+   "equipo": "Athletic",
+   "jugador": "Yuri Berchiche",
+   "posicion": "Sin comprobar",
+   "tipo": "Trabajo al margen (desde 01/01; titularidad 90%)",
+   "clase": "B",
+   "estado": "Disponible para la jornada 18",
+   "fuente": "https://www.futbolfantasy.com/laliga/lesionados",
+   "fecha": "2027-01-01",
+   "consultado": "2027-01-01"
   },
   {
    "id": "j33-athletic-inaki-williams",
@@ -7697,8 +7809,8 @@
    "clase": "B",
    "estado": "Baja",
    "fuente": "https://www.futbolfantasy.com/laliga/sancionados",
-   "fecha": "2026-12-30",
-   "consultado": "2026-12-30"
+   "fecha": "2027-01-01",
+   "consultado": "2027-01-01"
   },
   {
    "id": "j33-celta-carl-starfelt",
@@ -7711,8 +7823,8 @@
    "clase": "B",
    "estado": "Principios de febrero",
    "fuente": "https://www.futbolfantasy.com/laliga/lesionados",
-   "fecha": "2026-12-30",
-   "consultado": "2026-12-30"
+   "fecha": "2027-01-01",
+   "consultado": "2027-01-01"
   },
   {
    "id": "j33-celta-iago-aspas",
@@ -7725,8 +7837,8 @@
    "clase": "B",
    "estado": "Baja hasta mediados de enero",
    "fuente": "https://www.futbolfantasy.com/laliga/lesionados",
-   "fecha": "2026-12-30",
-   "consultado": "2026-12-30"
+   "fecha": "2027-01-01",
+   "consultado": "2027-01-01"
   },
   {
    "id": "j33-celta-borja-iglesias",
@@ -7739,8 +7851,8 @@
    "clase": "B",
    "estado": "Duda para la jornada 18",
    "fuente": "https://www.futbolfantasy.com/laliga/lesionados",
-   "fecha": "2026-12-30",
-   "consultado": "2026-12-30"
+   "fecha": "2027-01-01",
+   "consultado": "2027-01-01"
   },
   {
    "id": "j33-celta-sebastian-caceres",
@@ -7753,22 +7865,36 @@
    "clase": "B",
    "estado": "Baja hasta principios de enero",
    "fuente": "https://www.futbolfantasy.com/laliga/lesionados",
-   "fecha": "2026-12-30",
-   "consultado": "2026-12-30"
+   "fecha": "2027-01-01",
+   "consultado": "2027-01-01"
   },
   {
-   "id": "j33-celta-alvaro-nunez",
+   "id": "j33-deportivo-zakaria-eddahchouri",
    "jornada": 33,
    "partido": "Celta – Deportivo",
-   "equipo": "Celta",
-   "jugador": "Álvaro Núñez",
+   "equipo": "Deportivo",
+   "jugador": "Zakaria Eddahchouri",
    "posicion": "Sin comprobar",
-   "tipo": "Operado de apendicitis (desde 07/12; titularidad 10%)",
+   "tipo": "Lesión muscular (desde 30/12; titularidad 0%)",
    "clase": "B",
-   "estado": "Disponible para la jornada 18",
+   "estado": "Baja confirmada para la jornada 18",
    "fuente": "https://www.futbolfantasy.com/laliga/lesionados",
-   "fecha": "2026-12-30",
-   "consultado": "2026-12-30"
+   "fecha": "2027-01-01",
+   "consultado": "2027-01-01"
+  },
+  {
+   "id": "j33-deportivo-ximo-navarro",
+   "jornada": 33,
+   "partido": "Celta – Deportivo",
+   "equipo": "Deportivo",
+   "jugador": "Ximo Navarro",
+   "posicion": "Sin comprobar",
+   "tipo": "Trabajo al margen (desde 30/12; titularidad 30%)",
+   "clase": "B",
+   "estado": "Duda para la jornada 18",
+   "fuente": "https://www.futbolfantasy.com/laliga/lesionados",
+   "fecha": "2027-01-01",
+   "consultado": "2027-01-01"
   },
   {
    "id": "j33-deportivo-noe-carrillo",
@@ -7781,8 +7907,8 @@
    "clase": "B",
    "estado": "Duda para la jornada 18",
    "fuente": "https://www.futbolfantasy.com/laliga/lesionados",
-   "fecha": "2026-12-30",
-   "consultado": "2026-12-30"
+   "fecha": "2027-01-01",
+   "consultado": "2027-01-01"
   },
   {
    "id": "j33-betis-antony",
@@ -7795,8 +7921,8 @@
    "clase": "B",
    "estado": "Baja hasta enero",
    "fuente": "https://www.futbolfantasy.com/laliga/lesionados",
-   "fecha": "2026-12-30",
-   "consultado": "2026-12-30"
+   "fecha": "2027-01-01",
+   "consultado": "2027-01-01"
   },
   {
    "id": "j33-betis-dani-ceballos",
@@ -7809,22 +7935,8 @@
    "clase": "B",
    "estado": "Baja hasta enero",
    "fuente": "https://www.futbolfantasy.com/laliga/lesionados",
-   "fecha": "2026-12-30",
-   "consultado": "2026-12-30"
-  },
-  {
-   "id": "j33-betis-giovani-lo-celso",
-   "jornada": 33,
-   "partido": "Betis – Alavés",
-   "equipo": "Betis",
-   "jugador": "Giovani Lo Celso",
-   "posicion": "Sin comprobar",
-   "tipo": "Lesión de rodilla (desde 22/11; titularidad 0%)",
-   "clase": "B",
-   "estado": "Baja hasta enero",
-   "fuente": "https://www.futbolfantasy.com/laliga/lesionados",
-   "fecha": "2026-12-30",
-   "consultado": "2026-12-30"
+   "fecha": "2027-01-01",
+   "consultado": "2027-01-01"
   },
   {
    "id": "j33-betis-pablo-fornals",
@@ -7837,8 +7949,8 @@
    "clase": "B",
    "estado": "Disponible para la jornada 18",
    "fuente": "https://www.futbolfantasy.com/laliga/lesionados",
-   "fecha": "2026-12-30",
-   "consultado": "2026-12-30"
+   "fecha": "2027-01-01",
+   "consultado": "2027-01-01"
   },
   {
    "id": "j33-betis-valentin-gomez",
@@ -7851,8 +7963,22 @@
    "clase": "B",
    "estado": "Disponible para la jornada 18",
    "fuente": "https://www.futbolfantasy.com/laliga/lesionados",
-   "fecha": "2026-12-30",
-   "consultado": "2026-12-30"
+   "fecha": "2027-01-01",
+   "consultado": "2027-01-01"
+  },
+  {
+   "id": "j33-betis-giovani-lo-celso",
+   "jornada": 33,
+   "partido": "Betis – Alavés",
+   "equipo": "Betis",
+   "jugador": "Giovani Lo Celso",
+   "posicion": "Sin comprobar",
+   "tipo": "Lesión de rodilla (desde 22/11; titularidad 0%)",
+   "clase": "B",
+   "estado": "Disponible para la jornada 18",
+   "fuente": "https://www.futbolfantasy.com/laliga/lesionados",
+   "fecha": "2027-01-01",
+   "consultado": "2027-01-01"
   },
   {
    "id": "j33-alaves-facundo-garces",
@@ -7865,8 +7991,8 @@
    "clase": "B",
    "estado": "Baja hasta abril",
    "fuente": "https://www.futbolfantasy.com/laliga/lesionados",
-   "fecha": "2026-12-30",
-   "consultado": "2026-12-30"
+   "fecha": "2027-01-01",
+   "consultado": "2027-01-01"
   },
   {
    "id": "j33-alaves-hugo-novoa",
@@ -7879,8 +8005,8 @@
    "clase": "B",
    "estado": "Baja hasta abril",
    "fuente": "https://www.futbolfantasy.com/laliga/lesionados",
-   "fecha": "2026-12-30",
-   "consultado": "2026-12-30"
+   "fecha": "2027-01-01",
+   "consultado": "2027-01-01"
   },
   {
    "id": "j33-alaves-mikel-rodriguez",
@@ -7893,8 +8019,8 @@
    "clase": "B",
    "estado": "Baja hasta abril",
    "fuente": "https://www.futbolfantasy.com/laliga/lesionados",
-   "fecha": "2026-12-30",
-   "consultado": "2026-12-30"
+   "fecha": "2027-01-01",
+   "consultado": "2027-01-01"
   },
   {
    "id": "j33-alaves-abde-rebbach",
@@ -7907,8 +8033,8 @@
    "clase": "B",
    "estado": "Baja",
    "fuente": "https://www.futbolfantasy.com/laliga/sancionados",
-   "fecha": "2026-12-30",
-   "consultado": "2026-12-30"
+   "fecha": "2027-01-01",
+   "consultado": "2027-01-01"
   },
   {
    "id": "j33-girona-donny-van-de-beek",
@@ -7921,8 +8047,36 @@
    "clase": "B",
    "estado": "Baja hasta enero",
    "fuente": "https://www.futbolfantasy.com/laliga2/lesionados",
-   "fecha": "2026-12-30",
-   "consultado": "2026-12-30"
+   "fecha": "2027-01-01",
+   "consultado": "2027-01-01"
+  },
+  {
+   "id": "j33-girona-christian-stuani",
+   "jornada": 33,
+   "partido": "Girona – Sabadell",
+   "equipo": "Girona",
+   "jugador": "Christian Stuani",
+   "posicion": "Sin comprobar",
+   "tipo": "Contusión en el tobillo (desde 15/12; titularidad 0%)",
+   "clase": "B",
+   "estado": "Baja para la jornada 20",
+   "fuente": "https://www.futbolfantasy.com/laliga2/lesionados",
+   "fecha": "2027-01-01",
+   "consultado": "2027-01-01"
+  },
+  {
+   "id": "j33-girona-jastin",
+   "jornada": 33,
+   "partido": "Girona – Sabadell",
+   "equipo": "Girona",
+   "jugador": "Jastin",
+   "posicion": "Sin comprobar",
+   "tipo": "Lesión en el cuádriceps (desde 07/11; titularidad 0%)",
+   "clase": "B",
+   "estado": "Baja para la jornada 20",
+   "fuente": "https://www.futbolfantasy.com/laliga2/lesionados",
+   "fecha": "2027-01-01",
+   "consultado": "2027-01-01"
   },
   {
    "id": "j33-girona-mauro-furtado",
@@ -7935,36 +8089,8 @@
    "clase": "B",
    "estado": "Baja para la jornada 20",
    "fuente": "https://www.futbolfantasy.com/laliga2/lesionados",
-   "fecha": "2026-12-30",
-   "consultado": "2026-12-30"
-  },
-  {
-   "id": "j33-girona-christian-stuani",
-   "jornada": 33,
-   "partido": "Girona – Sabadell",
-   "equipo": "Girona",
-   "jugador": "Christian Stuani",
-   "posicion": "Sin comprobar",
-   "tipo": "Contusión en el tobillo (desde 15/12; titularidad 0%)",
-   "clase": "B",
-   "estado": "Duda para la jornada 20",
-   "fuente": "https://www.futbolfantasy.com/laliga2/lesionados",
-   "fecha": "2026-12-30",
-   "consultado": "2026-12-30"
-  },
-  {
-   "id": "j33-girona-jastin",
-   "jornada": 33,
-   "partido": "Girona – Sabadell",
-   "equipo": "Girona",
-   "jugador": "Jastin",
-   "posicion": "Sin comprobar",
-   "tipo": "Lesión en el cuádriceps (desde 07/11; titularidad 0%)",
-   "clase": "B",
-   "estado": "Duda para la jornada 20",
-   "fuente": "https://www.futbolfantasy.com/laliga2/lesionados",
-   "fecha": "2026-12-30",
-   "consultado": "2026-12-30"
+   "fecha": "2027-01-01",
+   "consultado": "2027-01-01"
   },
   {
    "id": "j33-girona-fran-beltran",
@@ -7977,8 +8103,8 @@
    "clase": "B",
    "estado": "Baja",
    "fuente": "https://www.futbolfantasy.com/laliga2/sancionados",
-   "fecha": "2026-12-30",
-   "consultado": "2026-12-30"
+   "fecha": "2027-01-01",
+   "consultado": "2027-01-01"
   },
   {
    "id": "j33-girona-paulo-gazzaniga",
@@ -7991,8 +8117,8 @@
    "clase": "B",
    "estado": "Baja",
    "fuente": "https://www.futbolfantasy.com/laliga2/sancionados",
-   "fecha": "2026-12-30",
-   "consultado": "2026-12-30"
+   "fecha": "2027-01-01",
+   "consultado": "2027-01-01"
   },
   {
    "id": "j33-sabadell-nicholas-gioacchini",
@@ -8005,8 +8131,8 @@
    "clase": "B",
    "estado": "Baja para la jornada 20",
    "fuente": "https://www.futbolfantasy.com/laliga2/lesionados",
-   "fecha": "2026-12-30",
-   "consultado": "2026-12-30"
+   "fecha": "2027-01-01",
+   "consultado": "2027-01-01"
   },
   {
    "id": "j33-sabadell-patrick-nuamah",
@@ -8019,8 +8145,8 @@
    "clase": "B",
    "estado": "Baja para la jornada 20",
    "fuente": "https://www.futbolfantasy.com/laliga2/lesionados",
-   "fecha": "2026-12-30",
-   "consultado": "2026-12-30"
+   "fecha": "2027-01-01",
+   "consultado": "2027-01-01"
   },
   {
    "id": "j33-sabadell-arthur-bonaldo",
@@ -8029,12 +8155,12 @@
    "equipo": "Sabadell",
    "jugador": "Arthur Bonaldo",
    "posicion": "Sin comprobar",
-   "tipo": "Rotura en los isquiotibiales (desde 15/11; titularidad 20%)",
+   "tipo": "Lesión en los isquiotibiales (desde 15/11; titularidad 10%)",
    "clase": "B",
    "estado": "Duda para la jornada 20",
    "fuente": "https://www.futbolfantasy.com/laliga2/lesionados",
-   "fecha": "2026-12-30",
-   "consultado": "2026-12-30"
+   "fecha": "2027-01-01",
+   "consultado": "2027-01-01"
   },
   {
    "id": "j33-sabadell-yussif-owusu",
@@ -8043,26 +8169,12 @@
    "equipo": "Sabadell",
    "jugador": "Yussif Owusu",
    "posicion": "Sin comprobar",
-   "tipo": "Molestias sin determinar (desde 19/12; titularidad 0%)",
+   "tipo": "Molestias sin determinar (desde 19/12; titularidad 10%)",
    "clase": "B",
    "estado": "Duda para la jornada 20",
    "fuente": "https://www.futbolfantasy.com/laliga2/lesionados",
-   "fecha": "2026-12-30",
-   "consultado": "2026-12-30"
-  },
-  {
-   "id": "j33-sabadell-genar-fornes",
-   "jornada": 33,
-   "partido": "Girona – Sabadell",
-   "equipo": "Sabadell",
-   "jugador": "Genar Fornés",
-   "posicion": "Sin comprobar",
-   "tipo": "Indisposición (desde 19/12; titularidad 70%)",
-   "clase": "B",
-   "estado": "Disponible para la jornada 20",
-   "fuente": "https://www.futbolfantasy.com/laliga2/lesionados",
-   "fecha": "2026-12-30",
-   "consultado": "2026-12-30"
+   "fecha": "2027-01-01",
+   "consultado": "2027-01-01"
   },
   {
    "id": "j33-valladolid-guille-bueno",
@@ -8075,22 +8187,22 @@
    "clase": "B",
    "estado": "Baja hasta enero",
    "fuente": "https://www.futbolfantasy.com/laliga2/lesionados",
-   "fecha": "2026-12-30",
-   "consultado": "2026-12-30"
+   "fecha": "2027-01-01",
+   "consultado": "2027-01-01"
   },
   {
-   "id": "j33-valladolid-kaj-de-rooij",
+   "id": "j33-valladolid-ryotaro-ito",
    "jornada": 33,
    "partido": "Valladolid – Burgos",
    "equipo": "Valladolid",
-   "jugador": "Kaj de Rooij",
+   "jugador": "Ryotaro Ito",
    "posicion": "Sin comprobar",
-   "tipo": "Esguince de tobillo (desde 01/12; titularidad 10%)",
+   "tipo": "Gripe (desde 31/12; titularidad 10%)",
    "clase": "B",
    "estado": "Duda para la jornada 20",
    "fuente": "https://www.futbolfantasy.com/laliga2/lesionados",
-   "fecha": "2026-12-30",
-   "consultado": "2026-12-30"
+   "fecha": "2027-01-01",
+   "consultado": "2027-01-01"
   },
   {
    "id": "j33-valladolid-julien-ponceau",
@@ -8103,8 +8215,8 @@
    "clase": "B",
    "estado": "Previsto para la jornada 20",
    "fuente": "https://www.futbolfantasy.com/laliga2/lesionados",
-   "fecha": "2026-12-30",
-   "consultado": "2026-12-30"
+   "fecha": "2027-01-01",
+   "consultado": "2027-01-01"
   },
   {
    "id": "j33-valladolid-ivan-alejo",
@@ -8117,36 +8229,8 @@
    "clase": "B",
    "estado": "Baja",
    "fuente": "https://www.futbolfantasy.com/laliga2/sancionados",
-   "fecha": "2026-12-30",
-   "consultado": "2026-12-30"
-  },
-  {
-   "id": "j33-burgos-grego-sierra",
-   "jornada": 33,
-   "partido": "Valladolid – Burgos",
-   "equipo": "Burgos",
-   "jugador": "Grego Sierra",
-   "posicion": "Sin comprobar",
-   "tipo": "Molestias en el abductor (desde 07/12; titularidad 20%)",
-   "clase": "B",
-   "estado": "Duda para la jornada 20",
-   "fuente": "https://www.futbolfantasy.com/laliga2/lesionados",
-   "fecha": "2026-12-30",
-   "consultado": "2026-12-30"
-  },
-  {
-   "id": "j33-burgos-david-gonzalez",
-   "jornada": 33,
-   "partido": "Valladolid – Burgos",
-   "equipo": "Burgos",
-   "jugador": "David González",
-   "posicion": "Sin comprobar",
-   "tipo": "Rotura fibrilar en el bíceps femoral (desde 18/10; titularidad 20%)",
-   "clase": "B",
-   "estado": "Duda para la jornada 20",
-   "fuente": "https://www.futbolfantasy.com/laliga2/lesionados",
-   "fecha": "2026-12-30",
-   "consultado": "2026-12-30"
+   "fecha": "2027-01-01",
+   "consultado": "2027-01-01"
   },
   {
    "id": "j33-burgos-alex-lizancos",
@@ -8159,8 +8243,8 @@
    "clase": "B",
    "estado": "Baja",
    "fuente": "https://www.futbolfantasy.com/laliga2/sancionados",
-   "fecha": "2026-12-30",
-   "consultado": "2026-12-30"
+   "fecha": "2027-01-01",
+   "consultado": "2027-01-01"
   },
   {
    "id": "j33-burgos-pablo-galdames",
@@ -8173,8 +8257,8 @@
    "clase": "B",
    "estado": "Baja",
    "fuente": "https://www.futbolfantasy.com/laliga2/sancionados",
-   "fecha": "2026-12-30",
-   "consultado": "2026-12-30"
+   "fecha": "2027-01-01",
+   "consultado": "2027-01-01"
   },
   {
    "id": "j33-burgos-unai-vencedor",
@@ -8187,22 +8271,8 @@
    "clase": "B",
    "estado": "Baja",
    "fuente": "https://www.futbolfantasy.com/laliga2/sancionados",
-   "fecha": "2026-12-30",
-   "consultado": "2026-12-30"
-  },
-  {
-   "id": "j33-granada-pau-casadesus",
-   "jornada": 33,
-   "partido": "Granada – Almería",
-   "equipo": "Granada",
-   "jugador": "Pau Casadesús",
-   "posicion": "Sin comprobar",
-   "tipo": "Lesión muscular (desde 29/10; titularidad 20%)",
-   "clase": "B",
-   "estado": "Duda para la jornada 20",
-   "fuente": "https://www.futbolfantasy.com/laliga2/lesionados",
-   "fecha": "2026-12-30",
-   "consultado": "2026-12-30"
+   "fecha": "2027-01-01",
+   "consultado": "2027-01-01"
   },
   {
    "id": "j33-granada-sergio-rodelas",
@@ -8213,24 +8283,10 @@
    "posicion": "Sin comprobar",
    "tipo": "Lesión en los isquiotibiales (desde 13/12; titularidad 0%)",
    "clase": "B",
-   "estado": "Duda para la jornada 20",
+   "estado": "Baja para la jornada 20",
    "fuente": "https://www.futbolfantasy.com/laliga2/lesionados",
-   "fecha": "2026-12-30",
-   "consultado": "2026-12-30"
-  },
-  {
-   "id": "j33-granada-diego-pampin",
-   "jornada": 33,
-   "partido": "Granada – Almería",
-   "equipo": "Granada",
-   "jugador": "Diego Pampín",
-   "posicion": "Sin comprobar",
-   "tipo": "Lesión muscular (desde 05/12; titularidad 0%)",
-   "clase": "B",
-   "estado": "Duda para la jornada 20",
-   "fuente": "https://www.futbolfantasy.com/laliga2/lesionados",
-   "fecha": "2026-12-30",
-   "consultado": "2026-12-30"
+   "fecha": "2027-01-01",
+   "consultado": "2027-01-01"
   },
   {
    "id": "j33-granada-angelo-garcia-hidalgo",
@@ -8241,10 +8297,10 @@
    "posicion": "Sin comprobar",
    "tipo": "Lesión muscular (desde 08/12; titularidad 0%)",
    "clase": "B",
-   "estado": "Duda para la jornada 20",
+   "estado": "Baja para la jornada 20",
    "fuente": "https://www.futbolfantasy.com/laliga2/lesionados",
-   "fecha": "2026-12-30",
-   "consultado": "2026-12-30"
+   "fecha": "2027-01-01",
+   "consultado": "2027-01-01"
   },
   {
    "id": "j33-almeria-rodrigo-ely",
@@ -8257,8 +8313,22 @@
    "clase": "B",
    "estado": "Baja para la jornada 20",
    "fuente": "https://www.futbolfantasy.com/laliga2/lesionados",
-   "fecha": "2026-12-30",
-   "consultado": "2026-12-30"
+   "fecha": "2027-01-01",
+   "consultado": "2027-01-01"
+  },
+  {
+   "id": "j33-almeria-daijiro-chirino",
+   "jornada": 33,
+   "partido": "Granada – Almería",
+   "equipo": "Almería",
+   "jugador": "Daijiro Chirino",
+   "posicion": "Sin comprobar",
+   "tipo": "Lesión muscular (desde 19/12; titularidad 0%)",
+   "clase": "B",
+   "estado": "Baja para la jornada 20",
+   "fuente": "https://www.futbolfantasy.com/laliga2/lesionados",
+   "fecha": "2027-01-01",
+   "consultado": "2027-01-01"
   },
   {
    "id": "j33-almeria-quim-junyent",
@@ -8271,36 +8341,22 @@
    "clase": "B",
    "estado": "Baja hasta mediados de enero",
    "fuente": "https://www.futbolfantasy.com/laliga2/lesionados",
-   "fecha": "2026-12-30",
-   "consultado": "2026-12-30"
+   "fecha": "2027-01-01",
+   "consultado": "2027-01-01"
   },
   {
-   "id": "j33-almeria-daijiro-chirino",
+   "id": "j33-almeria-mikel-vesga",
    "jornada": 33,
    "partido": "Granada – Almería",
    "equipo": "Almería",
-   "jugador": "Daijiro Chirino",
+   "jugador": "Mikel Vesga",
    "posicion": "Sin comprobar",
-   "tipo": "Contusión (desde 19/12; titularidad 10%)",
+   "tipo": "Esguince de tobillo (desde 29/12; titularidad 10%)",
    "clase": "B",
    "estado": "Duda para la jornada 20",
    "fuente": "https://www.futbolfantasy.com/laliga2/lesionados",
-   "fecha": "2026-12-30",
-   "consultado": "2026-12-30"
-  },
-  {
-   "id": "j33-almeria-adrian-embarba",
-   "jornada": 33,
-   "partido": "Granada – Almería",
-   "equipo": "Almería",
-   "jugador": "Adrián Embarba",
-   "posicion": "Sin comprobar",
-   "tipo": "Molestias en el tobillo (desde 16/12; titularidad 10%)",
-   "clase": "B",
-   "estado": "Duda para la jornada 20",
-   "fuente": "https://www.futbolfantasy.com/laliga2/lesionados",
-   "fecha": "2026-12-30",
-   "consultado": "2026-12-30"
+   "fecha": "2027-01-01",
+   "consultado": "2027-01-01"
   },
   {
    "id": "j33-almeria-aron-yaakobishvili",
@@ -8313,8 +8369,8 @@
    "clase": "B",
    "estado": "Duda para la jornada 20",
    "fuente": "https://www.futbolfantasy.com/laliga2/lesionados",
-   "fecha": "2026-12-30",
-   "consultado": "2026-12-30"
+   "fecha": "2027-01-01",
+   "consultado": "2027-01-01"
   },
   {
    "id": "j33-las-palmas-enrique-clemente",
@@ -8325,10 +8381,10 @@
    "posicion": "Sin comprobar",
    "tipo": "Meniscopatía externa de la rodilla izquierda (desde 23/09; titularidad 0%)",
    "clase": "B",
-   "estado": "Baja hasta principios de enero",
+   "estado": "Baja para la jornada 20",
    "fuente": "https://www.futbolfantasy.com/laliga2/lesionados",
-   "fecha": "2026-12-30",
-   "consultado": "2026-12-30"
+   "fecha": "2027-01-01",
+   "consultado": "2027-01-01"
   },
   {
    "id": "j33-las-palmas-jose-antonio-caro",
@@ -8337,26 +8393,12 @@
    "equipo": "Las Palmas",
    "jugador": "José Antonio Caro",
    "posicion": "Sin comprobar",
-   "tipo": "Rotura en los isquiotibiales (desde 12/12; titularidad 30%)",
-   "clase": "B",
-   "estado": "Baja para la jornada 20",
-   "fuente": "https://www.futbolfantasy.com/laliga2/lesionados",
-   "fecha": "2026-12-30",
-   "consultado": "2026-12-30"
-  },
-  {
-   "id": "j33-las-palmas-edward-cedeno",
-   "jornada": 33,
-   "partido": "Las Palmas – Tenerife",
-   "equipo": "Las Palmas",
-   "jugador": "Edward Cedeño",
-   "posicion": "Sin comprobar",
-   "tipo": "Rotura del tendón del recto femoral derecho (desde 16/01; titularidad 0%)",
+   "tipo": "Rotura en los isquiotibiales (desde 12/12; titularidad 60%)",
    "clase": "B",
    "estado": "Duda para la jornada 20",
    "fuente": "https://www.futbolfantasy.com/laliga2/lesionados",
-   "fecha": "2026-12-30",
-   "consultado": "2026-12-30"
+   "fecha": "2027-01-01",
+   "consultado": "2027-01-01"
   },
   {
    "id": "j33-las-palmas-aboubacar-bassinga",
@@ -8369,8 +8411,8 @@
    "clase": "B",
    "estado": "Duda para la jornada 20",
    "fuente": "https://www.futbolfantasy.com/laliga2/lesionados",
-   "fecha": "2026-12-30",
-   "consultado": "2026-12-30"
+   "fecha": "2027-01-01",
+   "consultado": "2027-01-01"
   },
   {
    "id": "j33-las-palmas-nicholas-opoku",
@@ -8383,8 +8425,8 @@
    "clase": "B",
    "estado": "Disponible para la jornada 20",
    "fuente": "https://www.futbolfantasy.com/laliga2/lesionados",
-   "fecha": "2026-12-30",
-   "consultado": "2026-12-30"
+   "fecha": "2027-01-01",
+   "consultado": "2027-01-01"
   },
   {
    "id": "j33-las-palmas-taisei-miyashiro",
@@ -8397,8 +8439,22 @@
    "clase": "B",
    "estado": "Disponible para la jornada 20",
    "fuente": "https://www.futbolfantasy.com/laliga2/lesionados",
-   "fecha": "2026-12-30",
-   "consultado": "2026-12-30"
+   "fecha": "2027-01-01",
+   "consultado": "2027-01-01"
+  },
+  {
+   "id": "j33-las-palmas-kirian-rodriguez",
+   "jornada": 33,
+   "partido": "Las Palmas – Tenerife",
+   "equipo": "Las Palmas",
+   "jugador": "Kirian Rodríguez",
+   "posicion": "Sin comprobar",
+   "tipo": "Molestias sin determinar (desde 27/12; titularidad 60%)",
+   "clase": "B",
+   "estado": "Disponible para la jornada 20",
+   "fuente": "https://www.futbolfantasy.com/laliga2/lesionados",
+   "fecha": "2027-01-01",
+   "consultado": "2027-01-01"
   },
   {
    "id": "j33-las-palmas-jeremia-recoba",
@@ -8411,22 +8467,8 @@
    "clase": "B",
    "estado": "Baja",
    "fuente": "https://www.futbolfantasy.com/laliga2/sancionados",
-   "fecha": "2026-12-30",
-   "consultado": "2026-12-30"
-  },
-  {
-   "id": "j33-tenerife-roko-jureskin",
-   "jornada": 33,
-   "partido": "Las Palmas – Tenerife",
-   "equipo": "Tenerife",
-   "jugador": "Roko Jureskin",
-   "posicion": "Sin comprobar",
-   "tipo": "Lesión indeterminada (desde 20/12; titularidad 30%)",
-   "clase": "B",
-   "estado": "Duda para la jornada 20",
-   "fuente": "https://www.futbolfantasy.com/laliga2/lesionados",
-   "fecha": "2026-12-30",
-   "consultado": "2026-12-30"
+   "fecha": "2027-01-01",
+   "consultado": "2027-01-01"
   },
   {
    "id": "j33-tenerife-jose-leon",
@@ -8437,24 +8479,24 @@
    "posicion": "Sin comprobar",
    "tipo": "Lesión en el cuádriceps (desde 01/12; titularidad 0%)",
    "clase": "B",
-   "estado": "Duda para la jornada 20",
+   "estado": "Baja para la jornada 20",
    "fuente": "https://www.futbolfantasy.com/laliga2/lesionados",
-   "fecha": "2026-12-30",
-   "consultado": "2026-12-30"
+   "fecha": "2027-01-01",
+   "consultado": "2027-01-01"
   },
   {
-   "id": "j33-tenerife-victor-moreno",
+   "id": "j33-tenerife-roko-jureskin",
    "jornada": 33,
    "partido": "Las Palmas – Tenerife",
    "equipo": "Tenerife",
-   "jugador": "Víctor Moreno",
+   "jugador": "Roko Jureskin",
    "posicion": "Sin comprobar",
-   "tipo": "Pubalgia (desde 15/12; titularidad 0%)",
+   "tipo": "Lesión indeterminada (desde 20/12; titularidad 0%)",
    "clase": "B",
    "estado": "Duda para la jornada 20",
    "fuente": "https://www.futbolfantasy.com/laliga2/lesionados",
-   "fecha": "2026-12-30",
-   "consultado": "2026-12-30"
+   "fecha": "2027-01-01",
+   "consultado": "2027-01-01"
   },
   {
    "id": "j33-tenerife-gerard-valentin",
@@ -8463,12 +8505,12 @@
    "equipo": "Tenerife",
    "jugador": "Gerard Valentin",
    "posicion": "Sin comprobar",
-   "tipo": "Lesión indeterminada (desde 15/12; titularidad 30%)",
+   "tipo": "Lesión indeterminada (desde 15/12; titularidad 0%)",
    "clase": "B",
    "estado": "Duda para la jornada 20",
    "fuente": "https://www.futbolfantasy.com/laliga2/lesionados",
-   "fecha": "2026-12-30",
-   "consultado": "2026-12-30"
+   "fecha": "2027-01-01",
+   "consultado": "2027-01-01"
   },
   {
    "id": "j33-tenerife-marc-mateu",
@@ -8481,22 +8523,8 @@
    "clase": "B",
    "estado": "Duda para la jornada 20",
    "fuente": "https://www.futbolfantasy.com/laliga2/lesionados",
-   "fecha": "2026-12-30",
-   "consultado": "2026-12-30"
-  },
-  {
-   "id": "j33-tenerife-grant-leon-ranos",
-   "jornada": 33,
-   "partido": "Las Palmas – Tenerife",
-   "equipo": "Tenerife",
-   "jugador": "Grant-Leon Ranos",
-   "posicion": "Sin comprobar",
-   "tipo": "Molestias en el cuádriceps (desde 09/12; titularidad 0%)",
-   "clase": "B",
-   "estado": "Duda para la jornada 20",
-   "fuente": "https://www.futbolfantasy.com/laliga2/lesionados",
-   "fecha": "2026-12-30",
-   "consultado": "2026-12-30"
+   "fecha": "2027-01-01",
+   "consultado": "2027-01-01"
   },
   {
    "id": "j33-tenerife-neal-viereck",
@@ -8505,12 +8533,54 @@
    "equipo": "Tenerife",
    "jugador": "Neal Viereck",
    "posicion": "Sin comprobar",
-   "tipo": "Molestias en la cadera (desde 15/12; titularidad 20%)",
+   "tipo": "Molestias en la cadera (desde 15/12; titularidad 0%)",
    "clase": "B",
    "estado": "Duda para la jornada 20",
    "fuente": "https://www.futbolfantasy.com/laliga2/lesionados",
-   "fecha": "2026-12-30",
-   "consultado": "2026-12-30"
+   "fecha": "2027-01-01",
+   "consultado": "2027-01-01"
+  },
+  {
+   "id": "j33-tenerife-victor-moreno",
+   "jornada": 33,
+   "partido": "Las Palmas – Tenerife",
+   "equipo": "Tenerife",
+   "jugador": "Víctor Moreno",
+   "posicion": "Sin comprobar",
+   "tipo": "Pubalgia (desde 15/12; titularidad 20%)",
+   "clase": "B",
+   "estado": "Disponible para la jornada 20",
+   "fuente": "https://www.futbolfantasy.com/laliga2/lesionados",
+   "fecha": "2027-01-01",
+   "consultado": "2027-01-01"
+  },
+  {
+   "id": "j33-tenerife-grant-leon-ranos",
+   "jornada": 33,
+   "partido": "Las Palmas – Tenerife",
+   "equipo": "Tenerife",
+   "jugador": "Grant-Leon Ranos",
+   "posicion": "Sin comprobar",
+   "tipo": "Molestias en el cuádriceps (desde 09/12; titularidad 10%)",
+   "clase": "B",
+   "estado": "Disponible para la jornada 20",
+   "fuente": "https://www.futbolfantasy.com/laliga2/lesionados",
+   "fecha": "2027-01-01",
+   "consultado": "2027-01-01"
+  },
+  {
+   "id": "j33-oviedo-aisar-ahmed",
+   "jornada": 33,
+   "partido": "Oviedo – Castellón",
+   "equipo": "Oviedo",
+   "jugador": "Aisar Ahmed",
+   "posicion": "Sin comprobar",
+   "tipo": "Lesión de tobillo (desde 29/11; titularidad 0%)",
+   "clase": "B",
+   "estado": "Baja para la jornada 20",
+   "fuente": "https://www.futbolfantasy.com/laliga2/lesionados",
+   "fecha": "2027-01-01",
+   "consultado": "2027-01-01"
   },
   {
    "id": "j33-oviedo-christopher-ramos",
@@ -8523,8 +8593,8 @@
    "clase": "B",
    "estado": "Baja para la jornada 20",
    "fuente": "https://www.futbolfantasy.com/laliga2/lesionados",
-   "fecha": "2026-12-30",
-   "consultado": "2026-12-30"
+   "fecha": "2027-01-01",
+   "consultado": "2027-01-01"
   },
   {
    "id": "j33-oviedo-dani-calvo",
@@ -8537,22 +8607,8 @@
    "clase": "B",
    "estado": "Baja hasta abril",
    "fuente": "https://www.futbolfantasy.com/laliga2/lesionados",
-   "fecha": "2026-12-30",
-   "consultado": "2026-12-30"
-  },
-  {
-   "id": "j33-oviedo-aisar-ahmed",
-   "jornada": 33,
-   "partido": "Oviedo – Castellón",
-   "equipo": "Oviedo",
-   "jugador": "Aisar Ahmed",
-   "posicion": "Sin comprobar",
-   "tipo": "Lesión de tobillo (desde 29/11; titularidad 0%)",
-   "clase": "B",
-   "estado": "Duda para la jornada 20",
-   "fuente": "https://www.futbolfantasy.com/laliga2/lesionados",
-   "fecha": "2026-12-30",
-   "consultado": "2026-12-30"
+   "fecha": "2027-01-01",
+   "consultado": "2027-01-01"
   },
   {
    "id": "j33-oviedo-estanis-pedrola",
@@ -8563,10 +8619,10 @@
    "posicion": "Sin comprobar",
    "tipo": "Molestias musculares (desde 08/12; titularidad 0%)",
    "clase": "B",
-   "estado": "Duda para la jornada 20",
+   "estado": "Baja para la jornada 20",
    "fuente": "https://www.futbolfantasy.com/laliga2/lesionados",
-   "fecha": "2026-12-30",
-   "consultado": "2026-12-30"
+   "fecha": "2027-01-01",
+   "consultado": "2027-01-01"
   },
   {
    "id": "j33-oviedo-nacho-vidal",
@@ -8575,12 +8631,12 @@
    "equipo": "Oviedo",
    "jugador": "Nacho Vidal",
    "posicion": "Sin comprobar",
-   "tipo": "Golpe en la cara (desde 20/12; titularidad 20%)",
+   "tipo": "Lesión en el aductor (desde 28/12; titularidad 0%)",
    "clase": "B",
-   "estado": "Duda para la jornada 20",
+   "estado": "Baja para la jornada 20",
    "fuente": "https://www.futbolfantasy.com/laliga2/lesionados",
-   "fecha": "2026-12-30",
-   "consultado": "2026-12-30"
+   "fecha": "2027-01-01",
+   "consultado": "2027-01-01"
   },
   {
    "id": "j33-oviedo-samu-rodriguez",
@@ -8593,8 +8649,8 @@
    "clase": "B",
    "estado": "Baja",
    "fuente": "https://www.futbolfantasy.com/laliga2/sancionados",
-   "fecha": "2026-12-30",
-   "consultado": "2026-12-30"
+   "fecha": "2027-01-01",
+   "consultado": "2027-01-01"
   },
   {
    "id": "j33-castellon-amir-saipi",
@@ -8607,8 +8663,8 @@
    "clase": "B",
    "estado": "Baja para la jornada 20",
    "fuente": "https://www.futbolfantasy.com/laliga2/lesionados",
-   "fecha": "2026-12-30",
-   "consultado": "2026-12-30"
+   "fecha": "2027-01-01",
+   "consultado": "2027-01-01"
   },
   {
    "id": "j33-castellon-fabrizio-brignani",
@@ -8621,8 +8677,8 @@
    "clase": "B",
    "estado": "Baja para la jornada 20",
    "fuente": "https://www.futbolfantasy.com/laliga2/lesionados",
-   "fecha": "2026-12-30",
-   "consultado": "2026-12-30"
+   "fecha": "2027-01-01",
+   "consultado": "2027-01-01"
   },
   {
    "id": "j33-castellon-juanjo-nieto",
@@ -8631,12 +8687,12 @@
    "equipo": "Castellón",
    "jugador": "Juanjo Nieto",
    "posicion": "Sin comprobar",
-   "tipo": "Molestias musculares (desde 13/12; titularidad 0%)",
+   "tipo": "Molestias musculares (desde 13/12; titularidad 30%)",
    "clase": "B",
    "estado": "Duda para la jornada 20",
    "fuente": "https://www.futbolfantasy.com/laliga2/lesionados",
-   "fecha": "2026-12-30",
-   "consultado": "2026-12-30"
+   "fecha": "2027-01-01",
+   "consultado": "2027-01-01"
   },
   {
    "id": "j33-castellon-agustin-sienra",
@@ -8645,12 +8701,12 @@
    "equipo": "Castellón",
    "jugador": "Agustín Sienra",
    "posicion": "Sin comprobar",
-   "tipo": "Lesión indeterminada (desde 13/12; titularidad 0%)",
+   "tipo": "Lesión indeterminada (desde 13/12; titularidad 30%)",
    "clase": "B",
    "estado": "Duda para la jornada 20",
    "fuente": "https://www.futbolfantasy.com/laliga2/lesionados",
-   "fecha": "2026-12-30",
-   "consultado": "2026-12-30"
+   "fecha": "2027-01-01",
+   "consultado": "2027-01-01"
   },
   {
    "id": "j33-castellon-rodrigo-rego",
@@ -8663,8 +8719,8 @@
    "clase": "B",
    "estado": "Duda para la jornada 20",
    "fuente": "https://www.futbolfantasy.com/laliga2/lesionados",
-   "fecha": "2026-12-30",
-   "consultado": "2026-12-30"
+   "fecha": "2027-01-01",
+   "consultado": "2027-01-01"
   },
   {
    "id": "j33-espanyol-edu-exposito",
@@ -8677,8 +8733,8 @@
    "clase": "B",
    "estado": "Baja hasta marzo-abril",
    "fuente": "https://www.futbolfantasy.com/laliga/lesionados",
-   "fecha": "2026-12-30",
-   "consultado": "2026-12-30"
+   "fecha": "2027-01-01",
+   "consultado": "2027-01-01"
   },
   {
    "id": "j33-espanyol-gabriel-moscardo",
@@ -8691,8 +8747,8 @@
    "clase": "B",
    "estado": "Baja hasta julio",
    "fuente": "https://www.futbolfantasy.com/laliga/lesionados",
-   "fecha": "2026-12-30",
-   "consultado": "2026-12-30"
+   "fecha": "2027-01-01",
+   "consultado": "2027-01-01"
   },
   {
    "id": "j33-espanyol-alex-calatrava",
@@ -8705,22 +8761,8 @@
    "clase": "B",
    "estado": "Baja hasta junio",
    "fuente": "https://www.futbolfantasy.com/laliga/lesionados",
-   "fecha": "2026-12-30",
-   "consultado": "2026-12-30"
-  },
-  {
-   "id": "j33-espanyol-kike-garcia",
-   "jornada": 33,
-   "partido": "Espanyol – Barcelona",
-   "equipo": "Espanyol",
-   "jugador": "Kike García",
-   "posicion": "Sin comprobar",
-   "tipo": "Rotura completa del tendón proximal del bíceps femoral (desde 01/08; titularidad 0%)",
-   "clase": "B",
-   "estado": "Duda para la jornada 18",
-   "fuente": "https://www.futbolfantasy.com/laliga/lesionados",
-   "fecha": "2026-12-30",
-   "consultado": "2026-12-30"
+   "fecha": "2027-01-01",
+   "consultado": "2027-01-01"
   },
   {
    "id": "j33-barcelona-andreas-christensen",
@@ -8733,8 +8775,8 @@
    "clase": "B",
    "estado": "Baja hasta principios de enero",
    "fuente": "https://www.futbolfantasy.com/laliga/lesionados",
-   "fecha": "2026-12-30",
-   "consultado": "2026-12-30"
+   "fecha": "2027-01-01",
+   "consultado": "2027-01-01"
   },
   {
    "id": "j33-barcelona-roony-bardghji",
@@ -8747,8 +8789,8 @@
    "clase": "B",
    "estado": "Baja hasta marzo",
    "fuente": "https://www.futbolfantasy.com/laliga/lesionados",
-   "fecha": "2026-12-30",
-   "consultado": "2026-12-30"
+   "fecha": "2027-01-01",
+   "consultado": "2027-01-01"
   },
   {
    "id": "j33-barcelona-frenkie-de-jong",
@@ -8761,22 +8803,22 @@
    "clase": "B",
    "estado": "Baja hasta principios de enero",
    "fuente": "https://www.futbolfantasy.com/laliga/lesionados",
-   "fecha": "2026-12-30",
-   "consultado": "2026-12-30"
+   "fecha": "2027-01-01",
+   "consultado": "2027-01-01"
   },
   {
-   "id": "j33-barcelona-joan-garcia",
+   "id": "j33-barcelona-eric-garcia",
    "jornada": 33,
    "partido": "Espanyol – Barcelona",
    "equipo": "Barcelona",
-   "jugador": "Joan Garcia",
+   "jugador": "Eric Garcia",
    "posicion": "Sin comprobar",
-   "tipo": "Fractura de nariz (desde 19/12; titularidad 50%)",
+   "tipo": "Gripe (desde 01/01; titularidad 50%)",
    "clase": "B",
    "estado": "Duda para la jornada 18",
    "fuente": "https://www.futbolfantasy.com/laliga/lesionados",
-   "fecha": "2026-12-30",
-   "consultado": "2026-12-30"
+   "fecha": "2027-01-01",
+   "consultado": "2027-01-01"
   },
   {
    "id": "j33-barcelona-hamza-abdelkarim",
@@ -8789,8 +8831,22 @@
    "clase": "B",
    "estado": "Duda para la jornada 18",
    "fuente": "https://www.futbolfantasy.com/laliga/lesionados",
-   "fecha": "2026-12-30",
-   "consultado": "2026-12-30"
+   "fecha": "2027-01-01",
+   "consultado": "2027-01-01"
+  },
+  {
+   "id": "j33-barcelona-joan-garcia",
+   "jornada": 33,
+   "partido": "Espanyol – Barcelona",
+   "equipo": "Barcelona",
+   "jugador": "Joan Garcia",
+   "posicion": "Sin comprobar",
+   "tipo": "Fractura de nariz (desde 19/12; titularidad 70%)",
+   "clase": "B",
+   "estado": "Disponible para la jornada 18",
+   "fuente": "https://www.futbolfantasy.com/laliga/lesionados",
+   "fecha": "2027-01-01",
+   "consultado": "2027-01-01"
   },
   {
    "id": "j33-barcelona-lamine-yamal",
@@ -8803,8 +8859,8 @@
    "clase": "B",
    "estado": "Baja hasta finales de diciembre",
    "fuente": "https://www.futbolfantasy.com/laliga/lesionados",
-   "fecha": "2026-12-30",
-   "consultado": "2026-12-30"
+   "fecha": "2027-01-01",
+   "consultado": "2027-01-01"
   },
   {
    "id": "j33-barcelona-gerard-martin",
@@ -8817,8 +8873,8 @@
    "clase": "B",
    "estado": "Baja",
    "fuente": "https://www.futbolfantasy.com/laliga/sancionados",
-   "fecha": "2026-12-30",
-   "consultado": "2026-12-30"
+   "fecha": "2027-01-01",
+   "consultado": "2027-01-01"
   }
  ]
 }
