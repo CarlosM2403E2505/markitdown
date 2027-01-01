@@ -2,10 +2,12 @@
 
 Léelo entero antes de cada jornada. Método completo: `prompt-maestro-v8.md` (anexos A–I). Índice: `00-indice.md`.
 
+**Antes de publicar cualquier boleto (auditoría externa, 1/1/2027):** `python3 herramientas/auditor_externo.py jornadas/jNN/jNN.json`. Con un FALLO no se publica; los AVISOS se le dicen a Carlos. El código no usa nada de la mesa. Hallazgos: `analisis/auditoria-externa-0101.md`.
+
 ## 1. Instrucciones permanentes del usuario
 1. **Español.** Análisis profundo, ordenado y explicado paso a paso, en tablas, siempre con el **nombre de los equipos** en cada pronóstico (nunca columnas sueltas sin nombres).
 2. Siempre **los 15 pronósticos**: los 14 signos, el Pleno al 15 y **5 apuestas sueltas**.
-3. **Cuotas y pronósticos ajenos: se analizan, pero no entran en el modelo.**
+3. **Cuotas:** desde el 24/11 (R5b) el boleto sale de la probabilidad de las casas; el modelo de la mesa solo se usa si no hay cuota. Los pronósticos ajenos no entran.
 4. **La J17 (Copa del Rey) no se pronostica.**
 5. **VIGENTE desde la J33 (Carlos, 1/1/2027, R24): signos repartidos, ningún signo en más de 21 de 24 (23 si ≥ 80 %), las 24 elegidas para subir P(≥10); antes de publicar, `python3 herramientas/auditor_externo.py jornadas/jNN/jNN.json` sin FALLOS.** **Desde la J33 (Carlos, 30/12/2026, R23): quitadas R18 (tope por signo) y R21 (4 X en la mitad).** **VIGENTE (Carlos, 21/12/2026, R22): solo 24 sencillas, 18 €, SIN reducidas, fijos repartidos → `python3 herramientas/boleto_r17.py jNN.json --guardar`. Lo que sigue sobre reducidas es histórico.** **Presupuesto (Carlos, 22/11/2026): máximo 18 € por jornada, todo incluido.** Decide la mesa, sin preguntar: el boleto sale solo de `herramientas/reglas_mesa.py` (reglas R1-R6, `analisis/reglas-mesa.md`). Desde la J24, el formato y el importe (6, 12 o 18 €, regla R7) los elige el script; en la J24 eran 16 sencillas (12 €); el 23/11 Carlos pidió subir las opciones y la mesa juega el tope: 24 sencillas optimizadas, 18 €, 3 boletos de 8 (`--presupuesto 18`; P(≥13) 2,6 → 3,3 %). **24/11 Carlos: «Vamos con 36 euros» → J24 a 36 € (48 apuestas: Reducida 1 de 4 triples + 39 sencillas optimizadas, `PRESUPUESTO_MAX = 36`, `--presupuesto 36`; P(≥13) 7,1 % casas / 4,3 % mesa, P(14) 1/174).** Solo para la J24 por orden expresa; por defecto sigue el 18 € de R7 salvo que Carlos diga otra cosa. **Nunca se propone subir para recuperar.**
 6. **La mesa elige (22/11/2026):** criterio fijo R2 de `reglas_mesa.py` (mayor P(≥13) entre los formatos que cumplen la diversidad R3). Sin tarjetas de decisión a Carlos sobre el boleto. El criterio anterior (P(14) ≥ 90 % → P(≥12)) y los formatos de 18 € + sencillas quedan retirados.
