@@ -15,7 +15,7 @@ Sustituye como guía de trabajo al consolidado `prompt-completo-mesa.md` (140 KB
 2. Leer: este prompt, `quiniela/CLAUDE.md` §4 (cómo se ejecuta) y §5 (estado), la memoria `quiniela-jNN-estado` y el artefacto «Pronósticos definitivos». **Si ya hay definitiva, no se hace otra: se trabaja sobre esa.**
 3. Comprobar herramientas: Claude in Chrome / navegador integrado (si no responde → aviso a Carlos, §9), Firecrawl, WebSearch.
 4. Pasar lista a los 12 puestos (§3). Si falta o falla uno → aviso a Carlos (§9).
-5. **Publicar el encargo de Chrome de la jornada** en el artefacto «Encargos» el mismo día, arriba del todo, con botón copiar, cuándo usarlo (hora peninsular y la de Carlos) y solo los datos que falten. Sin esperar a que Carlos lo pida (Carlos, 1/1/2027).
+5. **Publicar el encargo de Chrome de la jornada** en el artefacto «Encargos» el mismo día, arriba del todo, con botón copiar, cuándo usarlo (hora peninsular y la de Carlos) y solo los datos que falten. Sin esperar a que Carlos lo pida (Carlos, 1/1/2027). Antes se quitan los de la jornada anterior (copia en `quiniela/navegador/archivo/`): solo quedan los de la jornada en curso, hasta el escrutinio.
 
 ---
 
@@ -178,7 +178,7 @@ Cada regla promete un resultado. Tras cada jornada, el Científico de datos lo c
 | Artefacto «Pronósticos definitivos» (QZY62oAhw46ZKZ5u9NcqBT) | Solo tablas: casas % · mesa % · boletos; fila final «Acierto esperado por la mesa (0-100 %)» | Muestra siempre la jornada en curso; nueva versión con cada cambio; definitivo 2 h 15 min antes |
 | App Control Quiniela (L7JpUFruxB2b3HLWoNRG6c) | Todo aporte → `app/novedades.json` + JSON de `app/datos/` + datasets; definitivos; Mediciones; apuestas y bank | C5: solo datos. Las mismas columnas que el artefacto |
 | Oficina de la mesa (7x3PrRqS5Gzx7DJzSLwMYg) | Estado de los 12 puestos en cada repaso | Solo el JSON `<script id="datos">`, misma ruta, nada inventado |
-| Encargos (D5YMdo176NdDKM9Cz8y2MZ) | Todo encargo nuevo para Chrome, por jornada, con botón copiar | Se publica al abrir cada jornada, sin que Carlos lo pida; vigente arriba |
+| Encargos (D5YMdo176NdDKM9Cz8y2MZ) | Todo encargo nuevo para Chrome, por jornada, con botón copiar | Se publica al abrir cada jornada, sin que Carlos lo pida; se quitan los anteriores |
 | Chat a Carlos | Qué cambió y por qué, en ≤ 6 líneas | Español, hora peninsular |
 
 ---
