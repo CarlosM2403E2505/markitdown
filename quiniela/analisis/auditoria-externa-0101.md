@@ -7,7 +7,7 @@ Hecha fuera de la mesa, con código propio. Muestras: J19-J32, 6.275 partidos de
 - Las casas están calibradas en lo jugado (J23-J32, 122 partidos): favoritos 73 con 69,4 esperados (±5,2), X 30 con 26,3. Log-loss 0,918 con 0,928 esperado. Los malos resultados son varianza, no un precio equivocado.
 
 ## Fallos evitables
-1. **«Ningún partido igual en las 24» (R22/R23) baja todo.** Exacto, 9 jornadas: las 24 más probables superan a R23 en P(14), ≥13, ≥12, ≥11 y ≥10 en las 9. Media P(14) 0,620 → 0,708 % (+14 %). J33: 0,116 → 0,130 (≥10: 34,0 → 38,7). Es regla de Carlos: decide él.
+1. **El reparto de la J33 provisional (R23) es el peor de los dos mundos.** Obligar a que el signo principal falte en 1 sola columna ni reparte ni concentra. Exacto, 9 jornadas: las 24 más probables superan a R23 en P(14), ≥13, ≥12, ≥11 y ≥10 en las 9 (P(14) media 0,620 → 0,708 %). Repartir de verdad (R18 + R21) supera a R23 en ≥10 en las 9, pero baja P(14) en las 9. J33: R23 0,116 % y 34,0 %; más probables 0,130 % y 38,7 %; R18 + R21 0,073 % y 38,5 %. Carlos (1/1, 22:21) quiere repartir: su coste es P(14) y hay que decirlo cada jornada.
 2. **El modelo de la mesa es peor que las casas:** log-loss 0,972 frente a 0,918, diferencia 0,054 ± 0,015 en 122 partidos. Ya no hace el boleto, pero sale en la app y pesa un 40 % en las apuestas sueltas.
 3. **Ajustes finos sin prueba suficiente** (R11, R12b, R19, R20). Mejora por partido sobre el cierre:
    | Regla | 2019-23 | 2023-26 |
