@@ -39,3 +39,13 @@ def test_reparto_r24():
         assert len(set(c)) == 24 and r["exceso"] == 0
         assert all(x.count("X") <= r["x_max"] and sum(a != b for a, b in zip(x, r["base"])) <= 4 for x in c)  # R10
         for i in range(14): assert max(sum(x[i] == s for x in c) for s in "1X2") <= (23 if P[i].max() >= 0.80 else 21)
+
+
+def test_top24_r25():
+    import itertools
+    rng = np.random.default_rng(5); T = np.array(list(itertools.product(range(3), repeat=14)))
+    for P in rng.dirichlet([6, 3.6, 4.4], (2, 14)):  # contra las 4.782.969 combinaciones
+        pr = np.ones(len(T))
+        for i in range(14): pr = pr * P[i][T[:, i]]
+        C = br.top24(P); assert len({tuple(c) for c in C}) == 24
+        assert np.allclose(np.sort(P[np.arange(14), C].prod(1)), np.sort(np.partition(pr, -24)[-24:]))

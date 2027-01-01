@@ -181,11 +181,10 @@ def metricas(P, cols, n=300000, semilla=30):
 def main():
     ap = argparse.ArgumentParser(); ap.add_argument("jornada"); ap.add_argument("--guardar", action="store_true"); ap.add_argument("--n", type=int, default=24)
     a = ap.parse_args(); d = json.load(open(a.jornada, encoding="utf-8")); P = rm.probabilidades(d["partidos"][:14])
-    import reparto as rp  # R24 (Carlos 1/1/2027)
-    b = rp.reparto(P, a.n); cols = b["columnas"]; m = metricas(P, cols)
-    m24 = metricas(P, [''.join(S[v] for v in r) for r in top24(P, a.n)])
-    print(f"Base {b['base']} · {len(set(cols))} sencillas, {len(cols) * rm.PRECIO:.2f} € · tope {b['tope']} de {a.n} por signo")
-    print("R24:", m, "| más probables sin reglas:", m24); print("Por encima del tope:", b["exceso"] or "ninguno")
+    cols = [''.join(S[v] for v in r) for r in top24(P, a.n)]; m = metricas(P, cols)  # R25 (Carlos 1/1/2027): manda el 14, hasta la J43
+    iguales = [i + 1 for i in range(14) if len({c[i] for c in cols}) == 1]
+    print(f"Base {''.join(S[v] for v in np.argmax(P, 1))} · {len(set(cols))} sencillas, {len(cols) * rm.PRECIO:.2f} €")
+    print("R25, las más probables:", m, "| partidos iguales en todas:", iguales)
     for i, x in enumerate(d["partidos"][:14]):
         print(f"  {i + 1:>2} {x['partido']:34s} P {'/'.join(f'{100 * v:.0f}' for v in P[i])}  " + " ".join(f"{s}:{sum(c[i] == s for c in cols):>2}" for s in S))
     pl = d.get("pleno", {}); pleno = pl.get("marcador_mesa")
@@ -197,11 +196,11 @@ def main():
     print("Pleno:", pleno)
     if a.guardar:
         bo = en_boletos(cols)
-        d["boleto_mesa"] = {"reglas": "herramientas/reparto.py (R24: signos repartidos, tope 21 de 24; R22 + R10; probabilidades de reglas_mesa)",
+        d["boleto_mesa"] = {"reglas": "herramientas/boleto_r17.py → top24 (R25: las 24 de mayor probabilidad conjunta, sin topes; probabilidades de reglas_mesa)",
                             "probabilidad": f"casas en {sum(1 for x in d['partidos'] if x.get('mercado'))} partidos, mesa en el resto",
                             "formato": f"{len(cols)} sencillas", "apuestas": len(cols), "coste": len(cols) * rm.PRECIO,
                             "columnas": [c for q in bo for c in q], "pleno": pleno, "boletos": bo, **m,
-                            "r24": {k: b[k] for k in ("tope", "veces", "exceso", "x_max")}, "comparativa_24_top": m24}
+                            "r25": {"iguales_en_todas": iguales}}
         json.dump(d, open(a.jornada, "w", encoding="utf-8"), ensure_ascii=False, indent=1); print("Guardado → boleto_mesa")
 
 

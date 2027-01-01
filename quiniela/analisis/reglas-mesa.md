@@ -128,7 +128,7 @@ Orden de Carlos: «Cambia las dos reglas que dices que disminuyen la prob de 14�
 
 - P(14) y P(≥13) suben en las dos mitades; P(≥12) y P(≥10) bajan en las dos. Coste conocido: más signos casi repetidos (J33: 11 partidos con el mismo signo en 23 de 24).
 
-## R24 · Signos repartidos (Carlos, 1/1/2027, desde la J33)
+## R24 (SUSTITUIDA por R25 el mismo día) · Signos repartidos (Carlos, 1/1/2027, desde la J33)
 Petición de Carlos: «quiero que el acierto esperado aumente… no me gustan tantas columnas al mismo dígito». R18 y R21 siguen quitadas. Siguen: 24 sencillas, 18 €, sin reducidas, R10 y ningún partido igual en las 24.
 - **Ningún signo en más de 21 de las 24 columnas** (23 si ese signo tiene ≥ 80 %). Sin 4 X obligatorias. Las 24 se eligen juntas para subir P(≥10) + 300 × P(14).
 - Código: `herramientas/reparto.py` → `reparto()`; lo llama `boleto_r17.py --guardar`. Test `test_boleto_r22.py`.
@@ -144,3 +144,10 @@ Petición de Carlos: «quiero que el acierto esperado aumente… no me gustan ta
 
 - P(≥10) y los bloques reales con ≥ 10 suben en las dos mitades. Coste: P(14) baja un 40 % y P(≥13) un 15 % frente a R23.
 - El acierto medio de una columna no puede pasar de la media del signo más probable (J33: 52 %). No se inflan porcentajes.
+
+## R25 · Manda el 14 (Carlos, 1/1/2027, VIGENTE y fija de la J33 a la J43)
+Carlos aceptó ir a por el 14 («Confiemos en lo que pides. VAMOS POR ELLO») y no cambiar de método hasta la J43. **Las 24 sencillas son las 24 columnas de mayor probabilidad conjunta**, sin tope por signo, sin 4 X obligatorias y sin la norma de «ningún partido igual en las 24». Siguen: 18 €, solo sencillas, 3 boletos de 8 y un único marcador del Pleno. Quedan sin efecto R18, R21, R24 y el reparto de R22 y R23; los límites de R10 se cumplen solos.
+- Código: `herramientas/boleto_r17.py jNN.json --guardar` (usa `top24`). Después, `herramientas/auditor_externo.py jNN.json`: con un FALLO no se publica.
+- **Medido** (`datos/r24_repartidas.json`, 295 bloques) frente a R24: P(14) 0,061 → 0,116 %, P(≥13) 0,81 → 1,13 %, P(≥12) 4,9 → 5,0 %, P(≥10) 40,3 → 31,6 %. Bloques reales con ≥ 10: 44,7 → 33,6 %.
+- Coste conocido: muchos partidos iguales en las 24 (J33: diez). Si uno de ellos falla, ninguna columna llega a 14, y habrá más jornadas sin ninguna columna de 10.
+- Hasta la J43 no se cambia el método por el resultado de una jornada. Cada jornada se apunta lo esperado y lo real.

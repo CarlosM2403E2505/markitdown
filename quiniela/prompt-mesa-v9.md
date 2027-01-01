@@ -27,7 +27,7 @@ Sustituye como guía de trabajo al consolidado `prompt-completo-mesa.md` (140 KB
 | C3 | **Solo sencillas, nunca reducidas** (Carlos 21/12/2026, R22): 24 sencillas, 18 €, 3 boletos de 8. Deroga la regla anterior de «solo reducidas oficiales LAE». |
 | C4 | **Fuentes A-D** con URL y fecha (A oficial, B medio con dato concreto, C rumor, D especulación). **Solo A y B mueven el precio.** Prohibidas: Marca, Sport, Mundo Deportivo, L'Équipe. No inventar: dato no visto = null. |
 | C5 | **No cambiar diseño, orden ni navegación de la app** Control Quiniela. Solo datos dentro del formato. Nunca republicar su página sin leerla antes (pestaña Champions y 3 fuentes de Carlos: no borrar). |
-| C6 | Diversificar: no todas las columnas con los mismos fijos (R3/R10). La protección de los favoritos va en los **primeros** boletos. |
+| C6 | **Manda el 14 (Carlos 1/1/2027, R25, fijo hasta la J43):** las 24 columnas más probables, sin diversificar ni topes por signo. Deroga «no todas las columnas con los mismos fijos». |
 | C7 | Nunca sellar, apostar ni pulsar Jugar/Apostar/Acceder. Sella Carlos. |
 | C8 | Español, corto, horas en hora peninsular, nombres de los equipos en cada tabla, signo X (no «A»). |
 | C9 | Ahorrar tokens (§8). |
@@ -130,7 +130,8 @@ Después: volcado a la app (§7), commit y push a `quiniela-prompt-v6`.
 | R14 | (7/12) Urgencia en Europa: si un equipo que se juega algo recibe a uno ya decidido (sin nada en juego), las casas lo sobrevaloran (gana 38,7 % con 46,0 % dado, 770 partidos UCL/UEL/UECL con cierre, betexplorer B; mejora en las dos mitades, débil). Solo ese caso; urgencia entre dos vivos no entra. `modelo/urgencia_uefa.py` |
 | R16 | (8/12) Favorito europeo: con cuota de cierre, el favorito en UCL/UEL/UECL gana más de lo que dan las casas (1.ª mitad 596 frente a 564 esperados, 2.ª 608 frente a 557; 1.967 partidos 2019-26 + 2026/27). Se aplica ×e^0,189 al favorito y se renormaliza; la X no se toca (irregular). `reglas_mesa.R16`, `modelo/favorito_europa.py` |
 | R17 | **DEROGADA por R22 (21/12).** (Carlos 8/12 «lo que diga la mesa», tarjeta) Formato de 18 €: Reducida 1 oficial (triples en los 4 partidos más abiertos, 9 ap.) + 15 sencillas más probables no cubiertas, en lugar de las 24 sencillas top. 2.132 bloques reales de 14 (11 ligas 2019-26, cierre sin margen), dos mitades: P(≥10) +3,2/+1,9 pts, P(≥11) +0,9/+2,5, P(≥12) +0,3/+0,6, P(≥13) igual (+0,1/−0,2), Pleno −8 %. Con 36 € (48 col.): R1 + 39. `modelo/autopsia_j28_formatos18.py` (F1). No entran: mínimo de signo alternativo en abiertos, extrapolar movimiento de cuota (bajas), subir la X (`modelo/autopsia_j28_*.py`). Proceso: el encargo de bajas lista los 30 equipos uno por uno. |
-| R22 | (Carlos 21/12, desde la J32) 24 sencillas sin reducida y fijos repartidos: cada fijo (≥ 62 %) falta en ≥ 1 columna; abiertos con el tope de R18; la mitad con 4 X (R21). `herramientas/boleto_r17.py` → `sencillas()`. Medición en `analisis/reglas-mesa.md`. Toda mención a reducidas en este prompt queda sin efecto. |
+| R22 | (Carlos 21/12) 24 sencillas sin reducida. **Su reparto de fijos, R18, R21, R23 y R24 quedan sin efecto por R25.** |
+| R25 | **VIGENTE J33-J43 (Carlos 1/1/2027):** las 24 sencillas de mayor probabilidad conjunta. `herramientas/boleto_r17.py`. Medición en `analisis/reglas-mesa.md`. |
 | Modelo | Primera T=1,15, resto 1,05; X templada (fav. 45-60 % → ×1,20; ≥ 65 % → ×0,82); EURO_F 1,12; favorito en mala forma → tope de abajo; prórroga sí, penaltis no |
 | Seguro de favoritos | ≥ 4 favoritos al 55-75 %: X en 2 de ellos en 4 sencillas, si no baja P(≥13) |
 
