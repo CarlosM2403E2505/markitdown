@@ -15,6 +15,7 @@ Sustituye como guía de trabajo al consolidado `prompt-completo-mesa.md` (140 KB
 2. Leer: este prompt, `quiniela/CLAUDE.md` §4 (cómo se ejecuta) y §5 (estado), la memoria `quiniela-jNN-estado` y el artefacto «Pronósticos definitivos». **Si ya hay definitiva, no se hace otra: se trabaja sobre esa.**
 3. Comprobar herramientas: Claude in Chrome / navegador integrado (si no responde → aviso a Carlos, §9), Firecrawl, WebSearch.
 4. Pasar lista a los 12 puestos (§3). Si falta o falla uno → aviso a Carlos (§9).
+5. **Publicar el encargo de Chrome de la jornada** en el artefacto «Encargos» el mismo día, arriba del todo, con botón copiar, cuándo usarlo (hora peninsular y la de Carlos) y solo los datos que falten. Sin esperar a que Carlos lo pida (Carlos, 1/1/2027).
 
 ---
 
@@ -94,15 +95,13 @@ El Director recibe la tabla de 15 × 8. Si ninguna casilla cambia, el boleto no 
 ## 4. Orden de ejecución (desde `quiniela/`)
 ```bash
 python3 modelo/jNN_run.py                      # MERCADO=oddsportal si no hay bet365 de Chrome
-python3 herramientas/reglas_mesa.py jornadas/jNN/jNN.json --guardar   # borra boleto_mesa
-# ficha_favorito: volver a poner las protecciones que pida el Investigador
-python3 herramientas/seguro_favoritos.py jornadas/jNN/jNN.json --guardar   # solo si aplica
-python3 herramientas/desempate_lae.py jornadas/jNN/jNN.json --guardar      # R13
+python3 herramientas/boleto_r17.py jornadas/jNN/jNN.json --guardar    # vigente desde la J32 (solo sencillas). reglas_mesa.py y desempate_lae.py ya no hacen el boleto
 python3 herramientas/pleno_casas.py jornadas/jNN/jNN.json --guardar        # R12c
-# Pleno con 2 marcadores: boleto_mesa.pleno_por_columna (a mano)
+# Pleno: un solo marcador en todo el boleto (Carlos 7/12)
 # Auditoría cruzada por parejas → acuerdo 12/12 → auditor externo (§3). Solo entonces:
 python3 herramientas/pronosticos_definitivos.py jornadas/jNN/jNN.json <salida.html> --estado provisional|definitivo --hora "..."
 python3 herramientas/archivar_definitivos.py jornadas/jNN/jNN.json && python3 herramientas/app_datos.py
+python3 herramientas/auditor_externo.py jornadas/jNN/jNN.json    # antes de subir nada: con un FALLO no se publica
 ```
 Después: volcado a la app (§7), commit y push a `quiniela-prompt-v6`.
 
@@ -179,7 +178,7 @@ Cada regla promete un resultado. Tras cada jornada, el Científico de datos lo c
 | Artefacto «Pronósticos definitivos» (QZY62oAhw46ZKZ5u9NcqBT) | Solo tablas: casas % · mesa % · boletos; fila final «Acierto esperado por la mesa (0-100 %)» | Muestra siempre la jornada en curso; nueva versión con cada cambio; definitivo 2 h 15 min antes |
 | App Control Quiniela (L7JpUFruxB2b3HLWoNRG6c) | Todo aporte → `app/novedades.json` + JSON de `app/datos/` + datasets; definitivos; Mediciones; apuestas y bank | C5: solo datos. Las mismas columnas que el artefacto |
 | Oficina de la mesa (7x3PrRqS5Gzx7DJzSLwMYg) | Estado de los 12 puestos en cada repaso | Solo el JSON `<script id="datos">`, misma ruta, nada inventado |
-| Encargos (D5YMdo176NdDKM9Cz8y2MZ) | Todo encargo nuevo para Chrome, por jornada, con botón copiar | Vigente arriba |
+| Encargos (D5YMdo176NdDKM9Cz8y2MZ) | Todo encargo nuevo para Chrome, por jornada, con botón copiar | Se publica al abrir cada jornada, sin que Carlos lo pida; vigente arriba |
 | Chat a Carlos | Qué cambió y por qué, en ≤ 6 líneas | Español, hora peninsular |
 
 ---
