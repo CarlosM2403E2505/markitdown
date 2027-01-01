@@ -85,7 +85,7 @@ def main():
     r = sorted((x for x in json.load(open("app/definitivos.json", encoding="utf-8"))["rows"] if x["jornada"] == n and x["n"] < 15), key=lambda x: x["n"])
     chk(sorted("".join(z) for z in zip(*[x["sencillas"].split() for x in r])) == sorted(cols), "app Control Quiniela (app/definitivos.json)")
     print("7. Jornadas anteriores cerradas")
-    for k in range(24, n):
+    for k in (x for x in range(24, n) if x != 31):  # J31: sin boleto de la mesa (Carlos 21/12: «SOLO LA 32»)
         f = f"jornadas/j{k}/j{k}.json"
         if not os.path.exists(f): chk(False, f"J{k}: sin archivo", True); continue
         o = json.load(open(f, encoding="utf-8")); fal = []

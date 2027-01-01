@@ -36,7 +36,7 @@ RUTA_BANK = os.path.join(RAIZ, "app", "bank.json")
 BANK_INICIAL = 500.0
 CUOTA_MIN = 1.80          # Carlos
 VALOR_MIN = 0.05          # +5 % de valor esperado con la probabilidad mezclada
-PESO_MESA = 0.40          # el mercado pesa 60 % (J18-J19: log-loss 0,73-0,79 frente a 0,86-0,90 de la mesa)
+PESO_MESA = 0.0           # 1/1/2027 (Carlos aprobó la auditoría): cuenta solo la prob. de las casas (122 partidos: log-loss 0,918 frente a 0,972 de la mesa). Antes 0,40
 EXIGENCIA_PROV = 1.10     # sin cuota real: la mesa pide un 10 % por encima de su cuota justa
 KELLY = 0.25              # cuarto de Kelly
 TOPE_APUESTA = 0.02       # máx. 2 % del bank por apuesta
@@ -230,6 +230,14 @@ def coherente(mercado, s, pg, pn, sig_dado, todas, signos_q, p1x2_previo):
     return sum(sig_dado[k] for k in fuera) <= sum(p1x2_previo[k] for k in fuera) + 0.02
 
 
+def p_casas(m, mercado, s):
+    """Prob. de ganar según las casas (media sin margen del 1X2 de jNN.json). None si su 1X2 no da ese mercado."""
+    if not m or mercado not in ("1X2", "Doble oportunidad", "Empate no apuesta"):
+        return None
+    q = dict(zip("1X2", (v / sum(m) for v in m)))
+    return q[s] if mercado == "1X2" else sum(q[c] for c in s) if mercado == "Doble oportunidad" else q["1" if s == "Local" else "2"]
+
+
 def proponer(ruta_j, ruta_cuotas=None):
     d = _leer(ruta_j, None)
     j = d["jornada"]
@@ -239,6 +247,7 @@ def proponer(ruta_j, ruta_cuotas=None):
         fuente = f'{c.get("fuente", "bet365.es")} {c.get("leido_el", "")}'.strip()
         cuotas = {x["n"]: x["cuotas"] for x in c["partidos"]}
     signos = _signos_quiniela(d)
+    casas = {x["n"]: x.get("mercado") for x in d["partidos"] + [d["pleno"]] if x.get("n")}
     bank = saldo_actual()
     filas = []
     revisadas = 0
@@ -260,11 +269,18 @@ def proponer(ruta_j, ruta_cuotas=None):
                     if not cuota or cuota < CUOTA_MIN:
                         continue
                     todas = [of.get(f"{mercado}|{x}") for x in SELECCIONES[mercado]]
-                    if all(todas) and pn == 0:
+                    p_ref = p_casas(casas.get(n), mercado, s)
+                    if p_ref is not None:  # media de varias casas: la única referencia que puede dar valor frente a bet365
+                        p_mkt = p_ref
+                        pn = 1 - sum(p_casas(casas[n], "1X2", x) for x in "12") if mercado == "Empate no apuesta" else 0.0
+                        base["p_nula"] = round(pn, 4)
+                    elif all(todas) and pn == 0:
                         inv = [1 / x for x in todas]
                         p_mkt = (1 / cuota) / sum(inv)
                     else:
-                        p_mkt = None  # mercado incompleto: la mesa se exige el margen típico
+                        p_mkt = None
+                    if p_mkt is None and PESO_MESA == 0:
+                        continue  # sin precio de las casas no hay apuesta
                     p = PESO_MESA * pg + (1 - PESO_MESA) * p_mkt if p_mkt is not None else pg / EXIGENCIA_PROV
                     valor = p * cuota + pn - 1
                     if valor < VALOR_MIN:
@@ -349,8 +365,9 @@ def definitiva_sin_cuotas(ruta_j, ruta_mercado=None):
                 return sum(pm[k[c]] for c in x["seleccion"])
             return pm[0] / (pm[0] + pm[2]) if x["seleccion"] == "Local" else pm[2] / (pm[0] + pm[2])
 
+
         # fuera las que el mercado ya paga por debajo de 1,80 (su cuota justa no llega)
-        vivas = [x for x in cand if x["n"] == n and (p_merc(x) is None or 1 / p_merc(x) >= CUOTA_MIN)]
+        vivas = [x for x in cand if x["n"] == n and ((p_merc(x) is None and PESO_MESA > 0) or (p_merc(x) is not None and 1 / p_merc(x) >= CUOTA_MIN))]
         if not vivas:
             continue
         r = dict(max(vivas, key=lambda x: x["p_mesa"]))
@@ -359,7 +376,7 @@ def definitiva_sin_cuotas(ruta_j, ruta_mercado=None):
             p_mkt = p_merc(r)
             p = PESO_MESA * p + (1 - PESO_MESA) * p_mkt
             r["p_mercado"] = round(p_mkt, 4)
-            r["cuota_minima"] = round(max(r["cuota_minima"], (1 + VALOR_MIN) * (1 - r["p_nula"]) / p), 2)
+            r["cuota_minima"] = round(max(r["cuota_minima"], (1 + VALOR_MIN) * (1 - r["p_nula"]) / p), 2) if PESO_MESA else round(max(CUOTA_MIN, (1 + VALOR_MIN) / p), 2)
         r["p_final"] = round(p, 4)
         r["estado"] = "Definitiva"
         r["valor"] = round(VALOR_MIN, 4)  # valor mínimo garantizado si bet365 paga la cuota mínima

@@ -1010,7 +1010,9 @@
     "M": 2
    },
    "leido": "LAE vía Chrome de Carlos, 12/12 ~10:40 pen."
-  }
+  },
+  "resultado_pleno": "M-0",
+  "marcador": "5-0"
  },
  "sueltas": [
   {
@@ -1698,5 +1700,8 @@
   "decision_1212_r11": "12/12 09:50 UTC R11 Barça 85,6→80,3 (bet365 10:40): con P nueva vigente P14 0,817 P13 6,07 vs rehecho 0,821 (empate) → sin cambios. Pleno CS M-0 31,0 / M-1 20,4."
  },
  "ultimo_partido": "2026-12-13",
- "coste_total_previsto": 36.0
+ "coste_total_previsto": 36.0,
+ "mejor_columna": 10,
+ "premio": "10 aciertos: 0 € (boleto recomendado; el 10 sin premio)",
+ "log_loss_mercado": 0.9113
 }

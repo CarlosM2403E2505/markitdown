@@ -308,7 +308,7 @@ def probabilidades(partidos, casas=True):
 
 
 R19 = True  # 13/12/2026 (analisis/x-sorpresas-j29.md): 15.675 partidos, dos mitades, k = 0,04 en las dos
-R20 = True  # 13/12/2026 (analisis/x-colocacion-1312.md): 15.205 partidos de Liga, mismo corte en las dos mitades
+R20 = False  # QUITADA 1/1/2027 (auditoría externa): en 2023-26 resta 0,0005 ± 0,0004 por partido. Entró el 13/12/2026 (analisis/x-colocacion-1312.md)
 def r20(x, m):
     """R20: con cuota, |P1 − P2| < 0,10 y P(menos de 2,5) ≥ 0,55 (campo 'menos25', casas sin margen) → X ×1,08, restada del 1 y del 2 en proporción. Sin el dato no se aplica."""
     u = x.get("menos25")

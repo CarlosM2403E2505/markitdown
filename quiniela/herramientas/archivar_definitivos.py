@@ -72,6 +72,11 @@ def filas_jornada(d):
     nota_q = (f"Quitadas por no poder llegar a {CORTE} aciertos: {' '.join(quitadas)}" if quitadas else None)
     if terminada:
         nota_q = "Jornada terminada: todas las columnas, con sus aciertos (registro)"
+    # 1/1/2027 (auditoría): mientras se juega, la nota da la probabilidad de premio del boleto.
+    bm = d.get("boleto_mesa") or {}
+    if not terminada and all(bm.get(k) is not None for k in ("p10", "p12", "p14")):
+        c = lambda v, n: f"{100 * v:.{n}f}".replace(".", ",")
+        nota_q = " · ".join(x for x in (nota_q, f"Prob. de 10 o más {c(bm['p10'], 0)} %, 12 o más {c(bm['p12'], 1)} %, 14 {c(bm['p14'], 2)} %") if x)
     comun = {"jornada": j, "fechas": d.get("fechas"),
              "boleto": f'{boleto["tipo"]} · {boleto["apuestas"]} apuestas · ' + f'{boleto["coste"]:.2f}'.replace(".", ",").replace(",00", "") + ' €' + (" · sellado real" if real else ""),
              "coste_total": (real or {}).get("coste") or d.get("coste_total_previsto") or d.get("coste_jugado"), "n_sencillas": len(cols),

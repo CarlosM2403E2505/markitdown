@@ -10,6 +10,14 @@ Sustituye como guía de trabajo al consolidado `prompt-completo-mesa.md` (140 KB
 
 ---
 
+## MÉTODO CONGELADO, de la J33 a la J42 (Carlos, 1/1/2027 22:36) · manda sobre todo lo que sigue
+**Manda el 14.** Carlos: «Confiemos en lo que pides. VAMOS POR ELLO». Detalle en `quiniela/analisis/metodo-congelado.md`.
+- **Se hace:** 18 €, 24 sencillas, las 24 más probables sin topes de reparto (R25), probabilidades de las casas con R11, R12b, R16 y R19 (R20 quitada), un marcador de Pleno (el más probable de las casas), `auditor_externo.py` antes de publicar, prob. de 10, 12 y 14 con cada boleto, cierre de la jornada con premio oficial en dos días. Sueltas: solo con la probabilidad de las casas.
+- **No se toca hasta la J43:** importe, número de columnas, forma del boleto, reglas de probabilidad ni método del Pleno. Excepciones: dato equivocado, error de código u orden expresa de Carlos, anotadas con fecha. Las ideas nuevas se miden y se guardan.
+- **Se juzga en la J43:** jornadas con ≥10, ≥11, ≥12 y ≥13 esperadas frente a reales, calibración de las casas y dinero. Los métodos se comparan con el histórico, no con estas 10 jornadas.
+
+---
+
 ## 0. Al abrir una jornada (5 minutos, siempre igual)
 1. `git fetch` de todas las ramas (`quiniela-prompt-v6`, `origin/claude/*`) y trabajar sobre `quiniela-prompt-v6`.
 2. Leer: este prompt, `quiniela/CLAUDE.md` §4 (cómo se ejecuta) y §5 (estado), la memoria `quiniela-jNN-estado` y el artefacto «Pronósticos definitivos». **Si ya hay definitiva, no se hace otra: se trabaja sobre esa.**
@@ -64,7 +72,7 @@ Sin dato nuevo: «Sin cambio» y nada más. Nada de prosa ni repetir lo de otro 
 | **7 Físico** | El boleto: `reglas_mesa.py --guardar` (R1-R3, R6, R7, **R10**, C3). Monte Carlo: P(14), P(≥13), P(≥12), X esperadas, X cubiertas. Seguro de favoritos si aplica sin bajar P(≥13). Columnas muertas durante la jornada. Absorbe Portfolio. | `reglas_mesa.py`, `seguro_favoritos.py` | Risk, Auditor |
 | **8 Analista de Premios** | % LAE (público) y premio esperado. **R13**: solo desempata entre boletos con igual P(≥13) (`desempate_lae.py --guardar`). **Nunca pone un signo.** Comparar siempre la colocación vigente con la nueva (100.000 muestras) antes de cambiarla. Escrutinio. | quiniela15, eduardolosilla, LAE (Chrome), `ev_premios.py` | Director |
 | **9 Analista LAE** | Lista oficial, normas (prórroga cuenta, penaltis no; aplazado → sorteo por % LAE), botes, plazos de cierre. **Veto** si algo del boleto no cumple la norma o C3. | `analista_lae.py`, `lae-a-fondo.md` | Director |
-| **10 Risk Manager** | C1 (18 €), exposición por partido, sueltas bet365 y bank (`apuestas_valor.py`: cuota ≥ 1,80, valor ≥ 5 % con 40 % mesa + 60 % mercado, ¼ Kelly, ≤ 2 %/apuesta y 10 %/jornada, nunca contra la quiniela). Bank autónomo. **Veto.** | `bank.json`, `apuestas.json`, `reglas-bank.md` | Director |
+| **10 Risk Manager** | C1 (18 €), exposición por partido, sueltas bet365 y bank (`apuestas_valor.py`: cuota ≥ 1,80, valor ≥ 5 % solo con la prob. de las casas desde el 1/1/2027, ¼ Kelly, ≤ 2 %/apuesta y 10 %/jornada, nunca contra la quiniela). Bank autónomo. **Veto.** | `bank.json`, `apuestas.json`, `reglas-bank.md` | Director |
 | **11 Auditor interno** | Dentro de la mesa, antes de pasar al auditor externo: recalcula coste, columnas, reducida LAE válida, que ninguna sencilla repita columna de la reducida, R10 (≤ X esperadas, ≤ 4 cambios), fuentes A/B de cada ajuste, que artefacto y app muestran **las mismas** columnas y Pleno. Tests: `cd herramientas && python3 -m unittest`. Tabla «Informe del Auditor» en cada entrega. **Veto.** Absorbe Red Team / Contrario. | Todo lo anterior | Director |
 | **12 Director** | Corre el orden de §4, cruza aportes, aplica vetos y firma. No cambia nada a mano salvo lo que una regla manda (ficha de favorito, Pleno por columna). Decide qué se publica y cuándo. | `jNN.json`, informes de los 11 | Carlos (chat corto) |
 

@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """J33 (2-4/1/2027): 9 Primera + 5 Segunda; Pleno Espanyol–Barcelona. Primer partido sáb 2/1 14:00 pen. (13:00 de Carlos).
 Mesa: euro_model (ajustes de j29_run: X ×1,08 y +0,07 campo en Primera, T de afinado, EURO_F 1,12, R9) con los resultados 2026-27 de
-football-data SP1/SP2 (hasta 21/12). Boleto: R5b casas (media de casas de OddsPortal, Shin) + R11/R12b/R19/R20 en reglas_mesa.
+football-data SP1/SP2 (hasta 21/12). Boleto: R5b casas (media de casas de OddsPortal, Shin) + R11/R12b/R19 en reglas_mesa (R20 quitada el 1/1/2027).
 Uso (desde quiniela/): python3 modelo/j33_run.py [jornadas/j33/cuotas_X.json]. Conserva boleto_mesa, resultado y apertura."""
 import csv, glob, importlib.util, json, math, os, sys
 from datetime import date, timedelta
