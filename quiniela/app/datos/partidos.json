@@ -2847,8 +2847,8 @@
    "m1": null,
    "mx": null,
    "m2": null,
-   "resultado": null,
-   "acierto_boleto": null
+   "resultado": "2-1",
+   "acierto_boleto": false
   },
   {
    "jornada": 29,
@@ -3132,8 +3132,8 @@
    "m1": null,
    "mx": null,
    "m2": null,
-   "resultado": null,
-   "acierto_boleto": null
+   "resultado": "M-0",
+   "acierto_boleto": true
   },
   {
    "jornada": 30,

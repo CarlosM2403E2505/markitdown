@@ -1576,7 +1576,7 @@
   "bank_inicial": 500.0,
   "cuota_min": 1.8,
   "valor_min": 0.05,
-  "peso_mesa": 0.4,
+  "peso_mesa": 0.0,
   "exigencia_provisional": 1.1,
   "kelly": 0.25,
   "tope_apuesta": 0.02,

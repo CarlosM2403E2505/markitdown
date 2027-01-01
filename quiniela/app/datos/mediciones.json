@@ -432,6 +432,16 @@
    "resultado": "P(14) 0,061 → 0,116 % y P(≥13) 0,81 → 1,13 % (suben en las dos mitades); P(≥12) igual (4,9 y 5,0 %); P(≥10) 40,3 → 31,6 % y bloques reales con 10 o más 44,7 → 33,6 % (bajan en las dos).",
    "entra": "SÍ desde la J33 y fijo hasta la J43 (decisión de Carlos). Coste: menos jornadas con 10 u 11 aciertos.",
    "script": "modelo/fijos_2112/bt.py"
+  },
+  {
+   "id": "auditoria-r20-0101",
+   "fecha": "2027-01-01 23:45",
+   "jornada": "33",
+   "medicion": "Auditoría externa: ¿siguen aportando R11, R12b, R19 y R20?",
+   "muestra": "6.275 partidos de Primera y Segunda, cuota de cierre sin margen, 2019-23 y 2023-26",
+   "resultado": "Las cuatro juntas: +0,0015 ± 0,0007 y +0,0002 ± 0,0006 por partido. R20 sola: +0,0007 ± 0,0005 y −0,0005 ± 0,0004, no se repite.",
+   "entra": "R20 se quita desde la J33 (no cambia el boleto provisional). R11, R12b y R19 siguen en vigilancia.",
+   "script": "analisis/auditoria-externa-0101.md"
   }
  ]
 }
