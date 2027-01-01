@@ -1271,6 +1271,14 @@
    "origen": "Carlos",
    "aporte": "Quitadas las dos reglas que bajaban la probabilidad del 14 (4 X en la mitad de las columnas y tope por signo). J33 rehecha: cambian 14 de las 24 sencillas. P(14) 0,073→0,116 %, P(≥13) 0,87→1,11 %, P(≥10) 38,8→34,2 %. Pleno 0-M igual. A cambio, 11 partidos llevan el mismo signo en 23 de las 24 columnas.",
    "cambia": "Sí"
+  },
+  {
+   "id": "j33-r24-0101",
+   "fecha": "2027-01-01 23:26",
+   "jornada": 33,
+   "origen": "Carlos",
+   "aporte": "Signos repartidos (R24): ningún signo en más de 21 de las 24 columnas (el Real Madrid, 23) y sin obligar a 4 X. J33 rehecha con cuotas y bajas del 1/1: P(≥10) 34→44 %, P(≥11) 15,8→20,1 %, P(≥12) 5,2→5,9 %; P(≥13) 1,09→1,01 % y P(14) 0,115→0,071 %. Pleno 0-M igual (casas 29,1 %).",
+   "cambia": "Sí"
   }
  ]
 }

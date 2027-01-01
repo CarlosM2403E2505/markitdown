@@ -412,6 +412,16 @@
    "resultado": "P14 0,066→0,102 %, P13 0,80→0,96 % (suben en las dos mitades); P12 4,5→4,2 %, P10 34,9→28,0 % (bajan en las dos). J33: P14 0,073→0,116 %, P13 0,87→1,11 %, P10 38,8→34,2 %.",
    "entra": "SÍ desde la J33 (orden de Carlos)",
    "script": "modelo/fijos_2112/bt.py"
+  },
+  {
+   "id": "r24-signos-repartidos-0101",
+   "fecha": "2027-01-01 23:26",
+   "jornada": "33",
+   "medicion": "R24, petición de Carlos: no repetir tanto el mismo signo y subir el acierto esperado. 24 sencillas elegidas para subir P(≥10) con ningún signo en más de 21 de 24, sin 4 X obligatorias.",
+   "muestra": "295 bloques de 14 partidos (de 32.966 partidos de 12 ligas, 2019-26, cuota de cierre), 1.500 resultados simulados por bloque, dos mitades",
+   "resultado": "P(≥10) 28,0 % (R23) y 35,5 % (R18+R21) → 40,3 %; bloques reales con 10 o más: 31,5 % y 36,6 % → 44,7 % (44,2 y 45,3 % por mitades). P(≥13) 0,96 → 0,81 %, P(14) 0,102 → 0,061 % frente a R23. Con tope 20: P(≥10) igual (40,1 %) y P(14) 0,044 %.",
+   "entra": "SÍ desde la J33 (petición de Carlos). Coste: P(14) baja un 40 % frente a R23.",
+   "script": "modelo/fijos_2112/bt.py + herramientas/reparto.py"
   }
  ]
 }

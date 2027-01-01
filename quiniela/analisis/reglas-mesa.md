@@ -115,7 +115,7 @@ Orden de Carlos: «no vuelve a hacer reducidas, solo sencillas × 18 euros» y q
 - Que cada fijo falte en 1 columna no cuesta P(14) ni P(≥13) (la diferencia a favor en P(14) es ruido de la búsqueda); P(≥10) baja 0,6 puntos. Faltar en 3 o 5 baja todo en las dos mitades: no entra.
 - R18 + R21 juntas dejan P(14) un 43 % por debajo de las 24 más probables. Son reglas de Carlos: se mantienen.
 
-## R23 · Fuera las 4 X y el tope por signo (Carlos, 30/12/2026, desde la J33)
+## R23 (reparto SUSTITUIDO por R24 el 1/1/2027) · Fuera las 4 X y el tope por signo (Carlos, 30/12/2026, desde la J33)
 Orden de Carlos: «Cambia las dos reglas que dices que disminuyen la prob de 14». **Se quitan R21 (4 X en la mitad de las columnas) y R18 (tope del 60 % por signo en los abiertos).** Siguen: 24 sencillas, 18 €, sin reducidas, R10 (≤ 4 cambios frente a la base y X ≤ las esperadas) y la parte de R22 de que **ningún partido va igual en las 24**, ahora también en los abiertos (el signo principal falta en al menos 1 columna).
 - Código: `herramientas/boleto_r17.py` → `sencillas()`; `x4=False, r18=False` por defecto. Test `test_boleto_r22.py`.
 - **Medido** (`modelo/fijos_2112/bt.py`, `datos/r23_sin_r18_r21.json`, 295 bloques de 14 partidos, 2019-26):
@@ -127,3 +127,20 @@ Orden de Carlos: «Cambia las dos reglas que dices que disminuyen la prob de 14�
 | 24 más probables, sin ninguna regla | 0,116 % | 1,13 % | 5,0 % | 31,6 % | 33,6 % |
 
 - P(14) y P(≥13) suben en las dos mitades; P(≥12) y P(≥10) bajan en las dos. Coste conocido: más signos casi repetidos (J33: 11 partidos con el mismo signo en 23 de 24).
+
+## R24 · Signos repartidos (Carlos, 1/1/2027, desde la J33)
+Petición de Carlos: «quiero que el acierto esperado aumente… no me gustan tantas columnas al mismo dígito». R18 y R21 siguen quitadas. Siguen: 24 sencillas, 18 €, sin reducidas, R10 y ningún partido igual en las 24.
+- **Ningún signo en más de 21 de las 24 columnas** (23 si ese signo tiene ≥ 80 %). Sin 4 X obligatorias. Las 24 se eligen juntas para subir P(≥10) + 300 × P(14).
+- Código: `herramientas/reparto.py` → `reparto()`; lo llama `boleto_r17.py --guardar`. Test `test_boleto_r22.py`.
+- **Medido** (`modelo/fijos_2112/bt.py`, `datos/r24_repartidas.json`, mismos 295 bloques):
+
+| 24 sencillas | P(14) | P(≥13) | P(≥12) | P(≥10) | Bloques reales con ≥ 10 |
+|---|---|---|---|---|---|
+| Con R18 + R21 | 0,061 % | 0,80 % | 4,5 % | 35,5 % | 36,6 % |
+| R23 | 0,102 % | 0,96 % | 4,2 % | 28,0 % | 31,5 % |
+| 24 más probables, sin ninguna regla | 0,116 % | 1,13 % | 5,0 % | 31,6 % | 33,6 % |
+| **R24, tope 21** | **0,061 %** | **0,81 %** | **4,9 %** | **40,3 %** | **44,7 %** |
+| R24, tope 20 | 0,044 % | 0,68 % | 4,6 % | 40,1 % | 44,7 % |
+
+- P(≥10) y los bloques reales con ≥ 10 suben en las dos mitades. Coste: P(14) baja un 40 % y P(≥13) un 15 % frente a R23.
+- El acierto medio de una columna no puede pasar de la media del signo más probable (J33: 52 %). No se inflan porcentajes.
