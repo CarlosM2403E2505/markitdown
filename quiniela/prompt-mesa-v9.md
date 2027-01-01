@@ -23,7 +23,7 @@ Sustituye como guía de trabajo al consolidado `prompt-completo-mesa.md` (140 KB
 2. Leer: este prompt, `quiniela/CLAUDE.md` §4 (cómo se ejecuta) y §5 (estado), la memoria `quiniela-jNN-estado` y el artefacto «Pronósticos definitivos». **Si ya hay definitiva, no se hace otra: se trabaja sobre esa.**
 3. Comprobar herramientas: Claude in Chrome / navegador integrado (si no responde → aviso a Carlos, §9), Firecrawl, WebSearch.
 4. Pasar lista a los 12 puestos (§3). Si falta o falla uno → aviso a Carlos (§9).
-5. **Publicar el encargo de Chrome de la jornada** en el artefacto «Encargos» el mismo día, arriba del todo, con botón copiar, cuándo usarlo (hora peninsular y la de Carlos) y solo los datos que falten. Sin esperar a que Carlos lo pida (Carlos, 1/1/2027). Antes se quitan los de la jornada anterior (copia en `quiniela/navegador/archivo/`): solo quedan los de la jornada en curso, hasta el escrutinio.
+5. **Publicar el encargo de Chrome de la jornada** en el artefacto «Encargos» el mismo día, arriba del todo, con botón copiar, cuándo usarlo (hora peninsular y la de Carlos) y solo los datos que falten. Sin esperar a que Carlos lo pida (Carlos, 1/1/2027). Antes se quitan los de la jornada anterior (copia en `quiniela/navegador/archivo/`): solo quedan los de la jornada en curso, hasta el escrutinio. Las bajas van siempre en su propio encargo (30 equipos uno por uno); respuestas compactas, sin enlaces, en bloques de menos de 4.000 caracteres.
 
 ---
 
